@@ -7,13 +7,13 @@ image: "/assets/img/blog/ai-training-competitor-content-us-appeals-court-cover.f
 ---
 Le 29 septembre 2026, la cour fédérale d'appel du troisième circuit des États-Unis a rendu un arrêt sur l'entraînement d'un système d'intelligence artificielle à partir d'œuvres protégées (n° 25-2153). Elle confirme la décision rendue en première instance le 11 février 2025 : la jeune entreprise de recherche juridique qui avait utilisé les résumés de décisions d'un grand éditeur juridique pour entraîner son outil ne peut pas invoquer le **fair use** (l'usage loyal, exception générale du droit d'auteur américain).
 
-La décision est américaine. Elle intéresse pourtant les entreprises belges qui développent ou intègrent des outils d'IA, parce qu'elle retient un argument qui peut aussi peser en Europe : l'existence d'un marché des licences de données d'entraînement.
+La décision est américaine. Elle intéresse néanmoins les entreprises belges qui développent ou intègrent des outils d'IA, parce qu'elle retient un argument qui peut aussi peser en Europe : l'existence d'un marché des licences de données d'entraînement.
 
 **Les faits**
 
-Un éditeur juridique exploite une base de jurisprudence enrichie de résumés rédigés par ses équipes (les *headnotes*). Une jeune entreprise veut construire un moteur de recherche juridique concurrent fondé sur l'IA. Pour entraîner son outil, elle fait appel à un prestataire, dont les rédacteurs préparent environ 25 000 mémos composés chacun d'une question juridique et de passages de décisions qui y répondent. Les questions sont formulées à partir des résumés de l'éditeur, plus commodes que les décisions elles-mêmes. Le tribunal de première instance a jugé la contrefaçon établie pour 2 243 résumés.
+Un éditeur juridique enrichit sa base de jurisprudence de résumés rédigés par ses équipes (les *headnotes*). Une jeune entreprise veut construire un moteur de recherche juridique concurrent fondé sur l'IA. Pour entraîner son outil, elle fait appel à un prestataire, dont les rédacteurs préparent environ 25 000 mémos composés chacun d'une question juridique et de passages de décisions qui y répondent. Les questions sont formulées à partir des résumés de l'éditeur, plus commodes que les décisions elles-mêmes. Le tribunal de première instance a jugé la contrefaçon établie pour 2 243 résumés.
 
-L'outil n'était pas une IA générative : il renvoyait des extraits de décisions existantes. La reprise des résumés passait en outre par un prestataire. Ni l'un ni l'autre de ces éléments n'a écarté la contrefaçon.
+L'outil n'était pas une IA générative : il renvoyait des extraits de décisions existantes. La reprise des résumés passait en outre par un prestataire ; en appel, la jeune entreprise ne contestait plus que les actes de celui-ci lui soient imputables.
 
 **Le raisonnement de la cour**
 
@@ -40,7 +40,7 @@ Le **règlement (UE) 2024/1689 sur l'intelligence artificielle** pousse dans le 
 **En pratique**
 
 - Cartographier les sources d'entraînement : origine, conditions d'utilisation, présence d'une réserve de fouille lisible par machine.
-- Lorsque les données sont constituées par un prestataire, exiger des garanties contractuelles sur la licéité des sources et une clause de garantie en cas de réclamation : l'affaire montre que l'interposition d'un prestataire ne protège pas l'entreprise qui entraîne le modèle.
+- Lorsque les données sont constituées par un prestataire, exiger des garanties contractuelles sur la licéité des sources et une clause de garantie en cas de réclamation de tiers.
 - Préférer, lorsque c'est possible, les sources primaires libres de droits (ici, les décisions elles-mêmes) aux contenus éditoriaux qui les accompagnent.
 
 **Ce qu'il faut retenir**

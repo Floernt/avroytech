@@ -2,16 +2,16 @@
 title: "Marking AI content: the Article 50(2) exceptions as read by the Commission"
 date: 2026-12-29T00:00:00+01:00
 author: "Avroy Tech"
-description: "Source code, B2B uses, ephemeral content, translation: the Commission's guidelines widen the cases in which AI-generated content does not need to be marked."
+description: "Source code, B2B uses, ephemeral content: the Commission's guidelines widen the cases in which AI-generated content does not need to be machine-readably marked."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.png"
 ---
-On 2 December 2026, the last grace period granted to providers of generative AI for marking their content expired. Regulation (EU) 2026/1744 had given systems placed on the market before 2 August 2026 until that date; all others have been bound since 2 August. Meanwhile, the Commission's guidelines on Article 50 of Regulation (EU) 2024/1689 (the AI Act), published in the Official Journal on 12 November 2026 (C/2026/6005), set out what must be marked. They exclude from marking several categories of content that the text of the regulation does not mention.
+On 2 December 2026, the last grace period granted to providers of generative AI for marking their content expired. Regulation (EU) 2026/1744 had given systems placed on the market before 2 August 2026 until that date; all others have been bound since 2 August. The Commission's guidelines on Article 50 of Regulation (EU) 2024/1689 (the AI Act), published in the Official Journal on 12 November 2026 (C/2026/6005), set out what must be marked. They exclude from marking several categories of content that the text of the regulation does not mention.
 
 **The rule**
 
 Article 50(2) requires providers of AI systems that generate audio, image, video or text content to ensure that this content is **marked in a machine-readable format** and detectable as artificially generated or manipulated. The regulation provides three exceptions: the system performs an assistive function for standard editing, it does not substantially alter the input data provided by the deployer or its semantics, or its use is authorised by law to detect, prevent, investigate or prosecute criminal offences.
 
-The obligation falls on the **provider** of the system (the party that develops it or places it on the market under its own name), not on the user. A business that integrates a third-party model into a product it markets under its own brand may become the provider of that product within the meaning of Article 3, point 3.
+The obligation falls on the **provider** of the system (the party that develops it or places it on the market under its own name), not on the user. A business that markets under its own brand a product integrating a third-party model may become its provider (Article 3, point 3).
 
 **What the guidelines add**
 

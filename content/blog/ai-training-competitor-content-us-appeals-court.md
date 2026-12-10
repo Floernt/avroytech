@@ -11,9 +11,9 @@ The judgment is American. It is nonetheless relevant to Belgian businesses that 
 
 **The facts**
 
-A legal publisher runs a case law database enriched with summaries written by its staff (the *headnotes*). A start-up wants to build a competing AI-based legal search engine. To train its tool, it engages a contractor whose writers prepare around 25,000 memos, each made up of a legal question and passages from judgments that answer it. The questions are framed using the publisher's summaries, which are more convenient than the judgments themselves. The first-instance court found infringement established for 2,243 summaries.
+A legal publisher enriches its case law database with summaries written by its staff (the *headnotes*). A start-up wants to build a competing AI-based legal search engine. To train its tool, it engages a contractor whose writers prepare around 25,000 memos, each made up of a legal question and passages from judgments that answer it. The questions are framed using the publisher's summaries, which are more convenient than the judgments themselves. The first-instance court found infringement established for 2,243 summaries.
 
-The tool was not generative AI: it returned excerpts from existing judgments. The summaries were also taken via a contractor. Neither point ruled out infringement.
+The tool was not generative AI: it returned excerpts from existing judgments. The summaries were also taken via a contractor; on appeal, the start-up no longer disputed that the contractor's acts were attributable to it.
 
 **The court's reasoning**
 
@@ -40,7 +40,7 @@ The US judgment does not bind Belgian courts. It does show how a court assesses 
 **In practice**
 
 - Map training sources: origin, terms of use, presence of a machine-readable text and data mining reservation.
-- Where data is compiled by a contractor, require contractual warranties on the lawfulness of the sources and an indemnity in the event of a claim: the case shows that using a contractor does not shield the business that trains the model.
+- Where data is compiled by a contractor, require contractual warranties on the lawfulness of the sources and an indemnity in the event of a third-party claim.
 - Where possible, prefer rights-free primary sources (here, the judgments themselves) to the editorial content that accompanies them.
 
 **Key takeaways**
