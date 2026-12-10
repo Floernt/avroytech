@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "European Health Data Space: what applies on 26 March 2027"
 date: 2027-03-23T00:00:00+01:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Defective software component: the clause waiving recourse between manufacturer and software publisher"
 date: 2027-03-18T00:00:00+01:00
 author: "Avroy Tech"

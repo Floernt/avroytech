@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Composant logiciel défectueux : la clause de renonciation au recours entre fabricant et éditeur"
 date: 2027-03-18T00:00:00+01:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Espace européen des données de santé : ce qui s'applique le 26 mars 2027"
 date: 2027-03-23T00:00:00+01:00
 author: "Avroy Tech"

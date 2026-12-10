@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Books bought, scanned and destroyed to train AI: what the law says"
 date: 2027-03-25T00:00:00+01:00
 author: "Avroy Tech"

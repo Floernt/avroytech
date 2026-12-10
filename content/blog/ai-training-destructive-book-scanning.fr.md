@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Livres achetés, scannés puis détruits pour entraîner des IA : ce que dit le droit"
 date: 2027-03-25T00:00:00+01:00
 author: "Avroy Tech"
