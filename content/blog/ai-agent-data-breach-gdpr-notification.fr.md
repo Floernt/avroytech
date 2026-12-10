@@ -8,11 +8,11 @@ image: "/assets/img/blog/ai-agent-data-breach-gdpr-notification-cover.fr.png"
 ---
 Le 14 septembre 2026, l'autorité espagnole de protection des données (AEPD) a annoncé sur son blog avoir reçu sa première notification d'une violation de données personnelles exécutée au moyen d'un **agent d'IA**. Selon l'organisation qui a notifié l'incident, un tiers aurait utilisé un agent, reposant sur un modèle de langage connu, pour enchaîner les étapes d'une attaque : recherche de vulnérabilités dans des fichiers génériques, connexion réussie au système, exploration autonome de l'application, puis, une fois une faille trouvée, modification de données personnelles et accès à des factures.
 
-L'AEPD entoure l'information de réserves. Les faits proviennent de la notification et doivent encore être analysés. L'usage d'un modèle déterminé ne signifie pas que ce modèle ou l'infrastructure de son fournisseur ont été compromis. Une notification isolée ne permet pas de parler de tendance. L'organisation, le secteur et le nombre de personnes touchées n'ont pas été rendus publics.
+Le billet entoure l'information de réserves. Les faits proviennent de la notification et doivent encore être analysés. L'usage d'un modèle déterminé ne signifie pas que ce modèle ou l'infrastructure de son fournisseur ont été compromis. Une notification isolée ne permet pas de parler de tendance. Le billet ne nomme ni l'organisation ni son secteur et n'indique pas le nombre de personnes touchées.
 
 **Ce qu'est un agent d'IA, et ce qui change**
 
-Un agent d'IA ne se contente pas de répondre à une question : il planifie, utilise des outils, exécute du code et adapte sa démarche pour atteindre l'objectif qu'on lui a fixé. L'AEPD relève que l'IA ne crée pas de menace nouvelle ; elle augmente la vitesse, l'échelle et la capacité d'adaptation de techniques connues. Le temps disponible pour détecter et contenir une intrusion se réduit d'autant. L'autorité appelle les responsables du traitement, les sous-traitants et les délégués à la protection des données à intégrer explicitement les attaques assistées ou exécutées par l'IA dans leur analyse de risques, plutôt que de les ranger sous les catégories habituelles (logiciel malveillant, hameçonnage, accès non autorisé).
+Un agent d'IA ne se contente pas de répondre à une question : il planifie, utilise des outils, exécute du code et adapte sa démarche pour atteindre l'objectif qu'on lui a fixé. L'AEPD relève que l'IA ne crée pas de menace nouvelle ; elle augmente la vitesse, l'échelle et la capacité d'adaptation de techniques connues. Le temps disponible pour détecter et contenir une intrusion se réduit d'autant. L'autorité appelle les responsables du traitement, les sous-traitants et les délégués à la protection des données à intégrer explicitement les attaques assistées ou exécutées par l'IA dans leur analyse de risques : une référence générique aux logiciels malveillants, à l'hameçonnage ou à l'accès non autorisé ne suffit pas.
 
 **Une violation de données reste une violation de données**
 
@@ -39,7 +39,7 @@ L'AEPD a publié le 18 février 2026 des orientations sur l'IA agentique du poin
 
 **Ce qu'il faut retenir**
 
-Une violation de données exécutée par un agent d'IA reste une violation au sens du RGPD, avec les mêmes délais de notification et la même obligation de documentation. Le cas espagnol est encore en cours d'analyse, et l'AEPD se garde d'y voir une tendance. Il illustre la vitesse de ces attaques, que les procédures de détection et de notification doivent pouvoir suivre.
+Une violation de données exécutée par un agent d'IA reste une violation au sens du RGPD, avec les mêmes délais de notification et la même obligation de documentation. Dans son billet du 14 septembre 2026, l'AEPD présentait les faits comme restant à analyser et se gardait d'y voir une tendance. Il illustre la vitesse de ces attaques, que les procédures de détection et de notification doivent pouvoir suivre.
 
 Vous souhaitez vérifier votre procédure de gestion des violations de données ou encadrer l'usage d'agents d'IA ? N'hésitez pas à nous contacter.
 
