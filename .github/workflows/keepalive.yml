@@ -1,7 +1,9 @@
 # GitHub désactive les workflows programmés d'un repo public après 60 jours sans activité.
-# Ce workflow réactive chaque semaine, par l'API et sans commit, la publication quotidienne
-# (deploy.yml) et lui-même : l'appel « enable » remet le compteur d'inactivité à zéro
-# (méthode de gautamkrishnar/keepalive-workflow v2).
+# Ce workflow maintient chaque semaine la publication quotidienne (deploy.yml) par deux mécanismes :
+# 1. l'appel API « enable » sur deploy.yml et sur lui-même (méthode de gautamkrishnar/keepalive-workflow v2),
+#    sans commit, dont l'effet sur le compteur d'inactivité n'est pas documenté ;
+# 2. un commit vide « keepalive » poussé sur la branche par défaut si le dernier commit a plus de 45 jours,
+#    dont l'effet est certain. Ce commit ne change pas l'arbre : outils/publier.sh l'absorbe à la fusion.
 name: Keepalive publication programmée
 
 on:
@@ -11,6 +13,7 @@ on:
 
 permissions:
   actions: write
+  contents: write
 
 jobs:
   keepalive:
@@ -23,3 +26,20 @@ jobs:
           for wf in deploy.yml keepalive.yml; do
             gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable"
           done
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+
+      - name: Commit vide si le dernier commit a plus de 45 jours
+        run: |
+          dernier=$(git log -1 --format=%ct)
+          age=$(( ( $(date +%s) - dernier ) / 86400 ))
+          echo "Dernier commit il y a $age jours."
+          if [ "$age" -ge 45 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "keepalive"
+            git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          fi
