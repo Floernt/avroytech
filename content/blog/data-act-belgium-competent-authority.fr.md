@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Qui contrôle le Data Act en Belgique ?"
 date: 2027-05-06T00:00:00+02:00
 author: "Avroy Tech"

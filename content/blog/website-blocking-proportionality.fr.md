@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Bloquer un site Internet entier : une mesure que les juges accordent avec prudence"
 date: 2027-05-04T00:00:00+02:00
 author: "Avroy Tech"
@@ -18,7 +17,7 @@ Ces décisions appliquent la loi française, mais leur principe, la proportionna
 
 Bloquer l'accès à un site, c'est empêcher tous les internautes d'un territoire d'accéder à l'ensemble de son contenu, licite comme illicite. La mesure touche à la **liberté d'expression et d'information**, garantie par l'article 10 de la Convention européenne des droits de l'homme et par l'article 11 de la Charte des droits fondamentaux de l'Union européenne.
 
-La Cour européenne des droits de l'homme a jugé contraire à l'article 10 une décision qui avait rendu inaccessible l'ensemble d'une plateforme d'hébergement de sites, y compris le site d'un requérant étranger à la procédure (Cour eur. D.H., 18 décembre 2012, Ahmet Yıldırım c. Turquie, n° 3111/10). La Cour de justice de l'Union européenne, saisie dans une affaire de droit d'auteur, a admis qu'un fournisseur d'accès puisse être enjoint de bloquer un site, à condition que les mesures prises soient strictement ciblées : elles doivent mettre fin à l'atteinte sans affecter les internautes qui accèdent de façon licite à des informations (CJUE, 27 mars 2014, UPC Telekabel Wien, C-314/12, point 56). En droit d'auteur, le blocage d'un site entier est donc admis ; en Belgique, la Cour de cassation a confirmé le 22 octobre 2013 une injonction de bloquer l'accès aux sites de The Pirate Bay.
+La Cour européenne des droits de l'homme a jugé contraire à l'article 10 une décision qui avait rendu inaccessible l'ensemble d'une plateforme d'hébergement de sites, y compris le site d'un requérant étranger à la procédure (Cour eur. D.H., 18 décembre 2012, Ahmet Yıldırım c. Turquie, n° 3111/10). La Cour de justice de l'Union européenne, saisie dans une affaire de droit d'auteur, a admis qu'un fournisseur d'accès puisse être enjoint de bloquer un site, à condition que les mesures prises soient strictement ciblées : elles doivent mettre fin à l'atteinte sans affecter les internautes qui accèdent de façon licite à des informations (CJUE, 27 mars 2014, UPC Telekabel Wien, C-314/12, point 56). En droit d'auteur, le blocage d'un site entier est donc admis ; en Belgique, la Cour de cassation a jugé légal, le 22 octobre 2013, l'ordre d'un juge d'instruction de bloquer l'accès aux sites de The Pirate Bay.
 
 Le **règlement (UE) 2022/2065 sur les services numériques** (DSA) exige que les injonctions d'agir contre des contenus illicites (article 9) permettent d'identifier et de localiser le contenu visé, par exemple par une ou plusieurs adresses URL exactes, et leur portée territoriale est limitée à ce qui est strictement nécessaire pour atteindre leur objectif.
 
@@ -32,7 +31,7 @@ Il se dégage de ces trois décisions, rendues en matière de contenus diffamato
 
 **Et en Belgique ?**
 
-En droit belge, une personne qui s'estime diffamée sur Internet peut agir sur le terrain de la responsabilité extracontractuelle : l'article 6.5 du Code civil pour les faits survenus depuis l'entrée en vigueur du livre 6, le 1er janvier 2025, l'article 1382 de l'ancien Code civil pour les faits antérieurs. Elle peut aussi demander le retrait en référé.
+En droit belge, une personne qui s'estime diffamée sur Internet peut agir sur le terrain de la responsabilité extracontractuelle : l'article 6.5 du Code civil pour les faits survenus depuis l'entrée en vigueur du livre 6, le 1er janvier 2025, l'article 1382 de l'ancien Code civil pour les faits antérieurs. Elle peut aussi, en cas d'urgence, demander le retrait en référé.
 
 La Constitution protège la liberté d'expression (article 19) et interdit la censure de la presse (article 25). La Cour européenne des droits de l'homme a par ailleurs condamné la Belgique pour une mesure préventive ordonnée en référé contre la diffusion d'une émission de télévision, faute d'un cadre légal suffisamment précis (Cour eur. D.H., 29 mars 2011, RTBF c. Belgique, n° 50084/06). Une demande de blocage d'un site entier pour des propos dont seule une partie est litigieuse se heurte donc, en Belgique aussi, à l'exigence de proportionnalité. Chaque demande reste appréciée selon ses faits.
 

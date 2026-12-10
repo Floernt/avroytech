@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Who supervises the Data Act in Belgium?"
 date: 2027-05-06T00:00:00+02:00
 author: "Avroy Tech"

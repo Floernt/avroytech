@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Data Act : l'accès aux données dès la conception pour les objets connectés mis sur le marché après le 12 septembre 2026"
 date: 2027-04-29T00:00:00+02:00
 author: "Avroy Tech"

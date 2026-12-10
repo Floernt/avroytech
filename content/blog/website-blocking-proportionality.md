@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Blocking an entire website: a measure the courts grant with caution"
 date: 2027-05-04T00:00:00+02:00
 author: "Avroy Tech"
@@ -18,7 +17,7 @@ These decisions apply French law, but their principle, proportionality, is found
 
 Blocking access to a website prevents every internet user in a territory from accessing all of its content, lawful and unlawful alike. The measure affects **freedom of expression and information**, guaranteed by Article 10 of the European Convention on Human Rights and Article 11 of the Charter of Fundamental Rights of the European Union.
 
-The European Court of Human Rights held contrary to Article 10 a decision that had made an entire website-hosting platform inaccessible, including the site of an applicant who had nothing to do with the proceedings (ECtHR, 18 December 2012, Ahmet Yıldırım v. Turkey, No 3111/10). The Court of Justice of the European Union, in a copyright case, accepted that an access provider may be ordered to block a website, provided that the measures taken are strictly targeted: they must bring the infringement to an end without affecting internet users who access information lawfully (CJEU, 27 March 2014, UPC Telekabel Wien, C-314/12, paragraph 56). In copyright matters, blocking an entire website is therefore accepted; in Belgium, the Court of Cassation upheld on 22 October 2013 an order to block access to The Pirate Bay websites.
+The European Court of Human Rights held contrary to Article 10 a decision that had made an entire website-hosting platform inaccessible, including the site of an applicant who had nothing to do with the proceedings (ECtHR, 18 December 2012, Ahmet Yıldırım v. Turkey, No 3111/10). The Court of Justice of the European Union, in a copyright case, accepted that an access provider may be ordered to block a website, provided that the measures taken are strictly targeted: they must bring the infringement to an end without affecting internet users who access information lawfully (CJEU, 27 March 2014, UPC Telekabel Wien, C-314/12, paragraph 56). In copyright matters, blocking an entire website is therefore accepted; in Belgium, the Court of Cassation held lawful, on 22 October 2013, an investigating judge's order to block access to The Pirate Bay websites.
 
 **Regulation (EU) 2022/2065 on digital services** (DSA) requires orders to act against illegal content (Article 9) to enable the content concerned to be identified and located, for example by one or more exact URLs, and their territorial scope is limited to what is strictly necessary to achieve their objective.
 
@@ -32,7 +31,7 @@ These three decisions, concerning defamatory or harassing content, reveal a grad
 
 **What about Belgium?**
 
-Under Belgian law, a person who considers themselves defamed online can bring a claim in extra-contractual liability: Article 6.5 of the Civil Code for facts occurring since Book 6 entered into force on 1 January 2025, Article 1382 of the former Civil Code for earlier facts. They can also seek removal in interim proceedings.
+Under Belgian law, a person who considers themselves defamed online can bring a claim in extra-contractual liability: Article 6.5 of the Civil Code for facts occurring since Book 6 entered into force on 1 January 2025, Article 1382 of the former Civil Code for earlier facts. In urgent cases, they can also seek removal in interim proceedings.
 
 The Constitution protects freedom of expression (Article 19) and prohibits censorship of the press (Article 25). The European Court of Human Rights has also found against Belgium for a preventive measure ordered in interim proceedings against the broadcast of a television programme, for lack of a sufficiently precise legal framework (ECtHR, 29 March 2011, RTBF v. Belgium, No 50084/06). A request to block an entire website over statements only part of which are disputed therefore runs up, in Belgium too, against the requirement of proportionality. Each request is assessed on its facts.
 

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Data Act: data access by design for connected products placed on the market after 12 September 2026"
 date: 2027-04-29T00:00:00+02:00
 author: "Avroy Tech"
