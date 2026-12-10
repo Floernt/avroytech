@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Cloud and AI Development Act : ce que la proposition du 3 juin 2026 prévoit pour les centres de données"
 date: 2027-05-18T00:00:00+02:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Crypto-assets and reporting to the tax authorities: a French court refuses to suspend DAC8"
 date: 2027-05-11T00:00:00+02:00
 author: "Avroy Tech"

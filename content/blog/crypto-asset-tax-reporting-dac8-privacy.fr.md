@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Crypto-actifs et communication au fisc : le juge français refuse de suspendre DAC8"
 date: 2027-05-11T00:00:00+02:00
 author: "Avroy Tech"

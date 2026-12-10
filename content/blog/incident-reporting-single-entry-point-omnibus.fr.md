@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Un guichet unique pour notifier les incidents cyber et les violations de données ?"
 date: 2027-05-13T00:00:00+02:00
 author: "Avroy Tech"

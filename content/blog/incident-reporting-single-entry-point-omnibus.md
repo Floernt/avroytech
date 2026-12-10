@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "A single entry point for reporting cyber incidents and data breaches?"
 date: 2027-05-13T00:00:00+02:00
 author: "Avroy Tech"
