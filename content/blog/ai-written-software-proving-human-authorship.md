@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Software developed with AI: how do you prove a human wrote it?"
 date: 2027-03-16T00:00:00+01:00
 author: "Avroy Tech"

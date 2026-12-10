@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Un logiciel écrit avec l'IA est-il un « système d'IA » au sens de l'AI Act ?"
 date: 2027-03-09T00:00:00+01:00
 author: "Avroy Tech"
@@ -20,7 +19,7 @@ Le considérant 12 exclut « les systèmes fondés sur les règles définies uni
 
 **Ce que disent les lignes directrices de la Commission**
 
-Les lignes directrices de la Commission (C(2025) 5053 du 29 juillet 2025), non contraignantes (point 7), retiennent une lecture fondée sur le cycle de vie du système, de sa construction à son utilisation (point 10), et entendent l'inférence dans un sens qui englobe la phase de construction (point 31). Un arbre de décision dont les seuils ont été appris sur des données relève donc bien de la définition, même s'il est ensuite figé.
+Les lignes directrices de la Commission (C(2025) 5053 du 29 juillet 2025), non contraignantes (point 7), retiennent une lecture fondée sur le cycle de vie du système, de sa construction à son utilisation (point 10), et entendent l'inférence dans un sens qui englobe la phase de construction (point 31). Cette lecture appuie l'idée qu'un arbre de décision aux seuils appris sur des données relève de la définition, même figé.
 
 Le point 42 exclut toutefois les systèmes qui servent à améliorer l'optimisation mathématique ou à accélérer des méthodes d'optimisation bien établies, comme la régression linéaire ou logistique : bien qu'ils infèrent, ils ne dépassent pas le « traitement de données de base ». Ce traitement de base vise les règles fixes programmées par l'humain, sans apprentissage, raisonnement ni modélisation (point 46). La qualification dépend de l'architecture et de la fonctionnalité du système (point 61).
 

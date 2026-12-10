@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Logiciel développé avec l'IA : comment prouver qu'un humain l'a écrit ?"
 date: 2027-03-16T00:00:00+01:00
 author: "Avroy Tech"

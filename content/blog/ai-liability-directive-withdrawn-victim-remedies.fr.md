@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Sans directive sur la responsabilité en matière d'IA : quelles voies pour la victime ?"
 date: 2027-03-11T00:00:00+01:00
 author: "Avroy Tech"

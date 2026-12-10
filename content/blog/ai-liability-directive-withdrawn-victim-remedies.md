@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Without an AI liability directive: what remedies for the victim?"
 date: 2027-03-11T00:00:00+01:00
 author: "Avroy Tech"

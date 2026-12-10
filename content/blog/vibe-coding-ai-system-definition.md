@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Is software written with AI an \"AI system\" under the AI Act?"
 date: 2027-03-09T00:00:00+01:00
 author: "Avroy Tech"
@@ -20,7 +19,7 @@ Recital 12 excludes "systems that are based on the rules defined solely by natur
 
 **What the Commission's guidelines say**
 
-The Commission's guidelines (C(2025) 5053 of 29 July 2025), which are not binding (point 7), adopt a lifecycle-based reading, from building to use (point 10), and understand inference in a sense that encompasses the building phase (point 31). A decision tree whose thresholds were learned from data therefore does fall within the definition, even if it is then frozen.
+The Commission's guidelines (C(2025) 5053 of 29 July 2025), which are not binding (point 7), adopt a lifecycle-based reading, from building to use (point 10), and understand inference in a sense that encompasses the building phase (point 31). This reading supports the view that a decision tree whose thresholds were learned from data falls within the definition, even once frozen.
 
 Point 42, however, excludes systems used to improve mathematical optimisation or to accelerate well-established optimisation methods, such as linear or logistic regression: although they infer, they do not go beyond "basic data processing". Basic data processing covers fixed human-programmed rules, without learning, reasoning or modelling (point 46). Classification depends on the architecture and functionality of the system (point 61).
 
