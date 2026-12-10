@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "AMLR on 10 July 2027: what the single rulebook takes away from the Belgian Law of 18 September 2017"
 date: 2027-06-10T00:00:00+02:00
 author: "Avroy Tech"

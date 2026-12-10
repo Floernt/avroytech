@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Data Act: data contracts concluded up to 12 September 2025 to be reviewed by 12 September 2027"
 date: 2027-06-15T00:00:00+02:00
 author: "Avroy Tech"

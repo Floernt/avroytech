@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "NIS2 et fournisseurs : répercuter les exigences CyFun dans les contrats TIC"
 date: 2027-06-17T00:00:00+02:00
 author: "Avroy Tech"

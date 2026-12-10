@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "AMLR au 10 juillet 2027 : ce que le règlement unique retire à la loi belge du 18 septembre 2017"
 date: 2027-06-10T00:00:00+02:00
 author: "Avroy Tech"

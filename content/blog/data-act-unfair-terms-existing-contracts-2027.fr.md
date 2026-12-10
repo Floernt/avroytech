@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Data Act : les contrats de données conclus jusqu'au 12 septembre 2025 à revoir d'ici le 12 septembre 2027"
 date: 2027-06-15T00:00:00+02:00
 author: "Avroy Tech"

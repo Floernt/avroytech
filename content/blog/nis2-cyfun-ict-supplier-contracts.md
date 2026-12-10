@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "NIS2 and suppliers: passing CyFun requirements on in ICT contracts"
 date: 2027-06-17T00:00:00+02:00
 author: "Avroy Tech"
