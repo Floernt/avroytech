@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Fin 2026, aucun prestataire crypto agréé par la FSMA : le passeport MiCA comme porte d'entrée en Belgique"
 date: 2027-06-03T00:00:00+02:00
 author: "Avroy Tech"

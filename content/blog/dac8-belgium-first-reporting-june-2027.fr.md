@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "DAC8 en Belgique : la première déclaration des prestataires crypto au 30 juin 2027"
 date: 2027-06-08T00:00:00+02:00
 author: "Avroy Tech"

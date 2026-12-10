@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "At the end of 2026, no crypto provider authorised by the FSMA: the MiCA passport as the way into Belgium"
 date: 2027-06-03T00:00:00+02:00
 author: "Avroy Tech"

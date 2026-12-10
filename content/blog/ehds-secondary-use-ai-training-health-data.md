@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Training an AI on health data: secondary use under the EHDS"
 date: 2027-06-01T00:00:00+02:00
 author: "Avroy Tech"

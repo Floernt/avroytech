@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Entraîner une IA sur des données de santé : l'utilisation secondaire selon l'EHDS"
 date: 2027-06-01T00:00:00+02:00
 author: "Avroy Tech"

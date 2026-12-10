@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "DAC8 in Belgium: crypto providers' first report due by 30 June 2027"
 date: 2027-06-08T00:00:00+02:00
 author: "Avroy Tech"
