@@ -7,7 +7,7 @@ image: "/assets/img/blog/cyber-resilience-act-reporting-obligations-cover.png"
 ---
 On 11 September 2026, ENISA (the European Union Agency for Cybersecurity) launched the single reporting platform provided for by Regulation (EU) 2024/2847 of 23 October 2024 on cyber resilience, the Cyber Resilience Act (CRA). On the same day, Article 14 of the Regulation became applicable: manufacturers must report actively exploited vulnerabilities and severe incidents affecting their products.
 
-The rest of the Regulation, including the design requirements and conformity assessment, applies only from 11 December 2027 (Article 71(2)). For reporting, there is therefore no reason to wait until 2027.
+The manufacturers' other obligations, including the design requirements and conformity assessment, apply only from 11 December 2027 (Article 71(2)). For reporting, there is therefore no reason to wait until 2027.
 
 **Who is concerned**
 
@@ -19,7 +19,7 @@ Article 69(3) also applies Article 14 to all products within the scope of the Re
 
 **What must be reported, and when**
 
-Two events trigger the obligation. The first is an **actively exploited vulnerability**, one for which there is reliable evidence that a malicious actor has exploited it in a system without the owner's permission (Article 3, point 42). The second is a **severe incident** having an impact on the security of the product: one that negatively affects or is capable of negatively affecting the product's ability to protect the availability, authenticity, integrity or confidentiality of sensitive or important data or functions, or that has led or is capable of leading to the execution of malicious code (Article 14(5)).
+Two events trigger the obligation. The first is an **actively exploited vulnerability**, one for which there is reliable evidence that a malicious actor has exploited it in a system without the owner's permission (Article 3, point 42). The second is a **severe incident** having an impact on the security of the product: one that negatively affects or is capable of negatively affecting the product's ability to protect the availability, authenticity, integrity or confidentiality of sensitive or important data or functions, or that has led or is capable of leading to the introduction or execution of malicious code (Article 14(5)).
 
 The procedure has three stages (Article 14(2) and (4)):
 
@@ -27,7 +27,7 @@ The procedure has three stages (Article 14(2) and (4)):
 2. a notification, no later than 72 hours after becoming aware, with the general information available and the corrective or mitigating measures;
 3. a final report, no later than 14 days after a corrective measure is available for a vulnerability, and within one month of the notification for a severe incident.
 
-Notifications go through the single reporting platform. They are addressed to the CSIRT (computer security incident response team) designated as coordinator of the Member State where the manufacturer has its main establishment, and made available to ENISA at the same time (Article 14(7)). The main establishment is the Member State where decisions on the cybersecurity of the products are mainly taken. For Belgium, the Centre for Cybersecurity Belgium (CCB) states that the national CSIRT within it handles the notifications addressed to Belgium. A manufacturer established outside the Union follows an order of attachment set by the same paragraph: its authorised representative, then its importer, its distributor and, finally, the Member State with the most users.
+Notifications go through the single reporting platform. They are addressed to the CSIRT (computer security incident response team) designated as coordinator of the Member State where the manufacturer has its main establishment, and made available to ENISA at the same time (Article 14(7)). The main establishment is the Member State where decisions on the cybersecurity of the products are mainly taken; failing that, the one where the manufacturer has the most employees in the Union. For Belgium, the Centre for Cybersecurity Belgium (CCB) states that the national CSIRT within it handles the notifications addressed to Belgium. A manufacturer established outside the Union follows the order of attachment in the same paragraph (authorised representative, importer, distributor, then users).
 
 The manufacturer must also inform the affected users of the vulnerability or incident and of the measures they can take (Article 14(8)).
 
@@ -43,7 +43,7 @@ Appoint a responsible person and an on-call team able to react within 24 hours, 
 
 **Key takeaways**
 
-Since 11 September 2026, every manufacturer of a product with digital elements, including a product placed on the market before 2027, must report actively exploited vulnerabilities and severe incidents within 24 hours, then 72 hours, through ENISA's single reporting platform. The design requirements will follow on 11 December 2027, but organising reporting cannot wait until then.
+Since 11 September 2026, every manufacturer of a product with digital elements, including a product placed on the market before 11 December 2027, must report actively exploited vulnerabilities and severe incidents within 24 hours, then 72 hours, through ENISA's single reporting platform. The design requirements will follow on 11 December 2027, but organising reporting cannot wait until then.
 
 Do you manufacture or sell connected products or software in the Union? Feel free to contact us.
 

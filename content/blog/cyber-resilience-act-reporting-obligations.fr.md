@@ -7,7 +7,7 @@ image: "/assets/img/blog/cyber-resilience-act-reporting-obligations-cover.fr.png
 ---
 Le 11 septembre 2026, l'ENISA (l'Agence de l'Union européenne pour la cybersécurité) a mis en service la plateforme unique de signalement prévue par le règlement (UE) 2024/2847 du 23 octobre 2024 sur la cyberrésilience, le Cyber Resilience Act (CRA). Le même jour, l'article 14 du règlement est devenu applicable : les fabricants doivent signaler les vulnérabilités activement exploitées et les incidents graves qui touchent leurs produits.
 
-Le reste du règlement, dont les exigences de conception et l'évaluation de la conformité, ne s'applique qu'à partir du 11 décembre 2027 (article 71, paragraphe 2). Pour le signalement, il n'y a donc pas lieu d'attendre 2027.
+Les autres obligations des fabricants, dont les exigences de conception et l'évaluation de la conformité, ne s'appliquent qu'à partir du 11 décembre 2027 (article 71, paragraphe 2). Pour le signalement, il n'y a donc pas lieu d'attendre 2027.
 
 **Qui est concerné**
 
@@ -19,7 +19,7 @@ L'article 69, paragraphe 3, applique en outre l'article 14 à tous les produits 
 
 **Ce qu'il faut signaler, et dans quels délais**
 
-Deux événements déclenchent l'obligation. Le premier est la **vulnérabilité activement exploitée**, celle pour laquelle il existe des preuves fiables qu'un acteur malveillant l'a exploitée dans un système sans l'autorisation de son propriétaire (article 3, point 42). Le second est l'**incident grave** ayant des répercussions sur la sécurité du produit : celui qui entache ou peut entacher la capacité du produit à protéger la disponibilité, l'authenticité, l'intégrité ou la confidentialité de données ou de fonctions sensibles, ou qui a conduit ou peut conduire à l'exécution d'un code malveillant (article 14, paragraphe 5).
+Deux événements déclenchent l'obligation. Le premier est la **vulnérabilité activement exploitée**, celle pour laquelle il existe des preuves fiables qu'un acteur malveillant l'a exploitée dans un système sans l'autorisation de son propriétaire (article 3, point 42). Le second est l'**incident grave** ayant des répercussions sur la sécurité du produit : celui qui entache ou peut entacher la capacité du produit à protéger la disponibilité, l'authenticité, l'intégrité ou la confidentialité de données ou de fonctions sensibles ou importantes, ou qui a conduit ou peut conduire à l'introduction ou à l'exécution d'un code malveillant (article 14, paragraphe 5).
 
 La procédure suit trois étapes (article 14, paragraphes 2 et 4) :
 
@@ -27,7 +27,7 @@ La procédure suit trois étapes (article 14, paragraphes 2 et 4) :
 2. une notification, au plus tard 72 heures après la prise de connaissance, avec les informations générales disponibles et les mesures correctives ou d'atténuation ;
 3. un rapport final, au plus tard 14 jours après la mise à disposition d'une mesure corrective pour une vulnérabilité, et dans le mois qui suit la notification pour un incident grave.
 
-Les notifications passent par la plateforme unique de signalement. Elles sont adressées au CSIRT (centre de réponse aux incidents de sécurité informatique) désigné comme coordinateur de l'État membre où le fabricant a son établissement principal, et mises en même temps à la disposition de l'ENISA (article 14, paragraphe 7). L'établissement principal est l'État où sont principalement prises les décisions relatives à la cybersécurité des produits. Pour la Belgique, le Centre pour la Cybersécurité Belgique (CCB) indique que le CSIRT national, en son sein, traite les notifications adressées à la Belgique. Un fabricant établi hors de l'Union suit un ordre de rattachement fixé par le même paragraphe : son mandataire, puis son importateur, son distributeur, et enfin l'État où se trouvent le plus d'utilisateurs.
+Les notifications passent par la plateforme unique de signalement. Elles sont adressées au CSIRT (centre de réponse aux incidents de sécurité informatique) désigné comme coordinateur de l'État membre où le fabricant a son établissement principal, et mises en même temps à la disposition de l'ENISA (article 14, paragraphe 7). L'établissement principal est l'État où sont principalement prises les décisions relatives à la cybersécurité des produits ; à défaut, celui où le fabricant compte le plus de salariés dans l'Union. Pour la Belgique, le Centre pour la Cybersécurité Belgique (CCB) indique que le CSIRT national, en son sein, traite les notifications adressées à la Belgique. Un fabricant établi hors de l'Union suit l'ordre de rattachement du même paragraphe (mandataire, importateur, distributeur, puis utilisateurs).
 
 Le fabricant doit aussi informer les utilisateurs touchés de la vulnérabilité ou de l'incident et des mesures qu'ils peuvent prendre (article 14, paragraphe 8).
 
@@ -43,7 +43,7 @@ Désigner une personne responsable et une permanence capable de réagir dans les
 
 **Ce qu'il faut retenir**
 
-Depuis le 11 septembre 2026, tout fabricant d'un produit comportant des éléments numériques, y compris un produit mis sur le marché avant 2027, doit signaler en 24 heures, puis 72 heures, les vulnérabilités activement exploitées et les incidents graves, par la plateforme unique de l'ENISA. Les exigences de conception suivront le 11 décembre 2027, mais l'organisation du signalement ne peut pas attendre cette date.
+Depuis le 11 septembre 2026, tout fabricant d'un produit comportant des éléments numériques, y compris un produit mis sur le marché avant le 11 décembre 2027, doit signaler en 24 heures, puis 72 heures, les vulnérabilités activement exploitées et les incidents graves, par la plateforme unique de l'ENISA. Les exigences de conception suivront le 11 décembre 2027, mais l'organisation du signalement ne peut pas attendre cette date.
 
 Vous fabriquez ou commercialisez des produits connectés ou des logiciels dans l'Union ? N'hésitez pas à nous contacter.
 
