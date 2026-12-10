@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Generative AI: for a German court, a model that \"memorises\" a work reproduces it"
 date: 2027-01-26T00:00:00+01:00
 author: "Avroy Tech"
@@ -29,9 +28,9 @@ The court also held that it had jurisdiction over the training carried out in th
 
 If the work is reproduced in the model, it is reproduced in every copy of the model, and making the system available gives access to the work. The mining exception, limited to data analysis, becomes hard to rely on for what sits in the parameters. The debate then turns on whether the work is present and accessible in the model.
 
-In Case C-250/25, the first generative AI case brought before the Court of Justice, the Advocate General, having proposed that the questions on training be declared inadmissible, took the view for the sake of completeness, in his opinion of 3 November 2026, that using works to train a large language model is, as a rule, covered by the mining exception. That opinion does not bind the Court, which had not ruled as at 10 December 2026, and concerns training, not memorisation. The two approaches can coexist (the exception would cover training, not the retention of works that can be output), but no EU court has yet said so.
+In Case C-250/25, the first generative AI case brought before the Court of Justice, the Advocate General, having proposed that the questions on training be declared inadmissible, took the view for the sake of completeness, in his opinion of 3 November 2026, that using works to train a large language model is, as a rule, covered by the mining exception. That opinion does not bind the Court, which had not ruled as at 10 December 2026, and concerns training, not memorisation. The two approaches can coexist (the exception would cover training, not the retention of works that can be output), but, as at 10 December 2026, no EU court had said so.
 
-> Fictitious, simplified example: a Belgian company fine-tunes an open model on technical manuals bought from a publisher, without a licence for that use, then makes it available to its clients. If it outputs entire chapters on simple request, the Munich reasoning would lead to a finding of reproduction and communication to the public, with no mining exception for what is memorised.
+> Fictitious, simplified example: a Belgian company fine-tunes an open model on technical manuals bought from a publisher, without a licence for that use, then makes it available to its clients. If the model outputs entire chapters on simple request, the Munich reasoning would lead to a finding of reproduction and communication to the public, with no mining exception for what is memorised.
 
 **Under Belgian law**
 

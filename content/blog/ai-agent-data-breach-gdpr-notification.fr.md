@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Une violation de données exécutée par un agent d'IA : ce que la première notification en Espagne rappelle"
 date: 2027-02-02T00:00:00+01:00
 author: "Avroy Tech"
@@ -39,7 +38,7 @@ L'AEPD a publié le 18 février 2026 des orientations sur l'IA agentique du poin
 
 **Ce qu'il faut retenir**
 
-Une violation de données exécutée par un agent d'IA reste une violation au sens du RGPD, avec les mêmes délais de notification et la même obligation de documentation. Dans son billet du 14 septembre 2026, l'AEPD présentait les faits comme restant à analyser et se gardait d'y voir une tendance. Il illustre la vitesse de ces attaques, que les procédures de détection et de notification doivent pouvoir suivre.
+Une violation de données exécutée par un agent d'IA reste une violation au sens du RGPD, avec les mêmes délais de notification et la même obligation de documentation. Dans son billet du 14 septembre 2026, l'AEPD présentait les faits comme restant à analyser et se gardait d'y voir une tendance. Le cas illustre la vitesse de ces attaques, que les procédures de détection et de notification doivent pouvoir suivre.
 
 Vous souhaitez vérifier votre procédure de gestion des violations de données ou encadrer l'usage d'agents d'IA ? N'hésitez pas à nous contacter.
 

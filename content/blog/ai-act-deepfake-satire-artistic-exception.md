@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Deep fakes and satire: how far the lighter regime of Article 50(4) of the AI Act goes"
 date: 2027-01-28T00:00:00+01:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "A data breach carried out by an AI agent: what the first notification in Spain is a reminder of"
 date: 2027-02-02T00:00:00+01:00
 author: "Avroy Tech"
@@ -39,7 +38,7 @@ On 18 February 2026, the AEPD published guidance on agentic AI from a data prote
 
 **Key takeaways**
 
-A data breach carried out by an AI agent is still a breach within the meaning of the GDPR, with the same notification deadlines and the same documentation duty. In its blog post of 14 September 2026, the AEPD presented the facts as still to be analysed and was careful not to see a trend in them. It illustrates the speed of such attacks, which detection and notification procedures must be able to keep up with.
+A data breach carried out by an AI agent is still a breach within the meaning of the GDPR, with the same notification deadlines and the same documentation duty. In its blog post of 14 September 2026, the AEPD presented the facts as still to be analysed and was careful not to see a trend in them. The case illustrates the speed of such attacks, which detection and notification procedures must be able to keep up with.
 
 Would you like to check your data breach procedure or set a framework for the use of AI agents? Feel free to contact us.
 

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "IA générative : pour un tribunal allemand, un modèle qui « mémorise » une œuvre la reproduit"
 date: 2027-01-26T00:00:00+01:00
 author: "Avroy Tech"
@@ -29,7 +28,7 @@ Le tribunal s'est aussi déclaré compétent pour l'entraînement réalisé aux 
 
 Si l'œuvre est reproduite dans le modèle, elle l'est dans chaque copie du modèle, et la mise à disposition du système donne accès à l'œuvre. L'exception de fouille, limitée à l'analyse de données, devient difficile à invoquer pour ce qui se trouve dans les paramètres. Le débat porte alors sur la présence et l'accessibilité de l'œuvre dans le modèle.
 
-Dans l'affaire C-250/25, première affaire d'IA générative portée devant la Cour de justice, l'avocat général, après avoir proposé de déclarer irrecevables les questions sur l'entraînement, a estimé à titre surabondant, dans ses conclusions du 3 novembre 2026, que l'utilisation d'œuvres pour entraîner un grand modèle de langage relève en règle de l'exception de fouille. Ces conclusions ne lient pas la Cour, qui n'avait pas statué au 10 décembre 2026, et visent l'entraînement, pas la mémorisation. Les deux approches peuvent coexister (l'exception couvrirait l'entraînement, pas la conservation d'œuvres restituables), mais aucune juridiction de l'Union ne l'a encore dit.
+Dans l'affaire C-250/25, première affaire d'IA générative portée devant la Cour de justice, l'avocat général, après avoir proposé de déclarer irrecevables les questions sur l'entraînement, a estimé à titre surabondant, dans ses conclusions du 3 novembre 2026, que l'utilisation d'œuvres pour entraîner un grand modèle de langage relève en règle de l'exception de fouille. Ces conclusions ne lient pas la Cour, qui n'avait pas statué au 10 décembre 2026, et visent l'entraînement, pas la mémorisation. Les deux approches peuvent coexister (l'exception couvrirait l'entraînement, pas la conservation d'œuvres restituables), mais, au 10 décembre 2026, aucune juridiction de l'Union ne l'avait dit.
 
 > Exemple fictif et simplifié : une entreprise belge affine un modèle ouvert sur des manuels techniques achetés à un éditeur, sans licence pour cet usage, puis le met à disposition de ses clients. S'il restitue des chapitres entiers sur simple demande, le raisonnement munichois conduirait à retenir une reproduction et une communication au public, sans exception de fouille pour ce qui est mémorisé.
 

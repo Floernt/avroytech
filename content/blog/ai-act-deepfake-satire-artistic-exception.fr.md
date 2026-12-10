@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Hypertrucage et satire : jusqu'où va le régime allégé de l'article 50, § 4, de l'AI Act"
 date: 2027-01-28T00:00:00+01:00
 author: "Avroy Tech"
