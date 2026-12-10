@@ -15,7 +15,7 @@ L'article 50 répartit les obligations entre le **fournisseur**, qui développe 
 
 Le fournisseur d'un système destiné à dialoguer avec des personnes physiques doit le concevoir pour qu'elles sachent qu'elles interagissent avec une IA (§ 1). Le fournisseur d'un système qui génère des images, du son, de la vidéo ou du texte doit marquer ces contenus dans un format lisible par machine et les rendre détectables comme artificiels (§ 2). Le déployeur d'un système de reconnaissance des émotions ou de catégorisation biométrique doit en informer les personnes exposées (§ 3). Le déployeur qui publie un hypertrucage (*deep fake*), ou un texte généré destiné à informer le public sur des questions d'intérêt public, doit en signaler l'origine artificielle (§ 4).
 
-Celle qui modifie un système existant et le met en service sous son nom en devient fournisseur (point 11 des lignes directrices) ; la plateforme qui se borne à diffuser des contenus de tiers n'est pas déployeur (point 16).
+L'entreprise qui modifie un système existant et le met en service sous son nom en devient fournisseur (point 11 des lignes directrices) ; la plateforme qui se borne à diffuser des contenus de tiers n'est pas déployeur (point 16).
 
 **Ce qu'il faut afficher**
 
