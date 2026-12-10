@@ -4,6 +4,7 @@ date: 2023-11-28T12:41:24Z
 author: "Jerome Dickinson"
 description: ""
 image: "/assets/img/blog/benefits-of-emi-licensing-for-eu-crypto-exchanges-cover.png"
+legacy: true
 ---
 In this presentation, we look into why crypto exchanges might want to consider becoming regulated Electronic Money Institutions (EMIs). This appears to be a particularly interesting strategy in order to gain greater control over EUR rails.
 

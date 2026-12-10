@@ -7,7 +7,7 @@
         <a class="thumb" href="{{ .RelPermalink }}">
           {{- with .Params.image }}<img src="{{ . }}" alt="" loading="lazy">{{ end -}}
         </a>
-        <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+        <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (i18n "dateFormat") }}</time></p>
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       </li>
       {{- end }}

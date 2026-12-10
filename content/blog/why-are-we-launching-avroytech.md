@@ -4,6 +4,7 @@ date: 2023-05-02T16:15:00Z
 author: "Mathieu H."
 description: "To put our tech and tech regulations expertise together to offer it at scale, with an approach of co-creation over mere “legal advice”, and let’s productize it when possible"
 image: "/assets/img/blog/why-are-we-launching-avroytech-cover.jpg"
+legacy: true
 ---
 Early in 2023 Florian, Jerome, and Mathieu got together around an idea Florian had:
 

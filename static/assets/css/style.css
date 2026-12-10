@@ -164,3 +164,9 @@ a:hover { color: var(--accent-dark); }
 .footer-inner p { margin: 0; }
 .social { list-style: none; padding: 0; margin: 0; display: flex; gap: 1rem; }
 .social a { display: inline-flex; }
+
+/* Sélecteur de langue (en-tête) et bandeau des anciens articles */
+.lang-switch { font-size: .8rem; font-weight: 400; letter-spacing: .06em; color: var(--muted); border: 1px solid currentColor; border-radius: 3px; padding: .1rem .4rem; text-decoration: none; }
+.lang-switch:hover { color: inherit; text-decoration: none; }
+.site-nav a.lang-switch { align-self: center; }
+.legacy-banner { margin: 0 0 2rem; padding: .7rem 1rem; border-left: 3px solid var(--accent); background: #f6f6f6; font-size: .9rem; color: var(--muted); }

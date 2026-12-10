@@ -12,16 +12,16 @@
   {{- end }}>
   <input type="hidden" name="_subject" value="{{ .subject }}">
   <fieldset class="name-fields">
-    <legend>Name</legend>
-    <label>First Name<input type="text" name="first_name" autocomplete="given-name"></label>
-    <label>Last Name<input type="text" name="last_name" autocomplete="family-name"></label>
+    <legend>{{ i18n "formName" }}</legend>
+    <label>{{ i18n "formFirstName" }}<input type="text" name="first_name" autocomplete="given-name"></label>
+    <label>{{ i18n "formLastName" }}<input type="text" name="last_name" autocomplete="family-name"></label>
   </fieldset>
-  <label>Email <span class="required">(required)</span><input type="email" name="email" autocomplete="email" required></label>
+  <label>{{ i18n "formEmail" }} <span class="required">{{ i18n "formRequired" }}</span><input type="email" name="email" autocomplete="email" required></label>
   {{- if .phone }}
-  <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+  <label>{{ i18n "formPhone" }}<input type="tel" name="phone" autocomplete="tel"></label>
   {{- end }}
-  <label>Message<textarea name="message" rows="6"></textarea></label>
-  <button class="button" type="submit">Submit</button>
+  <label>{{ i18n "formMessage" }}<textarea name="message" rows="6"></textarea></label>
+  <button class="button" type="submit">{{ i18n "formSubmit" }}</button>
 </form>
 {{- if not $endpoint }}
 <script>

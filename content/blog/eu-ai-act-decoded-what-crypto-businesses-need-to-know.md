@@ -4,6 +4,7 @@ date: 2024-01-25T10:31:17Z
 author: ""
 description: ""
 image: "/assets/img/blog/eu-ai-act-decoded-what-crypto-businesses-need-to-know-cover.png"
+legacy: true
 ---
 Avroytech is finally back this year, this time with a presentation diving into the EU AI Act’s potential impact on the crypto landscape. 📊
 

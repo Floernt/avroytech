@@ -4,6 +4,7 @@ date: 2023-11-16T08:47:11Z
 author: "Jerome Dickinson"
 description: "Assessing the Impact of the proposed AMLR on Web3 Innovation"
 image: "/assets/img/blog/nft-platforms-amp-the-eu-aml-dilemma-cover.png"
+legacy: true
 ---
 In our latest presentation, we take a deep dive into the intricate world of NFT Platforms, particularly in the context of the proposed EU Anti-Money Laundering Regulation (AMLR). The focus is not just on the regulations themselves but on the varied and rich landscape of NFT use cases that extend well beyond the financial sector.
 

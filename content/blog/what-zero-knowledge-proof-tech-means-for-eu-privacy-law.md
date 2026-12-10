@@ -4,6 +4,7 @@ date: 2024-02-13T10:34:34Z
 author: ""
 description: ""
 image: "/assets/img/blog/what-zero-knowledge-proof-tech-means-for-eu-privacy-law-cover.png"
+legacy: true
 ---
 *Understanding How ZKP Enhances the GDPR’s “Privacy by Design”*
 
