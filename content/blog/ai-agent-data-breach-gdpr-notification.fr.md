@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Une violation de données exécutée par un agent d'IA : ce que la première notification en Espagne rappelle"
 date: 2027-02-02T00:00:00+01:00
 author: "Avroy Tech"

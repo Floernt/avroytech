@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Omnibus numérique et RGPD : ce que le Conseil veut changer, ce qui s'applique toujours"
 date: 2027-01-19T00:00:00+01:00
 author: "Avroy Tech"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "\"Nudification\" tools banned since 2 December 2026: who is liable?"
 date: 2027-02-11T00:00:00+01:00
 author: "Avroy Tech"

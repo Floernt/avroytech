@@ -3,7 +3,7 @@ title: "PSCA réglementé ou service technologique non réglementé ?"
 date: 2023-12-08T10:08:00Z
 author: ""
 description: "Prestataire de services sur crypto-actifs ou simple service technologique : toutes les entreprises crypto européennes n’ont pas besoin d’un enregistrement ou d’une licence."
-image: "/assets/img/blog/regulated-casp-v-non-regulated-tech-services-cover.png"
+image: "/assets/img/blog/regulated-casp-v-non-regulated-tech-services-cover.fr.png"
 legacy: true
 ---
 ***Votre entreprise a-t-elle vraiment besoin d’un enregistrement ou d’une licence de PSCA dans l’Union européenne ?***

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Digital Omnibus and the GDPR: what the Council wants to change, and what still applies"
 date: 2027-01-19T00:00:00+01:00
 author: "Avroy Tech"

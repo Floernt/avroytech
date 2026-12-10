@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Agents d'IA : la peur ne remplace pas la règle"
 date: 2027-02-09T00:00:00+01:00
 author: "Avroy Tech"

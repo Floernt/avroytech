@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "IA générative : pour un tribunal allemand, un modèle qui « mémorise » une œuvre la reproduit"
 date: 2027-01-26T00:00:00+01:00
 author: "Avroy Tech"

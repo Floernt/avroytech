@@ -3,7 +3,7 @@ title: "Le monde de DORA : ce que cela signifie pour les entreprises tech « cri
 date: 2023-12-20T12:20:02Z
 author: ""
 description: "Les conséquences du règlement DORA pour les prestataires technologiques non réglementés qui fournissent des services « critiques » aux plateformes d’échange de crypto-actifs de l’Union."
-image: "/assets/img/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges-cover.png"
+image: "/assets/img/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges-cover.fr.png"
 legacy: true
 ---
 Cette semaine, nous examinons les conséquences importantes du règlement européen sur la résilience opérationnelle numérique (DORA) pour les prestataires de services technologiques non réglementés qui fournissent des services « critiques » aux plateformes d’échange crypto européennes (prestataires de services sur crypto-actifs, PSCA).

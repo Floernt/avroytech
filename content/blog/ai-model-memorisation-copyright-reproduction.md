@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Generative AI: for a German court, a model that \"memorises\" a work reproduces it"
 date: 2027-01-26T00:00:00+01:00
 author: "Avroy Tech"

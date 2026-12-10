@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Signing the code of practice on labelling AI-generated content: benefits and commitments"
 date: 2027-01-21T00:00:00+01:00
 author: "Avroy Tech"
