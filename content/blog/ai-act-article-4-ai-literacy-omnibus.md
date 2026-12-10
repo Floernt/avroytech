@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "AI literacy: does the new Article 4 of the AI Act lighten the training obligation?"
 date: 2027-02-04T00:00:00+01:00
 author: "Avroy Tech"

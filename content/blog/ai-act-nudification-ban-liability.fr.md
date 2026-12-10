@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Outils de « nudification » interdits depuis le 2 décembre 2026 : qui est responsable ?"
 date: 2027-02-11T00:00:00+01:00
 author: "Avroy Tech"

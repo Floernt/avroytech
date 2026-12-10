@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Maîtrise de l'IA : le nouvel article 4 de l'AI Act allège-t-il l'obligation de formation ?"
 date: 2027-02-04T00:00:00+01:00
 author: "Avroy Tech"
