@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Contenus créés avec l'IA : à quelles conditions le droit d'auteur les protège-t-il ?"
 date: 2027-03-02T00:00:00+01:00
 author: "Avroy Tech"
@@ -40,7 +39,7 @@ Un salarié ou un créateur sous contrat de commande reste auteur de son apport,
 
 **En pratique**
 
-Documenter le processus créatif lorsque l'IA intervient : versions successives, éléments fournis à l'outil, retouches apportées et par qui. Elle permettra, en cas de litige, de démontrer un apport personnel. Indiquer dans les contrats si et comment l'IA est utilisée, et ne pas garantir de droits exclusifs sur des éléments qui pourraient n'en faire l'objet d'aucun.
+Documenter le processus créatif lorsque l'IA intervient : versions successives, éléments fournis à l'outil, retouches apportées et par qui. Cette documentation permettra, en cas de litige, de démontrer un apport personnel. Indiquer dans les contrats si et comment l'IA est utilisée, et ne pas garantir de droits exclusifs sur des éléments qui pourraient n'en faire l'objet d'aucun.
 
 **Ce qu'il faut retenir**
 

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Content created with AI: when does copyright protect it?"
 date: 2027-03-02T00:00:00+01:00
 author: "Avroy Tech"
@@ -40,7 +39,7 @@ An employee or a creator working under a commission contract remains the author 
 
 **In practice**
 
-Document the creative process when AI is involved: successive versions, material supplied to the tool, changes made and by whom. In a dispute, it will show a personal contribution. State in contracts whether and how AI is used, and do not guarantee exclusive rights over elements that may not be subject to any.
+Document the creative process when AI is involved: successive versions, material supplied to the tool, changes made and by whom. In a dispute, this record will show a personal contribution. State in contracts whether and how AI is used, and do not guarantee exclusive rights over elements that may not be subject to any.
 
 **Key takeaways**
 

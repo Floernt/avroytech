@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "IA à haut risque reportée au 2 décembre 2027 : utiliser le délai plutôt que l'oublier"
 date: 2027-03-04T00:00:00+01:00
 author: "Avroy Tech"
@@ -41,7 +40,7 @@ Recenser les systèmes d'IA développés ou utilisés et rattacher chacun à une
 
 **Ce qu'il faut retenir**
 
-Les exigences du haut risque s'appliqueront le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I) ; le reste du règlement s'applique déjà. Le délai sert à classer, documenter et répartir les rôles ; un système existant largement modifié après l'échéance devra s'y conformer.
+Les exigences du haut risque s'appliqueront le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I) ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Le délai sert à classer, documenter et répartir les rôles ; un système existant largement modifié après l'échéance devra s'y conformer.
 
 Vous développez ou utilisez un système d'IA susceptible d'être à haut risque ? N'hésitez pas à nous contacter.
 

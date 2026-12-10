@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Bacs à sable réglementaires de l'IA : la Belgique sera-t-elle prête le 2 août 2027 ?"
 date: 2027-02-25T00:00:00+01:00
 author: "Avroy Tech"

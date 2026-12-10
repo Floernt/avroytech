@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "AI regulatory sandboxes: will Belgium be ready by 2 August 2027?"
 date: 2027-02-25T00:00:00+01:00
 author: "Avroy Tech"

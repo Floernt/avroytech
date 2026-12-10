@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "High-risk AI postponed to 2 December 2027: using the delay rather than forgetting it"
 date: 2027-03-04T00:00:00+01:00
 author: "Avroy Tech"
@@ -41,7 +40,7 @@ Map the AI systems developed or used and assign each to a category (Annex III, A
 
 **Key takeaways**
 
-The high-risk requirements will apply on 2 December 2027 (Annex III) and 2 August 2028 (Annex I); the rest of the Regulation already applies. The delay is for classifying, documenting and allocating roles; an existing system substantially changed after the deadline will have to comply.
+The high-risk requirements will apply on 2 December 2027 (Annex III) and 2 August 2028 (Annex I); the prohibitions, AI literacy and transparency rules already apply. The delay is for classifying, documenting and allocating roles; an existing system substantially changed after the deadline will have to comply.
 
 Are you developing or using an AI system that may be high-risk? Feel free to contact us.
 
