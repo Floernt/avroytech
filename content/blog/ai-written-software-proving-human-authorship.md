@@ -1,51 +1,48 @@
 ---
-draft: true
 title: "Software developed with AI: how do you prove a human wrote it?"
 date: 2027-03-16T00:00:00+01:00
 author: "Avroy Tech"
-description: "An Antwerp judge requires proof that a human wrote the code claimed. The legal framework, the useful evidence and the traceability tools of a development team."
+description: "An Antwerp judge notes that the human share of code written with AI will have to be proved. The legal framework, useful evidence and traceability tools."
 image: "/assets/img/blog/ai-written-software-proving-human-authorship-cover.png"
 ---
-On 4 November 2026, the president of the Antwerp Enterprise Court, hearing an action for a cessation order, dismissed a claim by a Belgian software publisher against a French laboratory that it accused of continuing to use, without a valid licence, a laboratory management software module licensed in 2019. According to published reports of the decision, the main ground concerned evidence: the claimant had not produced the source code, so the judge could not assess the program's originality. The president added that, as developers commonly rely on libraries and AI assistance, the party relying on copyright must show that the code was written by a human being, and by a human being who was able to assign their rights to it.
+On 4 November 2026, the president of the Antwerp Enterprise Court, hearing an action for a cessation order, dismissed a claim by a Belgian software publisher against a French laboratory that it accused of using, without a valid licence, a laboratory management software module licensed in 2019. According to the report published on the ICT Rechtswijzer website, the claim was dismissed because the claimant had not produced the source code, which made it impossible to assess the program's originality. The president added, in passing, that as developers commonly rely on libraries and AI assistance, the party relying on copyright will have to show that the code was written by a human being who was able to assign their rights to it. Yet nothing indicated, according to that report, that the module in dispute had been written with AI.
 
-The decision is isolated and was given in proceedings akin to summary proceedings, but its practical consequence is clear: proving that the software existed on a given date is not enough. You must show which part of the code claimed results from the creative choices of an identifiable person, and that this person's rights were transferred to whoever is relying on them.
+As at 10 December 2026, the decision, given in proceedings akin to summary proceedings, remained isolated. The remark nonetheless serves as a reminder that proving the software existed on a given date is not enough: you must show which part of the code results from the creative choices of an identifiable person, and that this person's rights were transferred to whoever is relying on them.
 
 **The legal framework**
 
-Computer programs are protected by Articles XI.294 et seq. of the Belgian **Code of Economic Law**, which transpose Directive 2009/24/EC. Article XI.295 provides that a program is protected if it is original, in the sense that it is its author's own intellectual creation. According to the Court of Justice, a work is original when it reflects its author's personality, expressed through free and creative choices (CJEU, 16 July 2009, Infopaq, C-5/08; CJEU, 1 December 2011, Painer, C-145/10). A program's functionality, its programming language and the format of its data files are not protected as such (CJEU, 2 May 2012, SAS Institute, C-406/10).
+Computer programs are protected by Articles XI.294 et seq. of the Belgian **Code of Economic Law**, which transpose Directive 2009/24/EC. Article XI.295 protects a program "if it is original, in the sense that it is its author's own intellectual creation". According to the Court of Justice, a work is original when it reflects its author's personality, expressed through free and creative choices (CJEU, 16 July 2009, Infopaq, C-5/08; CJEU, 1 December 2011, Painer, C-145/10).
 
-Under Article XI.170, the original owner of copyright is the natural person who created the work: a company only holds rights if a natural person transferred them to it. For programs created by employees or agents in the course of their duties, Article XI.296 presumes that the employer is the assignee of the economic rights, unless otherwise agreed. That presumption does not cover independent contractors or development subcontractors: as regards the author, contracts must be proved in writing (Article XI.167).
+Under Article XI.170, the original owner of copyright is the natural person who created the work: a company only holds rights if a natural person transferred them to it. For programs created by employees or agents in the course of their duties, Article XI.296 presumes that the employer is the assignee of the economic rights, unless otherwise agreed. That presumption covers neither independent contractors nor subcontractors: as regards the author, contracts must be proved in writing (Article XI.167).
 
-An AI is not a natural person. It follows that code it generates without human creative input has no author (see also our article on [AI-assisted creations](/blog/ai-assisted-creations-copyright/)).
+An AI is not a natural person. It follows that code it generates without human creative input has no author (see also the article on [AI-assisted creations](/blog/ai-assisted-creations-copyright/)).
 
 **Three levels of proof**
-
-The judge's remark suggests organising evidence on three levels.
 
 1. The existence and prior date of the code: escrow with a third party, timestamping, an i-DEPOT filing with the Benelux Office for Intellectual Property, the repository history. This proof says nothing about authorship or originality.
 2. The human contribution: isolating what comes from third-party libraries, what was generated by AI and accepted as is, and what results from the developer's choices (architecture, structure of the modules, rewriting of an assistant's suggestion).
 3. The chain of title: the Article XI.296 presumption for employees, an assignment agreement for contractors, the AI tool's terms of use for generated outputs.
 
-> Simplified, fictitious example: a Belgian start-up has its platform built by an independent developer, then takes the project over with two employees who use a coding assistant. Three years later, a competitor copies part of the code. To sue for infringement, the start-up will have to show who wrote which files, that the independent developer's contract contained an assignment of rights, and that the parts claimed are neither open source libraries nor AI suggestions accepted as they were. If the code history begins with a single import from another environment, the demonstration becomes very difficult.
+> Simplified, fictitious example: a Belgian start-up has its platform built by an independent developer, then takes the project over with two employees who use a coding assistant. Three years later, a competitor copies part of the code. To sue for infringement, the start-up will have to show who wrote which files, that the independent developer's contract provided for an assignment, and that the parts claimed are neither open source libraries nor AI suggestions accepted as they were. If the code history begins with a single import, the demonstration becomes very difficult.
 
 **The tools of proof already exist**
 
-Version control (Git or equivalent) identifies the author and date of each change. Code reviews, specifications and architecture notes document design choices. Conversation histories with the assistant show what the AI was asked and what the developer did with its suggestions. They cut both ways: they can prove that the developer directed and rewrote the work, or that they simply accepted whatever the AI produced. Their absence, in any event, will not help the party who bears the burden of proof.
+Version control (Git or equivalent) identifies the author and date of each change. Code reviews, specifications and architecture notes document the design. Conversation histories with the assistant show what the AI was asked and what the developer did with its suggestions. They cut both ways: they can prove that the developer directed and rewrote the work, or that they simply accepted whatever the AI produced.
 
 **Traceability required by other legislation**
 
-**Regulation (EU) 2024/2847 on cyber resilience** (the Cyber Resilience Act) requires manufacturers of products with digital elements to draw up a software bill of materials covering at the very least the top-level dependencies (Annex I, Part II, point 1). That list of libraries also separates third-party code from your own. It is required from 11 December 2027, whereas [the reporting obligation](/blog/cyber-resilience-act-reporting-obligations/) has applied since 11 September 2026 (Article 71).
+**Regulation (EU) 2024/2847** (the Cyber Resilience Act) requires manufacturers of products with digital elements to draw up a software bill of materials covering at the very least the top-level dependencies (Annex I, Part II, point 1). That list also separates third-party code from your own. It is required from 11 December 2027, whereas [the reporting obligation](/blog/cyber-resilience-act-reporting-obligations/) has applied since 11 September 2026 (Article 71).
 
-**Regulation (EU) 2024/1689 on artificial intelligence** (the AI Act) requires technical documentation (Article 11) and automatic recording of events (Article 12) for high-risk AI systems. How software written with an assistant should be classified remains debated ([see this article](/blog/vibe-coding-ai-system-definition/)); a company that already documents its development for these texts holds part of the proof of its rights.
+The **AI Act** requires technical documentation (Article 11) and automatic recording of events (Article 12) for high-risk AI systems. How software written with an assistant should be classified remained debated as at 10 December 2026 ([see this article](/blog/vibe-coding-ai-system-definition/)); a company that already documents its development for these texts holds part of the proof of its rights.
 
 **In practice**
 
-Adopt an internal policy on the use of coding assistants (permitted tools, conditions, traceability). Keep the conversation histories of important projects alongside the code. Prefer granular commits, attributed to their real author, to bulk imports. Keep the list of libraries and their licences up to date. Provide a written assignment of rights for each contractor and a clause on the use of AI in development agreements, and read the AI tool's terms of use.
+Adopt a policy on the use of coding assistants. Keep the conversation histories of important projects alongside the code. Prefer granular commits, attributed to their real author, to bulk imports. Keep the list of libraries and their licences up to date. Provide a written assignment of rights for each contractor and a clause on the use of AI in development agreements.
 
 **Key takeaways**
 
-The Antwerp decision of 4 November 2026 expects the party relying on its rights to produce the code, demonstrate the human contribution and establish how it acquired the rights. That proof is built during development: by the time of a dispute, it is often too late to reconstruct it.
+The Antwerp decision of 4 November 2026 dismisses the claim because the code was not produced and adds, as a remark, that the party relying on its rights will have to demonstrate the human contribution to the code and how it acquired the rights. That proof is built during development.
 
-Are you developing software with the help of AI and looking to secure your rights or your development contracts? Feel free to contact us.
+Are you developing software with AI and looking to secure your rights? Feel free to contact us.
 
-*Source: President of the Antwerp Enterprise Court, 4 November 2026 (action for a cessation order); Belgian Code of Economic Law, Articles XI.167, XI.170, XI.294, XI.295 and XI.296; Directive 2009/24/EC of 23 April 2009; CJEU, 16 July 2009, C-5/08; CJEU, 1 December 2011, C-145/10; CJEU, 2 May 2012, C-406/10; Regulation (EU) 2024/2847 of 23 October 2024, Annex I, Part II, and Article 71; Regulation (EU) 2024/1689 of 13 June 2024, Articles 11 and 12.*
+*Source: President of the Antwerp Enterprise Court (cessation), 4 November 2026, unpublished, reported on ictrechtswijzer.be; Belgian Code of Economic Law, Articles XI.167, XI.170, XI.294 to XI.296; Directive 2009/24/EC; CJEU, C-5/08 and C-145/10; Regulation (EU) 2024/2847, Annex I, Part II, and Article 71; Regulation (EU) 2024/1689, Articles 11 and 12.*
