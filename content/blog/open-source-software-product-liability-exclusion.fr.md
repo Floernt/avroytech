@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Logiciel libre et responsabilité du fait des produits : l'exclusion et ses limites"
 date: 2027-03-30T00:00:00+02:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Chatbots and the press publishers' right: what the Court of Justice must decide"
 date: 2027-04-01T00:00:00+02:00
 author: "Avroy Tech"

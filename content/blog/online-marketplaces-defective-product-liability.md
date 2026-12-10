@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Online marketplaces: when the platform is liable for a defective product"
 date: 2027-04-06T00:00:00+02:00
 author: "Avroy Tech"

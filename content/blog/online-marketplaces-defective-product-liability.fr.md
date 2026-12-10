@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Places de marché en ligne : quand la plateforme répond du produit défectueux"
 date: 2027-04-06T00:00:00+02:00
 author: "Avroy Tech"

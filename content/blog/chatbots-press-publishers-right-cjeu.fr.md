@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Chatbots et droit voisin des éditeurs de presse : ce que la Cour de justice doit trancher"
 date: 2027-04-01T00:00:00+02:00
 author: "Avroy Tech"

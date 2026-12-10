@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Open-source software and product liability: the exclusion and its limits"
 date: 2027-03-30T00:00:00+02:00
 author: "Avroy Tech"
