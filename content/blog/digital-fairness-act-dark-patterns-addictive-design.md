@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Digital Fairness Act: dark patterns and addictive design in the spotlight"
 date: 2027-01-14T00:00:00+01:00
 author: "Avroy Tech"

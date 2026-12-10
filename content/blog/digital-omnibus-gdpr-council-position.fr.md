@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Omnibus numérique et RGPD : ce que le Conseil veut changer, ce qui s'applique toujours"
 date: 2027-01-19T00:00:00+01:00
 author: "Avroy Tech"
@@ -12,7 +11,7 @@ Le Conseil ne peut négocier avec le Parlement européen qu'une fois que celui-c
 
 **Ce qui s'applique toujours**
 
-Tant que le règlement n'est pas adopté, rien ne change. Le RGPD s'applique dans sa version actuelle, y compris l'obligation de notifier une violation de données à l'autorité de contrôle dans les 72 heures, sauf si elle n'est pas susceptible d'engendrer un risque (article 33). Les cookies non nécessaires restent soumis au consentement préalable, selon la règle belge qui transpose l'article 5, § 3, de la directive 2002/58/CE.
+Tant que le règlement n'est pas adopté et applicable, rien ne change. Le RGPD s'applique dans sa version actuelle, y compris l'obligation de notifier une violation de données à l'autorité de contrôle dans les 72 heures, sauf si elle n'est pas susceptible d'engendrer un risque (article 33). Les cookies non nécessaires restent soumis au consentement préalable, selon la règle belge qui transpose l'article 5, § 3, de la directive 2002/58/CE.
 
 **La définition des données personnelles reste inchangée**
 

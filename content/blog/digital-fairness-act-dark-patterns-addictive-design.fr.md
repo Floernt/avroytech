@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Digital Fairness Act : interfaces trompeuses et conception addictive dans le viseur"
 date: 2027-01-14T00:00:00+01:00
 author: "Avroy Tech"

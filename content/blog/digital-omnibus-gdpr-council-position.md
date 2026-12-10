@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Digital Omnibus and the GDPR: what the Council wants to change, and what still applies"
 date: 2027-01-19T00:00:00+01:00
 author: "Avroy Tech"
@@ -12,7 +11,7 @@ The Council can only negotiate with the European Parliament once the Parliament 
 
 **What still applies**
 
-Until the regulation is adopted, nothing changes. The GDPR applies in its current version, including the obligation to notify a personal data breach to the supervisory authority within 72 hours unless it is unlikely to result in a risk (Article 33). Non-essential cookies remain subject to prior consent under the Belgian rule transposing Article 5(3) of Directive 2002/58/EC.
+Until the regulation is adopted and applicable, nothing changes. The GDPR applies in its current version, including the obligation to notify a personal data breach to the supervisory authority within 72 hours unless it is unlikely to result in a risk (Article 33). Non-essential cookies remain subject to prior consent under the Belgian rule transposing Article 5(3) of Directive 2002/58/EC.
 
 **The definition of personal data remains unchanged**
 
