@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Assurance cyber et obligation de sauvegarde : exclusion ou déchéance, la différence se paie après l'attaque"
 date: 2027-04-08T00:00:00+02:00
 author: "Avroy Tech"

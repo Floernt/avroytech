@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Article 877/1 du Code judiciaire : la production forcée de preuves face au secret d'affaires"
 date: 2027-04-15T00:00:00+02:00
 author: "Avroy Tech"

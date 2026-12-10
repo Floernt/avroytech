@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "NIS2: what the CCB expects from essential entities on 18 April 2027"
 date: 2027-04-13T00:00:00+02:00
 author: "Avroy Tech"
@@ -10,7 +9,7 @@ image: "/assets/img/blog/nis2-essential-entities-april-2027-ccb-cover.png"
 
 **The Royal Decree timetable**
 
-The **Law of 26 April 2024** establishing a framework for the cybersecurity of network and information systems of general interest for public security, which transposes the NIS2 Directive, entered into force on 18 October 2024. It requires essential entities to undergo a periodic conformity assessment of their risk-management measures (Article 39). They choose between an assessment by a body accredited by the CCB and an inspection by the CCB.
+The **Law of 26 April 2024** establishing a framework for the cybersecurity of network and information systems of general interest for public security, which transposes the NIS2 Directive, entered into force on 18 October 2024. It requires essential entities to undergo a periodic conformity assessment of their risk-management measures (Article 39). They choose between an assessment by a body approved by the CCB and an inspection by the CCB.
 
 The **Royal Decree of 9 June 2024** implementing that Law adopts two reference frameworks: the CyberFundamentals (CyFun) drawn up by the CCB, with three assurance levels (basic, important, essential), and the ISO/IEC 27001 standard (Articles 4 and 5). Its Articles 22 and 23 set the steps, counted from the Law's entry into force or from the date the entity was identified:
 

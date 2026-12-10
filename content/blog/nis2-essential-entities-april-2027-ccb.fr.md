@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "NIS2 : ce que le CCB attend des entités essentielles le 18 avril 2027"
 date: 2027-04-13T00:00:00+02:00
 author: "Avroy Tech"

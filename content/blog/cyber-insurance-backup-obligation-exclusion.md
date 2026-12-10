@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Cyber insurance and the duty to back up: exclusion or forfeiture, the difference is paid for after the attack"
 date: 2027-04-08T00:00:00+02:00
 author: "Avroy Tech"

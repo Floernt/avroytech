@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Article 877/1 of the Judicial Code: compelled disclosure of evidence and trade secrets"
 date: 2027-04-15T00:00:00+02:00
 author: "Avroy Tech"
