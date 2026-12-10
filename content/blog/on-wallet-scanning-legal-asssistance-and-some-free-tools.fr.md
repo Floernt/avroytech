@@ -6,7 +6,7 @@ description: "Pourquoi analyser un portefeuille crypto, quelques outils gratuits
 image: "/assets/img/blog/on-wallet-scanning-legal-asssistance-and-some-free-tools-cover.png"
 legacy: true
 ---
-Si vos crypto-actifs ont été volés, si vous pensez avoir connaissance d’une escroquerie crypto, ou si vous avez besoin d’aide pour justifier l’origine de vos fonds auprès de votre banque ou de votre établissement financier, [*contactez les avocats qualifiés d’avroytech ici*](/fr/contact/)
+Si vos crypto-actifs ont été volés, si vous pensez avoir connaissance d’une escroquerie crypto, ou si vous avez besoin d’aide pour justifier l’origine de vos fonds auprès de votre banque ou de votre établissement financier, [*contactez les juristes qualifiés d’avroytech ici*](/fr/contact/)
 
 ## L’importance de l’analyse de portefeuilles et de l’assistance juridique dans l’univers crypto
 
@@ -16,7 +16,7 @@ Dans l’univers de la blockchain et des crypto-actifs, qui évolue rapidement, 
 
 L’analyse de portefeuilles (wallet scanning), facilitée par des outils comme AMLBot, breadcrumbs et SmartTrust, permet de remonter l’historique d’un portefeuille crypto et de voir le risque qui lui est associé. Ces outils renseignent sur les transactions passées, les entités avec lesquelles le portefeuille a interagi et la réputation de ces entités. Ce sont des outils puissants dans la lutte contre le blanchiment de capitaux et d’autres activités illicites, car ils permettent d’évaluer le risque lié à une transaction avec un portefeuille donné.
 
-La transparence des transactions sur la blockchain offre une occasion unique de retracer les mouvements de fonds. C’est particulièrement utile lorsque des personnes ont été escroquées ou se sont fait voler leurs crypto-actifs. Avec l’expertise adéquate, il est souvent possible de suivre la trace de l’argent jusqu’à sa destination. C’est là que le rôle d’un avocat devient crucial.
+La transparence des transactions sur la blockchain offre une occasion unique de retracer les mouvements de fonds. C’est particulièrement utile lorsque des personnes ont été escroquées ou se sont fait voler leurs crypto-actifs. Avec l’expertise adéquate, il est souvent possible de suivre la trace de l’argent jusqu’à sa destination. C’est là que le rôle d’un juriste devient crucial.
 
 ## Pourquoi analyser ?
 
@@ -44,7 +44,7 @@ Ces ressources vous permettront d’analyser ponctuellement un portefeuille et d
 - [Smarttrust.io](https://Smarttrust.io)
 - [breadcrumbs.app](https://www.breadcrumbs.app)
 
-Pour toute enquête on-chain sérieuse et approfondie, pour justifier l’origine de vos fonds auprès de votre établissement financier, ou pour obtenir une aide qualifiée afin de récupérer vos fonds en vous adressant à la police et aux autres autorités répressives, contactez les avocats qualifiés d’[avroytech](/fr/contact/).
+Pour toute enquête on-chain sérieuse et approfondie, pour justifier l’origine de vos fonds auprès de votre établissement financier, ou pour obtenir une aide qualifiée afin de récupérer vos fonds en vous adressant à la police et aux autres autorités répressives, contactez les juristes qualifiés d’[avroytech](/fr/contact/).
 
 ## D’autres outils gratuits pour rester en sécurité et éviter de perdre vos fonds
 

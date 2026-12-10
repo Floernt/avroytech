@@ -1,5 +1,5 @@
 ---
-title: "Trouver de bonnes données crypto pour comprendre le terrain"
+title: "Trouver de bonnes données Web3 pour comprendre le terrain"
 date: 2023-07-01T19:32:56Z
 author: "Mathieu H."
 description: "Comprendre l’activité on-chain aide à prendre des décisions éclairées. De nombreux outils et plateformes y contribuent, chacun avec son éclairage sur le marché et le comportement des utilisateurs. Voici une liste et un tableau de nos préférés."

@@ -6,114 +6,114 @@ description: "Tour d’horizon des consultations publiques lancées à l’été
 image: "/assets/img/blog/the-summer-of-public-consultations-cover.png"
 legacy: true
 ---
-*Une première version de cet article a été publiée en français* [*à l’adresse suivante*](https://cryptobelgique.substack.com/p/cryptoreflexions5-2023-lete-des-consultations)
+*Cet article a d’abord été publié* [*à l’adresse suivante*](https://cryptobelgique.substack.com/p/cryptoreflexions5-2023-lete-des-consultations)
 
 *——————————————————*
 
-Dans [un précédent article](/fr/blog/the-role-of-the-regulator/), j’ai donné mon point de vue sur les différentes approches qu’un régulateur peut adopter pour élaborer un cadre réglementaire.
+Dans [un précédent article](/fr/blog/the-role-of-the-regulator/), j’avais partagé mon point de vue sur les différentes approches qu’un régulateur pouvait avoir dans l’élaboration d’un cadre réglementaire.
 
-Par une heureuse coïncidence, plusieurs consultations publiques ont été lancées sur les crypto-actifs dans les semaines qui ont suivi.
+Hasard du calendrier, plusieurs consultations publiques ont été lancées sur les crypto-actifs dans les semaines qui ont suivi.
 
-En voici un bref aperçu.
+En voici un petit tour d’horizon.
 
 __________________________
 
-# ***OICV (international)***
+# ***IOSCO (international)***
 
-L’Organisation internationale des commissions de valeurs (OICV, en anglais IOSCO) [a lancé une consultation sur des recommandations détaillées relatives à la manière de réglementer les crypto-actifs à l’échelle mondiale](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD734.pdf). Cette initiative vise à améliorer les normes internationales de réglementation des crypto-actifs, en précisant comment les clients doivent être protégés et comment les plateformes d’échange de crypto-actifs doivent respecter les normes applicables aux marchés.
+L’Organisation internationale des commissions de valeurs (OICV, IOSCO en anglais) [a lancé une consultation pour obtenir des recommandations détaillées sur la manière de réglementer les crypto-actifs à l’échelle mondiale](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD734.pdf). Cette initiative vise à améliorer les normes internationales de réglementation des crypto-actifs, en décrivant comment les clients devraient être protégés et comment les échanges de crypto-actifs devraient répondre aux normes qui s’appliquent aux marchés.
 
-Jean-Paul Servais, président de l’OICV, a souligné la nécessité de mettre fin à l’incertitude réglementaire qui entoure les activités liées aux crypto-actifs.
+Jean-Paul Servais, président de IOSCO, a souligné la nécessité de mettre fin à l’incertitude réglementaire entourant les activités liées aux crypto-actifs.
 
-Les recommandations couvrent six domaines clés :
+Les recommandations couvrent six domaines clés à savoir :
 
-1. les conflits d’intérêts découlant de l’intégration verticale des activités et des fonctions ;
-2. la manipulation de marché, les opérations d’initiés et la fraude ;
-3. les risques transfrontaliers et la coopération réglementaire ;
-4. la conservation et la protection des actifs des clients ;
-5. les risques opérationnels et technologiques ;
+1. les conflits d’intérêts découlant de l’intégration verticale des activités et des fonctions,
+2. la manipulation des marchés, les délits d’initiés et la fraude,
+3. les risques transfrontaliers et la coopération réglementaire,
+4. la conservation et la protection des actifs des clients,
+5. les risques opérationnels et technologiques,
 6. l’accès des particuliers, l’adéquation et la distribution.
 
-L’OICV a ouvert une consultation publique sur ses recommandations et entend les finaliser d’ici la fin de 2023.
+IOSCO a ouvert une consultation publique sur ses recommandations et entend les finaliser d’ici la fin de l’année 2023.
 
-Elle attend ensuite des différentes juridictions qu’elles réexaminent leur cadre réglementaire pour s’assurer qu’il est à la hauteur et, si nécessaire, qu’elles comblent rapidement les lacunes réglementaires.
+Elle attend ensuite des différentes juridictions qu’elles examinent leur cadre réglementaire pour s’assurer qu’il est conforme aux normes et, le cas échéant, qu’elles comblent rapidement les lacunes réglementaires.
 
 # ***FSB (international)***
 
-Le Conseil de stabilité financière (FSB) est un organisme international qui surveille le système financier mondial et formule des recommandations à son sujet.
+Le Conseil de stabilité financière (CSF, FSB en anglais) est un organisme international qui surveille le système financier mondial et formule des recommandations à son sujet.
 
-Le FSB favorise la stabilité financière internationale en coordonnant les autorités financières nationales et les organismes internationaux de normalisation qui s’efforcent d’élaborer des politiques saines en matière de réglementation, de surveillance et d’autres aspects du secteur financier. Les politiques élaborées dans ce cadre sont mises en œuvre par les juridictions et les autorités nationales.
+Le FSB promeut la stabilité financière internationale en coordonnant les autorités financières nationales et les organismes internationaux de normalisation qui s’efforcent d’élaborer des politiques solides en matière de réglementation, de surveillance et d’autres politiques du secteur financier. Les politiques élaborées dans le cadre de ce programme sont mises en œuvre par les juridictions et les autorités nationales.
 
-## ***Le cadre réglementaire mondial du FSB pour les activités liées aux crypto-actifs***
+## ***Cadre réglementaire mondial du FSB pour les activités liées aux crypto-actifs***
 
-Le FSB a établi un cadre mondial pour réglementer les activités liées aux cryptomonnaies. Ce cadre suit le principe « même activité, même risque, même règle », afin que les activités liées aux cryptomonnaies et aux stablecoins soient réglementées de manière uniforme et complète.
+Le FSB a mis en place un cadre mondial pour réguler les activités liées aux crypto-monnaies. Ce cadre suit le principe « même activité, même risque, même règle » pour s’assurer que les activités liées aux crypto-monnaies et aux monnaies stables sont régulées de manière uniforme et complète.
 
-Ce cadre comporte deux volets : l’un pour la réglementation, la surveillance et le suivi des activités et des marchés de cryptomonnaies, l’autre pour les dispositifs de « stablecoins mondiaux ».
+Il y a deux parties dans ce cadre : une pour réguler, superviser et surveiller les activités et les marchés de crypto-monnaies, et une autre pour les arrangements de « monnaies stables mondiales ».
 
-Le FSB et les organismes de normalisation de chaque secteur ont établi un programme de travail pour 2023 et au-delà. Ce programme vise à élaborer un cadre réglementaire mondial qui complète les lois et réglementations actuelles et futures.
+Le FSB et les groupes qui fixent les normes pour chaque secteur ont créé un plan de travail pour 2023 et les années suivantes. Ce plan vise à développer un cadre réglementaire mondial qui complète les lois et règlements actuels et futurs.
 
-### ***Recommandations de haut niveau pour la réglementation, la surveillance et le suivi des activités et des marchés de crypto-actifs***
+### ***Recommandations de haut niveau pour la réglementation, la supervision et la surveillance des activités et des marchés des crypto-actifs***
 
-Le FSB a publié [un rapport consultatif sur la réglementation, la surveillance et le suivi des activités et des marchés de crypto-actifs](https://www.fsb.org/wp-content/uploads/P170723-2.pdf), qui contient une série de recommandations.
+Le FSB a publié [un rapport consultatif sur la réglementation, la supervision et la surveillance des activités et des marchés de crypto-actifs](https://www.fsb.org/wp-content/uploads/P170723-2.pdf), comprenant une série de recommandations.
 
-Ces recommandations visent à promouvoir un cadre de réglementation et de surveillance technologiquement neutre, centré sur les activités et les risques sous-jacents. Elles ne traitent pas de manière exhaustive toutes les catégories de risques propres aux activités liées aux crypto-actifs, comme la lutte contre le blanchiment de capitaux et le financement du terrorisme, la protection des données, la cybersécurité, la protection des consommateurs et des investisseurs, l’intégrité des marchés, la politique de concurrence, la fiscalité, la politique monétaire, la souveraineté monétaire et d’autres préoccupations macroéconomiques.
+Les recommandations visent à promouvoir un cadre de réglementation, de contrôle et de surveillance neutre sur le plan technologique et axé sur les activités et les risques sous-jacents. Les recommandations n’abordent pas de manière exhaustive toutes les catégories de risques spécifiques liées aux activités liées aux crypto-actifs, telles que la lutte contre le blanchiment de capitaux et le financement du terrorisme, la confidentialité des données, la cybersécurité, la protection des consommateurs et des investisseurs, l’intégrité du marché, la politique de la concurrence, la fiscalité, la politique monétaire, la souveraineté monétaire et d’autres préoccupations macroéconomiques.
 
-Voici un résumé des thèmes abordés par les recommandations :
+Voici un résumé des sujets des recommandations :
 
-1. Pouvoirs et outils de réglementation : le FSB souligne que les autorités doivent disposer des pouvoirs et des outils nécessaires pour réglementer efficacement les crypto-actifs. Les régulateurs doivent donc pouvoir fixer des règles et des normes pour les crypto-actifs, les faire respecter et sanctionner les entités qui ne s’y conforment pas. Le FSB suggère aussi que les régulateurs puissent surveiller le marché des crypto-actifs, collecter des données et analyser les tendances.
-2. Coopération transfrontalière : le FSB recommande que les autorités coopèrent et échangent des informations pour réglementer efficacement les crypto-actifs qui opèrent au-delà des frontières. Cela peut prendre la forme d’accords d’échange d’informations (voir à ce sujet : [DAC8](https://www.eesc.europa.eu/en/news-media/press-summaries/administrative-cooperation-taxation-dac-8)) ou d’une participation à des forums internationaux consacrés à la réglementation des crypto-actifs. La coopération transfrontalière peut aider à prévenir l’arbitrage réglementaire ([forum shopping](https://www.cairn.info/revue-critique-de-droit-international-prive-2016-1-page-85.htm)), par lequel des entités déplacent leurs activités vers des juridictions dont la réglementation est moins stricte, voire inexistante.
-3. Gestion des risques : le FSB suggère que les autorités mettent en place des systèmes de gestion des risques liés aux crypto-actifs. Les régulateurs doivent donc pouvoir identifier, évaluer, suivre et atténuer les risques. Le FSB suggère aussi que les régulateurs prévoient des plans d’urgence pour faire face à d’éventuelles crises. Ces plans leur permettront d’être prêts à réagir efficacement aux perturbations de marché, aux crises financières ou à d’autres événements défavorables comme ceux de 2022 (Terra, Celsius, BlockFi, FTX…).
-4. Collecte et communication de données : le FSB recommande que les autorités collectent des données sur les crypto-actifs. Les régulateurs doivent alors disposer de systèmes pour collecter des données sur le marché des crypto-actifs, notamment sur les volumes d’échange, les prix de marché et le nombre d’utilisateurs. Ces données peuvent aider les régulateurs à comprendre le marché, à repérer les tendances et à élaborer des réponses réglementaires adaptées. Le FSB suggère aussi que les régulateurs rendent ces données publiques, pour favoriser la transparence et la responsabilité des acteurs.
+1. **Pouvoirs et outils réglementaires** : le FSB souligne que les autorités doivent disposer des pouvoirs et outils nécessaires pour réglementer efficacement les crypto-actifs. Cela signifie que les organismes de réglementation devraient être en mesure de définir des règles et des normes pour les crypto-actifs, de faire respecter ces règles et de prendre des sanctions contre les entités qui ne se conformeraient pas à la réglementation. Le FSB suggère également que les organismes de réglementation puissent avoir la capacité de surveiller le marché des crypto-actifs, de recueillir des données et d’analyser les tendances.
+2. **Coopération transfrontalière** : le FSB recommande aux autorités de coopérer et de partager des informations pour réglementer efficacement les crypto-actifs qui opèrent au-delà des frontières. Cela peut se matérialiser par la mise en place d’accords de partage d’informations (voir sur le sujet : [DAC8](https://www.eesc.europa.eu/en/news-media/press-summaries/administrative-cooperation-taxation-dac-8)) ou la participation à des forums internationaux pour discuter de la réglementation des crypto-actifs. La coopération transfrontalière peut aider à prévenir l’arbitrage réglementaire ([forum shopping](https://www.cairn.info/revue-critique-de-droit-international-prive-2016-1-page-85.htm)), où les entités déplacent leurs opérations vers des juridictions aux réglementations moins strictes et/ou inexistantes.
+3. **Gestion des risques** : le FSB suggère que les autorités mettent en place des systèmes pour gérer les risques associés aux crypto-actifs. Cela signifie que les organismes de réglementation devraient être en mesure d’identifier, d’évaluer, de surveiller et d’atténuer les risques. Le FSB suggère également que les organismes de réglementation mettent en place des plans d’urgence pour faire face aux crises potentielles. Ce type de plans permettra de s’assurer qu’ils sont prêts à réagir efficacement aux perturbations du marché, aux crises financières ou à d’autres événements défavorables tels que ceux qui ont été rencontrés en 2022 (Terra, Celsius, BlockFi, FTX…).
+4. **Collecte et déclaration des données** : le FSB recommande aux autorités de collecter des données sur les crypto-actifs. Les organismes de réglementation doivent alors se doter de systèmes pour recueillir des données sur le marché des crypto-actifs, y compris des données sur les volumes de transactions, les prix du marché et le nombre d’utilisateurs. Ces données peuvent aider les organismes de réglementation à comprendre le marché, à identifier les tendances et à élaborer des réponses réglementaires appropriées. Le FSB suggère également que les organismes de réglementation communiquent ces données au public, afin de promouvoir la transparence et la responsabilité des acteurs.
 
-Rappelons que la mission du FSB est d’élaborer et de promouvoir des politiques financières efficaces, mais que ses décisions ne sont pas juridiquement contraignantes. Il s’agit plutôt de lignes directrices pour nous aider à nous orienter dans l’univers des crypto-actifs.
+Rappelons que le FSB a pour mission d’élaborer et de promouvoir des politiques financières efficaces mais ses décisions ne sont pas juridiquement contraignantes. Il s’agit plutôt de lignes directrices pour nous aider à naviguer dans le monde des crypto-actifs.
 
-Qu’est-ce que cela signifie pour vous ? C’est simple. Si vous participez à l’écosystème, vous devez connaître ces recommandations. Elles vous aideront à comprendre les règles du jeu et à vous y conformer.
+Qu’est-ce que cela signifie pour vous ? C’est simple. Si vous participez à l’écosystème, vous devez connaître ces recommandations. Elles vous aideront à comprendre les règles du jeu et à vous conformer.
 
-### ***Recommandations de haut niveau pour la réglementation, la surveillance et le contrôle des dispositifs de stablecoins mondiaux***
+### ***Recommandations de haut niveau pour la réglementation, la supervision et la surveillance des accords mondiaux sur les monnaies stables (Global Stablecoin Arrangements)***
 
-Le FSB a aussi [publié une révision de ses recommandations visant à promouvoir une réglementation, une surveillance et un contrôle cohérents et efficaces des dispositifs de paiement en stablecoins mondiaux](https://www.fsb.org/wp-content/uploads/P170723-3.pdf) (Global Stablecoin Arrangements, GSC) dans toutes les juridictions, afin de traiter les risques qu’ils peuvent faire peser sur la stabilité financière, tant au niveau national qu’international, tout en soutenant une innovation responsable et en laissant aux juridictions une souplesse suffisante pour mettre en œuvre des approches nationales.
+Le FSB [a publié un examen de ses recommandations qui visent à promouvoir une réglementation, une supervision et une surveillance cohérentes et efficaces des dispositifs mondiaux de paiement en monnaie stable](https://www.fsb.org/wp-content/uploads/P170723-3.pdf) (Global Stablecoin Arrangements - GSC) dans l’ensemble des juridictions, afin de faire face aux risques potentiels qu’ils posent pour la stabilité financière, tant au niveau national qu’international, tout en soutenant une innovation responsable et en offrant suffisamment de souplesse aux juridictions pour mettre en œuvre des approches nationales.
 
-Le FSB a formulé dix recommandations, qui vont de la préparation réglementaire à la gestion des risques.
+Le FSB a formulé dix recommandations qui couvrent tous les aspects, de l’état de préparation réglementaire à la gestion des risques.
 
-Ces recommandations ne s’appliquent qu’aux « stablecoins mondiaux », qui sont, selon la définition du FSB :
+Ces recommandations ne visent que les « global stablecoins » qui, selon la définition du FSB, sont :
 
-*un stablecoin dont la portée et l’utilisation, existantes ou potentielles, s’étendent à plusieurs juridictions et qui pourrait acquérir une importance systémique dans une ou plusieurs juridictions, notamment comme moyen de paiement ou comme réserve de valeur.*
+*Un stablecoin ayant une portée et une utilisation existantes ou potentielles dans plusieurs juridictions et qui pourrait acquérir une importance systémique dans et à travers une ou plusieurs juridictions, notamment en tant que moyen de paiement et/ou de réserve de valeur.*
 
 Voici les points clés des recommandations :
 
-1. Réglementation, surveillance et suivi : le FSB souligne que les stablecoins doivent faire l’objet d’une réglementation, d’une surveillance et d’un suivi complets. Il s’agit de veiller à ce qu’ils ne soient pas utilisés pour des activités illégales et qu’ils conservent leur valeur « stable ». Cela pourrait passer par la création d’un organisme de réglementation dédié aux activités liées aux stablecoins, par la mise en œuvre de politiques KYC et LBC strictes, et par l’obligation pour les émetteurs de stablecoins de disposer des capitaux nécessaires pour maintenir la stabilité de la valeur de leurs stablecoins ([voir sur la notion de fonds de réserve](https://cryptonaute.fr/les-fonds-de-reserve-des-stablecoins-admis-chez-les-banques-us/)). Le FSB suggère aussi que les juridictions coopèrent et échangent des informations pour réglementer efficacement les stablecoins qui opèrent au-delà de leurs frontières.
-2. Clarté juridique : le FSB recommande que les stablecoins reposent sur une base juridique claire dans toutes les juridictions où ils opèrent. Les droits et obligations de toutes les parties concernées (utilisateurs, émetteurs et intermédiaires compris) doivent donc être clairement définis et opposables. La clarté juridique est cruciale pour protéger les utilisateurs et maintenir la confiance dans les stablecoins. Cela pourrait passer par la création d’un cadre juridique propre aux stablecoins ou par l’adaptation des lois existantes pour les couvrir.
-3. Un cadre de gouvernance solide : le FSB suggère que les dispositifs de stablecoins soient dotés d’un cadre de gouvernance solide. Cela comprend une structure organisationnelle claire, des procédures efficaces de gestion des risques et des processus décisionnels transparents. Un tel cadre peut contribuer à ce que les stablecoins fonctionnent de manière sûre et efficace et gèrent efficacement les risques.
-4. Résilience financière : le FSB recommande que les émetteurs de stablecoins disposent de ressources financières suffisantes pour résister aux chocs. Cela pourrait passer par la détention d’une réserve d’actifs adossée à la valeur des stablecoins ou par l’accès à des facilités de liquidité. La résilience financière est cruciale pour maintenir la stabilité du stablecoin et protéger les utilisateurs.
-5. Résilience opérationnelle : le FSB suggère que les émetteurs de stablecoins mettent en place des systèmes solides pour assurer leur résilience opérationnelle (voir à ce sujet, en Europe : [le règlement DORA](https://www.digital-operational-resilience-act.com/)). Cela comprend des systèmes technologiques sûrs et fiables, des mesures de cybersécurité efficaces et des plans d’urgence pour faire face aux perturbations opérationnelles. La résilience opérationnelle est cruciale pour que les émetteurs de stablecoins puissent continuer à fonctionner efficacement dans diverses conditions.
-6. Une gestion efficace des risques : le FSB recommande que les émetteurs de stablecoins disposent de cadres efficaces de gestion des risques. Cela suppose des procédures pour identifier, évaluer, suivre et gérer les risques. Une gestion efficace des risques peut aider les émetteurs de stablecoins à maîtriser les risques et à continuer à fonctionner de manière sûre et efficace.
-7. Transparence : le FSB suggère que les émetteurs de stablecoins fournissent aux utilisateurs des informations claires et complètes, notamment sur leurs droits et obligations, sur les risques liés à l’utilisation du stablecoin et sur les mesures prévues pour les protéger. La transparence est cruciale pour permettre aux utilisateurs de prendre des décisions éclairées et pour maintenir la confiance dans le stablecoin.
-8. Mesures LBC/FT : le FSB recommande que les émetteurs de stablecoins mettent en place des mesures efficaces de lutte contre le blanchiment de capitaux et le financement du terrorisme. Cela comprend des procédures pour détecter et déclarer les transactions suspectes et pour vérifier l’identité des utilisateurs. Ces mesures sont cruciales pour empêcher que les stablecoins soient utilisés à des fins illégales.
-9. Coopération transfrontalière : le FSB suggère que les juridictions coopèrent et échangent des informations pour réglementer efficacement les stablecoins qui opèrent au-delà des frontières. Cela pourrait passer par des accords d’échange d’informations ou par la participation à des forums internationaux consacrés à la réglementation des stablecoins. La coopération transfrontalière est essentielle pour que les émetteurs de stablecoins soient effectivement réglementés dans toutes les juridictions où ils opèrent.
-10. Adaptabilité : le FSB recommande que les cadres de réglementation, de surveillance et de contrôle soient adaptables et souples pour suivre l’évolution des stablecoins. Cela pourrait impliquer de réexaminer et de mettre à jour régulièrement la réglementation et de rester ouvert à de nouvelles approches réglementaires. L’évolution et l’adaptation sont cruciales pour que les cadres réglementaires puissent faire face efficacement aux nouveaux développements et défis du secteur des stablecoins.
+1. **Réglementation, supervision et surveillance** : le FSB souligne que les stablecoins doivent être soumis à une réglementation, une supervision et une surveillance complètes. Il s’agit de s’assurer qu’ils ne sont pas utilisés pour des activités illégales et qu’ils conservent leur valeur « stable ». Cela pourrait impliquer la mise en place d’un organisme de réglementation dédié à la surveillance des activités de stablecoin, la mise en œuvre de politiques strictes de KYC et d’AML et la garantie que les émetteurs de stablecoin disposent du capital nécessaire pour maintenir la valeur de leurs stablecoins ([voir sur la notion de fonds de réserve](https://cryptonaute.fr/les-fonds-de-reserve-des-stablecoins-admis-chez-les-banques-us/)). Le FSB suggère également que les juridictions coopèrent et partagent des informations pour réglementer efficacement les stablecoins qui opèrent au-delà de leurs frontières.
+2. **Clarté juridique** : le FSB recommande que les stablecoins aient une base juridique claire dans toutes les juridictions où ils opèrent. Cela signifie que les droits et obligations de toutes les parties concernées (y compris les utilisateurs, les émetteurs et les intermédiaires) doivent être clairement définis et applicables. La clarté juridique est cruciale pour protéger les utilisateurs et maintenir la confiance dans les stablecoins. Cela pourrait impliquer la création d’un cadre juridique spécifiquement pour les stablecoins, ou l’adaptation des lois existantes pour couvrir les stablecoins.
+3. **Cadre de gouvernance solide** : le FSB suggère que les accords de pièces stables devraient avoir un cadre de gouvernance solide. Cela comprend une structure organisationnelle claire, des procédures de gestion des risques efficaces et des processus décisionnels transparents. Un cadre de gouvernance peut aider à garantir que les stablecoins fonctionnent de manière sûre et efficace et qu’ils peuvent gérer efficacement les risques.
+4. **Résilience financière** : le FSB recommande que les émetteurs de stablecoins disposent de ressources financières adéquates pour résister aux chocs. Cela pourrait impliquer de détenir une réserve d’actifs pour soutenir la valeur des stablecoins ou d’avoir accès à des facilités de liquidité. La résilience financière est cruciale pour maintenir la stabilité du stablecoin et protéger les utilisateurs.
+5. **Résilience opérationnelle** : le FSB suggère que les émetteurs de stablecoins aient des systèmes robustes en place pour assurer la résilience opérationnelle (voir à ce sujet en Europe : [DORA ACT](https://www.digital-operational-resilience-act.com/)). Cela comprend des systèmes technologiques sécurisés et fiables, des mesures de cybersécurité efficaces et des plans d’urgence pour faire face aux perturbations opérationnelles. La résilience opérationnelle est cruciale pour garantir que les émetteurs de stablecoins puissent continuer à fonctionner efficacement dans diverses conditions.
+6. **Gestion efficace des risques** : le FSB recommande que les émetteurs de stablecoins aient en place des cadres efficaces de gestion des risques. Cela comprend la mise en place de procédures d’identification, d’évaluation, de surveillance et de gestion des risques. Une gestion efficace des risques peut aider à garantir que les émetteurs de stablecoins peuvent gérer efficacement les risques et qu’ils peuvent continuer à fonctionner de manière sûre et efficace.
+7. **Transparence** : le FSB suggère que les émetteurs de stablecoins fournissent des informations claires et complètes aux utilisateurs. Cela comprend la fourniture d’informations sur les droits et obligations des utilisateurs, les risques associés à l’utilisation du stablecoin et les mesures en place pour protéger les utilisateurs. La transparence est cruciale pour garantir que les utilisateurs peuvent prendre des décisions éclairées et maintenir la confiance dans le stablecoin.
+8. **Mesures AML/CFT** : le CSF recommande que les émetteurs de stablecoins aient en place des mesures efficaces de lutte contre le blanchiment d’argent et le financement du terrorisme. Cela inclut la mise en place de procédures pour identifier et signaler les transactions suspectes et pour vérifier l’identité des utilisateurs. Les mesures de LBC/FT sont cruciales pour empêcher que les stablecoins soient utilisés pour des activités illégales.
+9. **Coopération transfrontalière** : le FSB suggère que les juridictions coopèrent et partagent des informations pour réglementer efficacement les stablecoins qui opèrent au-delà des frontières. Cela pourrait impliquer la mise en place d’accords de partage d’informations ou la participation à des forums internationaux pour discuter de la réglementation des stablecoins. La coopération transfrontalière est essentielle pour garantir que les émetteurs de stablecoins sont efficacement réglementés dans toutes les juridictions où ils opèrent.
+10. **Adaptabilité** : le FSB recommande que les cadres de réglementation, de supervision et de surveillance soient adaptables et flexibles pour faire face à l’évolution des stablecoins. Cela pourrait impliquer de revoir et de mettre à jour régulièrement les réglementations et d’être ouvert à de nouvelles approches en matière de réglementation. L’évolution et l’adaptation sont cruciales pour garantir que les cadres réglementaires peuvent faire face efficacement aux nouveaux développements et défis dans le secteur des stablecoins.
 
-Le rapport comprend aussi des annexes utiles : des éléments clés à prendre en compte pour concevoir des accords de coopération, un modèle commun de publication d’informations sur les actifs de réserve et des éléments permettant de déterminer si un stablecoin doit être qualifié de « stablecoin mondial ».
+Le rapport comprend également des annexes utiles contenant des considérations clés sur la conception des accords de coopération, un modèle de divulgation commune des actifs de réserve et des éléments potentiels permettant de déterminer si un stablecoin peut être considéré comme un « global stablecoin ».
 
-Quelle conclusion en tirer ? Si vous êtes actif dans les stablecoins, ces recommandations doivent être intégrées à votre feuille de route, en tenant compte du règlement européen MiCA, qui encadre (strictement) l’émission de stablecoins.
+Quelle est la conclusion à en tirer ? Si vous êtes impliqué dans les stablecoins, ces recommandations doivent être intégrées dans votre feuille de route tout en tenant compte du règlement européen MiCA qui encadre (sévèrement) l’émission de stablecoins.
 
-# ***AEMF (UE)***
+# ***ESMA (UE)***
 
-L’AEMF (Autorité européenne des marchés financiers, en anglais ESMA) a lancé une consultation publique sur certaines normes techniques relatives à la mise en œuvre du règlement MiCA. [Elle a publié un document de consultation](https://www.esma.europa.eu/sites/default/files/2023-07/ESMA74-449133380-425_MiCA_Consultation_Paper_1st_package.pdf) et invite toutes les parties intéressées à y répondre.
+L’ESMA, l’institution européenne de régulation financière, a lancé une consultation publique sur certaines normes techniques relatives à la mise en œuvre du règlement MiCA. [Elle a publié un document de consultation](https://www.esma.europa.eu/sites/default/files/2023-07/ESMA74-449133380-425_MiCA_Consultation_Paper_1st_package.pdf) et invite toutes les parties prenantes intéressées à y répondre.
 
-Sont notamment concernés les émetteurs de crypto-actifs, les prestataires de services, les entités financières et toute personne qui s’intéresse aux crypto-actifs.
+Cela inclut les émetteurs de crypto-actifs, les fournisseurs de services, les entités financières et toute personne ayant un intérêt dans les crypto-actifs.
 
-La date limite de réponse est fixée au 20 septembre 2023. L’AEMF examinera tous les commentaires reçus et pourra les publier, sauf demande contraire.
+La date limite de réponse est fixée **au 20 septembre 2023**. L’ESMA examinera tous les commentaires reçus et pourra les publier, sauf demande contraire.
 
-Le document comporte sept sections relatives :
+Le document contient sept sections relatives à :
 
-1. au contenu, aux formulaires et aux modèles de notification : le document traite du contenu, des formulaires et des modèles requis pour la notification d’activité par certaines entités financières ;
-2. à la demande d’agrément des prestataires de services sur crypto-actifs (PSCA) : il couvre le contenu, les formulaires et les modèles de la demande d’agrément des PSCA ;
-3. à la procédure de traitement des réclamations : le document décrit la procédure de traitement des réclamations par les PSCA ;
-4. aux conflits d’intérêts : il traite de la détection, de la prévention, de la gestion et de la divulgation des conflits d’intérêts par les PSCA ;
-5. à l’évaluation des projets d’acquisition de participations qualifiées : le document couvre l’évaluation des projets d’acquisition de participations qualifiées.
+1. **Contenu, formulaires et modèles de notification** : le document traite du contenu, des formulaires et des modèles nécessaires pour la notification d’activité par certaines entités financières.
+2. **Demande d’autorisation des fournisseurs de services de crypto-actifs (CASP)** : il couvre le contenu, les formulaires et les modèles pour la demande d’autorisation des CASP (crypto-asset service provider).
+3. **Procédure de traitement des plaintes** : le document décrit la procédure de traitement des plaintes pour les CASP.
+4. **Conflits d’intérêts** : il traite de l’identification, de la prévention, de la gestion et de la divulgation des conflits d’intérêts par les CASP.
+5. **Évaluation des projets d’acquisition de participations qualifiées** : le document couvre l’évaluation de l’acquisition prévue des exigences en matière de participations qualifiées.
 
-L’AEMF tiendra compte des commentaires reçus lors de cette consultation et prévoit de publier un rapport final et de soumettre les projets de normes techniques à la Commission européenne pour approbation au plus tard le 30 juin 2024.
+L’ESMA prendra en compte les commentaires reçus dans le cadre de cette consultation et prévoit de publier un rapport final et de soumettre les projets de normes techniques à la Commission européenne pour approbation au plus tard le 30 juin 2024.
 
-Quelle conclusion en tirer ? Si vous êtes actif dans les crypto-actifs, cette consultation est importante, car elle vise à mettre en place les normes techniques de réglementation que les autorités nationales utiliseront dans le cadre de la mise en œuvre du règlement européen MiCA.
+Quelle est la conclusion à en tirer ? Si vous êtes impliqué dans les crypto-actifs, cette consultation est importante car elle vise à mettre en place les normes techniques de réglementation qui seront utilisées par les autorités nationales dans le cadre de la mise en œuvre du règlement européen MiCA.
 
 ____________________________________
 
@@ -121,6 +121,6 @@ ____________________________________
 
 *____________________________________*
 
-Vous avez une idée ou un projet ? Vous êtes perdu dans le flot de la réglementation ? Voyons comment nous pouvons vous aider.
+Vous avez une idée pour un projet ou des idées ? Vous êtes perdu dans le flux de réglementation ? Voyons ensemble comment nous pouvons vous aider.
 
 <p class="button-row"><a class="button" href="/fr/contact/">Parlons-en</a></p>
