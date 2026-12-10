@@ -25,13 +25,13 @@ La Commission proposait d'ajouter à la directive NIS2 un article 23 bis : l'ENI
 
 **Le mandat du Conseil : des points d'entrée nationaux**
 
-Le Conseil (document 14756/26) remplace ce point européen par un **point d'entrée national**, que chaque État membre établit et gère (nouvel article 23 ter de la directive NIS2). Chaque État le configure selon ses structures et la répartition des compétences entre ses autorités et s'efforce de le rendre interopérable avec ceux des autres États. Le texte précise que la création du point d'entrée ne modifie pas nécessairement la répartition des fonctions entre autorités ; en Belgique, l'APD, le CCB ou l'autorité financière resteraient donc destinataires de la notification qui les concerne.
+Le Conseil (document 14756/26) remplace ce point européen par un **point d'entrée national**, que chaque État membre établit et gère (nouvel article 23 ter de la directive NIS2). Chaque État le configure selon ses structures et la répartition des compétences entre ses autorités et s'efforce de le rendre interopérable avec ceux des autres États. Le texte précise que la création du point d'entrée ne modifie pas nécessairement la répartition des fonctions entre autorités ; on peut en déduire qu'en Belgique, l'APD, le CCB ou l'autorité financière devraient rester destinataires de la notification qui les concerne, sous réserve de l'organisation que retiendra le législateur belge.
 
 L'ENISA garderait deux rôles. Elle gérerait un **point d'information** qui aide l'entreprise à identifier ses obligations et l'oriente vers le bon point national, sans recevoir aucune notification. Elle adresserait aux États des recommandations non contraignantes dans les 12 mois de l'entrée en vigueur et développerait, dans les 18 mois, une solution logicielle libre (open source) utilisable pour bâtir les points nationaux.
 
-Le Conseil ajoute un pont avec le Cyber Resilience Act : le signalement d'un incident grave par un fabricant au titre de l'article 14, § 3, de ce règlement vaudrait communication des informations correspondantes au titre de l'article 23, § 4, de la directive NIS2 s'il les contient.
+Le Conseil conserve le pont avec le Cyber Resilience Act que prévoyait la proposition : le signalement d'un incident grave par un fabricant au titre de l'article 14, § 3, de ce règlement vaudrait communication des informations correspondantes au titre de l'article 23, § 4, de la directive NIS2 s'il les contient.
 
-L'obligation de notifier par le point d'entrée national s'appliquerait 30 mois après l'entrée en vigueur du règlement. En cas d'impossibilité technique d'utiliser ce point, l'entreprise notifierait par d'autres moyens, que les destinataires doivent rendre publics.
+L'obligation de notifier par le point d'entrée national s'appliquerait 30 mois après l'entrée en vigueur du règlement. Comme dans la proposition, en cas d'impossibilité technique d'utiliser ce point, l'entreprise notifierait par d'autres moyens, que les destinataires doivent rendre publics.
 
 **Ce qui ne change pas**
 

@@ -28,7 +28,7 @@ Following calls for expressions of interest, the Commission could designate as s
 
 **What this would change in Belgium**
 
-In Belgium, spatial planning, the environment and most permits fall within the competence of the Regions (Special Law on Institutional Reform of 8 August 1980, Article 6(1), I and II). The designation of zones, the aggregated baseline permit and the 12-month time limit would therefore require coordination between the federal State, the Regions and network operators, which the regulation leaves to each Member State's organisation.
+In Belgium, spatial planning, the environment and most permits fall within the competence of the Regions (Special Law on Institutional Reform of 8 August 1980, Article 6(1), I and II). The designation of zones, the aggregated baseline permit and the 12-month time limit would therefore require coordination between the federal State, the Regions and network operators. Article 10 requires that coordination but leaves each Member State to organise it.
 
 The text is only a proposal. As at 10 December 2026, the European Parliament had not adopted its position: its ITRE and IMCO committees, acting jointly, had received a draft report on 17 November 2026. The proposal provides that the regulation would apply one year after its entry into force. Its content may still change during the procedure.
 
@@ -36,7 +36,7 @@ The text is only a proposal. As at 10 December 2026, the European Parliament had
 
 **In practice**
 
-An operator or investor preparing a project would do well to follow the legislative procedure and, once the text is adopted, the Regions' choices when designating zones. Data centres with an installed IT power demand of at least 500 kW already publish and report their performance indicators under Article 12 of Directive (EU) 2023/1791: those data will serve as a reference for the zones' sustainability requirements. The availability of a grid connection and the use of waste heat deserve to be studied as soon as a site is chosen.
+An operator or investor preparing a project would do well to follow the legislative procedure and, once the text is adopted, the Regions' choices when designating zones. Data centres with an installed IT power demand of at least 500 kW already publish and report their performance indicators under Article 12 of Directive (EU) 2023/1791: under Article 11 of the proposal, those indicators would serve as the reference for the zones' sustainability requirements. The availability of a grid connection and the use of waste heat deserve to be studied as soon as a site is chosen.
 
 **Key takeaways**
 

@@ -28,7 +28,7 @@ La Commission pourrait désigner comme projets stratégiques, après appel à ma
 
 **Ce que cela changerait en Belgique**
 
-En Belgique, l'aménagement du territoire, l'environnement et la plupart des permis relèvent des Régions (loi spéciale de réformes institutionnelles du 8 août 1980, article 6, § 1er, I et II). La désignation des zones, le permis de base agrégé et le délai de 12 mois supposeraient donc une coordination entre l'État fédéral, les Régions et les gestionnaires de réseaux, que le règlement laisse à l'organisation de chaque État.
+En Belgique, l'aménagement du territoire, l'environnement et la plupart des permis relèvent des Régions (loi spéciale de réformes institutionnelles du 8 août 1980, article 6, § 1er, I et II). La désignation des zones, le permis de base agrégé et le délai de 12 mois supposeraient donc une coordination entre l'État fédéral, les Régions et les gestionnaires de réseaux. L'article 10 impose cette coordination, mais laisse à chaque État le soin de l'organiser.
 
 Le texte n'est qu'une proposition. Au 10 décembre 2026, le Parlement européen n'avait pas adopté sa position : ses commissions ITRE et IMCO, saisies conjointement, avaient reçu un projet de rapport le 17 novembre 2026. La proposition prévoit que le règlement s'applique un an après son entrée en vigueur. Son contenu peut encore changer au cours de la procédure.
 
@@ -36,7 +36,7 @@ Le texte n'est qu'une proposition. Au 10 décembre 2026, le Parlement européen 
 
 **En pratique**
 
-Un exploitant ou un investisseur qui prépare un projet a intérêt à suivre la procédure législative et, après l'adoption, les choix des Régions pour la désignation des zones. Les centres de données d'une puissance informatique installée d'au moins 500 kW publient et déclarent déjà leurs indicateurs de performance au titre de l'article 12 de la directive (UE) 2023/1791 : ces données serviront de référence pour les exigences de durabilité des zones. La disponibilité du raccordement électrique et la valorisation de la chaleur résiduelle méritent d'être étudiées dès le choix du site.
+Un exploitant ou un investisseur qui prépare un projet a intérêt à suivre la procédure législative et, après l'adoption, les choix des Régions pour la désignation des zones. Les centres de données d'une puissance informatique installée d'au moins 500 kW publient et déclarent déjà leurs indicateurs de performance au titre de l'article 12 de la directive (UE) 2023/1791 : ces indicateurs serviraient, d'après l'article 11 de la proposition, de référence pour les exigences de durabilité des zones. La disponibilité du raccordement électrique et la valorisation de la chaleur résiduelle méritent d'être étudiées dès le choix du site.
 
 **Ce qu'il faut retenir**
 
