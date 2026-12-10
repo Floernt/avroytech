@@ -10,7 +10,7 @@ image: "/assets/img/blog/nis2-essential-entities-april-2027-ccb-cover.png"
 
 **The Royal Decree timetable**
 
-The **Law of 26 April 2024** establishing a framework for the cybersecurity of network and information systems of general interest for public security, which transposes the NIS2 Directive, entered into force on 18 October 2024. It requires essential entities to undergo a periodic conformity assessment of their risk-management measures (Article 39). They choose between an assessment by a conformity assessment body accredited by the CCB, on the basis of a reference framework set by the King, and an inspection by the CCB.
+The **Law of 26 April 2024** establishing a framework for the cybersecurity of network and information systems of general interest for public security, which transposes the NIS2 Directive, entered into force on 18 October 2024. It requires essential entities to undergo a periodic conformity assessment of their risk-management measures (Article 39). They choose between an assessment by a body accredited by the CCB and an inspection by the CCB.
 
 The **Royal Decree of 9 June 2024** implementing that Law adopts two reference frameworks: the CyberFundamentals (CyFun) drawn up by the CCB, with three assurance levels (basic, important, essential), and the ISO/IEC 27001 standard (Articles 4 and 5). Its Articles 22 and 23 set the steps, counted from the Law's entry into force or from the date the entity was identified:
 
@@ -19,13 +19,11 @@ The **Royal Decree of 9 June 2024** implementing that Law adopts two reference f
 
 For an entity identified as soon as the Law entered into force, these periods end on 18 April 2026 and 18 April 2027. An entity identified later calculates its own deadlines from its identification.
 
-An entity may aim, with reasons, for a lower CyFun level if its risk analysis justifies it, under its own responsibility (Article 7).
-
 **The CCB communication**
 
-According to its inspection service's communication, an essential entity that cannot demonstrate, by 18 April 2027, measures equivalent to the CyFun essential level or to ISO/IEC 27001 certification is invited to submit a remediation plan. That plan relies on evidence of a compliance level at least equivalent to the important level and sets out the path to the essential level by 18 April 2028 at the latest. The approach applies to all three assessment routes. The communication does not concern entities that have implemented the essential level or an equivalent level.
+According to published reports of that communication, an essential entity that cannot demonstrate, by 18 April 2027, measures equivalent to the CyFun essential level or to ISO/IEC 27001 certification is invited to submit a remediation plan setting out the path to the essential level by 18 April 2028 at the latest. The CCB reportedly recommends that the plan document the measures already in place, preferably at the CyFun important level or an equivalent level; the exact level expected should be checked with the CCB. The approach applies to all three assessment routes.
 
-The communication states that it amends neither the Law nor the Royal Decree. 18 April 2028 therefore expresses a line of conduct of the inspection service; the statutory deadline remains the one in the Decree. An entity that relies on this tolerance remains out of time under the Decree and depends on how the CCB exercises its powers.
+The communication states that it changes neither the obligations nor the deadlines of the NIS2 legal framework. 18 April 2028 therefore expresses a line of conduct of the inspection service; the statutory deadline remains the one in the Decree. An entity that relies on this tolerance remains out of time under the Decree and depends on how the CCB exercises its powers.
 
 **What this changes for directors**
 
@@ -33,11 +31,11 @@ The Law does not target the entity alone. Its management bodies approve the risk
 
 Administrative fines for an essential entity may reach EUR 10,000,000 or 2% of total worldwide annual turnover, whichever is higher (Article 59, point 5). If the measures required are not taken within the time limit set, the authority may also temporarily prohibit a manager from exercising managerial responsibilities in the entity (Article 60).
 
-> A simplified, fictitious example: a water distribution company, an essential entity since October 2024, chose CyFun. In April 2026, it obtained a verification at the important level. In February 2027, its service provider informs it that certification at the essential level cannot be obtained before the autumn. It prepares a remediation plan that attaches the important-level certificate, details the missing measures and sets a timetable completed well before 18 April 2028. Its board of directors approves the plan and monitors its implementation.
+> A simplified, fictitious example: a water distribution company, an essential entity since October 2024, chose CyFun. In April 2026, it obtained a verification at the important level. In February 2027, its service provider informs it that certification at the essential level cannot be obtained before the autumn. It prepares a remediation plan that attaches the important-level verification, details the missing measures and sets a timetable ending before 18 April 2028. Its board of directors approves the plan and monitors its implementation.
 
 **The supply chain**
 
-The Article 30 measures cover supply-chain security, including relationships with direct suppliers and service providers (Article 30(3), point 4). An essential entity will therefore have to pass some of these requirements on to its IT service providers (audit rights, incident notification, access management), even where they are not subject to NIS2.
+The Article 30 measures cover supply-chain security, including relationships with direct suppliers and service providers (Article 30(3), point 4). An essential entity may therefore need to pass some of these requirements on to its IT service providers, even those not subject to NIS2.
 
 **In practice**
 
@@ -45,8 +43,8 @@ An essential entity has every reason to check its position under Articles 22 and
 
 **Key takeaways**
 
-18 April 2027 remains the statutory deadline for the final compliance level for essential entities identified as soon as the Law entered into force. The tolerance announced by the CCB until 18 April 2028 requires at least the important level and a credible plan, and does not change the law.
+18 April 2027 remains the statutory deadline for the final compliance level for essential entities identified as soon as the Law entered into force. The tolerance announced by the CCB until 18 April 2028 rests on a documented remediation plan, preferably backed by the important level, and does not change the law.
 
-Are you an essential entity, or a provider to one, and would you like to review your NIS2 obligations? Do not hesitate to contact us.
+Are you an essential entity or a provider to one and would you like to review your NIS2 obligations? Do not hesitate to contact us.
 
 *Source: Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security (Belgian Official Gazette, 17 May 2024), Articles 30, 31, 39 and 59 to 61; Royal Decree of 9 June 2024 implementing the Law of 26 April 2024 (Belgian Official Gazette, 24 June 2024), Articles 4 to 8, 22 and 23; CCB, inspection service, communication to NIS2 essential entities (August 2026).*

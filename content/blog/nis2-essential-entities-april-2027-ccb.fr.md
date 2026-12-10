@@ -10,7 +10,7 @@ Le 18 avril 2027 tombe la deuxième échéance que l'arrêté royal du 9 juin 20
 
 **Le calendrier de l'arrêté royal**
 
-La **loi du 26 avril 2024** établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique, qui transpose la directive NIS2, est entrée en vigueur le 18 octobre 2024. Elle soumet les entités essentielles à une évaluation périodique de la conformité de leurs mesures de gestion des risques (article 39). Elles choisissent entre une évaluation par un organisme d'évaluation de la conformité agréé par le CCB, sur la base d'un cadre de référence fixé par le Roi, et une inspection par le CCB.
+La **loi du 26 avril 2024** établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique, qui transpose la directive NIS2, est entrée en vigueur le 18 octobre 2024. Elle soumet les entités essentielles à une évaluation périodique de la conformité de leurs mesures de gestion des risques (article 39). Elles choisissent entre une évaluation par un organisme agréé par le CCB et une inspection par le CCB.
 
 L'**arrêté royal du 9 juin 2024** exécutant cette loi retient deux cadres de référence : les CyberFundamentals (CyFun) établis par le CCB, avec trois niveaux d'assurance (basique, important, essentiel), et la norme ISO/IEC 27001 (articles 4 et 5). Ses articles 22 et 23 fixent les étapes, calculées à partir de l'entrée en vigueur de la loi ou de la date d'identification de l'entité :
 
@@ -19,13 +19,11 @@ L'**arrêté royal du 9 juin 2024** exécutant cette loi retient deux cadres de 
 
 Pour une entité identifiée dès l'entrée en vigueur de la loi, ces délais expirent le 18 avril 2026 et le 18 avril 2027. Une entité identifiée plus tard calcule ses propres échéances à partir de son identification.
 
-Une entité peut viser, de manière motivée, un niveau CyFun inférieur si son analyse des risques le justifie, sous sa responsabilité (article 7).
-
 **La communication du CCB**
 
-Selon la communication de son service d'inspection, une entité essentielle qui ne peut pas démontrer au 18 avril 2027 des mesures équivalentes au niveau essentiel de CyFun, ou à une certification ISO/IEC 27001, est invitée à remettre un plan de remédiation. Ce plan s'appuie sur la preuve d'un niveau de conformité au moins équivalent au niveau important et décrit le chemin vers le niveau essentiel au plus tard le 18 avril 2028. L'approche vaut pour les trois voies d'évaluation. La communication ne concerne pas les entités qui ont mis en œuvre le niveau essentiel ou un niveau équivalent.
+Selon les comptes rendus publiés de cette communication, une entité essentielle qui ne peut pas démontrer au 18 avril 2027 des mesures équivalentes au niveau essentiel de CyFun, ou à une certification ISO/IEC 27001, est invitée à remettre un plan de remédiation décrivant le chemin vers le niveau essentiel au plus tard le 18 avril 2028. Le CCB recommanderait d'y documenter les mesures déjà en place, de préférence au niveau important de CyFun ou à un niveau équivalent ; le niveau exact attendu est à vérifier auprès du CCB. L'approche vaut pour les trois voies d'évaluation.
 
-La communication précise qu'elle ne modifie ni la loi ni l'arrêté royal. Le 18 avril 2028 exprime donc une ligne de conduite du service d'inspection ; le délai légal reste celui de l'arrêté. Une entité qui s'appuie sur cette tolérance reste hors délai au regard de l'arrêté et dépend de la manière dont le CCB exercera ses pouvoirs.
+La communication précise qu'elle ne modifie ni les obligations ni les délais du cadre légal NIS2. Le 18 avril 2028 exprime donc une ligne de conduite du service d'inspection ; le délai légal reste celui de l'arrêté. Une entité qui s'appuie sur cette tolérance reste hors délai au regard de l'arrêté et dépend de la manière dont le CCB exercera ses pouvoirs.
 
 **Ce que cela change pour les dirigeants**
 
@@ -33,11 +31,11 @@ La loi ne vise pas que l'entité. Ses organes de direction approuvent les mesure
 
 Les sanctions administratives d'une entité essentielle peuvent atteindre 10 000 000 EUR ou 2 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu (article 59, 5°). Si les mesures demandées ne sont pas prises dans le délai imparti, l'autorité peut aussi interdire temporairement à un dirigeant d'exercer ses responsabilités dans l'entité (article 60).
 
-> Exemple simplifié et fictif : une entreprise de distribution d'eau, entité essentielle depuis octobre 2024, a choisi CyFun. En avril 2026, elle a obtenu une vérification au niveau important. En février 2027, son prestataire l'informe que la certification au niveau essentiel ne pourra pas être obtenue avant l'automne. Elle prépare un plan de remédiation qui joint l'attestation de niveau important, détaille les mesures manquantes et fixe un calendrier achevé bien avant le 18 avril 2028. Son conseil d'administration approuve le plan et en suit l'exécution.
+> Exemple simplifié et fictif : une entreprise de distribution d'eau, entité essentielle depuis octobre 2024, a choisi CyFun. En avril 2026, elle a obtenu une vérification au niveau important. En février 2027, son prestataire l'informe que la certification au niveau essentiel ne pourra pas être obtenue avant l'automne. Elle prépare un plan de remédiation qui joint l'attestation de niveau important, détaille les mesures manquantes et fixe un calendrier antérieur au 18 avril 2028. Son conseil d'administration approuve le plan et en suit l'exécution.
 
 **La chaîne d'approvisionnement**
 
-Les mesures de l'article 30 couvrent la sécurité de la chaîne d'approvisionnement, y compris les relations avec les fournisseurs et prestataires de services directs (article 30, § 3, 4°). Une entité essentielle devra donc répercuter une partie de ces exigences sur ses prestataires informatiques (droit d'audit, notification des incidents, gestion des accès), même lorsque ceux-ci ne sont pas soumis à NIS2.
+Les mesures de l'article 30 couvrent la sécurité de la chaîne d'approvisionnement, y compris les relations avec les fournisseurs et prestataires de services directs (article 30, § 3, 4°). Une entité essentielle peut donc être amenée à répercuter une partie de ces exigences sur ses prestataires informatiques, même non soumis à NIS2.
 
 **En pratique**
 
@@ -45,8 +43,8 @@ Une entité essentielle a intérêt à vérifier sa situation au regard des arti
 
 **Ce qu'il faut retenir**
 
-Le 18 avril 2027 reste l'échéance légale du niveau final de conformité pour les entités essentielles identifiées dès l'entrée en vigueur de la loi. La tolérance annoncée par le CCB jusqu'au 18 avril 2028 suppose au moins le niveau important et un plan crédible, et ne change pas la loi.
+Le 18 avril 2027 reste l'échéance légale du niveau final de conformité pour les entités essentielles identifiées dès l'entrée en vigueur de la loi. La tolérance annoncée par le CCB jusqu'au 18 avril 2028 repose sur un plan de remédiation documenté, adossé de préférence au niveau important, et ne change pas la loi.
 
-Vous êtes une entité essentielle ou un prestataire d'une telle entité et souhaitez faire le point sur vos obligations NIS2 ? N'hésitez pas à nous contacter.
+Vous êtes une entité essentielle ou son prestataire et souhaitez faire le point sur vos obligations NIS2 ? N'hésitez pas à nous contacter.
 
 *Source : loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique (M.B. 17 mai 2024), articles 30, 31, 39, 59 à 61 ; arrêté royal du 9 juin 2024 exécutant la loi du 26 avril 2024 (M.B. 24 juin 2024), articles 4 à 8, 22 et 23 ; CCB, service d'inspection, communication aux entités essentielles NIS2 (août 2026).*
