@@ -6,7 +6,7 @@ author: "Avroy Tech"
 description: "Article 11 of the proposed Digital Fairness Act regulates influencer marketing: an 'advertisement' label, protection of minors and liability for brands."
 image: "/assets/img/blog/digital-fairness-act-influencer-marketing-cover.png"
 ---
-On 11 November 2026, the European Commission presented its proposal for a **Digital Fairness Act** (COM(2026) 1100, procedure 2026/0356(COD)), a regulation that would repeal Directive 2005/29/EC on unfair commercial practices and take over its content. Its Article 11 is devoted entirely to influencer marketing.
+On 11 November 2026, the European Commission presented its proposal for a **Digital Fairness Act** (COM(2026) 1100, procedure 2026/0356(COD)), a regulation that would repeal Directive 2005/29/EC on unfair commercial practices. Its Article 11 is devoted entirely to influencer marketing.
 
 As at 10 December 2026, the proposal was at the preparatory stage in the European Parliament, with no rapporteur appointed, and neither the Parliament nor the Council had adopted a position. The rules described below may therefore still change. Dark patterns and addictive design, which the same text addresses, are discussed in [this article](/blog/digital-fairness-act-dark-patterns-addictive-design/).
 
@@ -18,11 +18,11 @@ Disguised advertising is already prohibited in Belgium. Book VI of the Code of E
 
 Influencer marketing would be defined as a commercial practice whereby a trader uses its popularity among its audience to promote products, directly or indirectly, in exchange for payment (Article 3, point 15). A paid content creator is therefore a trader in its own right. According to recital 56, payment is not limited to a sum of money: any consideration with an asset value counts.
 
-The creator would have to disclose the commercial intent in a clear, prominent and unambiguous manner, taking into account in particular the medium and the target audience. The disclosure would be made explicit for each communication, using the terms "advertisement" or "commercial collaboration" in the English version of the proposal (Article 11(1)). Recital 54 states that it should appear at the outset, be maintained for the duration of the communication and be expressed in its language. On an online platform subject to the DSA, the disclosure would be made through the functionality in Article 26(2) of that regulation (Article 11(2)).
+The creator would have to disclose the commercial intent in a clear, prominent and unambiguous manner, taking into account in particular the medium and the target audience. The disclosure would be made explicit for each communication, using the terms "advertisement" or "commercial collaboration" (Article 11(1)); as at 10 December 2026, the proposal existed only in English, with no French version of these terms. Recital 54 states that it should appear at the outset, be maintained for the duration of the communication and be expressed in its language. On an online platform subject to the DSA, the disclosure would be made through the functionality in Article 26(2) of that regulation (Article 11(2)).
 
 **Minors and prohibited products**
 
-The creator could not directly exhort minors to buy a product or to persuade their parents to do so, give the impression of not acting for commercial purposes, in particular where the communication is carried out by minors or features them, or present a product as suitable for minors when it is not (Article 11(3)).
+The creator could not directly exhort minors to buy a product or to persuade their parents or other adults to do so, give the impression of not acting for commercial purposes, in particular where the communication is carried out by minors or features them, or present a product as suitable for minors when it is not (Article 11(3)).
 
 Influencer marketing would be prohibited for products whose advertising to consumers is prohibited under Union or national law, including those covered by Directive 2010/13/EU on audiovisual media services (Article 11(4)), and for products that are dangerous within the meaning of Regulation (EU) 2023/988 on general product safety (Article 11(5)). It follows from this reference to national law that a Belgian advertising ban would also apply to promotion by creators.
 
@@ -34,7 +34,7 @@ In return, a creator who does not sell directly to consumers would no longer hav
 
 The regulation would apply twelve months after its entry into force (Article 40); penalties would remain a matter for the Member States (Article 35).
 
-> Simplified, fictitious example: a Belgian food supplement brand sends products, without a contract, to a creator whose audience is largely made up of minors. The resulting video shows the products without any label and ends with "ask your parents". Under the proposal, the creator should have displayed "advertisement" from the start of the video, and the closing exhortation would be prohibited. The brand, for its part, should have informed the creator of the rules, checked the disclosure and asked for the content to be corrected.
+> Simplified, fictitious example: a Belgian food supplement brand sends products, without a contract, to a creator whose audience is largely made up of minors. The resulting video shows the products without any label and ends with "ask your parents". Under the proposal, the creator should have explicitly disclosed the commercial collaboration from the start of the video, and the closing exhortation would be prohibited. The brand, for its part, should have informed the creator of the rules, checked the disclosure and asked for the content to be corrected.
 
 **In practice**
 

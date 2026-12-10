@@ -12,7 +12,7 @@ La première échéance et l'usage du portefeuille pour l'identification des cli
 
 **Qui devra accepter le portefeuille**
 
-L'article 5 septies, § 2, vise les parties utilisatrices privées qui fournissent des services, lorsque le droit de l'Union ou le droit national leur impose d'utiliser une authentification forte de l'utilisateur pour l'identification en ligne, ou lorsqu'une telle identification forte est imposée par une obligation contractuelle. Le texte cite notamment les transports, l'énergie, la banque, les services financiers, la sécurité sociale, la santé, l'eau potable, les services postaux, les infrastructures numériques, l'éducation et les télécommunications.
+L'article 5 septies, § 2, vise les parties utilisatrices privées qui fournissent des services, lorsque le droit de l'Union ou le droit national leur impose d'utiliser une authentification forte de l'utilisateur pour l'identification en ligne, ou lorsqu'une authentification forte de l'utilisateur pour l'identification en ligne est imposée par une obligation contractuelle. Le texte cite notamment les transports, l'énergie, la banque, les services financiers, la santé et les télécommunications.
 
 L'authentification forte est définie comme une authentification reposant sur au moins deux facteurs indépendants de catégories différentes : ce que l'utilisateur connaît, possède ou est (article 3, point 51).
 
@@ -32,9 +32,9 @@ L'entreprise qui veut recourir au portefeuille doit s'enregistrer dans l'État m
 
 Le règlement d'exécution (UE) 2025/848 du 6 mai 2025, applicable depuis le 24 décembre 2026, organise cet enregistrement : chaque État membre tient un registre national public des parties utilisatrices, publie une politique d'enregistrement et autorise au moins une autorité de certification à délivrer des certificats d'accès aux seules parties enregistrées (articles 3, 4 et 7). La partie utilisatrice doit fournir des informations exactes et les mettre à jour sans retard injustifié (article 5).
 
-Au 10 décembre 2026, la disponibilité effective d'un portefeuille belge et l'organisme chargé du registre belge restaient à confirmer. Un client pourra en tout état de cause présenter le portefeuille fourni par un autre État membre.
+Au 10 décembre 2026, la disponibilité effective d'un portefeuille belge et l'organisme chargé du registre belge restaient à confirmer.
 
-> Exemple simplifié et fictif : un établissement de paiement belge de 120 personnes impose l'authentification forte à ses clients. À partir du 24 décembre 2027, une cliente néerlandaise qui le demande doit pouvoir s'identifier avec le portefeuille fourni par les Pays-Bas ; l'établissement, enregistré en Belgique, ne lui demande que les données déclarées. Une fintech belge de 30 personnes et 4 millions d'euros de chiffre d'affaires n'y est pas tenue, mais peut choisir d'accepter le portefeuille en s'enregistrant.
+> Exemple simplifié et fictif : un établissement de paiement belge de 120 personnes impose l'authentification forte à ses clients. À partir du 24 décembre 2027, dans la lecture large de l'article 5 septies, une cliente néerlandaise qui le demande devrait pouvoir se connecter avec le portefeuille fourni par les Pays-Bas ; dans la lecture étroite, l'obligation ne jouerait que si l'établissement doit identifier sa cliente en ligne au moyen d'une authentification forte. Dans les deux cas, l'établissement, enregistré en Belgique, ne lui demande que les données déclarées. Une fintech belge de 30 personnes et 4 millions d'euros de chiffre d'affaires n'y est pas tenue, mais peut choisir d'accepter le portefeuille en s'enregistrant.
 
 **En pratique**
 
@@ -42,7 +42,7 @@ Vérifiez d'abord la taille de l'entreprise au regard de la recommandation 2003/
 
 **Ce qu'il faut retenir**
 
-À partir du 24 décembre 2027, les entreprises privées soumises à une authentification forte par la loi ou par contrat, à l'exception des micro et petites entreprises, devront accepter le portefeuille européen d'identité numérique lorsque l'utilisateur le demande. Elles devront s'enregistrer comme parties utilisatrices et limiter les données demandées à celles déclarées.
+À partir du 24 décembre 2027, les entreprises privées tenues, par la loi ou par contrat, à une authentification forte de l'utilisateur pour l'identification en ligne, dont la portée exacte reste discutée, à l'exception des micro et petites entreprises, devront accepter le portefeuille européen d'identité numérique lorsque l'utilisateur le demande. Elles devront s'enregistrer comme parties utilisatrices et limiter les données demandées à celles déclarées.
 
 Vous souhaitez vérifier si votre entreprise est visée et préparer son enregistrement ? N'hésitez pas à nous contacter.
 

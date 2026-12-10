@@ -12,7 +12,7 @@ The first deadline and the use of the wallet for customer identification (KYC) a
 
 **Who will have to accept the wallet**
 
-Article 5f(2) covers private relying parties providing services where Union or national law requires them to use strong user authentication for online identification, or where strong user identification for online identification is required by contractual obligation. The text mentions, among others, transport, energy, banking, financial services, social security, health, drinking water, postal services, digital infrastructure, education and telecommunications.
+Article 5f(2) covers private relying parties providing services where Union or national law requires them to use strong user authentication for online identification, or where strong user authentication for online identification is required by contractual obligation. The text mentions, among others, transport, energy, banking, financial services, health and telecommunications.
 
 Strong user authentication is defined as authentication based on at least two independent factors from different categories: something only the user knows, possesses or is (Article 3, point 51).
 
@@ -32,9 +32,9 @@ A company wishing to rely on the wallet must register in the Member State where 
 
 Implementing Regulation (EU) 2025/848 of 6 May 2025, applicable since 24 December 2026, organises this registration: each Member State keeps a public national register of relying parties, publishes a registration policy and authorises at least one certification authority to issue access certificates to registered parties only (Articles 3, 4 and 7). The relying party must provide accurate information and update it without undue delay (Article 5).
 
-As at 10 December 2026, the actual availability of a Belgian wallet and the body responsible for the Belgian register had yet to be confirmed. In any event, a customer will be able to present the wallet provided by another Member State.
+As at 10 December 2026, the actual availability of a Belgian wallet and the body responsible for the Belgian register had yet to be confirmed.
 
-> Simplified, fictitious example: a Belgian payment institution with 120 staff requires strong authentication from its customers. From 24 December 2027, a Dutch customer who so requests must be able to identify herself with the wallet provided by the Netherlands; the institution, registered in Belgium, asks her only for the data it has declared. A Belgian fintech with 30 staff and EUR 4 million in turnover is not bound, but may choose to accept the wallet by registering.
+> Simplified, fictitious example: a Belgian payment institution with 120 staff requires strong authentication from its customers. From 24 December 2027, under the broad reading of Article 5f, a Dutch customer who so requests should be able to log in with the wallet provided by the Netherlands; under the narrow reading, the obligation would apply only if the institution must identify its customer online by means of strong authentication. In both cases, the institution, registered in Belgium, asks her only for the data it has declared. A Belgian fintech with 30 staff and EUR 4 million in turnover is not bound, but may choose to accept the wallet by registering.
 
 **In practice**
 
@@ -42,7 +42,7 @@ First check the company's size against Recommendation 2003/361/EC. Then map the 
 
 **Key takeaways**
 
-From 24 December 2027, private companies required by law or contract to use strong authentication, with the exception of micro and small enterprises, will have to accept the European Digital Identity Wallet when the user so requests. They will have to register as relying parties and limit the data requested to what they have declared.
+From 24 December 2027, private companies required by law or contract to use strong user authentication for online identification, the exact scope of which remains open to debate, with the exception of micro and small enterprises, will have to accept the European Digital Identity Wallet when the user so requests. They will have to register as relying parties and limit the data requested to what they have declared.
 
 Would you like to check whether your company is covered and prepare its registration? Do not hesitate to contact us.
 
