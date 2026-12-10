@@ -17,7 +17,7 @@ Il s'agit d'une application, fournie par l'État ou reconnue par lui, qui permet
 
 Les très grandes plateformes en ligne au sens du règlement sur les services numériques qui exigent une authentification doivent accepter le portefeuille à la demande de l'utilisateur, sans délai propre fixé par le texte (article 5 septies, § 3).
 
-Les autres parties utilisatrices privées doivent l'accepter au plus tard trente-six mois après l'entrée en vigueur des actes d'exécution, soit le 24 décembre 2027, lorsque le droit ou un contrat leur impose une authentification forte de l'utilisateur pour l'identification en ligne. L'article 5 septies, § 2, cite notamment la banque, les services financiers, l'énergie, les transports, la santé et les télécommunications. Les micro et petites entreprises en sont dispensées. Là encore, l'acceptation ne joue qu'à la demande volontaire de l'utilisateur.
+Les autres parties utilisatrices privées doivent l'accepter au plus tard trente-six mois après l'entrée en vigueur des actes d'exécution, soit le 24 décembre 2027, lorsque le droit ou un contrat leur impose une authentification forte de l'utilisateur pour l'identification en ligne. L'article 5 septies, § 2, cite notamment la banque, les services financiers, l'énergie, les transports, la santé et les télécommunications. Les micro et petites entreprises en sont dispensées.
 
 L'entreprise qui veut recourir au portefeuille doit s'enregistrer comme partie utilisatrice dans l'État membre où elle est établie, en indiquant les données qu'elle compte demander, et ne peut pas en demander d'autres (article 5 ter, §§ 1er à 3).
 
@@ -29,7 +29,7 @@ Jusqu'à cette date, l'identification des clients en Belgique reste régie par l
 
 **Où en est la Belgique ?**
 
-Le portefeuille belge doit naître de l'application MyGov.be du SPF Stratégie et Appui (BOSA). Dans sa note de politique générale « Numérique » du 24 avril 2025 (DOC 56 0856/030), le gouvernement s'est fixé pour objectif de rendre MyGov.be conforme au portefeuille européen « pour fin 2026 ». Au 10 décembre 2026, date de nos recherches, nous n'avions pas trouvé de communication officielle confirmant qu'un portefeuille belge certifié serait disponible le 24 décembre. Il faut donc distinguer l'obligation de l'État, qui court à cette date, et sa mise en œuvre effective, à suivre dans les semaines qui viennent.
+Le portefeuille belge doit naître de l'application MyGov.be du SPF Stratégie et Appui (BOSA). Dans sa note de politique générale « Numérique » du 24 avril 2025 (DOC 56 0856/030), le gouvernement s'est fixé pour objectif de rendre MyGov.be conforme au portefeuille européen « pour fin 2026 ». Au 10 décembre 2026, aucune communication officielle ne confirmait qu'un portefeuille belge certifié serait disponible le 24 décembre. Il faut donc distinguer l'obligation de l'État et sa mise en œuvre effective.
 
 Pour une entreprise belge, cette incertitude a peu d'effet immédiat : l'obligation d'acceptation la plus large ne vaut qu'à partir du 24 décembre 2027, et un client pourra présenter le portefeuille fourni par un autre État membre.
 

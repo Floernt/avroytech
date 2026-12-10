@@ -17,7 +17,7 @@ It is an app, provided or recognised by the State, that allows its holder to ide
 
 Very large online platforms within the meaning of the Digital Services Act that require authentication must accept the wallet at the user's request, with no separate deadline set by the text (Article 5f(3)).
 
-Other private relying parties must accept it no later than thirty-six months after the entry into force of the implementing acts, i.e. by 24 December 2027, where the law or a contract requires them to use strong user authentication for online identification. Article 5f(2) mentions, among others, banking, financial services, energy, transport, health and telecommunications. Micro and small enterprises are exempt. Here again, acceptance only applies at the user's voluntary request.
+Other private relying parties must accept it no later than thirty-six months after the entry into force of the implementing acts, i.e. by 24 December 2027, where the law or a contract requires them to use strong user authentication for online identification. Article 5f(2) mentions, among others, banking, financial services, energy, transport, health and telecommunications. Micro and small enterprises are exempt.
 
 A business that wishes to rely on the wallet must register as a relying party in the Member State where it is established, stating the data it intends to request, and may not request any other data (Article 5b(1) to (3)).
 
@@ -29,7 +29,7 @@ Until then, customer identification in Belgium remains governed by the Act of 18
 
 **Where does Belgium stand?**
 
-The Belgian wallet is to grow out of the MyGov.be app run by the Federal Public Service Policy and Support (BOSA). In its general policy note on digital affairs of 24 April 2025 (DOC 56 0856/030), the government set itself the objective of making MyGov.be compliant with the European wallet "by the end of 2026". As at 10 December 2026, the date of our research, we had found no official announcement confirming that a certified Belgian wallet would be available on 24 December. A distinction must therefore be drawn between the State's obligation, which falls due on that date, and its actual implementation, to be followed in the coming weeks.
+The Belgian wallet is to grow out of the MyGov.be app run by the Federal Public Service Policy and Support (BOSA). In its general policy note on digital affairs of 24 April 2025 (DOC 56 0856/030), the government set itself the objective of making MyGov.be compliant with the European wallet "by the end of 2026". As at 10 December 2026, no official announcement confirmed that a certified Belgian wallet would be available on 24 December. A distinction must therefore be drawn between the State's obligation and its actual implementation.
 
 For a Belgian business, this uncertainty has little immediate effect: the broadest acceptance obligation only applies from 24 December 2027, and a customer will be able to present a wallet provided by another Member State.
 

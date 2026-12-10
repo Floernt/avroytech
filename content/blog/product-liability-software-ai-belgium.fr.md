@@ -7,17 +7,17 @@ image: "/assets/img/blog/product-liability-software-ai-belgium-cover.fr.png"
 ---
 Le 9 décembre 2026 expirait le délai de transposition de la **directive (UE) 2024/2853** du 23 octobre 2024 relative à la responsabilité du fait des produits défectueux. Elle remplace la directive 85/374/CEE et s'applique aux produits mis sur le marché ou mis en service à partir de cette date.
 
-La Belgique n'a pas tenu l'échéance. Le projet de loi de transposition (DOC 56 1784), déposé à la Chambre le 16 octobre 2026, a été adopté à l'unanimité par la commission de la Justice le 2 décembre 2026. Au 10 décembre 2026, date à laquelle nous avons consulté le dossier parlementaire, il attendait encore le vote en séance plénière et n'avait été ni sanctionné ni publié au Moniteur belge. Le retard a une portée limitée, pour les raisons exposées plus bas.
+La Belgique n'a pas tenu l'échéance. Le projet de loi de transposition (DOC 56 1784), déposé à la Chambre le 16 octobre 2026, a été adopté à l'unanimité, en deuxième lecture, par la commission de la Justice le 25 novembre 2026, puis inscrit à l'ordre du jour de la séance plénière du 10 décembre 2026. Au 10 décembre 2026, la loi n'avait été ni sanctionnée ni publiée au Moniteur belge. Le retard a une portée limitée, pour les raisons exposées plus bas.
 
 **Ce que prévoit le texte belge**
 
-Le projet réécrit les articles 6.41 à 6.54 du Code civil, qui ont repris en 2024 l'ancienne loi du 25 février 1991, et insère un article 877/1 dans le Code judiciaire. Il se présente comme une transposition partielle de la directive. Le principe reste la réparation, sans preuve d'une faute, du dommage causé à une personne physique par un produit défectueux.
+Le projet réécrit les articles 6.41 à 6.54 du Code civil et insère un article 877/1 dans le Code judiciaire. Le principe demeure : la victime est indemnisée sans devoir prouver une faute.
 
 **Le logiciel devient un produit**
 
 Le nouvel article 6.42 du Code civil range parmi les produits les logiciels et les fichiers de fabrication numériques, à l'exception des logiciels libres et ouverts développés ou fournis en dehors d'une activité économique. L'exposé des motifs renvoie au considérant 13 de la directive, qui cite les systèmes d'exploitation, les applications et les systèmes d'IA, quel que soit leur mode de fourniture, y compris en tant que service (SaaS).
 
-Le défaut s'apprécie notamment au regard de la capacité du produit à poursuivre son apprentissage après sa mise sur le marché, de ses interconnexions et des exigences de cybersécurité pertinentes pour la sécurité (article 6.43). Surtout, le fabricant qui garde le contrôle du produit ne peut plus se retrancher derrière le fait que le défaut n'existait pas lors de la mise sur le marché lorsque ce défaut provient d'un logiciel, d'une mise à jour, d'un service connexe ou de l'absence d'une mise à jour de sécurité nécessaire (article 6.49, § 2).
+Le défaut s'apprécie notamment au regard de la capacité du produit à poursuivre son apprentissage après sa mise sur le marché, de ses interconnexions et des exigences de cybersécurité pertinentes pour la sécurité (article 6.43). Le fabricant qui garde le contrôle du produit ne peut plus se retrancher derrière le fait que le défaut n'existait pas lors de la mise sur le marché lorsque ce défaut provient d'un logiciel, d'une mise à jour, d'un service connexe ou de l'absence d'une mise à jour de sécurité nécessaire (article 6.49, § 2).
 
 **Davantage de responsables, une preuve facilitée**
 
@@ -29,17 +29,17 @@ La destruction ou la corruption de données utilisées à des fins privées devi
 
 **La question du calendrier**
 
-Le projet initial rattachait le nouveau régime à l'entrée en vigueur de la loi. Les amendements adoptés en commission (DOC 56 1784/004) retiennent le critère de la directive : la loi vise les produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 19) et ses règles de fond produisent leurs effets à cette date (article 20). Selon le rapport de commission, la ministre a justifié cette rétroactivité limitée par la sécurité juridique, les entreprises connaissant la date depuis novembre 2024. L'article 877/1 du Code judiciaire ne s'appliquera, lui, qu'à partir de l'entrée en vigueur de la loi. Le texte voté en plénière pourrait encore différer : la loi publiée au Moniteur belge fera foi.
+Le projet initial rattachait le nouveau régime à l'entrée en vigueur de la loi. Les amendements adoptés en commission (DOC 56 1784/004) retiennent le critère de la directive : la loi vise les produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 19) et ses règles de fond produisent leurs effets à cette date (article 20). Selon le rapport de commission, la ministre a justifié cette rétroactivité limitée par la sécurité juridique, les entreprises connaissant la date depuis novembre 2024. L'article 877/1 du Code judiciaire ne s'appliquera, lui, qu'à partir de l'entrée en vigueur de la loi, et seulement aux demandes portant sur ces nouveaux produits ; la présomption tirée du refus de produire des preuves ne pourra donc jouer qu'à partir de cette date. La loi publiée au Moniteur belge fera foi.
 
-> Exemple simplifié et fictif : une jeune entreprise belge vend depuis février 2027 un thermostat connecté qui intègre un module d'IA acheté à un petit éditeur. Une mise à jour poussée en mai provoque une surchauffe qui endommage la cuisine d'un client et efface les photos familiales stockées dans l'application. Le client peut agir contre la jeune entreprise sans prouver de faute, et celle-ci ne pourra pas soutenir que le défaut est apparu après la vente, puisque la mise à jour était sous son contrôle. Son recours contre l'éditeur du module dépendra de leur contrat : y renoncer n'est permis que si l'éditeur est une micro ou petite entreprise (article 6.48, § 2).
+> Exemple simplifié et fictif : une jeune entreprise belge vend depuis février 2027 un thermostat connecté qui intègre un module d'IA acheté à un petit éditeur. En mai, une mise à jour provoque une surchauffe qui endommage la cuisine d'un client et efface ses photos stockées dans l'application. Le client peut agir contre la jeune entreprise sans prouver de faute, et celle-ci ne pourra pas soutenir que le défaut est apparu après la vente, puisque la mise à jour était sous son contrôle. Son recours contre l'éditeur du module suit en principe le droit commun et dépendra de leur contrat. Si l'éditeur est une micro ou petite entreprise et que la jeune entreprise a contractuellement renoncé à ce recours, elle n'en aura aucun (article 6.48, § 2).
 
 **En pratique**
 
-Repérez les produits et logiciels mis sur le marché ou en service depuis le 9 décembre 2026 : ce sont eux qui relèvent du nouveau régime. Documentez votre politique de mises à jour, en particulier de sécurité. Revoyez les contrats avec vos fournisseurs de composants logiciels (garanties, recours, assurance), puisque les clauses exonératoires envers les victimes seront nulles. Si vous exploitez une place de marché, prévoyez une procédure pour identifier un opérateur responsable dans le mois. Conservez enfin une documentation technique que le juge pourra vous ordonner de produire.
+Repérez les produits et logiciels mis sur le marché ou en service depuis le 9 décembre 2026, qui relèvent du nouveau régime. Revoyez les contrats avec vos fournisseurs de composants logiciels (garanties, recours, assurance), puisque les clauses exonératoires envers les victimes seront nulles. Une place de marché doit pouvoir identifier un opérateur responsable dans le mois. Conservez enfin une documentation technique que le juge pourra vous ordonner de produire.
 
 **Ce qu'il faut retenir**
 
-Pour tout ce qui est mis sur le marché à partir du 9 décembre 2026, logiciels et systèmes d'IA relèvent de la responsabilité sans faute du fait des produits. Au 10 décembre 2026, la loi belge n'était pas encore votée en séance plénière, mais le texte adopté en commission fait remonter ses règles de fond à cette date.
+Pour tout ce qui est mis sur le marché à partir du 9 décembre 2026, logiciels et systèmes d'IA relèvent de la responsabilité sans faute du fait des produits. La loi belge, inscrite à l'ordre du jour de la séance plénière du 10 décembre 2026, n'était pas publiée à cette date, mais le texte adopté en commission fait remonter ses règles de fond au 9 décembre 2026.
 
 Vous développez, intégrez ou distribuez des produits numériques et souhaitez mesurer votre exposition au nouveau régime ? N'hésitez pas à nous contacter.
 
