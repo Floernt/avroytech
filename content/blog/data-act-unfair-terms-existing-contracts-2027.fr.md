@@ -1,6 +1,6 @@
 ---
 draft: true
-title: "Data Act : les contrats de données conclus avant septembre 2025 à revoir d'ici le 12 septembre 2027"
+title: "Data Act : les contrats de données conclus jusqu'au 12 septembre 2025 à revoir d'ici le 12 septembre 2027"
 date: 2027-06-15T00:00:00+02:00
 author: "Avroy Tech"
 description: "Le 12 septembre 2027, le contrôle des clauses abusives du Data Act s'étend à certains contrats de données antérieurs. Lesquels, et quelles clauses revoir."
@@ -25,7 +25,7 @@ Une clause est imposée unilatéralement lorsqu'elle a été fournie par une par
 Le texte prévoit trois niveaux de contrôle :
 
 1. une clause générale : est abusive la clause dont l'utilisation s'écarte manifestement des bonnes pratiques commerciales en matière d'accès aux données et d'utilisation des données, contrairement à la bonne foi et à un usage loyal (paragraphe 3) ;
-2. une liste noire de clauses toujours abusives, par exemple celle qui exclut la responsabilité de la partie qui l'a imposée en cas de faute intentionnelle ou de négligence grave, ou qui lui donne le droit exclusif d'interpréter le contrat (paragraphe 4) ;
+2. une liste noire de clauses toujours abusives, par exemple celle qui exclut ou limite la responsabilité de la partie qui l'a imposée en cas de faute intentionnelle ou de négligence grave, ou qui lui donne le droit exclusif d'interpréter le contrat (paragraphe 4) ;
 3. une liste grise de clauses présumées abusives, notamment celles qui empêchent l'autre partie d'utiliser les données qu'elle a fournies ou générées, d'en obtenir une copie pendant le contrat ou dans un délai raisonnable après sa fin, ou de résilier dans un délai raisonnable (paragraphe 5).
 
 Le contrôle ne porte ni sur l'objet principal du contrat ni sur l'adéquation entre le prix et les données fournies (paragraphe 8). Les parties ne peuvent pas écarter l'article 13 (paragraphe 9).
@@ -36,7 +36,7 @@ Le droit belge connaît déjà un contrôle des clauses abusives entre entrepris
 
 Pour aider à la rédaction, la Commission a adopté la recommandation (UE) 2026/2394 du 29 octobre 2026, publiée le 6 novembre 2026, qui propose des clauses contractuelles types non contraignantes. Son annexe V vise le partage volontaire de données entre entreprises, soumis au contrôle du caractère abusif.
 
-> Exemple simplifié et fictif : en 2022, un fabricant belge de machines industrielles a signé, sans pouvoir le négocier, le contrat-cadre à durée indéterminée d'une plateforme d'analyse de données. Une clause permet à la plateforme de réutiliser sans limite les données de production du fabricant ; une autre ne lui donne aucun droit d'en obtenir une copie à la fin du contrat. À partir du 12 septembre 2027, ces deux clauses pourront être examinées au regard de la liste grise. Si elles y entrent, la plateforme devra renverser la présomption de caractère abusif, ou démontrer qu'elles ont été réellement négociées.
+> Exemple simplifié et fictif : en 2022, un fabricant belge de machines industrielles a signé le contrat-cadre à durée indéterminée d'une plateforme d'analyse de données après avoir demandé, sans succès, à en modifier certaines clauses. Une clause permet à la plateforme de réutiliser sans limite les données de production du fabricant ; une autre ne lui donne aucun droit d'en obtenir une copie à la fin du contrat. À partir du 12 septembre 2027, ces deux clauses pourront être examinées au regard de la liste grise. Si elles y entrent, la plateforme devra renverser la présomption de caractère abusif, ou démontrer qu'elles ont été réellement négociées.
 
 **En pratique**
 

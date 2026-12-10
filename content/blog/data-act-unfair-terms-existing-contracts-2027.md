@@ -1,6 +1,6 @@
 ---
 draft: true
-title: "Data Act: data contracts concluded before September 2025 to be reviewed by 12 September 2027"
+title: "Data Act: data contracts concluded up to 12 September 2025 to be reviewed by 12 September 2027"
 date: 2027-06-15T00:00:00+02:00
 author: "Avroy Tech"
 description: "On 12 September 2027, the Data Act's unfair-terms test extends to certain older data contracts. Which contracts are caught, and which clauses to review."
@@ -25,7 +25,7 @@ A term is unilaterally imposed where it has been supplied by one party and the o
 The text provides three levels of review:
 
 1. a general clause: a term is unfair if its use grossly deviates from good commercial practice in data access and use, contrary to good faith and fair dealing (paragraph 3);
-2. a black list of terms that are always unfair, for example a term that excludes the liability of the party that imposed it for intentional acts or gross negligence, or that gives it the exclusive right to interpret the contract (paragraph 4);
+2. a black list of terms that are always unfair, for example a term that excludes or limits the liability of the party that imposed it for intentional acts or gross negligence, or that gives it the exclusive right to interpret the contract (paragraph 4);
 3. a grey list of terms presumed unfair, in particular those that prevent the other party from using the data it has provided or generated, from obtaining a copy of it during the contract or within a reasonable period after it ends, or from terminating within a reasonable period (paragraph 5).
 
 The review does not cover the main subject matter of the contract or the adequacy of the price against the data supplied (paragraph 8). The parties cannot exclude Article 13 (paragraph 9).
@@ -36,7 +36,7 @@ Belgian law already reviews unfair terms between businesses: Articles VI.91/3 to
 
 To help with drafting, the Commission adopted Recommendation (EU) 2026/2394 of 29 October 2026, published on 6 November 2026, which proposes non-binding model contractual terms. Its Annex V covers voluntary data sharing between businesses, which is subject to the unfairness test.
 
-> Simplified, fictitious example: in 2022, a Belgian manufacturer of industrial machinery signed, without being able to negotiate it, the open-ended framework contract of a data analytics platform. One term allows the platform to reuse the manufacturer's production data without limit; another gives the manufacturer no right to obtain a copy of that data when the contract ends. From 12 September 2027, both terms may be assessed against the grey list. If they fall within it, the platform will have to rebut the presumption of unfairness, or show that they were genuinely negotiated.
+> Simplified, fictitious example: in 2022, a Belgian manufacturer of industrial machinery signed the open-ended framework contract of a data analytics platform after asking, without success, to amend some of its terms. One term allows the platform to reuse the manufacturer's production data without limit; another gives the manufacturer no right to obtain a copy of that data when the contract ends. From 12 September 2027, both terms may be assessed against the grey list. If they fall within it, the platform will have to rebut the presumption of unfairness, or show that they were genuinely negotiated.
 
 **In practice**
 
