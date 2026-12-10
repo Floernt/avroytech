@@ -1,12 +1,12 @@
 ---
 draft: true
-title: "No crypto provider authorised by the FSMA: the MiCA passport as the way into Belgium"
+title: "At the end of 2026, no crypto provider authorised by the FSMA: the MiCA passport as the way into Belgium"
 date: 2027-06-03T00:00:00+02:00
 author: "Avroy Tech"
 description: "At the end of 2026, no crypto-asset service provider was authorised in Belgium. The Belgian market runs on the MiCA passport: rules, limits and checks."
 image: "/assets/img/blog/mica-passport-no-fsma-authorised-casp-cover.png"
 ---
-On 25 June 2026, the FSMA pointed out that from 1 July 2026 a crypto-asset service provider (CASP) must be authorised under Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA), failing which it must stop providing its services. It stated that, at that date, no CASP held an authorisation granted by the FSMA. As at 10 December 2026, the interim MiCA register of the European Securities and Markets Authority (ESMA), in its version updated on 3 December 2026, still listed no CASP authorised in Belgium under Article 63 of MiCA. The same register nevertheless listed 208 entities established in other Member States that named Belgium among the countries where they provide their services. It follows that the Belgian market is served mainly from other Member States.
+On 25 June 2026, the FSMA pointed out that from 1 July 2026 a crypto-asset service provider (CASP) must be authorised under Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA), failing which it must stop providing its services. No CASP then held an FSMA authorisation. As at 10 December 2026, the interim MiCA register of the European Securities and Markets Authority (ESMA), in its version updated on 3 December 2026, still listed no CASP authorised in Belgium under Article 63 of MiCA, and the list of authorised Belgian CASPs published by the FSMA, last verified on 4 December 2026, was empty. The ESMA register nevertheless listed 208 entities established in other Member States that named Belgium among the countries where they provide their services. It follows that the Belgian market is served mainly from other Member States.
 
 **Two ways of being permitted**
 
@@ -28,7 +28,7 @@ No Belgian authorisation is therefore needed.
 
 A third-country firm may serve a client established in the Union only if that client approaches it on its own exclusive initiative (Article 61(1)). As soon as the firm solicits clients in the Union, by whatever means of communication, that exception falls away, and a contractual clause stating otherwise makes no difference.
 
-The transitional period is also over. Article 143(3) allowed providers active before 30 December 2024 to continue their services until 1 July 2026 at the latest; in Belgium, it ended on 30 June 2026. ESMA's register of non-compliant providers lists six entities flagged by the FSMA, by decisions of 29 June 2026.
+The transitional period is also over. Article 143(3) allowed providers that were providing their services before 30 December 2024 to continue until 1 July 2026 at the latest. Belgium did not shorten that 18-month period: since 1 July 2026, authorisation has been required. ESMA's register of non-compliant providers lists six entities flagged by the FSMA, by decisions of 29 June 2026.
 
 **What this changes for a Belgian business**
 
@@ -41,13 +41,13 @@ For a business working with a crypto provider (a bank, a fintech, a merchant acc
 **In practice**
 
 - Consult ESMA's interim MiCA register, which shows the home authority, the authorised services and the countries of service.
-- Check the FSMA warning list before any dealings with an unknown provider.
+- Consult the FSMA warning list.
 - For a non-EU provider, document how each client relationship began if the Article 61 exception is relied on.
 
 **Key takeaways**
 
-As at 10 December 2026, no CASP was authorised in Belgium, and the crypto-asset services offered to Belgians relied on the passport of other Member States or on notification by already regulated financial entities. This situation may change, and the ESMA register makes it possible to follow it.
+As at 10 December 2026, no CASP was authorised in Belgium, and the crypto-asset services offered to Belgians relied on the passport of other Member States or on notification by already regulated financial entities. The ESMA register makes it possible to follow developments.
 
 Do you provide crypto-asset services in Belgium or work with a provider? Feel free to contact us.
 
-*Sources: Regulation (EU) 2023/1114 of 31 May 2023 on markets in crypto-assets, Articles 59, 60, 61, 63, 65 and 143; Belgian Law of 11 December 2025 implementing Regulation (EU) 2023/1114; FSMA, press release of 25 June 2026; ESMA, interim MiCA register (update of 3 December 2026).*
+*Sources: Regulation (EU) 2023/1114 of 31 May 2023 on markets in crypto-assets, Articles 59, 60, 61, 63, 65 and 143; Belgian Law of 11 December 2025 implementing Regulation (EU) 2023/1114; FSMA, press release of 25 June 2026 and list of authorised Belgian crypto-asset service providers (verified on 4 December 2026); ESMA, interim MiCA register (update of 3 December 2026).*

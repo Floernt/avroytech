@@ -6,17 +6,17 @@ author: "Avroy Tech"
 description: "From 2029, the EHDS will allow algorithms to be trained on health data under a data permit. Permitted purposes, prohibited uses and practical constraints."
 image: "/assets/img/blog/ehds-secondary-use-ai-training-health-data-cover.png"
 ---
-Regulation (EU) 2025/327 on the European Health Data Space (EHDS) has applied since 26 March 2027, but its Chapter IV, which governs the secondary use of electronic health data, only applies from 26 March 2029 (Article 105). That chapter is of direct interest to AI developers: it lists the training of algorithms among the purposes for which access to data may be granted. The general timetable of the Regulation is set out in [an earlier article](/blog/european-health-data-space-26-march-2027/).
+Regulation (EU) 2025/327 on the European Health Data Space (EHDS) has applied since 26 March 2027, but its Chapter IV, which governs the secondary use of electronic health data, only applies, for the most part, from 26 March 2029, and only from 26 March 2031 for certain categories of data, including genetic and genomic data and clinical trial data (Article 105, referring to Article 51(1)). That chapter is of direct interest to AI developers: it lists the training of algorithms among the purposes for which access to data may be granted.
 
 **A recognised purpose, subject to conditions**
 
 Article 53(1)(e) covers scientific research related to the health or care sectors that contributes to public health or health technology assessment, or that ensures high levels of quality and safety of healthcare, medicinal products or medical devices, "with the aim of benefiting end-users". Such research includes development and innovation activities for products or services (point (i)) and "training, testing and evaluation of algorithms, including in medical devices, in vitro diagnostic medical devices, AI systems and digital health applications" (point (ii)).
 
-A private company may submit a health data access application (Article 67(1)): only the purposes in points (a) to (c) (public health, policy-making, statistics) are reserved for the public sector (Article 53(2)). The project must nevertheless be linked to a health purpose: a model trained on health data for another purpose falls outside the text.
+A private company may submit a health data access application (Article 67(1)): only the purposes in points (a) to (c) are reserved for the public sector (Article 53(2)). The project must nevertheless serve a health purpose.
 
 **What remains prohibited**
 
-Article 54 prohibits using the data obtained to take decisions detrimental to a person, to exclude a person from an insurance or credit contract or modify its terms, for advertising or marketing activities or to develop harmful products. An insurance pricing tool trained on these data is therefore excluded.
+Article 54 prohibits, among other things, using the data obtained to take decisions detrimental to a person, to exclude a person from an insurance or credit contract or modify its terms, for advertising or marketing activities or to develop harmful products. An insurance pricing tool trained on these data is therefore excluded.
 
 **The procedure: application, data permit, secure environment**
 
@@ -36,7 +36,7 @@ Training takes place within the body's environment. The Regulation does not say 
 
 The publication obligation covers "the results or output" of the secondary use, a notion the Regulation does not define. How it fits with the developer's trade secrets remains to be clarified: Article 52 concerns the protected data supplied by data holders, not the user's model.
 
-In Belgium, as at 10 December 2026, no official source consulted reported a formal designation of the health data access body, which the State had to notify to the Commission by 26 March 2027 at the latest (Article 55(6)). The Health Data Agency, set up by a law of 14 March 2023, then described itself as aligned with the EHDS.
+In Belgium, as at 10 December 2026, the Health Data Agency presented itself as the body responsible for secondary use, without any published formal designation; the list of bodies notified to the Commission, which was to be made public after 26 March 2027 (Article 55(6)), makes it possible to check the current position.
 
 > Simplified, fictitious example: a Ghent start-up develops software that detects signs of retinopathy in fundus images. From 2029, it obtains access to pseudonymised images, explaining why anonymised data would not suffice, trains its model in the secure environment and publishes its anonymised results within 18 months. If it later wanted to sell insurers a risk score derived from the same model, it would probably run up against Article 54.
 
@@ -48,8 +48,8 @@ In Belgium, as at 10 December 2026, no official source consulted reported a form
 
 **Key takeaways**
 
-In 2029 the EHDS will open a supervised route to health data for AI training, with its own constraints. Until then, access remains governed by the GDPR, in particular Article 9, and by national law.
+From 2029 (2031 for certain categories of data), the EHDS will open a supervised route to health data for AI training, with its own constraints. Before those dates, the applicable framework remains the one described in [the article on the Regulation's timetable](/blog/european-health-data-space-26-march-2027/).
 
 Are you planning to train an AI model on health data? Feel free to contact us.
 
-*Source: Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space, OJ L of 5 March 2025, Articles 52 to 55, 61, 62, 66 to 68, 71, 73 and 105.*
+*Source: Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space, OJ L of 5 March 2025, Articles 51 to 55, 61, 62, 66 to 68, 71, 73 and 105.*

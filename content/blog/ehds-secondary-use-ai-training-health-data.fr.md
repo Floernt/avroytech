@@ -6,17 +6,17 @@ author: "Avroy Tech"
 description: "Dès 2029, l'EHDS permettra d'entraîner des algorithmes sur des données de santé, sur autorisation. Finalités admises, interdits et contraintes pratiques."
 image: "/assets/img/blog/ehds-secondary-use-ai-training-health-data-cover.fr.png"
 ---
-Le règlement (UE) 2025/327 relatif à l'espace européen des données de santé (EHDS) est applicable depuis le 26 mars 2027, mais son chapitre IV, qui organise l'utilisation secondaire des données de santé électroniques, ne s'applique qu'à partir du 26 mars 2029 (article 105). Ce chapitre intéresse directement les développeurs d'IA : il range l'entraînement d'algorithmes parmi les finalités pour lesquelles un accès aux données peut être accordé. Le calendrier général du règlement est présenté dans [un article précédent](/fr/blog/european-health-data-space-26-march-2027/).
+Le règlement (UE) 2025/327 relatif à l'espace européen des données de santé (EHDS) est applicable depuis le 26 mars 2027, mais son chapitre IV, qui organise l'utilisation secondaire des données de santé électroniques, ne s'applique pour l'essentiel qu'à partir du 26 mars 2029, et seulement à partir du 26 mars 2031 pour certaines catégories de données, dont les données génétiques et génomiques et les données d'essais cliniques (article 105, qui renvoie à l'article 51, § 1er). Ce chapitre intéresse directement les développeurs d'IA : il range l'entraînement d'algorithmes parmi les finalités pour lesquelles un accès aux données peut être accordé.
 
 **Une finalité reconnue, sous conditions**
 
 L'article 53, § 1er, e), vise la recherche scientifique dans les secteurs de la santé ou des soins qui contribue à la santé publique ou aux évaluations des technologies de la santé, ou qui garantit un niveau élevé de qualité et de sécurité des soins, des médicaments ou des dispositifs médicaux, « dans le but d'en faire bénéficier les utilisateurs finals ». Cette recherche comprend les activités de développement et d'innovation pour les produits ou services (point i) et « la formation, les essais et l'évaluation d'algorithmes, notamment dans les dispositifs médicaux, les dispositifs médicaux de diagnostic in vitro, les systèmes d'IA et les applications de santé numérique » (point ii).
 
-Une entreprise privée peut présenter une demande d'accès (article 67, § 1er) : seules les finalités des points a) à c) (santé publique, élaboration des politiques, statistiques) sont réservées au secteur public (article 53, § 2). Le projet doit toutefois se rattacher à une finalité de santé : un modèle entraîné sur des données de santé à une autre fin n'entre pas dans le texte.
+Une entreprise privée peut présenter une demande d'accès (article 67, § 1er) : seules les finalités des points a) à c) sont réservées au secteur public (article 53, § 2). Le projet doit toutefois servir une finalité de santé.
 
 **Ce qui reste interdit**
 
-L'article 54 interdit d'utiliser les données obtenues pour prendre des décisions préjudiciables à une personne, pour l'exclure d'un contrat d'assurance ou de crédit ou en modifier les conditions, pour des activités de publicité ou de marketing ou pour mettre au point des produits nocifs. Un outil de tarification d'assurance entraîné sur ces données est donc exclu.
+L'article 54 interdit notamment d'utiliser les données obtenues pour prendre des décisions préjudiciables à une personne, pour l'exclure d'un contrat d'assurance ou de crédit ou en modifier les conditions, pour des activités de publicité ou de marketing ou pour mettre au point des produits nocifs. Un outil de tarification d'assurance entraîné sur ces données est donc exclu.
 
 **La procédure : demande, autorisation, environnement sécurisé**
 
@@ -36,7 +36,7 @@ L'entraînement se déroule dans l'environnement de l'organisme. Le règlement n
 
 L'obligation de publication porte sur « les résultats ou l'aboutissement » de l'utilisation secondaire, notion que le règlement ne définit pas. Son articulation avec le secret d'affaires du développeur reste à préciser : l'article 52 vise les données protégées que communiquent les détenteurs, pas le modèle de l'utilisateur.
 
-En Belgique, au 10 décembre 2026, aucune source officielle consultée ne faisait état d'une désignation formelle de l'organisme responsable de l'accès aux données de santé, que l'État devait communiquer à la Commission au plus tard le 26 mars 2027 (article 55, § 6). L'Agence des données de (soins de) santé, créée par une loi du 14 mars 2023, se présentait alors comme alignée sur l'EHDS.
+En Belgique, au 10 décembre 2026, l'Agence des données de (soins de) santé se présentait comme l'organisme chargé de l'utilisation secondaire, sans désignation formelle publiée ; la liste des organismes communiqués à la Commission, qui devait être rendue publique après le 26 mars 2027 (article 55, § 6), permet de vérifier la situation actuelle.
 
 > Exemple simplifié et fictif : une jeune entreprise gantoise développe un logiciel qui repère des signes de rétinopathie sur des images de fond d'œil. À partir de 2029, elle obtient l'accès à des images pseudonymisées, en justifiant pourquoi des données anonymisées ne suffiraient pas, entraîne son modèle dans l'environnement sécurisé et publie ses résultats anonymisés dans les 18 mois. Si elle voulait ensuite vendre à des assureurs un score de risque tiré du même modèle, elle se heurterait vraisemblablement à l'article 54.
 
@@ -48,8 +48,8 @@ En Belgique, au 10 décembre 2026, aucune source officielle consultée ne faisai
 
 **Ce qu'il faut retenir**
 
-L'EHDS ouvrira en 2029 une voie d'accès encadrée aux données de santé pour l'entraînement d'IA, avec ses contraintes propres. D'ici là, l'accès reste régi par le RGPD, notamment son article 9, et par le droit national.
+L'EHDS ouvrira à partir de 2029 (2031 pour certaines catégories de données) une voie d'accès encadrée aux données de santé pour l'entraînement d'IA, avec ses contraintes propres. Avant ces dates, le cadre applicable reste celui décrit dans [l'article consacré au calendrier du règlement](/fr/blog/european-health-data-space-26-march-2027/).
 
 Vous envisagez d'entraîner un modèle d'IA sur des données de santé ? N'hésitez pas à nous contacter.
 
-*Source : règlement (UE) 2025/327 du 11 février 2025 relatif à l'espace européen des données de santé, JO L du 5 mars 2025, articles 52 à 55, 61, 62, 66 à 68, 71, 73 et 105.*
+*Source : règlement (UE) 2025/327 du 11 février 2025 relatif à l'espace européen des données de santé, JO L du 5 mars 2025, articles 51 à 55, 61, 62, 66 à 68, 71, 73 et 105.*
