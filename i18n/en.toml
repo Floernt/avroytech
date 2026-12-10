@@ -1,0 +1,42 @@
+[skipToContent]
+other = "Skip to Content"
+[openMenu]
+other = "Open Menu"
+[mainNav]
+other = "Main"
+[blogFeed]
+other = "Blog"
+[terms]
+other = "Terms, Privacy & Cookie Policy"
+[backToBlog]
+other = "← Back to the blog"
+[dateFormat]
+other = "Jan 2, 2006"
+[legacy]
+other = "Published in {{ .Year }}: the law may have changed since."
+[switchLabel]
+other = "FR"
+[switchTitle]
+other = "Lire ce site en français"
+[notFoundTitle]
+other = "Page Not Found"
+[notFoundText]
+other = "We couldn’t find the page you were looking for. Head back to the <a href=\"{{ .Home }}\">homepage</a> or browse the <a href=\"{{ .Blog }}\">blog</a>."
+[formName]
+other = "Name"
+[formFirstName]
+other = "First Name"
+[formLastName]
+other = "Last Name"
+[formEmail]
+other = "Email"
+[formRequired]
+other = "(required)"
+[formPhone]
+other = "Phone"
+[formMessage]
+other = "Message"
+[formSubmit]
+other = "Submit"
+[founder]
+other = "FOUNDER"

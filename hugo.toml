@@ -1,7 +1,8 @@
 # Site avroy.tech, migré depuis Squarespace (carte Vikunja 252).
 # Construire : `hugo` (depuis site/) → site/dist/. Prévisualiser : `hugo server`.
 baseURL = "https://www.avroy.tech/"
-languageCode = "en"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
 title = "avroy tech"
 publishDir = "dist"
 disableKinds = ["taxonomy", "term"]
@@ -9,7 +10,6 @@ enableRobotsTXT = false
 disableHugoGeneratorInject = true
 
 [params]
-  tagline = "Navigate Tech Regs"
   email = "hello@avroy.tech"
   linkedin = "https://www.linkedin.com/company/avroytech/"
   twitter = "https://twitter.com/avroytech"
@@ -17,22 +17,51 @@ disableHugoGeneratorInject = true
   # URL d'un service de formulaires (Formspree, Web3Forms…). Vide : repli par courriel (voir _partials/form.html).
   formEndpoint = ""
 
-[[menus.main]]
-  name = "Services"
-  url = "/services/"
-  weight = 1
-[[menus.main]]
-  name = "Contact"
-  url = "/contact/"
-  weight = 2
-[[menus.main]]
-  name = "Blog"
-  url = "/blog/"
-  weight = 3
-[[menus.main]]
-  name = "About"
-  url = "/about/"
-  weight = 4
+[languages]
+  [languages.en]
+    languageCode = "en-GB"
+    languageName = "English"
+    weight = 1
+    [languages.en.params]
+      tagline = "Navigate Tech Regs"
+    [[languages.en.menus.main]]
+      name = "Services"
+      url = "/services/"
+      weight = 1
+    [[languages.en.menus.main]]
+      name = "Contact"
+      url = "/contact/"
+      weight = 2
+    [[languages.en.menus.main]]
+      name = "Blog"
+      url = "/blog/"
+      weight = 3
+    [[languages.en.menus.main]]
+      name = "About"
+      url = "/about/"
+      weight = 4
+  [languages.fr]
+    languageCode = "fr-BE"
+    languageName = "Français"
+    weight = 2
+    [languages.fr.params]
+      tagline = "Naviguer dans la réglementation tech"
+    [[languages.fr.menus.main]]
+      name = "Services"
+      url = "/fr/services/"
+      weight = 1
+    [[languages.fr.menus.main]]
+      name = "Contact"
+      url = "/fr/contact/"
+      weight = 2
+    [[languages.fr.menus.main]]
+      name = "Blog"
+      url = "/fr/blog/"
+      weight = 3
+    [[languages.fr.menus.main]]
+      name = "À propos"
+      url = "/fr/about/"
+      weight = 4
 
 # Flux du blog à la même adresse qu'avec la version Eleventy : /blog/feed.xml.
 [outputFormats.RSS]

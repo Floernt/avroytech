@@ -4,6 +4,7 @@ date: 2023-07-01T19:32:56Z
 author: "Mathieu H."
 description: "Understanding on-chain activity is crucial for making informed decisions. A plethora of tools and platforms exist to aid in this endeavor, each offering unique insights into the complex dynamics of the market and user behaviours. Find a list and a table of our favorites here."
 image: "/assets/img/blog/getting-good-web-3-data-to-understand-the-lay-of-the-land-cover.png"
+legacy: true
 ---
 ```
 Much like when you are using the internet you don’t see the traffic that everyone else is generating, it’s easy to think you are the only one transacting on the blockchain. But you are not. And looking at what happens onchain, and who’s there, can be very informative to understand what everyone’s doing and how everyone’s feeling. And to spot opportunities and trends.

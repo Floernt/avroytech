@@ -4,6 +4,7 @@ date: 2023-11-09T14:37:04Z
 author: "Florian Ernotte"
 description: "Identifying & preventing investment and crypto scams. Tips to allow you to understand how to distinguish a legitimate offer from a potential scam."
 image: "/assets/img/blog/crypto-asset-scams-how-to-detect-them-and-protect-yourself-cover.png"
+legacy: true
 ---
 This article is also published in French and is available [at the following link](https://cryptomonnaie.be/arnaque-cryptoactif/)
 

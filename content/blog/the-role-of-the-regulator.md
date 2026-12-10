@@ -4,6 +4,7 @@ date: 2023-06-05T11:43:07Z
 author: "Mathieu H."
 description: "Regulation then becomes a place of dialogue between government services, justice, researchers from all disciplines, associations and Internet users."
 image: "/assets/img/blog/the-role-of-the-regulator-cover.png"
+legacy: true
 ---
 This article is also published in French and is available [at the following link.](https://cryptobelgique.substack.com/p/cryptoreflexions4-le-role-du-regulateur)
 

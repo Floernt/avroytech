@@ -4,6 +4,7 @@ date: 2023-12-08T10:08:00Z
 author: ""
 description: "CASP v Tech Service"
 image: "/assets/img/blog/regulated-casp-v-non-regulated-tech-services-cover.png"
+legacy: true
 ---
 ***Does your business really need a CASP registration / license in the EU?***
 

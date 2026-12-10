@@ -4,7 +4,7 @@
   <li>
     <img src="{{ .photo }}" alt="{{ .alt }}" width="750" height="1125" loading="lazy">
     <h2>{{ .name }}</h2>
-    <p class="meta">FOUNDER</p>
+    <p class="meta">{{ i18n "founder" }}</p>
     <p><a href="{{ .link }}">{{ .linkText }}</a></p>
   </li>
   {{- end }}

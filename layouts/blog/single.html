@@ -2,14 +2,17 @@
 <article class="post wrap narrow">
   <div class="post-header">
     <p class="meta">
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (i18n "dateFormat") }}</time>
       {{- with .Params.author }} · {{ . }}{{ end }}
     </p>
     <h1>{{ .Title }}</h1>
   </div>
+  {{- if .Params.legacy }}
+  <p class="legacy-banner" role="note">{{ i18n "legacy" (dict "Year" .Date.Year) }}</p>
+  {{- end }}
   <div class="post-body">
 {{ .Content }}
   </div>
-  <p class="back"><a href="/blog/">← Back to the blog</a></p>
+  <p class="back"><a href="{{ "blog/" | relLangURL }}">{{ i18n "backToBlog" }}</a></p>
 </article>
 {{ end }}

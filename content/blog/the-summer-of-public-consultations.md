@@ -4,6 +4,7 @@ date: 2023-08-10T15:28:15Z
 author: "Mathieu H."
 description: ""
 image: "/assets/img/blog/the-summer-of-public-consultations-cover.png"
+legacy: true
 ---
 *This article is also published in French and is available* [*at the following link*](https://cryptobelgique.substack.com/p/cryptoreflexions5-2023-lete-des-consultations)
 

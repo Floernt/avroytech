@@ -4,6 +4,7 @@ date: 2023-12-20T12:20:02Z
 author: ""
 description: ""
 image: "/assets/img/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges-cover.png"
+legacy: true
 ---
 This week we explore the EU Digital Operational Resilience Act’s (DORA) significant implications for unregulated tech service providers offering 'critical' services to EU crypto exchanges (CASPs).
 

@@ -4,6 +4,7 @@ date: 2023-07-06T14:00:00Z
 author: "Mathieu H."
 description: "Why wallet scanning is useful and some free tools to get you started. Also some free tools to keep you safe."
 image: "/assets/img/blog/on-wallet-scanning-legal-asssistance-and-some-free-tools-cover.png"
+legacy: true
 ---
 If your crypto assets have been stolen or if you believe you are aware of a crypto scam, or if you need help justifying the origin of your funds to your bank or financial institution, contact [*qualified lawyers at avroytech here*](/contact)
 

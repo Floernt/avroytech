@@ -1,0 +1,4 @@
+{{- /* Lien vers l'autre langue : la traduction de la page si elle existe, sinon l'accueil de l'autre langue. */ -}}
+{{- $cible := cond (eq site.Language.Lang "en") "/fr/" "/" }}
+{{- range .Translations }}{{ $cible = .RelPermalink }}{{ end -}}
+<a class="lang-switch" href="{{ $cible }}" hreflang="{{ cond (eq site.Language.Lang "en") "fr" "en" }}" lang="{{ cond (eq site.Language.Lang "en") "fr" "en" }}" title="{{ i18n "switchTitle" }}">{{ i18n "switchLabel" }}</a>

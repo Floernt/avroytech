@@ -4,6 +4,7 @@ date: 2024-02-23T09:58:15Z
 author: ""
 description: ""
 image: "/assets/img/blog/what-the-new-eu-aml-authority-nbsp-means-for-crypto-exchanges-cover.png"
+legacy: true
 ---
 🌐 It’s official!! The EU's new Anti-Money Laundering Authority (AMLA) will be hosted in Frankfurt! The purpose of this new EU-wide regulator will be to unify AML enforcement across the EU, and to directly supervise large regulated actors, including crypto exchanges. 🌐
 
