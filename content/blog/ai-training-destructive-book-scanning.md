@@ -14,7 +14,7 @@ The practice is documented in a US court file. In an order of 23 June 2025 (No. 
 
 The court held that the developer was free to dispose of the copies it had lawfully acquired, under the first sale doctrine (17 U.S.C. § 109(a)). It accepted as fair use (the general exception in US copyright law) the replacement of the books with digital copies for the internal library, as well as the training of the models, but not the building of a library of pirated copies.
 
-On 25 June 2025, another judge of the same court (No. 23-cv-03417-VC) ruled in favour of another developer for lack of evidence of harm, while stating that, in most cases, training a model on protected works without permission is likely to be unlawful, in particular because generated content risks flooding the market for those works (market dilution). On 29 September 2026, a federal court of appeals refused fair use for the training of a non-generative AI ([see our article](/blog/ai-training-competitor-content-us-appeals-court/)).
+On 25 June 2025, another judge of the same court (No. 23-cv-03417-VC) ruled in favour of another developer for lack of evidence of harm, while stating that, in most cases, training a model on protected works without permission is likely to be unlawful, in particular because generated content risks flooding the market for those works (market dilution). On 29 September 2026, a federal court of appeals refused fair use for the training of a non-generative AI ([see the article on this ruling](/blog/ai-training-competitor-content-us-appeals-court/)).
 
 **In Belgium, three separate questions**
 
@@ -22,7 +22,7 @@ First, the purchase. Under Article XI.165(1) of the Code of Economic Law, the fi
 
 Second, the scanning. Scanning a book means reproducing it, which the same article reserves to the author. Belgian law has no fair use, and the private copying exception only covers reproductions made by a natural person for private, non-commercial purposes (Article XI.190, 9°). The relevant exception is the **text and data mining** exception (Article XI.190, 20°, transposing Article 4 of Directive (EU) 2019/790). It allows the reproduction of lawfully accessible works unless the author has expressly reserved their use in an appropriate manner, and allows the copies to be retained for as long as necessary for the mining. Machine-readable means are required only for content made available online; for a printed book, no Belgian court has yet specified what form an "appropriate" reservation should take.
 
-The exception has other limits. The Munich Regional Court held on 31 July 2026 that it does not cover works memorised in the model ([see our article](/blog/ai-model-memorisation-copyright-reproduction/)). Nor does the text cover a digital library retained beyond what the mining requires.
+The exception has other limits. The Munich Regional Court held on 31 July 2026 that it does not cover works memorised in the model ([see the article on this ruling](/blog/ai-model-memorisation-copyright-reproduction/)). Nor does the text cover a digital library retained beyond what the mining requires.
 
 Third, the destruction. The owner of a copy may dispose of it. The moral right (Article XI.165(2)) allows the author to object to any modification of the work and to any other derogatory action prejudicial to the author's honour or reputation. It concerns the work, which, for a book published in many copies, survives in the other copies: the text offers little purchase against the destruction of commercially available copies.
 
