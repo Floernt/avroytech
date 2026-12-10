@@ -1,0 +1,25 @@
+# GitHub désactive les workflows programmés d'un repo public après 60 jours sans activité.
+# Ce workflow réactive chaque semaine, par l'API et sans commit, la publication quotidienne
+# (deploy.yml) et lui-même : l'appel « enable » remet le compteur d'inactivité à zéro
+# (méthode de gautamkrishnar/keepalive-workflow v2).
+name: Keepalive publication programmée
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Réactiver deploy.yml et keepalive.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for wf in deploy.yml keepalive.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable"
+          done

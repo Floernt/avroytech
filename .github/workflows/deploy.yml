@@ -6,6 +6,11 @@ name: Deploy site
 on:
   push:
     branches: [main]
+  # Reconstruction quotidienne : Hugo n'inclut pas les articles datés dans le futur,
+  # chacun paraît donc le jour de sa date (articles programmés, voir superpowers/calendrier-publication.md
+  # dans le repo de projet). 05:00 UTC = 06:00 ou 07:00 à Bruxelles.
+  schedule:
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +33,8 @@ jobs:
           hugo-version: "0.148.2"
           extended: true
       - run: hugo --gc --minify
+        env:
+          TZ: Europe/Brussels
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
