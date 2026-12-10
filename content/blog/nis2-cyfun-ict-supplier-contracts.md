@@ -3,7 +3,7 @@ draft: true
 title: "NIS2 and suppliers: passing CyFun requirements on in ICT contracts"
 date: 2027-06-17T00:00:00+02:00
 author: "Avroy Tech"
-description: "The Belgian NIS2 Law makes the entity responsible for its supply chain security. How CyFun and Regulation 2024/2690 translate into contract clauses."
+description: "The Belgian NIS2 Law makes each entity responsible for its supply chain security. How CyFun and Regulation 2024/2690 translate into concrete contract clauses."
 image: "/assets/img/blog/nis2-cyfun-ict-supplier-contracts-cover.png"
 ---
 18 April 2027 marked the end of the period during which the two versions of the CyberFundamentals (CyFun) framework, 2023 and 2025, coexisted for entities subject to the Belgian NIS2 Law. According to the transition arrangements published by the Centre for Cybersecurity Belgium (CCB) and consulted on 10 December 2026, verifications and certifications against the 2023 version were possible until that date at the latest, and statements and certificates issued under that version remain valid until 18 April 2028 at the latest. Among the changes in the 2025 version, the CCB highlights greater attention to protecting the supply chain, that is, suppliers and partners. For many entities, this requirement is reflected in the contracts they conclude with their IT service providers.
