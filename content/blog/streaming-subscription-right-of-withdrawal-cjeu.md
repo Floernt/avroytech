@@ -24,7 +24,7 @@ The Court first sets aside two possible criteria: neither the technical means of
 
 In the case at hand, a varied catalogue, offered in subscriptions tailored to user profiles, regularly updated and accompanied by personal recommendations, appears to be a digital service, subject to verification by the Austrian court. The Court also recalls that exceptions to the right of withdrawal must be interpreted strictly and that, where there is doubt between a service contract and a contract for the supply of digital content, the rules for services apply (recital 30 of Directive (EU) 2019/2161).
 
-The test leaves room for assessment. One-off access to a specific file, with no personalisation and no renewal of the offering, remains closer to digital content. Between these two poles, classification will be decided offering by offering.
+It can be inferred that the test leaves room for assessment: one-off access to a specific file, with no personalisation and no renewal of the offering, appears closer to digital content, and classification will probably have to be decided offering by offering.
 
 **The trader is not left unprotected**
 
@@ -45,7 +45,7 @@ A business selling consumers a subscription to an online service (streaming, an 
 
 **Key takeaways**
 
-A streaming subscription with a dynamic, personalised offering is a digital service: the subscriber keeps the 14-day right of withdrawal, and the trader can only claim compensation for what has already been supplied. The line between digital content and digital services will be drawn case by case before the national courts.
+A streaming subscription with a dynamic, personalised offering is a digital service: the subscriber keeps the 14-day right of withdrawal, and the trader can only claim compensation for what has already been supplied. It is for the national courts to apply that test to each offering.
 
 Do you offer an online subscription service and want your terms and conditions reviewed? Please do not hesitate to contact us.
 
