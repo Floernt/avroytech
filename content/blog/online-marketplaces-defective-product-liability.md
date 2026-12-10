@@ -10,7 +10,7 @@ For products placed on the market since 9 December 2026, **Directive (EU) 2024/2
 
 **The platform is not, in principle, an economic operator**
 
-The regime targets first the manufacturer, the manufacturer of a component and, for a manufacturer established outside the Union, the importer, the authorised representative and, failing those, the fulfilment service provider (draft Article 6.47(1)). The explanatory memorandum points out that a platform is not an economic operator by default, because it brings sellers and buyers together without itself manufacturing, importing or distributing.
+The regime targets first the manufacturer, the manufacturer of a component and, for a manufacturer established outside the Union, the importer, the authorised representative and, failing those, the fulfilment service provider (draft Article 6.47(1)). According to the explanatory memorandum, a platform is not an economic operator by default, because it brings sellers and buyers together without itself manufacturing, importing or distributing.
 
 It may nevertheless become one. Recital 38 of the directive states that a platform acting as manufacturer, importer, authorised representative, fulfilment service provider or distributor is liable on the same footing as those operators. This is the case, for example, of a marketplace that puts its own brand on products and thereby presents itself as their manufacturer, or that offers at least two of the following services for products it does not own: warehousing, packaging, addressing and dispatching (definition of fulfilment service provider, draft Article 6.47(4)(6°)).
 
@@ -30,15 +30,15 @@ Article 30 of the DSA already requires these platforms to collect, before allowi
 
 A platform that becomes liable cannot limit that liability towards the injured person through its terms and conditions (draft Article 6.51). Several parties liable for the same damage are jointly and severally liable, without prejudice to recourse between them under the general law (draft Article 6.48(1)).
 
-> Simplified, fictitious example: a Belgian marketplace presents third-party sellers' products under its own visual identity, collects payment and handles returns, without clearly stating who the seller is. In May 2027, a scooter charger made outside the Union, with no identifiable importer, catches fire in a flat. The injured person asks the platform to identify a liable party established in the Union or the seller. If the platform names, within one month, the seller that supplied the charger, a company established in the Netherlands, it escapes this liability. If it lets the deadline pass, it is liable for the damage as a distributor.
+> Simplified, fictitious example: a Belgian marketplace presents third-party sellers' products under its own visual identity, collects payment and handles returns, without clearly stating who the seller is. In May 2027, a scooter charger made outside the Union, whose manufacturer and importer the injured person cannot identify, catches fire in a flat. The injured person asks the platform to identify a liable party established in the Union or the seller. If the platform lets the one-month deadline pass without replying, it is liable for the damage as a distributor. Had its pages clearly presented the seller as a third party, the first condition would not have been met.
 
 **In practice**
 
-A marketplace should check how its pages present third-party sellers and organise its handling of identification requests: recording the date of receipt, keeping seller data, replying in writing within one month. Its contract with sellers can set out their information obligations and an indemnity, with no effect on the injured person. A platform offering logistics services should also check whether it is not in fact a fulfilment service provider.
+A marketplace should check how its pages present third-party sellers and organise its handling of identification requests: recording the date of receipt, keeping seller data, replying in writing within one month. Its contract with sellers can set out their information obligations and an indemnity, with no effect on the injured person. A platform offering logistics services should also check whether it is a fulfilment service provider.
 
 **Key takeaways**
 
-Since 9 December 2026, an online marketplace can be liable for a defective product sold by a third party where it gives the impression that it supplies the product itself and does not name a liable party within one month of the injured person's request. Transparency about the seller's identity and meeting the one-month deadline are the two ways of avoiding that liability.
+Since 9 December 2026, an online marketplace can be liable for a defective product sold by a third party where it gives the impression that it supplies the product itself and does not name a liable party within one month of the injured person's request. Transparency about the seller's identity and meeting the one-month deadline make it possible to avoid it.
 
 Do you run a marketplace or sell through platforms? Please do not hesitate to contact us.
 
