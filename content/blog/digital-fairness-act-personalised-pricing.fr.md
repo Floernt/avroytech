@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Personnalisation des prix et des offres : ce que le Digital Fairness Act interdirait"
 date: 2027-05-25T00:00:00+02:00
 author: "Avroy Tech"

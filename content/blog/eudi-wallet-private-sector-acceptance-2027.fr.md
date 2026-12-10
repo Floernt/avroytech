@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Portefeuille européen d'identité : l'obligation d'acceptation par le secteur privé au 24 décembre 2027"
 date: 2027-05-27T00:00:00+02:00
 author: "Avroy Tech"

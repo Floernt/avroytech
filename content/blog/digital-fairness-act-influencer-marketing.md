@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Digital Fairness Act and influencer marketing: what the proposal would require of brands and creators"
 date: 2027-05-20T00:00:00+02:00
 author: "Avroy Tech"
@@ -18,7 +17,7 @@ Disguised advertising is already prohibited in Belgium. Book VI of the Code of E
 
 Influencer marketing would be defined as a commercial practice whereby a trader uses its popularity among its audience to promote products, directly or indirectly, in exchange for payment (Article 3, point 15). A paid content creator is therefore a trader in its own right. According to recital 56, payment is not limited to a sum of money: any consideration with an asset value counts.
 
-The creator would have to disclose the commercial intent in a clear, prominent and unambiguous manner, taking into account in particular the medium and the target audience. The disclosure would be made explicit for each communication, using the terms "advertisement" or "commercial collaboration" (Article 11(1)); as at 10 December 2026, the proposal existed only in English, with no French version of these terms. Recital 54 states that it should appear at the outset, be maintained for the duration of the communication and be expressed in its language. On an online platform subject to the DSA, the disclosure would be made through the functionality in Article 26(2) of that regulation (Article 11(2)).
+The creator would have to disclose the commercial intent in a clear, prominent and unambiguous manner, taking into account in particular the medium and the target audience. The disclosure would be made explicit for each communication, using the terms "advertisement" or "commercial collaboration" (Article 11(1)). Recital 54 states that it should appear at the outset, be maintained for the duration of the communication and be expressed in its language. On an online platform subject to the DSA, the disclosure would be made through the functionality in Article 26(2) of that regulation (Article 11(2)).
 
 **Minors and prohibited products**
 

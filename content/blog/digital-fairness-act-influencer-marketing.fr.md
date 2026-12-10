@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Digital Fairness Act et marketing d'influence : ce que la proposition imposerait aux marques et aux créateurs"
 date: 2027-05-20T00:00:00+02:00
 author: "Avroy Tech"
@@ -18,7 +17,7 @@ La publicité déguisée est déjà interdite en Belgique. Le livre VI du Code d
 
 Le marketing d'influence serait défini comme la pratique par laquelle un professionnel utilise sa popularité auprès de son public pour promouvoir, directement ou indirectement, des produits en échange d'une rémunération (article 3, point 15). Le créateur de contenu rémunéré est donc lui-même un professionnel. Selon le considérant 56, la rémunération ne se limite pas à une somme d'argent : toute contrepartie ayant une valeur patrimoniale compte.
 
-Le créateur devrait signaler l'intention commerciale de manière claire, visible et non ambiguë, en tenant compte notamment du support et du public visé. La mention serait explicite pour chaque communication, au moyen des termes « advertisement » ou « commercial collaboration » (article 11, § 1) ; au 10 décembre 2026, la proposition n'existait qu'en anglais, sans version française de ces termes. Le considérant 54 précise qu'elle devrait apparaître dès le début, être maintenue pendant toute la durée de la communication et être rédigée dans la langue de celle-ci. Sur une plateforme en ligne soumise au DSA, la déclaration passerait par la fonctionnalité de l'article 26, § 2, de ce règlement (article 11, § 2).
+Le créateur devrait signaler l'intention commerciale de manière claire, visible et non ambiguë, en tenant compte notamment du support et du public visé. La mention serait explicite pour chaque communication, au moyen des termes « publicité » ou « collaboration commerciale » (article 11, § 1). Le considérant 54 précise qu'elle devrait apparaître dès le début, être maintenue pendant toute la durée de la communication et être rédigée dans la langue de celle-ci. Sur une plateforme en ligne soumise au DSA, la déclaration passerait par la fonctionnalité de l'article 26, § 2, de ce règlement (article 11, § 2).
 
 **Mineurs et produits interdits**
 

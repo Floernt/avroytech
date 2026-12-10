@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "European Digital Identity Wallet: the private sector's acceptance obligation from 24 December 2027"
 date: 2027-05-27T00:00:00+02:00
 author: "Avroy Tech"
