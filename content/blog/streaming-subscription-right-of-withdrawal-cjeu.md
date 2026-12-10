@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Streaming subscriptions: a digital service, and so a right of withdrawal"
 date: 2027-04-20T00:00:00+02:00
 author: "Avroy Tech"

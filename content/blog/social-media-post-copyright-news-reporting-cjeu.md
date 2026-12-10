@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "A social media post can be a protected work: the Court of Justice's ruling"
 date: 2027-04-27T00:00:00+02:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Abonnement de streaming : un service numérique, donc un droit de rétractation"
 date: 2027-04-20T00:00:00+02:00
 author: "Avroy Tech"

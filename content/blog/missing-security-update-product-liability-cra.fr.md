@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Mise à jour de sécurité manquante : la responsabilité du fabricant après la vente"
 date: 2027-04-22T00:00:00+02:00
 author: "Avroy Tech"

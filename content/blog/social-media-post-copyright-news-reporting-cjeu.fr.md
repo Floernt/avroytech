@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Un post sur un réseau social peut être une œuvre protégée : l'arrêt de la Cour de justice"
 date: 2027-04-27T00:00:00+02:00
 author: "Avroy Tech"

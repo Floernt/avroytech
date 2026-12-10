@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "A missing security update: the manufacturer's liability after the sale"
 date: 2027-04-22T00:00:00+02:00
 author: "Avroy Tech"
