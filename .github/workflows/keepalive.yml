@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Réactiver deploy.yml et keepalive.yml
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
