@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "A data breach carried out by an AI agent: what the first notification in Spain is a reminder of"
 date: 2027-02-02T00:00:00+01:00
 author: "Avroy Tech"
@@ -8,11 +7,11 @@ image: "/assets/img/blog/ai-agent-data-breach-gdpr-notification-cover.png"
 ---
 On 14 September 2026, the Spanish data protection authority (AEPD) announced on its blog that it had received its first notification of a personal data breach carried out by means of an **AI agent**. According to the organisation that notified the incident, a third party allegedly used an agent, built on a well-known language model, to chain together the stages of an attack: searching for vulnerabilities in generic files, logging in to the system successfully, exploring the application autonomously and then, once a flaw was found, modifying personal data and accessing invoices.
 
-The AEPD surrounds this information with caveats. The facts come from the notification and have yet to be analysed. The use of a given model does not mean that the model or its provider's infrastructure has been compromised. A single notification does not point to a trend. The organisation, its sector and the number of people affected have not been made public.
+The post surrounds this information with caveats. The facts come from the notification and have yet to be analysed. The use of a given model does not mean that the model or its provider's infrastructure has been compromised. A single notification does not point to a trend. The post names neither the organisation nor its sector and does not give the number of people affected.
 
 **What an AI agent is, and what changes**
 
-An AI agent does more than answer a question: it plans, uses tools, runs code and adapts its approach to achieve the goal it has been given. The AEPD notes that AI does not create new threats; it increases the speed, scale and adaptability of known techniques. The time available to detect and contain an intrusion shrinks accordingly. The authority calls on controllers, processors and data protection officers to include attacks assisted or carried out by AI explicitly in their risk analysis, rather than filing them under the usual categories (malware, phishing, unauthorised access).
+An AI agent does more than answer a question: it plans, uses tools, runs code and adapts its approach to achieve the goal it has been given. The AEPD notes that AI does not create new threats; it increases the speed, scale and adaptability of known techniques. The time available to detect and contain an intrusion shrinks accordingly. The authority calls on controllers, processors and data protection officers to include attacks assisted or carried out by AI explicitly in their risk analysis: a generic reference to malware, phishing or unauthorised access is not enough.
 
 **A data breach is still a data breach**
 
@@ -39,7 +38,7 @@ On 18 February 2026, the AEPD published guidance on agentic AI from a data prote
 
 **Key takeaways**
 
-A data breach carried out by an AI agent is still a breach within the meaning of the GDPR, with the same notification deadlines and the same documentation duty. The Spanish case is still being analysed, and the AEPD is careful not to see a trend in it. It illustrates the speed of such attacks, which detection and notification procedures must be able to keep up with.
+A data breach carried out by an AI agent is still a breach within the meaning of the GDPR, with the same notification deadlines and the same documentation duty. In its blog post of 14 September 2026, the AEPD presented the facts as still to be analysed and was careful not to see a trend in them. The case illustrates the speed of such attacks, which detection and notification procedures must be able to keep up with.
 
 Would you like to check your data breach procedure or set a framework for the use of AI agents? Feel free to contact us.
 
