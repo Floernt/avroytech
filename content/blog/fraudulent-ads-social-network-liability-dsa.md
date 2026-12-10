@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Fraudulent ads: a social network held liable despite the DSA"
 date: 2027-02-23T00:00:00+01:00
 author: "Avroy Tech"

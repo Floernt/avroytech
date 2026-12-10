@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "General-purpose AI models: the Commission can impose fines since 2 August 2026"
 date: 2027-02-18T00:00:00+01:00
 author: "Avroy Tech"
