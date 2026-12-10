@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Fraudulent ads: a social network held liable despite the DSA"
 date: 2027-02-23T00:00:00+01:00
 author: "Avroy Tech"
@@ -12,7 +11,7 @@ The court denied the operator the hosting exemption from liability provided for 
 
 **The hosting exemption**
 
-Article 6(1) of the DSA provides that a provider storing information supplied by a user is not liable for it if it has no knowledge of its illegal nature or if, upon obtaining such knowledge, it acts expeditiously to remove it. Article 6(2) excludes the exemption where the user acts under the authority or control of the provider. It essentially restates Article 14 of Directive 2000/31/EC on electronic commerce.
+Article 6(1) of the DSA provides that a provider storing information supplied by a user is not liable for it if it has no knowledge of its illegal nature or if, upon obtaining such knowledge, it acts expeditiously to remove it. Article 6(2) excludes the exemption where the user acts under the authority or control of the provider. Article 6 essentially restates Article 14 of Directive 2000/31/EC on electronic commerce.
 
 The Court of Justice has long held that the exemption presupposes a neutral role: an operator that plays an active role giving it knowledge of, or control over, the data stored cannot rely on it (CJEU, 12 July 2011, Case C-324/09). On 16 June 2026, the Grand Chamber clarified this test (joined Cases C-188/24 and C-190/24). It held that a provider which determines, by means of an algorithm, under what conditions, in what manner and in what order of priority that information is redistributed exercises control over it and is not exempt.
 

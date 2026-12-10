@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Modèles d'IA à usage général : la Commission peut sanctionner depuis le 2 août 2026"
 date: 2027-02-18T00:00:00+01:00
 author: "Avroy Tech"

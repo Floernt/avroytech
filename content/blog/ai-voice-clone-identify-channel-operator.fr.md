@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Voix clonée par IA : obtenir l'identité de celui qui l'exploite"
 date: 2027-02-16T00:00:00+01:00
 author: "Avroy Tech"

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Publicités frauduleuses : un réseau social jugé responsable malgré le DSA"
 date: 2027-02-23T00:00:00+01:00
 author: "Avroy Tech"
@@ -12,7 +11,7 @@ Le tribunal a refusé à l'exploitant l'exonération de responsabilité des héb
 
 **L'exonération des hébergeurs**
 
-L'article 6, paragraphe 1, du DSA prévoit que le fournisseur qui stocke des informations fournies par un utilisateur n'en est pas responsable s'il n'a pas connaissance de leur caractère illicite ou si, dès qu'il en a connaissance, il agit promptement pour les retirer. Le paragraphe 2 écarte l'exonération lorsque l'utilisateur agit sous l'autorité ou le contrôle du fournisseur. Il reprend en substance l'article 14 de la directive 2000/31/CE sur le commerce électronique.
+L'article 6, paragraphe 1, du DSA prévoit que le fournisseur qui stocke des informations fournies par un utilisateur n'en est pas responsable s'il n'a pas connaissance de leur caractère illicite ou si, dès qu'il en a connaissance, il agit promptement pour les retirer. Le paragraphe 2 écarte l'exonération lorsque l'utilisateur agit sous l'autorité ou le contrôle du fournisseur. L'article 6 reprend en substance l'article 14 de la directive 2000/31/CE sur le commerce électronique.
 
 La Cour de justice juge depuis longtemps que l'exonération suppose un rôle neutre : l'exploitant qui joue un rôle actif lui donnant une connaissance ou un contrôle des données stockées ne peut pas s'en prévaloir (CJUE, 12 juillet 2011, aff. C-324/09). Le 16 juin 2026, la grande chambre a précisé ce critère (aff. jointes C-188/24 et C-190/24). Elle juge que celui qui détermine, au moyen d'un algorithme, sous quelles conditions, de quelle manière et dans quel ordre de priorité ces informations sont rediffusées exerce un contrôle sur elles et n'est pas exonéré.
 
