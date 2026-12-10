@@ -1,12 +1,11 @@
 ---
-draft: true
 title: "A social media post can be a protected work: the Court of Justice's ruling"
 date: 2027-04-27T00:00:00+02:00
 author: "Avroy Tech"
 description: "A text posted on a social network can be protected by copyright, and the press can be limited to short extracts: Case C-598/24 explained for businesses."
 image: "/assets/img/blog/social-media-post-copyright-news-reporting-cjeu-cover.png"
 ---
-On 3 September 2026, the Court of Justice of the European Union held that an opinion text posted on a social network can be a work protected by copyright, and that a Member State may limit to short extracts the use of a work for the purpose of reporting current events (judgment of 3 September 2026, Case C-598/24). The ruling concerns any business that reuses in its publications content found on social networks.
+On 3 September 2026, the Court of Justice of the European Union held that an opinion text posted on a social network can be a work protected by copyright, and that a Member State may limit to short extracts the use of a work for the purpose of reporting current events (judgment of 3 September 2026, Case C-598/24). The ruling concerns any business that reuses content found on social networks.
 
 **The facts**
 
@@ -14,9 +13,9 @@ On 8 September 2021, a Romanian teacher posted on Facebook a 22-line text, prese
 
 **A short text can be a work**
 
-The Court applies the originality test of Directive 2001/29/EC: the subject matter must be the author's own intellectual creation, reflecting the author's personality through free and creative choices. The length of the text, its online publication and whether it belongs to a particular literary genre are irrelevant. Protection is excluded only where rules or technical constraints left no room for creative freedom. For a text, originality can result from the choice, sequence and combination of words. Subject to the national court's assessment, the Court observes that the teacher appears to have made such choices. The conditions of originality are set out in more detail in [the article on content created with AI](/blog/ai-assisted-creations-copyright/).
+The Court applies the originality test of Directive 2001/29/EC: the subject matter must be the author's own intellectual creation, reflecting the author's personality through free and creative choices. The length of the text, its online publication and whether it belongs to a particular literary genre are irrelevant. Protection is excluded only where rules or technical constraints left no room for creative freedom. For a text, originality can result from the choice, sequence and combination of words. Subject to the national court's assessment, the Court observes that the teacher appears to have made such choices.
 
-Copyright protects expressions, not ideas (Article 2 of the WIPO Copyright Treaty, to which the Union is a party). The teacher's position, refusing start-of-year gifts, can therefore be reported, summarised or discussed freely.
+Copyright protects form, not ideas (Article 2 of the WIPO Copyright Treaty, to which the Union is a party). It follows that a media outlet remains free to describe or discuss the teacher's opinion in its own words; only reuse of her wording is at issue.
 
 **The current-events exception can be limited to short extracts**
 
@@ -30,7 +29,7 @@ The exclusion of any commercial advantage, by contrast, is contrary to the direc
 
 **What this means in Belgium**
 
-The Belgian Code of Economic Law already allows, where the work has been lawfully disclosed, the reproduction and communication to the public, for information purposes, of short fragments of works in connection with reports on current events. The use must be justified by that purpose, and the source, including the author's name, must be indicated, unless this proves impossible (Article XI.190, 1°). The Belgian text contains no exclusion linked to a commercial advantage. Its limitation to short fragments matches what the Court accepts.
+The Belgian Code of Economic Law already allows, where the work has been lawfully disclosed, the reproduction and communication to the public, for information purposes, of short fragments of works in connection with reports on current events. The use must be justified by that purpose, and the source, including the author's name, must be indicated, unless this proves impossible (Article XI.190, 1°). The Belgian text contains no exclusion linked to a commercial advantage.
 
 The right of quotation, reserved for criticism, polemic and review, is a separate exception (Article XI.189(1)).
 
@@ -44,7 +43,7 @@ Content posted on a social network is not free of rights merely because it is pu
 
 - consider whether a summary or a short extract is enough for the purpose;
 - credit the author and link to the original post as soon as the content goes online, not after a complaint;
-- ask the author's permission for any reproduction in full, especially in commercial or advertising communications.
+- ask the author's permission for any reproduction in full, notably in advertising.
 
 **Key takeaways**
 

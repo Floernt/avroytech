@@ -1,12 +1,11 @@
 ---
-draft: true
 title: "Crypto-actifs et communication au fisc : le juge français refuse de suspendre DAC8"
 date: 2027-05-11T00:00:00+02:00
 author: "Avroy Tech"
 description: "Le juge français refuse de suspendre le décret DAC8 sur les crypto-actifs. Ce que l'ordonnance tranche, ce qu'elle laisse ouvert, et la situation en Belgique."
 image: "/assets/img/blog/crypto-asset-tax-reporting-dac8-privacy-cover.fr.png"
 ---
-Le 14 septembre 2026, le juge des référés du Conseil d'État français a rejeté la demande de suspension du décret n° 2025-1276 du 19 décembre 2025, qui organise l'obligation déclarative et les diligences des prestataires de services sur crypto-actifs (ordonnance n° 519158). Les requérantes, des prestataires du secteur, invoquaient le respect de la vie privée et la protection des données de leurs clients. Le décret français met en œuvre une directive européenne que la Belgique a, elle aussi, transposée : la question se pose donc dans les mêmes termes pour les utilisateurs et les prestataires belges.
+Le 14 septembre 2026, le juge des référés du Conseil d'État français a rejeté la demande de suspension du décret n° 2025-1276 du 19 décembre 2025, qui organise l'obligation déclarative et les diligences des prestataires de services sur crypto-actifs (ordonnance n° 519158). Les requérantes, des prestataires du secteur, invoquaient le respect de la vie privée et la protection des données de leurs clients. Le décret français met en œuvre une directive européenne que la Belgique a, elle aussi, transposée : la question de la proportionnalité du dispositif au regard du RGPD se pose donc aussi pour les utilisateurs et les prestataires belges.
 
 **Ce que demandaient les requérantes**
 
@@ -28,7 +27,7 @@ En Belgique, la transposition résulte de la loi du 16 mars 2026, publiée au Mo
 
 Un traitement imposé par la loi dispose d'une base juridique au sens de l'article 6, § 1, c), du RGPD. Il reste soumis aux principes de l'article 5 : limitation des finalités, minimisation des données, limitation de la conservation. Le débat porte donc sur la proportionnalité du dispositif, et, en France, c'est le juge du fond qui l'examinera.
 
-La Cour de justice rappelle que cette proportionnalité n'est pas une formalité. Le 3 septembre 2026 (affaire C-798/24), elle a jugé que le droit de l'Union s'oppose à la publication en ligne des données personnelles de tous les actionnaires d'une société anonyme lorsque l'accès n'est subordonné à aucune condition, telle que la démonstration d'un intérêt légitime, même si cette publication poursuit un objectif d'intérêt général. La situation de DAC8 est différente : les données sont communiquées à des administrations fiscales et non au public. Cet arrêt ne permet donc pas de préjuger de l'issue d'un recours contre DAC8, mais il montre la méthode que la Cour applique à la transparence imposée par la loi.
+La Cour de justice rappelle que cette proportionnalité n'est pas une formalité. Le 3 septembre 2026 (affaire C-798/24), elle a jugé que les articles 5 et 6 du RGPD s'opposent à la mise à la disposition du public des données personnelles de tous les actionnaires d'une société anonyme lorsque l'accès n'est subordonné à aucune condition, telle que la démonstration d'un intérêt légitime, même si cette mise à disposition poursuit un objectif d'intérêt général. La situation de DAC8 est différente : les données sont communiquées à des administrations fiscales et non au public. Cet arrêt ne permet donc pas de préjuger de l'issue d'un recours contre DAC8, mais il montre la méthode que la Cour applique à la transparence imposée par la loi.
 
 > Exemple simplifié et fictif : une contribuable résidant à Namur détient des crypto-actifs sur une plateforme établie dans un autre État membre et y a réalisé plusieurs conversions en euros en 2026. La plateforme collecte son identité, sa résidence fiscale et le détail de ces opérations, puis les déclare à l'administration de son État, qui les transmet au SPF Finances. L'administration belge reçoit ainsi des informations qu'elle devait jusqu'ici rechercher elle-même.
 

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Abonnement de streaming : un service numérique, donc un droit de rétractation"
 date: 2027-04-20T00:00:00+02:00
 author: "Avroy Tech"
@@ -24,7 +23,7 @@ La Cour écarte d'abord deux pistes : ni le moyen technique de transfert des don
 
 En l'espèce, un catalogue varié, décliné en abonnements adaptés à des profils, régulièrement renouvelé et accompagné de recommandations personnelles, paraît relever du service numérique, sous réserve de la vérification par la juridiction autrichienne. La Cour rappelle aussi que les exceptions au droit de rétractation sont d'interprétation stricte et qu'en cas de doute entre contrat de service et contrat de fourniture de contenu numérique, les règles prévues pour les services s'appliquent (considérant 30 de la directive (UE) 2019/2161).
 
-Le critère laisse une marge d'appréciation. Un accès ponctuel à un fichier déterminé, sans personnalisation ni renouvellement de l'offre, reste plus proche du contenu numérique. Entre ces deux pôles, la qualification se fera offre par offre.
+On peut en déduire que le critère laisse une marge d'appréciation : un accès ponctuel à un fichier déterminé, sans personnalisation ni renouvellement de l'offre, paraît plus proche du contenu numérique, et la qualification devra sans doute se faire offre par offre.
 
 **Le professionnel n'est pas sans protection**
 
@@ -45,7 +44,7 @@ Une entreprise qui vend à des consommateurs un abonnement à un service en lign
 
 **Ce qu'il faut retenir**
 
-Un abonnement de streaming dont l'offre est dynamique et personnalisée est un service numérique : l'abonné garde son droit de rétractation de quatorze jours, et le professionnel ne peut réclamer qu'une compensation pour ce qui a déjà été fourni. La frontière entre contenu et service numériques se tracera au cas par cas devant les juridictions nationales.
+Un abonnement de streaming dont l'offre est dynamique et personnalisée est un service numérique : l'abonné garde son droit de rétractation de quatorze jours, et le professionnel ne peut réclamer qu'une compensation pour ce qui a déjà été fourni. Il revient aux juridictions nationales d'appliquer ce critère à chaque offre.
 
 Vous proposez un service en ligne par abonnement et souhaitez faire vérifier vos conditions générales ? N'hésitez pas à nous contacter.
 

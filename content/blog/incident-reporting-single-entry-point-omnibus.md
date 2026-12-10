@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "A single entry point for reporting cyber incidents and data breaches?"
 date: 2027-05-13T00:00:00+02:00
 author: "Avroy Tech"
@@ -25,13 +24,13 @@ The Commission proposed adding an Article 23a to the NIS2 Directive: ENISA (the 
 
 **The Council's mandate: national entry points**
 
-The Council (document 14756/26) replaces that European point with a **national entry point**, which each Member State establishes and maintains (new Article 23b of the NIS2 Directive). Each Member State configures it according to its own structures and the allocation of competences among its authorities, and endeavours to make it interoperable with those of the other Member States. The text states that the creation of the entry point does not necessarily interfere with the allocation of functions among authorities; in Belgium, the APD, the CCB or the financial authority would therefore remain the recipients of the notification that concerns them.
+The Council (document 14756/26) replaces that European point with a **national entry point**, which each Member State establishes and maintains (new Article 23b of the NIS2 Directive). Each Member State configures it according to its own structures and the allocation of competences among its authorities, and endeavours to make it interoperable with those of the other Member States. The text states that the creation of the entry point does not necessarily interfere with the allocation of functions among authorities; it follows that, in Belgium, the APD, the CCB or the financial authority should remain the recipients of the notification that concerns them, subject to the arrangements the Belgian legislature adopts.
 
 ENISA would keep two roles. It would run an **information point** that helps a company identify its obligations and directs it to the right national point, without receiving any notification. It would issue non-binding recommendations to the Member States within 12 months of entry into force and develop, within 18 months, an open-source software solution that can be used to build the national points.
 
-The Council adds a bridge with the Cyber Resilience Act: a manufacturer's report of a severe incident under Article 14(3) of that regulation would count as reporting of the corresponding information under Article 23(4) of the NIS2 Directive, if it contains that information.
+The Council keeps the bridge with the Cyber Resilience Act that the proposal provided for: a manufacturer's report of a severe incident under Article 14(3) of that regulation would count as reporting of the corresponding information under Article 23(4) of the NIS2 Directive, if it contains that information.
 
-The obligation to notify through the national entry point would apply 30 months after the regulation's entry into force. Where it is technically impossible to use that point, the company would notify by other means, which the recipients must make public.
+The obligation to notify through the national entry point would apply 30 months after the regulation's entry into force. As in the proposal, where it is technically impossible to use that point, the company would notify by other means, which the recipients must make public.
 
 **What does not change**
 

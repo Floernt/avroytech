@@ -8,9 +8,10 @@ on:
     branches: [main]
   # Reconstruction quotidienne : Hugo n'inclut pas les articles datés dans le futur,
   # chacun paraît donc le jour de sa date (articles programmés, voir superpowers/calendrier-publication.md
-  # dans le repo de projet). 05:00 UTC = 06:00 ou 07:00 à Bruxelles.
+  # dans le repo de projet). Deux passages, 05:17 et 11:17 UTC (06:17 ou 07:17 à Bruxelles, puis
+  # 12:17 ou 13:17), hors heure pleine : GitHub retarde ou saute parfois un passage planifié.
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "17 5,11 * * *"
   workflow_dispatch:
 
 permissions:

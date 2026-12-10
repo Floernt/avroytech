@@ -1,12 +1,11 @@
 ---
-draft: true
 title: "Un post sur un réseau social peut être une œuvre protégée : l'arrêt de la Cour de justice"
 date: 2027-04-27T00:00:00+02:00
 author: "Avroy Tech"
 description: "Un texte publié sur un réseau social peut être protégé par le droit d'auteur, et la presse peut être limitée à de courts extraits : l'arrêt C-598/24 expliqué."
 image: "/assets/img/blog/social-media-post-copyright-news-reporting-cjeu-cover.fr.png"
 ---
-Le 3 septembre 2026, la Cour de justice de l'Union européenne a jugé qu'un texte d'opinion publié sur un réseau social peut être une œuvre protégée par le droit d'auteur, et qu'un État membre peut limiter à de courts extraits la reprise d'une œuvre pour rendre compte de l'actualité (arrêt du 3 septembre 2026, aff. C-598/24). L'arrêt concerne toute entreprise qui reprend dans ses publications des contenus trouvés sur les réseaux sociaux.
+Le 3 septembre 2026, la Cour de justice de l'Union européenne a jugé qu'un texte d'opinion publié sur un réseau social peut être une œuvre protégée par le droit d'auteur, et qu'un État membre peut limiter à de courts extraits la reprise d'une œuvre pour rendre compte de l'actualité (arrêt du 3 septembre 2026, aff. C-598/24). L'arrêt concerne toute entreprise qui reprend des contenus trouvés sur les réseaux sociaux.
 
 **Les faits**
 
@@ -14,9 +13,9 @@ Le 8 septembre 2021, une enseignante roumaine publie sur Facebook un texte de vi
 
 **Un texte court peut être une œuvre**
 
-La Cour applique le critère d'originalité de la directive 2001/29/CE : l'objet doit être une création intellectuelle propre à son auteur, qui reflète sa personnalité par des choix libres et créatifs. La longueur du texte, sa publication en ligne et son appartenance à un genre littéraire déterminé sont sans pertinence. La protection n'est exclue que si des règles ou des contraintes techniques n'ont laissé aucune place à la liberté créative. Pour un texte, l'originalité peut résulter du choix, de l'ordre et de la combinaison des mots. Sous réserve de l'appréciation du juge national, la Cour relève que l'enseignante paraît avoir effectué de tels choix. Les conditions de l'originalité sont détaillées dans [l'article sur les contenus créés avec l'IA](/fr/blog/ai-assisted-creations-copyright/).
+La Cour applique le critère d'originalité de la directive 2001/29/CE : l'objet doit être une création intellectuelle propre à son auteur, qui reflète sa personnalité par des choix libres et créatifs. La longueur du texte, sa publication en ligne et son appartenance à un genre littéraire déterminé sont sans pertinence. La protection n'est exclue que si des règles ou des contraintes techniques n'ont laissé aucune place à la liberté créative. Pour un texte, l'originalité peut résulter du choix, de l'ordre et de la combinaison des mots. Sous réserve de l'appréciation du juge national, la Cour relève que l'enseignante paraît avoir effectué de tels choix.
 
-Le droit d'auteur protège les expressions et non les idées (article 2 du traité de l'OMPI sur le droit d'auteur, auquel l'Union est partie). La position de l'enseignante, qui refuse les cadeaux de rentrée, peut donc être rapportée, résumée ou commentée librement.
+Le droit d'auteur protège la forme et non les idées (article 2 du traité de l'OMPI sur le droit d'auteur, auquel l'Union est partie). Il s'en déduit qu'un média reste libre d'exposer ou de discuter l'opinion de l'enseignante en ses propres termes ; seule la reprise de sa formulation est en cause.
 
 **L'exception d'actualité peut être limitée aux courts extraits**
 
@@ -30,7 +29,7 @@ L'exclusion de tout avantage commercial est, à l'inverse, contraire à la direc
 
 **Ce que cela change en Belgique**
 
-Le Code de droit économique permet déjà, lorsque l'œuvre a été licitement divulguée, la reproduction et la communication au public, dans un but d'information, de courts fragments d'œuvres à l'occasion de comptes rendus d'événements de l'actualité. L'utilisation doit être justifiée par ce but, et la source, y compris le nom de l'auteur, doit être mentionnée, sauf impossibilité (article XI.190, 1°). Le texte belge ne prévoit pas d'exclusion liée à un avantage commercial. Sa limitation aux courts fragments correspond à ce que la Cour admet.
+Le Code de droit économique permet déjà, lorsque l'œuvre a été licitement divulguée, la reproduction et la communication au public, dans un but d'information, de courts fragments d'œuvres à l'occasion de comptes rendus d'événements de l'actualité. L'utilisation doit être justifiée par ce but, et la source, y compris le nom de l'auteur, doit être mentionnée, sauf impossibilité (article XI.190, 1°). Le texte belge ne prévoit pas d'exclusion liée à un avantage commercial.
 
 Le droit de citation, réservé à la critique, à la polémique et à la revue, est une exception distincte (article XI.189, § 1er).
 
@@ -44,7 +43,7 @@ Un contenu publié sur un réseau social n'est pas libre de droits du seul fait 
 
 - se demander si un résumé ou un court extrait suffit au but poursuivi ;
 - indiquer l'auteur et un lien vers la publication d'origine dès la mise en ligne, et non après une réclamation ;
-- demander l'autorisation de l'auteur pour toute reproduction intégrale, en particulier dans une communication commerciale ou publicitaire.
+- demander l'autorisation de l'auteur pour toute reproduction intégrale, notamment dans une communication publicitaire.
 
 **Ce qu'il faut retenir**
 
