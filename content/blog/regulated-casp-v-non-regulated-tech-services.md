@@ -2,7 +2,7 @@
 title: "Regulated CASP v. Non-Regulated Tech Services"
 date: 2023-12-08T10:08:00Z
 author: ""
-description: "CASP v Tech Service"
+description: "Not every EU crypto business needs a CASP registration or licence: why non-custodial tech services often fall outside AMLD5 and MiCA."
 image: "/assets/img/blog/regulated-casp-v-non-regulated-tech-services-cover.png"
 legacy: true
 ---
