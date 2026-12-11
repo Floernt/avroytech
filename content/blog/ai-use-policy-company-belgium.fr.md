@@ -5,7 +5,6 @@ author: "Avroy Tech"
 seoTitle: "Charte IA en entreprise : ce que le droit belge impose"
 description: "Charte IA en entreprise en Belgique : maîtrise de l'IA (article 4 de l'AI Act), information du conseil d'entreprise (CCT n° 39), contrôle (CCT n° 81)."
 image: "/assets/img/blog/ai-use-policy-company-belgium-cover.fr.png"
-draft: true
 ---
 Depuis le 27 juillet 2026, l'article 4 du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'AI Act), réécrit par le règlement (UE) 2026/1744, impose aux fournisseurs et aux déployeurs de systèmes d'IA de « prendre des mesures pour favoriser » la maîtrise de l'IA par leur personnel. Une entreprise qui met un assistant conversationnel à la disposition de ses équipes est un déployeur : elle utilise un système d'IA sous sa propre autorité, dans un cadre professionnel (article 3, point 4). La charte d'utilisation de l'IA est souvent la première de ces mesures. Les modèles qui circulent en ligne sont pour la plupart écrits pour le droit français et renvoient au comité social et économique, qui n'existe pas en Belgique.
 
