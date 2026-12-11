@@ -5,7 +5,6 @@ author: "Avroy Tech"
 seoTitle: "AI use policy for companies: what Belgian law requires"
 description: "AI use policy for companies in Belgium: AI literacy (Article 4 AI Act), informing the works council (CLA No 39), monitoring employee use (CLA No 81)."
 image: "/assets/img/blog/ai-use-policy-company-belgium-cover.png"
-draft: true
 ---
 Since 27 July 2026, Article 4 of Regulation (EU) 2024/1689 on artificial intelligence (the AI Act), as rewritten by Regulation (EU) 2026/1744, has required providers and deployers of AI systems to "take measures to foster" AI literacy among their staff. A company that gives its teams a chatbot assistant is a deployer: it uses an AI system under its own authority, in a professional context (Article 3(4)). An AI use policy is often the first of these measures. Most templates found online are written for French law and refer to the French works committee (CSE), which does not exist in Belgium.
 
