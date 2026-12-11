@@ -2,7 +2,7 @@
 title: "Benefits of EMI Licensing for EU Crypto Exchanges"
 date: 2023-11-28T12:41:24Z
 author: "Jerome Dickinson"
-description: ""
+description: "Why an EU crypto exchange may want an e-money institution (EMI) licence: credibility, control over EUR payments, less reliance on banks."
 image: "/assets/img/blog/benefits-of-emi-licensing-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---

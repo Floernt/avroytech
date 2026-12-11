@@ -2,7 +2,7 @@
 title: "What Zero-Knowledge Proof Tech Means for EU Privacy Law"
 date: 2024-02-13T10:34:34Z
 author: ""
-description: ""
+description: "How zero-knowledge proofs (ZKP) support the GDPR's privacy by design requirement, in a short slide deck."
 image: "/assets/img/blog/what-zero-knowledge-proof-tech-means-for-eu-privacy-law-cover.png"
 legacy: true
 ---

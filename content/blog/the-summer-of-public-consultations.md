@@ -2,7 +2,7 @@
 title: "The Summer of Public Consultations"
 date: 2023-08-10T15:28:15Z
 author: "Mathieu H."
-description: ""
+description: "An overview of the crypto-asset public consultations launched in summer 2023 by IOSCO, the Financial Stability Board (FSB) and ESMA."
 image: "/assets/img/blog/the-summer-of-public-consultations-cover.png"
 legacy: true
 ---

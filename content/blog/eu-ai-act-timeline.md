@@ -2,7 +2,7 @@
 title: "EU AI Act Timeline"
 date: 2024-02-06T09:25:47Z
 author: ""
-description: ""
+description: "The key dates for the entry into application of the EU AI Act (Regulation on artificial intelligence), in a slide deck."
 image: "/assets/img/blog/eu-ai-act-timeline-cover.png"
 legacy: true
 ---
