@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {{- $pageTitle := cond (eq .Kind "404") (i18n "notFoundTitle") .Title }}
   {{- $title := site.Title }}
-  {{- with .Params.seoTitle }}{{ $title = . }}{{ else }}{{ if and (not .IsHome) $pageTitle }}{{ $title = printf "%s — %s" $pageTitle site.Title }}{{ end }}{{ end }}
+  {{- /* Pas de suffixe « — avroy tech » : Google affiche déjà le nom du site au-dessus du résultat, et le suffixe faisait couper les titles (audit SEO du 2026-12-11). */}}
+  {{- with .Params.seoTitle }}{{ $title = . }}{{ else }}{{ if and (not .IsHome) $pageTitle }}{{ $title = $pageTitle }}{{ end }}{{ end }}
   <title>{{ $title }}</title>
   {{- with .Description }}
   <meta name="description" content="{{ . }}">
