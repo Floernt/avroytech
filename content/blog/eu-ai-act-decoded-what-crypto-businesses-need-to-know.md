@@ -2,7 +2,7 @@
 title: "EU AI Act Decoded: What Crypto Businesses Need to Know! "
 date: 2024-01-25T10:31:17Z
 author: ""
-description: ""
+description: "The EU AI Act and crypto businesses: scope, AI trading bots and KYC tools as possible high-risk systems, and the compliance requirements."
 image: "/assets/img/blog/eu-ai-act-decoded-what-crypto-businesses-need-to-know-cover.png"
 legacy: true
 ---

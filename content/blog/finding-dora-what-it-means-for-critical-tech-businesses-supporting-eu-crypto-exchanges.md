@@ -2,7 +2,7 @@
 title: "Finding DORA : What it Means For “Critical” Tech Businesses Supporting EU Crypto Exchanges"
 date: 2023-12-20T12:20:02Z
 author: ""
-description: ""
+description: "What DORA means for unregulated tech providers serving EU crypto exchanges: which services may be critical and the obligations that follow."
 image: "/assets/img/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges-cover.png"
 legacy: true
 ---
