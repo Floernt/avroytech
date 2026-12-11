@@ -47,8 +47,8 @@ Déterminez votre rôle pour chaque système d'IA. Placez la mention d'IA dans l
 
 **Ce qu'il faut retenir**
 
-Depuis le 2 août 2026, chatbots et systèmes génératifs doivent se déclarer comme IA et marquer leurs contenus ; depuis le 2 décembre 2026, aucun sursis ne vaut plus pour le marquage.
+Depuis le 2 décembre 2026, plus aucun sursis ne vaut pour le marquage des contenus générés. L'information de l'utilisateur d'un chatbot s'impose, elle, depuis le 2 août 2026.
 
-Vous intégrez de l'IA conversationnelle ou générative dans vos services et souhaitez vérifier votre conformité à l'article 50 ? N'hésitez pas à nous contacter.
+Une entreprise qui intègre de l'IA conversationnelle ou générative dans ses services peut nous contacter pour vérifier sa conformité à l'article 50.
 
 *Sources : règlement (UE) 2024/1689 du 13 juin 2024, article 50 ; règlement (UE) 2026/1744 du 8 juillet 2026, JO L du 24 juillet 2026, article 1er, point 39 ; lignes directrices de la Commission sur l'article 50, C/2026/6005, JO C du 12 novembre 2026.*

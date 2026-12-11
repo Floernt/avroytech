@@ -42,8 +42,8 @@ Quelques mesures réduisent l'exposition :
 
 **Ce qu'il faut retenir**
 
-Tant qu'il garde la capacité de mettre son produit à jour, le fabricant ne peut pas se retrancher derrière la date de la vente lorsqu'un correctif de sécurité fait défaut.
+Pour un produit mis sur le marché à partir du 9 décembre 2026, le fabricant qui garde la capacité de le mettre à jour ne peut pas se retrancher derrière la date de la vente lorsqu'un correctif de sécurité fait défaut.
 
-Vous fabriquez ou éditez des produits numériques et souhaitez mesurer votre exposition ? N'hésitez pas à nous contacter.
+Un fabricant ou un éditeur de produits numériques peut nous contacter pour mesurer son exposition.
 
 *Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, articles 2, 4, 7, 11 et 17 et considérant 51, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; règlement (UE) 2024/2847 du 23 octobre 2024, articles 13, 69 et 71 et annexe I ; Chambre des représentants, DOC 56 1784/006 (texte adopté en commission).*

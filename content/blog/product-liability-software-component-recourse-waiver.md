@@ -44,8 +44,8 @@ For the manufacturer, the clause means bearing the software risk towards injured
 
 **Key takeaways**
 
-The waiver of recourse has a certain legal effect only if the publisher of the software component was a micro or small enterprise when the component was placed on the market and if the waiver was agreed by contract. Outside that case, its effect depends on the ordinary law of contract and remains debated. Towards the injured person, the manufacturer of the product is liable for everything.
+The waiver of recourse has a certain legal effect only if the publisher of the software component was a micro or small enterprise when the component was placed on the market and if the waiver was agreed by contract. Towards the injured person, the manufacturer of the product is liable for everything.
 
-Do you manufacture a product that integrates software, or supply a software component? Feel free to contact us.
+A manufacturer that integrates software into its product, or a publisher that supplies a software component, can contact us.
 
 *Source: Directive (EU) 2024/2853 of 23 October 2024, Articles 12, 14 and 15 and recital 54; Commission Recommendation 2003/361/EC of 6 May 2003, Annex, Article 2; Belgian Chamber of Representatives, DOC 56 1784/001 (bill, 16 October 2026) and 1784/006 (text adopted in committee, 2 December 2026), Article 11 (Article 6.48 of the Civil Code); Civil Code, Article 5.89; Code of Economic Law, Articles VI.91/3 and VI.91/5.*

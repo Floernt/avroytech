@@ -37,8 +37,8 @@ A marketplace should check how its pages present third-party sellers and organis
 
 **Key takeaways**
 
-Since 9 December 2026, an online marketplace can be liable for a defective product sold by a third party where it gives the impression that it supplies the product itself and does not name a liable party within one month of the injured person's request. Transparency about the seller's identity and meeting the one-month deadline make it possible to avoid it.
+Since 9 December 2026, an online marketplace can be liable for a defective product sold by a third party where it gives the impression that it supplies the product itself and does not name a liable party within one month of the injured person's request.
 
-Do you run a marketplace or sell through platforms? Please do not hesitate to contact us.
+To review how your pages present third-party sellers and how identification requests are handled, contact us.
 
 *Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Article 8 and recital 38; Belgian Chamber of Representatives, DOC 56 1784/001 (bill) and 1784/006 (text adopted in committee, 2 December 2026); Regulation (EU) 2022/2065 of 19 October 2022 (DSA), Articles 6, 29 and 30.*

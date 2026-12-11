@@ -43,8 +43,8 @@ Identifier précisément les contenus en cause : adresses URL, captures d'écran
 
 **Ce qu'il faut retenir**
 
-Pour des propos diffamatoires ou harcelants, ces décisions réservent le blocage d'un site entier au cas où le site est entièrement illicite et où aucun autre interlocuteur n'est disponible. Pour des contenus ponctuels, la mesure proportionnée est le retrait ciblé, à préparer en premier.
+Le blocage d'un site entier est réservé au site entièrement illicite dont aucun éditeur ni hébergeur n'est joignable. Pour des contenus ponctuels, la mesure proportionnée est le retrait ciblé, à demander en premier.
 
-Vous êtes visé par des contenus diffamatoires en ligne ? N'hésitez pas à nous contacter.
+Une entreprise visée par des contenus diffamatoires en ligne peut nous contacter pour préparer sa demande de retrait.
 
 *Sources : tribunal judiciaire de Paris, 9 septembre 2026, n° 26/53134 ; tribunal judiciaire de Paris (référé), 7 septembre 2026, n° 26/54431 ; tribunal judiciaire de Paris, 31 août 2026, n° 26/53322 ; CJUE, 27 mars 2014, C-314/12 ; Cour eur. D.H., 18 décembre 2012, n° 3111/10 ; règlement (UE) 2022/2065, articles 9 et 16.*

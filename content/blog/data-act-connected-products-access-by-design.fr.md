@@ -19,7 +19,7 @@ Les paragraphes 2 et 3, applicables depuis le 12 septembre 2025, imposent d'info
 
 Dans sa foire aux questions sur le Data Act (version 1.4 du 22 janvier 2026, question 22), la Commission européenne lit les mots « lorsque cela est pertinent et techniquement possible » comme laissant au fabricant le choix entre deux configurations. Soit l'utilisateur extrait lui-même les données, stockées sur l'appareil ou sur un serveur distant, soit il les demande au détenteur de données, qui les transmet sans retard injustifié et sans frais (article 4, paragraphe 1), soit les deux. Selon la Commission, le choix peut tenir compte de la faisabilité technique, du coût, des secrets d'affaires ou de la sécurité. Cette foire aux questions n'est pas contraignante et, selon ses propres termes, ne représente pas la position officielle de la Commission : elle indique la lecture de ses services, pas nécessairement celle que retiendra un juge.
 
-Le règlement prévoit des garde-fous : les secrets d'affaires sont protégés par des mesures de confidentialité et peuvent, exceptionnellement, justifier un refus au cas par cas (article 4, paragraphes 6 à 8) ; l'accès peut être restreint par contrat lorsqu'il menacerait gravement la sécurité des personnes (article 4, paragraphe 2).
+Les secrets d'affaires sont protégés par des mesures de confidentialité et peuvent, exceptionnellement, justifier un refus au cas par cas (article 4, paragraphes 6 à 8) ; l'accès peut aussi être restreint par contrat lorsqu'il menacerait gravement la sécurité des personnes (article 4, paragraphe 2).
 
 **Chaque exemplaire compte**
 
@@ -39,8 +39,8 @@ Recenser les produits et services concernés, en distinguant les exemplaires mis
 
 **Ce qu'il faut retenir**
 
-Un objet connecté mis sur le marché après le 12 septembre 2026 doit être conçu pour que l'utilisateur accède à ses données par défaut, sans frais et dans un format lisible par machine. La Commission admet que cet accès passe par une demande au détenteur de données plutôt que par une extraction directe, et, selon elle, la date s'apprécie exemplaire par exemplaire.
+Un objet connecté mis sur le marché après le 12 septembre 2026 doit être conçu pour que l'utilisateur accède à ses données par défaut, sans frais et dans un format lisible par machine. Selon la Commission, la date s'apprécie exemplaire par exemplaire.
 
-Vous concevez ou commercialisez des objets connectés et souhaitez vérifier leur conformité au Data Act ? N'hésitez pas à nous contacter.
+Un fabricant d'objets connectés peut nous contacter pour vérifier la conformité de ses produits au Data Act.
 
 *Source : règlement (UE) 2023/2854 du 13 décembre 2023 (Data Act), JO L du 22 décembre 2023, articles 2, 3, 4, 7 et 50 ; Commission européenne, Frequently Asked Questions on the Data Act, version 1.4 du 22 janvier 2026.*

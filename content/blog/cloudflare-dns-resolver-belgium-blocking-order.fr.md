@@ -7,7 +7,7 @@ image: "/assets/img/blog/cloudflare-dns-resolver-belgium-blocking-order-cover.fr
 ---
 Le 10 décembre 2026, Cloudflare a annoncé qu'à partir du 2 janvier 2027 son résolveur DNS public 1.1.1.1 ne répondrait plus aux requêtes provenant d'adresses IP géolocalisées en Belgique. L'entreprise présente ce retrait comme la seule manière d'échapper aux astreintes attachées à une ordonnance du tribunal de l'entreprise francophone de Bruxelles, qui lui impose de bloquer au niveau de son résolveur l'accès à des sites diffusant illégalement des compétitions sportives.
 
-Pour une entreprise belge, la question est très concrète : un poste, un serveur, un routeur ou un objet connecté qui interroge encore 1.1.1.1 le 2 janvier ne pourra plus résoudre aucun nom de domaine. Les sites et les applications cesseront de se charger, sans message d'erreur explicite.
+Dans une entreprise belge, un poste, un serveur, un routeur ou un objet connecté qui interroge encore 1.1.1.1 le 2 janvier ne pourra plus résoudre aucun nom de domaine. Les sites et les applications cesseront de se charger, sans message d'erreur explicite.
 
 **L'ordonnance à l'origine du retrait**
 
@@ -43,8 +43,8 @@ Vérifier, sur chaque réseau, si les requêtes passent par 1.1.1.1 : la page on
 
 **Ce qu'il faut retenir**
 
-Le 2 janvier 2027, le résolveur 1.1.1.1 cessera de fonctionner pour les adresses IP géolocalisées en Belgique, en raison d'une ordonnance de blocage fondée sur les articles XVII.34/1 et suivants du Code de droit économique et frappée d'appel. Toute infrastructure qui en dépend encore à cette date perdra l'accès aux sites et aux applications. L'inventaire et la modification prennent peu de temps s'ils sont faits avant cette date.
+À partir du 2 janvier 2027, une requête adressée à 1.1.1.1 depuis une adresse IP considérée comme belge recevra une erreur, et, selon Cloudflare, l'appel ne pourra pas être examiné avant. Le changement de résolveur doit donc être fait avant cette date.
 
-Vous gérez un réseau ou commercialisez des appareils connectés en Belgique ? N'hésitez pas à nous contacter.
+Un fabricant d'objets connectés dont le résolveur est inscrit en dur, ou une entreprise dont le prestataire réseau ne répond plus, peut nous contacter.
 
 *Source : Cloudflare, « Le retrait forcé de 1.1.1.1 par Cloudflare en Belgique », 10 décembre 2026 (blog.cloudflare.com/fr-fr/1111-withdrawal-from-belgium/) ; Code de droit économique, articles XVII.34/1 et suivants, dont l'article XVII.34/1, § 1er/1, et l'article XVII.34/3, § 12, insérés par la loi du 20 avril 2026 ; directive 2001/29/CE du 22 mai 2001, article 8, paragraphe 3 ; règlement (UE) 2022/2065 du 19 octobre 2022, article 4 et considérant 29.*

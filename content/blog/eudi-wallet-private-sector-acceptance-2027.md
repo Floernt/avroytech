@@ -41,8 +41,8 @@ First check the company's size against Recommendation 2003/361/EC. Then map the 
 
 **Key takeaways**
 
-From 24 December 2027, private companies required by law or contract to use strong user authentication for online identification, the exact scope of which remains open to debate, with the exception of micro and small enterprises, will have to accept the European Digital Identity Wallet when the user so requests. They will have to register as relying parties and limit the data requested to what they have declared.
+From 24 December 2027, private companies other than micro and small enterprises that are required by law or contract to use strong user authentication for online identification will have to accept the European Digital Identity Wallet at the user's request, after registering as relying parties. The exact scope of this obligation remains open to debate.
 
-Would you like to check whether your company is covered and prepare its registration? Do not hesitate to contact us.
+To check whether your company is covered and prepare its registration, contact us.
 
 *Sources: Regulation (EU) No 910/2014, as amended by Regulation (EU) 2024/1183 of 11 April 2024 (OJ L of 30 April 2024), Article 3, point 51, and Articles 5a, 5b and 5f; Implementing Regulations (EU) 2024/2977, 2024/2979, 2024/2980, 2024/2981 and 2024/2982 of 28 November 2024 (OJ L of 4 December 2024); Implementing Regulation (EU) 2025/848 of 6 May 2025 (OJ L of 7 May 2025); Recommendation 2003/361/EC, Annex, Article 2; Directive (EU) 2015/2366, Article 97.*

@@ -39,8 +39,8 @@ Ne modifiez ni votre bandeau cookies, ni votre procédure de notification, ni vo
 
 **Ce qu'il faut retenir**
 
-Le Conseil garde la définition des données personnelles, encadre la pseudonymisation, élargit les exceptions au consentement pour certains cookies et relève le seuil de notification des violations. Rien ne s'applique avant l'adoption du règlement et l'expiration des délais prévus.
+Rien ne change tant que le règlement n'est pas adopté et applicable : la notification sous 72 heures et le consentement aux cookies non nécessaires restent la règle. Dans le texte du Conseil, le seuil de notification deviendrait le risque élevé, avec un délai de 96 heures, 18 mois après l'entrée en vigueur du règlement.
 
-Vous souhaitez évaluer l'effet de ces modifications sur vos traitements de données ? N'hésitez pas à nous contacter.
+Une entreprise qui veut évaluer l'effet de ces modifications sur ses traitements de données peut nous contacter.
 
 *Sources : proposition de règlement « omnibus numérique », COM(2025) 837 du 19 novembre 2025, procédure 2025/0360(COD) ; Conseil de l'Union européenne, mandat de négociation avec le Parlement européen, document 14756/26 du 22 octobre 2026 ; règlement (UE) 2016/679, articles 4, 6, 9, 21, 33 et 34 ; directive 2002/58/CE, article 5, § 3.*

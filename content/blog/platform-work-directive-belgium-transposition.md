@@ -29,7 +29,7 @@ At 10 December 2026, algorithmic management had no equally detailed counterpart 
 
 Since the *Faccini Dori* judgment (C-91/92, 14 July 1994), the Court of Justice has held that, in the absence of transposition, an individual cannot rely on a directive against another individual. As long as the directive has not been transposed, a worker therefore cannot invoke Article 10 or Article 11 against a private platform as if they were Belgian rules.
 
-The directive nonetheless has effects. Belgian courts must interpret national law, as far as possible, in the light of its wording and purpose, without going as far as a reading contrary to the law. And a State that fails to transpose exposes itself to a liability claim. How far a court will rely on the directive when reading Article 337/3 or the GDPR remains uncertain.
+The directive nonetheless has effects. Belgian courts must interpret national law, as far as possible, in the light of its wording and purpose, without going as far as a reading contrary to the law. A State that fails to transpose exposes itself to a liability claim. How far a court will rely on the directive when reading Article 337/3 or the GDPR remains uncertain.
 
 > Example (fictitious and simplified): a delivery platform operating in Brussels automatically deactivates the account of a self-employed courier whose average rating falls below a threshold. At 10 December 2026, no Belgian law required a person to take that decision. The courier can, however, challenge their status on the basis of Article 337/3 and invoke Article 22 GDPR against a fully automated decision that significantly affects them. Once the directive is transposed, the deactivation will have to be decided by a human being and reasoned in writing.
 
@@ -44,8 +44,8 @@ A platform operating in Belgium can already:
 
 **Key takeaways**
 
-Directive 2024/2831 was due to be transposed by 2 December 2026 and had not been at 10 December 2026, when this article was written. The Belgian presumption in Article 337/3 has applied since 2023, alongside the sectoral presumptions that the labour courts already apply. At that date, the algorithmic management rules were awaiting the Belgian law, which prevents neither the GDPR from applying nor the courts from reading Belgian law in the light of the directive.
+Directive 2024/2831 was due to be transposed by 2 December 2026 and had not been at 10 December 2026. Pending the Belgian law, the presumption in Article 337/3 has applied since 2023, the GDPR continues to apply, and the courts may read Belgian law in the light of the directive.
 
-Do you operate a platform or use one to organise work? Feel free to contact us.
+A platform, or a business that uses one to organise work, can contact us.
 
 *Source: Directive (EU) 2024/2831 of 23 October 2024, OJ L of 11 November 2024; Programme Law (I) of 27 December 2006, Articles 337/1 to 337/3; Brussels Labour Court of Appeal, 13 June 2025, docket nos. 2023/AB/119 and 2023/AB/191; Court of Justice, 14 July 1994, Faccini Dori, C-91/92.*

@@ -43,8 +43,8 @@ Un développeur d'IA qui scanne des livres en Belgique ne peut pas s'appuyer sur
 
 **Ce qu'il faut retenir**
 
-Acheter et revendre des livres d'occasion en masse est licite. Les scanner sans autorisation pour entraîner un modèle n'est permis que dans les limites de l'exception de fouille, et l'issue des litiges sur l'entraînement reste incertaine. La destruction des exemplaires échappe pour l'essentiel au droit d'auteur, mais l'exportation de livres anciens de valeur reste soumise à autorisation.
+Acheter et revendre des livres d'occasion en masse est licite. Les scanner pour entraîner un modèle n'est permis que dans les limites de l'exception de fouille, et l'exportation de livres anciens de valeur reste soumise à autorisation.
 
-Vous êtes éditeur, libraire ou développeur d'IA et vous vous interrogez sur ces pratiques ? N'hésitez pas à nous contacter.
+Un éditeur qui veut exprimer sa réserve de fouille, un libraire qui prépare une vente de stock à l'export ou un développeur d'IA qui scanne des livres peut nous contacter.
 
 *Source : U.S. District Court, N.D. California, ordonnance du 23 juin 2025, n° C 24-05417 WHA, et ordonnance du 25 juin 2025, n° 23-cv-03417-VC ; Code de droit économique, articles XI.165 et XI.190 ; directive (UE) 2019/790, article 4 ; règlement (UE) 2024/1689, article 53 ; règlement (CE) n° 116/2009 du Conseil du 18 décembre 2008 ; décret de la Communauté française du 17 mars 2022.*

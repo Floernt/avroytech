@@ -41,8 +41,8 @@ Keep a record of each ad (screenshot, date, link to the public ad repository) an
 
 **Key takeaways**
 
-The Frankfurt court denied a major social network the hosting exemption because it controls, through its auctions and algorithms, the distribution of fraudulent ads. This reasoning rests on a judgment of the Court of Justice and can be invoked in Belgium, but its scope under the DSA remains debated.
+The Frankfurt court denied the hosting exemption to a social network that controls the distribution of ads through its auctions and algorithms; its scope under the DSA remains debated. Even an exempt hosting provider must act expeditiously to remove illegal content of which it is aware (Article 6(1)(b)).
 
-Is your business or one of your directors the target of fraudulent advertisements? Feel free to contact us.
+A business whose name, trade mark or director is used in fraudulent advertisements can write to us with its screenshots and notices.
 
 *Source: Landgericht Frankfurt am Main, 16 September 2026, case 2-06 O 234/25, and press release of 17 September 2026; CJEU (Grand Chamber), 16 June 2026, joined Cases C-188/24 and C-190/24; CJEU, 12 July 2011, Case C-324/09; Regulation (EU) 2022/2065, Articles 6, 16, 26, 27, 39 and 53.*

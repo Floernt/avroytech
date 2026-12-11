@@ -42,8 +42,8 @@ A few measures reduce exposure:
 
 **Key takeaways**
 
-As long as it retains the ability to update its product, the manufacturer cannot rely on the date of sale when a security fix is missing.
+For a product placed on the market on or after 9 December 2026, a manufacturer that retains the ability to update it cannot rely on the date of sale when a security fix is missing.
 
-Do you manufacture or publish digital products and want to assess your exposure? Please do not hesitate to contact us.
+A manufacturer or publisher of digital products can contact us to assess its exposure.
 
 *Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Articles 2, 4, 7, 11 and 17 and recital 51, and corrigendum, OJ L 2026/90364 of 7 May 2026; Regulation (EU) 2024/2847 of 23 October 2024, Articles 13, 69 and 71 and Annex I; Belgian Chamber of Representatives, DOC 56 1784/006 (text adopted in committee).*

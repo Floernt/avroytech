@@ -37,8 +37,8 @@ Pour chaque agent ou système d'IA déployé, vérifier trois points : qui peut 
 
 **Ce qu'il faut retenir**
 
-Face aux incidents de 2026, le droit n'est pas démuni : l'article 50, le RGPD et les obligations des modèles à risque systémique s'appliquent déjà. Le report concerne les systèmes à haut risque, jusqu'au 2 décembre 2027 pour l'annexe III et au 2 août 2028 pour l'annexe I.
+L'article 50 de l'AI Act, le RGPD et les obligations des modèles à risque systémique s'appliquent déjà. Le report vise les systèmes à haut risque : 2 décembre 2027 pour l'annexe III, 2 août 2028 pour l'annexe I.
 
-Vous déployez des agents d'IA et souhaitez encadrer leur usage ? N'hésitez pas à nous contacter.
+Une entreprise qui déploie des agents d'IA et veut en encadrer l'usage peut nous contacter.
 
 *Source : règlement (UE) 2024/1689 du 13 juin 2024, articles 2, 14, 26, 50, 55 et 113 ; règlement (UE) 2026/1744 du 8 juillet 2026, JO L du 24 juillet 2026, article 1er, points 39 et 40 ; règlement (UE) 2016/679 (RGPD), articles 22 et 33 ; Charte des droits fondamentaux de l'Union européenne, article 52 ; ONU Info, 23 septembre 2026 ; Hugging Face, 16 juillet 2026 ; OpenAI, 21 juillet 2026 ; Agencia Española de Protección de Datos, 14 septembre 2026.*

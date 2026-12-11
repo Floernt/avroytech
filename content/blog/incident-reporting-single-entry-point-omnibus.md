@@ -16,7 +16,7 @@ Several Union acts require the same event to be notified to different authoritie
 - the major ICT-related incident to its competent authority if it is a financial entity subject to DORA (Article 19 of Regulation (EU) 2022/2554);
 - and, for a trust service provider or a critical entity, the incidents provided for by the eIDAS Regulation (No 910/2014) or by Directive (EU) 2022/2557.
 
-Each text has its own thresholds, deadlines and forms. In addition, since 11 September 2026, manufacturers of digital products have used ENISA's single reporting platform set up under the Cyber Resilience Act (Regulation (EU) 2024/2847).
+Each text has its own thresholds, deadlines and forms. Since 11 September 2026, manufacturers of digital products have also used ENISA's single reporting platform set up under the Cyber Resilience Act (Regulation (EU) 2024/2847).
 
 **The Commission's proposal: a single European entry point**
 
@@ -34,7 +34,7 @@ The obligation to notify through the national entry point would apply 30 months 
 
 **What does not change**
 
-The entry point unifies the channel, not the obligations. Each text keeps its own criteria and deadlines, subject to the GDPR-specific changes (high-risk threshold and a 96-hour deadline in the Council's text). As at 10 December 2026, the European Parliament had not adopted its position and the regulation had not been adopted: the final text may still depart from the Council's mandate.
+The entry point changes only the notification channel. Each text keeps its own criteria and deadlines, subject to the GDPR-specific changes (high-risk threshold and a 96-hour deadline in the Council's text). As at 10 December 2026, the European Parliament had not adopted its position and the regulation had not been adopted: the final text may still depart from the Council's mandate.
 
 > Simplified, fictitious example: an IT services company in Liège, an important entity under NIS2, discovers on a Friday that ransomware has encrypted its servers and exfiltrated its clients' data. Today, it sends an early warning to the CCB within 24 hours and notifies the breach to the APD within 72 hours, through two separate procedures. If the Council's text is adopted, it could, once the 30-month period has elapsed, file its notifications through the Belgian entry point, which would route them to each of the two authorities, according to their respective deadlines.
 
@@ -46,6 +46,6 @@ In the meantime, a company would do well to map the texts that apply to it and t
 
 The Commission wanted a single notification point run by ENISA; the Council prefers national entry points, to be used 30 months after the regulation enters into force. Either way, the substantive obligations and the competent authorities remain those of each text.
 
-Would you like to organise your incident notification procedures? Feel free to contact us.
+A business subject to several incident-notification obligations can contact us to organise its procedures.
 
 *Sources: proposal for a "Digital Omnibus" regulation, COM(2025) 837 of 19 November 2025, procedure 2025/0360(COD); Council of the European Union, negotiating mandate, document 14756/26 of 22 October 2026 (recitals 49 to 57, Articles 6 to 9 and 11); Directive (EU) 2022/2555, Article 23; Regulation (EU) 2016/679, Article 33; Regulation (EU) 2022/2554, Article 19; Regulation (EU) 2024/2847, Article 14.*

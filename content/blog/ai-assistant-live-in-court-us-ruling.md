@@ -13,7 +13,7 @@ The ruling binds no Belgian court. It nonetheless describes a situation that any
 
 Each time the judge asked a question, the lawyer asked for a moment, typed on his phone, sometimes for twenty to thirty seconds, then read out the answer. When asked, he admitted using an AI system that drew on the documents in his case file and explained that he had prepared it up to the night before to ensure its accuracy. He carried on after being warned. Several answers named cases without citations, which he had to request from the tool again.
 
-The judge notes that the written brief contained no invented case law, the "hallucinations" that the court describes as increasingly frequent. The criticism is about something else: the lawyer had handed over to the tool tasks that call for his own judgement, with no sign that he was checking either the accuracy of the answers or whether they served his client.
+The judge notes that the written brief contained no invented case law, the "hallucinations" that the court describes as increasingly frequent. The lawyer is criticised for having handed over to the tool tasks that call for his own judgement, with no sign that he was checking either the accuracy of the answers or whether they served his client.
 
 **What the court decided**
 
@@ -33,7 +33,7 @@ A statement commits the person who makes it and the organisation they represent,
 
 > Fictional, simplified example: when renewing a contract, the account manager of a Belgian software publisher answers the client's questions by reading from an assistant connected to the CRM. The assistant mixes up two contracts and announces a service level the business does not offer that client. The client records the answer by email. The tool produced the error; the business will have to account for it.
 
-The ruling concerns a lawyer before a judge, and the rules that apply in Belgium depend on each profession and each court. It does, however, offer a useful criterion for any internal policy: AI-assisted preparation is one thing, an answer read out unchecked in front of a third party is another.
+The ruling concerns a lawyer before a judge, and the rules that apply in Belgium depend on each profession and each court. It does, however, offer a useful criterion for any internal policy: to distinguish AI-assisted preparation from an answer read out unchecked in front of a third party.
 
 **In practice**
 
@@ -45,8 +45,8 @@ The ruling concerns a lawyer before a judge, and the rules that apply in Belgium
 
 **Key takeaways**
 
-A US federal judge has banned the use of AI during oral argument held before her, after a lawyer read out his tool's answers in court. In Europe, the AI Act does not prohibit such use, but it requires businesses that deploy AI systems to train their teams in using them, and the GDPR governs the data entrusted to the tool. The answer given remains that of the person speaking.
+A US federal judge has banned the use of AI during oral argument held before her, after a lawyer read out his tool's answers in court. In Europe, the AI Act does not prohibit such use but requires deployers to train their teams, and the answer given remains that of the person speaking.
 
-Are you equipping your teams with AI assistants and want to set rules for their use? Do not hesitate to contact us.
+A business that equips its teams with AI assistants can contact us to set rules for their use.
 
 *Source: United States District Court for the Southern District of Illinois, 30 November 2026, no. 3:22-cv-02029-NJR (Memorandum and Order, Doc. 127).*

@@ -47,8 +47,8 @@ Determine your role for each AI system. Place the AI notice in the interface its
 
 **Key takeaways**
 
-Since 2 August 2026, chatbots and generative systems must identify themselves as AI and mark their content; since 2 December 2026, no transitional period applies to marking any longer.
+Since 2 December 2026, no transitional period applies to the marking of generated content any longer. Informing chatbot users has applied, for its part, since 2 August 2026.
 
-Are you integrating conversational or generative AI into your services and want to check your compliance with Article 50? Please do not hesitate to contact us.
+A business that integrates conversational or generative AI into its services can contact us to check its compliance with Article 50.
 
 *Sources: Regulation (EU) 2024/1689 of 13 June 2024, Article 50; Regulation (EU) 2026/1744 of 8 July 2026, OJ L of 24 July 2026, Article 1, point 39; Commission guidelines on Article 50, C/2026/6005, OJ C of 12 November 2026.*

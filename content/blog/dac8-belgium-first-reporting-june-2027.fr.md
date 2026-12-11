@@ -38,8 +38,8 @@ Du côté des particuliers, la BNB indique qu'un résident belge ne doit communi
 
 **Ce qu'il faut retenir**
 
-La première déclaration DAC8 des prestataires liés à la Belgique est due au SPF Finances au plus tard le 30 juin 2027, pour les opérations de 2026. Depuis le 1er décembre 2026, les prestataires de droit belge ou établis en Belgique par une succursale communiquent en outre les comptes de crypto-actifs de leurs clients au PCC de la BNB, une obligation distincte.
+La première déclaration DAC8 des prestataires liés à la Belgique, pour les opérations de 2026, est due au SPF Finances au plus tard le 30 juin 2027. La communication des comptes de crypto-actifs de leurs clients au PCC de la BNB, due depuis le 1er décembre 2026 par les prestataires de droit belge ou établis en Belgique par une succursale, est une obligation distincte.
 
-Vous êtes prestataire de services sur crypto-actifs et préparez votre première déclaration ? N'hésitez pas à nous contacter.
+Un prestataire de services sur crypto-actifs qui prépare sa première déclaration DAC8 peut nous contacter.
 
 *Sources : directive (UE) 2023/2226 du Conseil du 17 octobre 2023 (directive 2011/16/UE, article 8 bis quinquies et annexe VI) ; loi du 16 mars 2026 (M.B. 1er avril 2026), insérant notamment les articles 326/12 à 326/18 du CIR 92 ; Chambre, DOC 56 1249/001 et 006 ; SPF Finances, page « Qu'est-ce que le CARF - DAC8 ? » ; loi du 18 décembre 2025 portant des dispositions diverses (M.B. 30 décembre 2025), articles 106 à 110 ; arrêté royal du 29 septembre 2026 modifiant l'arrêté royal du 7 avril 2019 relatif au fonctionnement du PCC (M.B. 13 octobre 2026) ; BNB, FAQ sur les comptes étrangers.*

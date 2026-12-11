@@ -46,8 +46,8 @@ Pour un fournisseur de modèle : tenir à jour la documentation des articles 53 
 
 **Ce qu'il faut retenir**
 
-Depuis le 2 août 2026, la Commission peut infliger aux fournisseurs de modèles d'IA à usage général des amendes jusqu'à 3 % du chiffre d'affaires mondial ou 15 millions d'euros. Les entreprises belges qui utilisent ces modèles sans en devenir fournisseurs ne sont pas visées par ces amendes, mais elles disposent d'un droit de réclamation et d'un droit à l'information qu'elles ont intérêt à exercer.
+Depuis le 2 août 2026, la Commission peut infliger aux fournisseurs de modèles d'IA à usage général une amende allant jusqu'à 3 % du chiffre d'affaires mondial ou 15 millions d'euros. L'entreprise qui intègre un modèle sans en devenir fournisseur n'est pas visée, mais elle peut saisir le Bureau de l'IA si les informations dues par le fournisseur lui manquent.
 
-Vous développez ou intégrez un modèle d'IA à usage général et souhaitez vérifier votre position ? N'hésitez pas à nous contacter.
+Une entreprise qui intègre un modèle d'IA à usage général dans son produit peut nous contacter pour vérifier si elle en est devenue fournisseur.
 
 *Source : règlement (UE) 2024/1689 du 13 juin 2024, articles 53, 55, 88 à 93, 101, 111 et 113 ; règlement d'exécution (UE) 2026/1755 de la Commission du 20 juillet 2026, JO L du 21 juillet 2026 ; lignes directrices de la Commission du 18 juillet 2025 sur les modèles d'IA à usage général ; Commission européenne, communiqué IP/26/1714 du 31 juillet 2026 ; discours de la vice-présidente exécutive Henna Virkkunen à Dublin du 14 octobre 2026 (SPEECH/26/2150).*

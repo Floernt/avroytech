@@ -13,7 +13,7 @@ La décision ne lie aucune juridiction belge. Elle décrit pourtant une situatio
 
 À chaque question de la juge, l'avocat demandait un instant, tapait sur son téléphone, parfois pendant vingt à trente secondes, puis lisait la réponse. Interrogé, il a reconnu utiliser un système d'IA qui puisait dans les pièces de son dossier et expliqué l'avoir préparé jusqu'à la veille pour en garantir l'exactitude. Il a continué après avoir été mis en garde. Plusieurs réponses citaient des affaires sans référence, qu'il devait redemander à l'outil.
 
-La juge relève que le mémoire écrit ne contenait pas de jurisprudence inventée, ces « hallucinations » dont le tribunal relève la fréquence croissante. Le reproche porte sur autre chose : l'avocat avait confié à l'outil des tâches qui relèvent de son propre jugement, sans aucun signe qu'il vérifiait l'exactitude des réponses ni leur opportunité pour son client.
+La juge relève que le mémoire écrit ne contenait pas de jurisprudence inventée, ces « hallucinations » dont le tribunal relève la fréquence croissante. L'avocat se voit reprocher d'avoir confié à l'outil des tâches qui relèvent de son propre jugement, sans aucun signe qu'il vérifiait l'exactitude des réponses ni leur opportunité pour son client.
 
 **Ce que décide le tribunal**
 
@@ -33,7 +33,7 @@ L'affirmation prononcée engage celui qui la prononce et l'organisation qu'il re
 
 > Exemple fictif et simplifié : lors du renouvellement d'un contrat, le responsable commercial d'un éditeur de logiciels belge répond aux questions du client en lisant un assistant relié au CRM. L'assistant confond deux contrats et annonce un niveau de service que l'entreprise n'offre pas à ce client. Le client consigne la réponse par courriel. L'outil a produit l'erreur ; l'entreprise devra s'en expliquer.
 
-La décision vise un avocat devant un juge, et les règles applicables en Belgique dépendent de chaque profession et de chaque juridiction. Elle donne toutefois un critère utile pour toute politique interne : la préparation assistée par l'IA est une chose, la réponse lue sans contrôle devant un tiers en est une autre.
+La décision vise un avocat devant un juge, et les règles applicables en Belgique dépendent de chaque profession et de chaque juridiction. Elle donne toutefois un critère utile pour toute politique interne : distinguer la préparation assistée par l'IA de la réponse lue sans contrôle devant un tiers.
 
 **En pratique**
 
@@ -45,8 +45,8 @@ La décision vise un avocat devant un juge, et les règles applicables en Belgiq
 
 **Ce qu'il faut retenir**
 
-Une juge fédérale américaine a interdit l'usage de l'IA pendant les plaidoiries qui se tiennent devant elle, après qu'un avocat a lu en séance les réponses de son outil. En Europe, l'AI Act n'interdit pas cet usage, mais il oblige les entreprises qui déploient des systèmes d'IA à former leurs équipes à leur utilisation, et le RGPD encadre les données confiées à l'outil. La réponse prononcée reste celle de la personne qui parle.
+Une juge fédérale américaine a interdit l'usage de l'IA pendant les plaidoiries tenues devant elle, après qu'un avocat a lu en séance les réponses de son outil. En Europe, l'AI Act n'interdit pas cet usage mais oblige les déployeurs à former leurs équipes, et la réponse prononcée reste celle de la personne qui parle.
 
-Vous équipez vos équipes d'assistants d'IA et souhaitez encadrer leur usage ? N'hésitez pas à nous contacter.
+Une entreprise qui équipe ses équipes d'assistants d'IA peut nous contacter pour encadrer leur usage.
 
 *Source : United States District Court for the Southern District of Illinois, 30 novembre 2026, n° 3:22-cv-02029-NJR (Memorandum and Order, Doc. 127).*

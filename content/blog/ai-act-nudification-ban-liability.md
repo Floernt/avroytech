@@ -41,8 +41,8 @@ For a provider of generative tools: document the safeguards, test known workarou
 
 **Key takeaways**
 
-The provider is liable if it designed the system to produce such images or failed to put adequate safeguards in place. A business user is liable if it uses the tool for that purpose, a private individual falls under criminal law, and the platform hosting the images falls under the DSA.
+Since 2 December 2026, Article 5 of the AI Act prohibits AI systems that generate intimate images without consent or child sexual abuse material, with fines of up to EUR 35 million or 7% of worldwide annual turnover. The provider is liable if it designed the system for that purpose or failed to put adequate safeguards in place; a business user is liable if it uses it for that purpose.
 
-Are you developing or integrating a generative AI tool and would like to check your safeguards? Do not hesitate to contact us.
+If you develop or integrate a generative AI tool, contact us to check your safeguards.
 
 *Source: Regulation (EU) 2026/1744 of 8 July 2026, OJ L of 24 July 2026, Article 1, points 7 and 40, and recital 12; Regulation (EU) 2024/1689 of 13 June 2024, Articles 2, 3, 5 and 99; Regulation (EU) 2022/2065, Articles 6 and 16; Directive (EU) 2024/1385 of 14 May 2024, Articles 5 and 49.*

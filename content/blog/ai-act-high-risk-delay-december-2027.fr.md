@@ -40,8 +40,8 @@ Recenser les systèmes d'IA développés ou utilisés et rattacher chacun à une
 
 **Ce qu'il faut retenir**
 
-Les exigences du haut risque s'appliqueront le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I) ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Le délai sert à classer, documenter et répartir les rôles ; un système existant largement modifié après l'échéance devra s'y conformer.
+Les exigences du haut risque s'appliqueront le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Un système déjà sur le marché n'y est soumis que s'il subit d'importantes modifications de sa conception.
 
-Vous développez ou utilisez un système d'IA susceptible d'être à haut risque ? N'hésitez pas à nous contacter.
+Un fournisseur ou un déployeur dont le système d'IA relève peut-être de l'annexe III peut nous contacter pour le classer avant le 2 décembre 2027.
 
 *Source : règlement (UE) 2024/1689 du 13 juin 2024, notamment articles 6, 25 à 27, 111 et 113 et annexes I et III, tel que modifié par le règlement (UE) 2026/1744 du 8 juillet 2026 (JO L du 24 juillet 2026), considérants 39 et 40 ; Commission européenne, projet de lignes directrices sur la classification des systèmes d'IA à haut risque, 19 mai 2026.*

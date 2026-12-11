@@ -43,8 +43,8 @@ Identify AI projects not yet on the market for which a regulatory question remai
 
 **Key takeaways**
 
-The common rules for sandboxes have applied since 1 December 2026, and each Member State must open one by 2 August 2027. As at 10 December 2026, Belgium had not notified the Commission of any market surveillance authority under the AI Act, a prerequisite for a Belgian sandbox. A Belgian business may apply elsewhere in the Union.
+The common rules for sandboxes have applied since 1 December 2026, and each Member State must open one by 2 August 2027. As at 10 December 2026, Belgium had not notified the Commission of any market surveillance authority under the AI Act; a Belgian business may apply elsewhere in the Union.
 
-Are you developing an AI system and considering testing it in a regulatory sandbox? Feel free to contact us.
+A provider whose AI system is not yet on the market and raises a question of classification, data quality or human oversight can contact us before applying to a sandbox.
 
 *Source: Regulation (EU) 2024/1689 of 13 June 2024, Articles 57 and 75, as amended by Regulation (EU) 2026/1744 of 8 July 2026; Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 (OJ L of 11 November 2026); European Commission, list of market surveillance authorities under the AI Act, update of 25 November 2026.*

@@ -27,7 +27,7 @@ En Belgique, la transposition résulte de la loi du 16 mars 2026, publiée au Mo
 
 Un traitement imposé par la loi dispose d'une base juridique au sens de l'article 6, § 1, c), du RGPD. Il reste soumis aux principes de l'article 5 : limitation des finalités, minimisation des données, limitation de la conservation. Le débat porte donc sur la proportionnalité du dispositif, et, en France, c'est le juge du fond qui l'examinera.
 
-La Cour de justice rappelle que cette proportionnalité n'est pas une formalité. Le 3 septembre 2026 (affaire C-798/24), elle a jugé que les articles 5 et 6 du RGPD s'opposent à la mise à la disposition du public des données personnelles de tous les actionnaires d'une société anonyme lorsque l'accès n'est subordonné à aucune condition, telle que la démonstration d'un intérêt légitime, même si cette mise à disposition poursuit un objectif d'intérêt général. La situation de DAC8 est différente : les données sont communiquées à des administrations fiscales et non au public. Cet arrêt ne permet donc pas de préjuger de l'issue d'un recours contre DAC8, mais il montre la méthode que la Cour applique à la transparence imposée par la loi.
+La Cour de justice examine de près cette proportionnalité. Le 3 septembre 2026 (affaire C-798/24), elle a jugé que les articles 5 et 6 du RGPD s'opposent à la mise à la disposition du public des données personnelles de tous les actionnaires d'une société anonyme lorsque l'accès n'est subordonné à aucune condition, telle que la démonstration d'un intérêt légitime, même si cette mise à disposition poursuit un objectif d'intérêt général. La situation de DAC8 est différente : les données sont communiquées à des administrations fiscales et non au public. Cet arrêt ne permet donc pas de préjuger de l'issue d'un recours contre DAC8, mais il montre la méthode que la Cour applique à la transparence imposée par la loi.
 
 > Exemple simplifié et fictif : une contribuable résidant à Namur détient des crypto-actifs sur une plateforme établie dans un autre État membre et y a réalisé plusieurs conversions en euros en 2026. La plateforme collecte son identité, sa résidence fiscale et le détail de ces opérations, puis les déclare à l'administration de son État, qui les transmet au SPF Finances. L'administration belge reçoit ainsi des informations qu'elle devait jusqu'ici rechercher elle-même.
 
@@ -37,8 +37,8 @@ Un prestataire établi en Belgique ou actif sur le marché belge a intérêt à 
 
 **Ce qu'il faut retenir**
 
-Le juge des référés français a refusé de suspendre le décret DAC8 faute d'urgence, sans se prononcer sur sa légalité au regard du RGPD. Le dispositif s'applique depuis le 1er janvier 2026 dans toute l'Union, y compris en Belgique, et sa proportionnalité relève de l'examen au fond.
+Le juge des référés français a refusé de suspendre le décret DAC8 faute d'urgence, sans se prononcer sur sa légalité au regard du RGPD. Le dispositif s'applique depuis le 1er janvier 2026 dans toute l'Union, y compris en Belgique.
 
-Vous êtes prestataire de services sur crypto-actifs ou investisseur et vous vous interrogez sur ces obligations déclaratives ? N'hésitez pas à nous contacter.
+Un prestataire de services sur crypto-actifs ou un investisseur peut nous contacter pour situer ses obligations déclaratives.
 
 *Sources : Conseil d'État (France), juge des référés, ordonnance du 14 septembre 2026, n° 519158 ; directive (UE) 2023/2226 du 17 octobre 2023 ; loi du 16 mars 2026 (M.B. 1er avril 2026) ; CJUE, 3 septembre 2026, C-798/24 ; règlement (UE) 2016/679, articles 5, 6, 13, 14, 30 et 36.*

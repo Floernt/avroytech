@@ -43,6 +43,6 @@ A business integrating a chatbot checks how the system obtains press content, wh
 
 For the Advocate General, the press publishers' right is engaged where the chatbot recognisably reuses the articles' form of expression, and not merely the facts. The Court will also have to say what the publisher's silence means.
 
-Are you a publisher, or do you integrate generative AI into your services? Please do not hesitate to contact us.
+A press publisher, or a business that integrates generative AI into its services, can contact us.
 
 *Source: CJEU, Case C-250/25, Opinion of Advocate General M. Szpunar of 3 November 2026 (press release No 155/26); CJEU, Case C-806/26, request from the Pécsi Törvényszék (Hungary) of 20 July 2026, OJ C/2026/5481 of 3 November 2026; Directive (EU) 2019/790, Articles 4 and 15; Belgian Code of Economic Law, Articles XI.216/1 to XI.216/3 and XI.217(19°).*

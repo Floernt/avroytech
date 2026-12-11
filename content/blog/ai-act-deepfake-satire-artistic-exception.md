@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Satire, fiction, creative works: the AI Act eases deep fake disclosure without removing it. What the Commission requires to benefit, with worked examples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.png"
 ---
-Since 2 August 2026, a business that publishes an AI-produced **deep fake** must disclose that it has been artificially generated or manipulated. That is the obligation in the first subparagraph of Article 50(4) of Regulation (EU) 2024/1689 (the AI Act). The same provision lays down a lighter regime for deep fakes that form part of an "evidently" artistic, creative, satirical or fictional work or programme. The Commission's guidelines on Article 50, published in the Official Journal on 12 November 2026 (C/2026/6005), set out its contours, which are narrower than a quick reading suggests.
+Since 2 August 2026, a business that publishes an AI-produced **deep fake** must disclose that it has been artificially generated or manipulated. That is the obligation in the first subparagraph of Article 50(4) of Regulation (EU) 2024/1689 (the AI Act). The same provision lays down a lighter regime for deep fakes that form part of an "evidently" artistic, creative, satirical or fictional work or programme. The Commission's guidelines on Article 50, published in the Official Journal on 12 November 2026 (C/2026/6005), set out its contours, which are narrow.
 
 **What a deep fake is**
 
@@ -39,8 +39,8 @@ A business that produces humorous or creative content with AI can document, for 
 
 **Key takeaways**
 
-Satire and fiction do not exempt deep fakes from disclosure: they allow it to be adapted so as not to spoil the work. That benefit requires the satirical, artistic or fictional nature to be evident to the intended audience, and the Commission reads it strictly.
+Disclosure of a deep fake remains due even for a satirical or fictional work, in a form adapted to the work. The lighter regime requires that nature to be manifest to the intended audience, which the Commission reads strictly.
 
-Do you produce or distribute AI-generated content with a humorous or creative purpose? Feel free to contact us.
+A business that produces or distributes AI-generated content with a humorous or creative purpose can contact us.
 
 *Source: Regulation (EU) 2024/1689, Articles 2(10), 3(60), 50(4) and (5), and 99; Commission Communication, Guidelines on the transparency obligations under Article 50 of Regulation (EU) 2024/1689, OJ C/2026/6005 of 12 November 2026, points 5, 19, 113 to 124, 141 to 143, 151 and 152.*

@@ -39,8 +39,8 @@ The analysis looks at the software itself: does it infer anything while running,
 
 **Key takeaways**
 
-The AP's position on models learned from data finds support in the guidelines. Its extension to code written with AI remained debated as at 10 December 2026. A company that defines the rules of its software itself and keeps a record of doing so is best placed to defend their classification.
+According to the AP, software written with a coding assistant can be an AI system; as at 10 December 2026, neither a court nor the Commission had settled the question. The risk is clearer where the software calls a model while running or where the developer lets the model choose the rules.
 
-Are you developing tools with a coding assistant and wondering how they are classified? Feel free to contact us.
+A team that develops its tools with a coding assistant can contact us to determine whether any of them is an AI system.
 
 *Sources: Regulation (EU) 2024/1689 (AI Act), Articles 3 and 6, Annex III, recital 12; Regulation (EU) 2026/1744, Article 1, point 40; Regulation (EU) 2016/679, Article 4; Commission guidelines C(2025) 5053 of 29 July 2025; COM(2021) 206, Annex I; iBestuur, "AP: 'Meer systemen vallen onder de AI-verordening dan je denkt'", 25 November 2026.*

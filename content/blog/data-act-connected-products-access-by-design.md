@@ -19,7 +19,7 @@ Paragraphs 2 and 3, applicable since 12 September 2025, require the user to be i
 
 In its Frequently Asked Questions on the Data Act (version 1.4 of 22 January 2026, question 22), the European Commission reads the words "where relevant and technically feasible" as leaving the manufacturer a choice between two configurations. Either users extract the data themselves, whether stored on the device or on a remote server, or they request it from the data holder, who provides it without undue delay and free of charge (Article 4(1)), or both. According to the Commission, the choice may take account of technical feasibility, cost, trade secrets or security. These FAQs are not binding and, in their own words, do not represent the Commission's official position: they set out the reading of its services, not necessarily the one a court will adopt.
 
-The Regulation provides safeguards: trade secrets are protected by confidentiality measures and may, exceptionally, justify a case-by-case refusal (Article 4(6) to (8)); access may be restricted by contract where it would seriously endanger the safety of persons (Article 4(2)).
+Trade secrets are protected by confidentiality measures and may, exceptionally, justify a case-by-case refusal (Article 4(6) to (8)); access may also be restricted by contract where it would seriously endanger the safety of persons (Article 4(2)).
 
 **Every unit counts**
 
@@ -39,8 +39,8 @@ List the products and services concerned, distinguishing units placed on the mar
 
 **Key takeaways**
 
-A connected product placed on the market after 12 September 2026 must be designed so that the user can access its data by default, free of charge and in a machine-readable format. The Commission accepts that this access may go through a request to the data holder rather than direct extraction, and, in its view, the date is assessed unit by unit.
+A connected product placed on the market after 12 September 2026 must be designed so that the user can access its data by default, free of charge and in a machine-readable format. In the Commission's view, the date is assessed unit by unit.
 
-Do you design or sell connected products and want to check their compliance with the Data Act? Feel free to contact us.
+A manufacturer of connected products can contact us to check their compliance with the Data Act.
 
 *Source: Regulation (EU) 2023/2854 of 13 December 2023 (Data Act), OJ L of 22 December 2023, Articles 2, 3, 4, 7 and 50; European Commission, Frequently Asked Questions on the Data Act, version 1.4 of 22 January 2026.*

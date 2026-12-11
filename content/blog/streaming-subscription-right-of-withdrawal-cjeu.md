@@ -44,8 +44,8 @@ A business selling consumers a subscription to an online service (streaming, an 
 
 **Key takeaways**
 
-A streaming subscription with a dynamic, personalised offering is a digital service: the subscriber keeps the 14-day right of withdrawal, and the trader can only claim compensation for what has already been supplied. It is for the national courts to apply that test to each offering.
+A streaming subscription with a dynamic, personalised offering is a digital service: the 14-day right of withdrawal remains, and the trader can only claim compensation for what has already been supplied.
 
-Do you offer an online subscription service and want your terms and conditions reviewed? Please do not hesitate to contact us.
+A business that offers an online subscription service can contact us to have its terms and conditions reviewed.
 
 *Source: CJEU, 9 July 2026, Case C-234/25; Directive 2011/83/EU of 25 October 2011, Articles 2, 14 and 16; Belgian Code of Economic Law, Articles VI.46 to VI.53.*

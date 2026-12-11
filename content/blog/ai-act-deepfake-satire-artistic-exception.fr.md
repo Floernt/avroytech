@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Satire, fiction, création : l'AI Act allège le signalement des hypertrucages sans le supprimer. Ce que la Commission exige pour en bénéficier, avec exemples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.fr.png"
 ---
-Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 (AI Act). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, plus étroits qu'une lecture rapide ne le laisse penser.
+Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 (AI Act). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
 
 **Ce qu'est un hypertrucage**
 
@@ -39,8 +39,8 @@ Une entreprise qui produit des contenus humoristiques ou créatifs avec l'IA peu
 
 **Ce qu'il faut retenir**
 
-La satire et la fiction n'exemptent pas du signalement des hypertrucages : elles permettent de l'adapter pour ne pas gâcher l'œuvre. Ce bénéfice suppose que le caractère satirique, artistique ou fictif soit évident pour le public visé, et la Commission l'interprète strictement.
+Le signalement d'un hypertrucage reste dû même pour une œuvre satirique ou fictive, sous une forme adaptée à l'œuvre. Le régime allégé suppose que ce caractère soit manifeste pour le public visé, ce que la Commission apprécie strictement.
 
-Vous produisez ou diffusez des contenus générés par IA à visée humoristique ou créative ? N'hésitez pas à nous contacter.
+Une entreprise qui produit ou diffuse des contenus générés par IA à visée humoristique ou créative peut nous contacter.
 
 *Source : règlement (UE) 2024/1689, articles 2, § 10, 3, point 60, 50, §§ 4 et 5, et 99 ; Communication de la Commission, lignes directrices relatives aux obligations de transparence de l'article 50 du règlement (UE) 2024/1689, JO C/2026/6005 du 12 novembre 2026, points 5, 19, 113 à 124, 141 à 143, 151 et 152.*

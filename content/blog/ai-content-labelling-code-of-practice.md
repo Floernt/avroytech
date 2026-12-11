@@ -43,8 +43,8 @@ Before signing, check your role (provider, deployer or both) and compare your cu
 
 **Key takeaways**
 
-Signatories are supervised on their compliance with the code and can rely on their commitments as a mitigating factor; in return, they accept all the measures of the section signed, some of which are more specific than the text of Article 50.
+The code is voluntary, but signatories are supervised on compliance with it and accept every measure in the section they sign, some of which are more specific than Article 50. A non-signatory must demonstrate compliance by other means.
 
-Are you wondering whether signing the code makes sense for your business? Do not hesitate to contact us.
+To decide whether to sign the code, contact us.
 
 *Sources: Regulation (EU) 2024/1689 of 13 June 2024, Articles 50 and 99; Code of Practice on Transparency of AI-generated Content, final version of 10 June 2026; Commission opinion on the assessment of the code, 8 July 2026; Commission guidelines on Article 50, C/2026/6005, OJ C of 12 November 2026, points 146 to 149.*

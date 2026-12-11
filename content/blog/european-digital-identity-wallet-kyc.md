@@ -41,8 +41,8 @@ Map your identification journeys: do you require strong authentication, by legal
 
 **Key takeaways**
 
-24 December 2026 is a deadline for the Member States. For private businesses subject to strong authentication, the obligation to accept the wallet arrives on 24 December 2027, and the AMLR makes it a recognised means of identity verification from 10 July 2027.
+24 December 2026 is the deadline for the Member States. For private businesses subject to strong authentication, accepting the wallet becomes mandatory on 24 December 2027, and the AMLR recognises it as a means of verifying identity from 10 July 2027.
 
-Are you preparing your onboarding and due diligence procedures for 2027? Please do not hesitate to contact us.
+A business preparing its onboarding and due diligence procedures for 2027 can contact us.
 
 *Sources: Regulation (EU) 2024/1183 of 11 April 2024, OJ L of 30 April 2024, Articles 5a, 5b and 5f of Regulation (EU) No 910/2014; Commission Implementing Regulations (EU) 2024/2977, 2024/2979, 2024/2980, 2024/2981 and 2024/2982 of 28 November 2024, OJ L of 4 December 2024; Regulation (EU) 2024/1624 of 31 May 2024, Article 22; Belgian Chamber of Representatives, DOC 56 0856/030 (24 April 2025).*

@@ -27,7 +27,7 @@ Aucune autorisation belge n'est donc nécessaire.
 
 Une entreprise d'un pays tiers ne peut servir un client établi dans l'Union que si celui-ci la sollicite de sa propre initiative exclusive (article 61, § 1er). Dès qu'elle démarche des clients dans l'Union, par quelque moyen de communication que ce soit, cette exception tombe, et une clause contractuelle affirmant le contraire n'y change rien.
 
-La période transitoire est par ailleurs close. L'article 143, § 3, permettait aux prestataires qui fournissaient leurs services avant le 30 décembre 2024 de les poursuivre jusqu'au 1er juillet 2026 au plus tard. La Belgique n'a pas réduit cette durée de 18 mois : depuis le 1er juillet 2026, un agrément est exigé. Le registre de l'AEMF des prestataires non conformes mentionne d'ailleurs six entités signalées par la FSMA, par des décisions du 29 juin 2026.
+La période transitoire est close. L'article 143, § 3, permettait aux prestataires qui fournissaient leurs services avant le 30 décembre 2024 de les poursuivre jusqu'au 1er juillet 2026 au plus tard. La Belgique n'a pas réduit cette durée de 18 mois : depuis le 1er juillet 2026, un agrément est exigé. Le registre de l'AEMF des prestataires non conformes mentionne six entités signalées par la FSMA, par des décisions du 29 juin 2026.
 
 **Ce que cela change pour une entreprise belge**
 
@@ -45,8 +45,8 @@ Pour une entreprise qui travaille avec un prestataire crypto (une banque, une fi
 
 **Ce qu'il faut retenir**
 
-Au 10 décembre 2026, aucun PSCA n'était agréé en Belgique, et les services sur crypto-actifs proposés aux Belges reposaient sur le passeport d'autres États membres ou sur la notification d'entités financières déjà réglementées. Le registre de l'AEMF permet de suivre l'évolution.
+Au 10 décembre 2026, aucun PSCA n'était agréé en Belgique : les services proposés aux Belges reposaient sur le passeport d'autres États membres ou sur la notification d'entités financières déjà réglementées. L'agrément d'un prestataire et ses pays de prestation se vérifient au registre intermédiaire MiCA de l'AEMF.
 
-Vous proposez des services sur crypto-actifs en Belgique ou travaillez avec un prestataire ? N'hésitez pas à nous contacter.
+Si vous proposez des services sur crypto-actifs en Belgique ou travaillez avec un prestataire, écrivez-nous.
 
 *Sources : règlement (UE) 2023/1114 du 31 mai 2023 sur les marchés de crypto-actifs, articles 59, 60, 61, 63, 65 et 143 ; loi du 11 décembre 2025 mettant en œuvre le règlement (UE) 2023/1114 ; FSMA, communiqué du 25 juin 2026 et liste des prestataires de services sur crypto-actifs belges agréés (vérifiée le 4 décembre 2026) ; AEMF, registre intermédiaire MiCA (mise à jour du 3 décembre 2026).*

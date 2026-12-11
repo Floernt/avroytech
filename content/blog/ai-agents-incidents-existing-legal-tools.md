@@ -37,8 +37,8 @@ For each AI agent or system deployed, check three points: who can stop it, what 
 
 **Key takeaways**
 
-In the face of the 2026 incidents, the law is not powerless: Article 50, the GDPR and the obligations for models with systemic risk already apply. The postponement concerns high-risk systems, until 2 December 2027 for Annex III and 2 August 2028 for Annex I.
+Article 50 of the AI Act, the GDPR and the obligations for models with systemic risk already apply. The postponement concerns high-risk systems: 2 December 2027 for Annex III and 2 August 2028 for Annex I.
 
-Are you deploying AI agents and would like to set a framework for their use? Do not hesitate to contact us.
+A business that deploys AI agents and wants to set a framework for their use can contact us.
 
 *Source: Regulation (EU) 2024/1689 of 13 June 2024, Articles 2, 14, 26, 50, 55 and 113; Regulation (EU) 2026/1744 of 8 July 2026, OJ L of 24 July 2026, Article 1, points 39 and 40; Regulation (EU) 2016/679 (GDPR), Articles 22 and 33; Charter of Fundamental Rights of the European Union, Article 52; UN News, 23 September 2026; Hugging Face, 16 July 2026; OpenAI, 21 July 2026; Agencia Española de Protección de Datos, 14 September 2026.*

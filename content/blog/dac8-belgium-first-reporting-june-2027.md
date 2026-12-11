@@ -38,8 +38,8 @@ As regards individuals, the NBB states that a Belgian resident need only report 
 
 **Key takeaways**
 
-The first DAC8 report by providers linked to Belgium is due to the FPS Finance by 30 June 2027, for 2026 transactions. Since 1 December 2026, providers governed by Belgian law or established in Belgium through a branch have also reported their clients' crypto-asset accounts to the NBB's CPC, a separate obligation.
+The first DAC8 report by providers linked to Belgium, for 2026 transactions, is due to the FPS Finance by 30 June 2027. Reporting clients' crypto-asset accounts to the NBB's CPC, required since 1 December 2026 of providers governed by Belgian law or established in Belgium through a branch, is a separate obligation.
 
-Are you a crypto-asset service provider preparing your first report? Feel free to contact us.
+A crypto-asset service provider preparing its first DAC8 report can contact us.
 
 *Sources: Council Directive (EU) 2023/2226 of 17 October 2023 (Directive 2011/16/EU, Article 8ad and Annex VI); Belgian Law of 16 March 2026 (Moniteur belge, 1 April 2026), inserting, among others, Articles 326/12 to 326/18 CIR 92; Belgian Chamber, DOC 56 1249/001 and 006; FPS Finance, CARF - DAC8 presentation page; Law of 18 December 2025 laying down miscellaneous provisions (Moniteur belge, 30 December 2025), Articles 106 to 110; Royal Decree of 29 September 2026 amending the Royal Decree of 7 April 2019 on the operation of the CPC (Moniteur belge, 13 October 2026); NBB, FAQ on foreign accounts.*

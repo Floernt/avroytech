@@ -27,7 +27,7 @@ L'exposé des motifs cite comme mesures existantes la restriction d'accès, des 
 
 **Le prix du refus**
 
-Le nouvel article 6.46 du Code civil présume le défaut du produit lorsque l'opérateur économique ne divulgue pas les éléments de preuve pertinents conformément à l'article 877/1 (§ 2, 1°). Le défendeur peut renverser cette présomption (§ 5). Un refus motivé par la confidentialité peut ainsi coûter plus cher qu'une production sous protection.
+Le nouvel article 6.46 du Code civil présume le défaut du produit lorsque l'opérateur économique ne divulgue pas les éléments de preuve pertinents conformément à l'article 877/1 (§ 2, 1°). Le défendeur peut renverser cette présomption (§ 5).
 
 **Le champ d'application dans le temps**
 
@@ -43,8 +43,8 @@ Un fabricant ou un intégrateur de produits numériques a intérêt à organiser
 
 **Ce qu'il faut retenir**
 
-Dès la publication de la loi, l'article 877/1 permettra au juge d'imposer la production de preuves techniques dans les litiges relatifs aux produits défectueux mis sur le marché depuis le 9 décembre 2026. Le secret d'affaires sera protégé par les mesures que le juge ordonnera, et un refus de produire fera présumer le défaut. Voir aussi [le nouveau régime de responsabilité du fait des produits](/fr/blog/product-liability-software-ai-belgium/).
+Dès la publication de la loi, l'article 877/1 permettra au juge d'ordonner la production de preuves techniques dans les litiges relatifs aux produits défectueux mis sur le marché depuis le 9 décembre 2026, et un refus de produire fera présumer le défaut. Voir aussi [le nouveau régime de responsabilité du fait des produits](/fr/blog/product-liability-software-ai-belgium/).
 
-Vous souhaitez préparer votre documentation technique à une demande de production ? N'hésitez pas à nous contacter.
+Un fabricant qui prépare sa documentation technique à une demande de production peut nous contacter.
 
 *Source : Chambre des représentants, DOC 56 1784/001 (projet de loi et exposé des motifs, 16 octobre 2026), 1784/004 (amendements) et 1784/006 (texte adopté en deuxième lecture par la commission de la Justice, 2 décembre 2026) ; directive (UE) 2024/2853 du 23 octobre 2024, article 9 et considérants 42 et 43.*

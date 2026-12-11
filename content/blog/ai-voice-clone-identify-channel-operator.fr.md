@@ -39,8 +39,8 @@ Conserver la preuve avant tout : captures, liens, dates, et idéalement un const
 
 **Ce qu'il faut retenir**
 
-Un juge peut contraindre une plateforme à révéler qui exploite la voix clonée d'une personne, à condition que l'action envisagée soit plausible et la mesure proportionnée. En Belgique, la demande s'appuie sur le Code judiciaire et s'inscrit dans le cadre de l'article 10 du DSA. L'action qui suit peut reposer sur la vie privée et le RGPD ; le fondement des droits voisins reste incertain.
+Un juge peut ordonner à une plateforme de révéler l'identité de celui qui exploite une voix clonée, si l'action envisagée n'est pas manifestement vouée à l'échec et si la mesure est proportionnée. En Belgique, la demande passe par le Code judiciaire (articles 584 et 877) et s'inscrit dans l'article 10 du DSA.
 
-Votre voix ou votre image est utilisée sans autorisation dans des contenus générés par IA ? N'hésitez pas à nous contacter.
+Une personne dont la voix ou l'image circule sans autorisation dans des contenus générés par IA peut nous écrire pour préparer la demande d'identification.
 
 *Source : tribunal judiciaire de Paris, ordonnance de référé du 2 juillet 2026, RG n° 26/53258 ; règlement (UE) 2022/2065, articles 10 et 16 ; règlement (UE) 2024/1689, article 50, paragraphe 4 ; Code judiciaire, articles 584 et 877 ; Code de droit économique, articles XI.174 et XI.205.*

@@ -26,7 +26,7 @@ The communication states that it changes neither the obligations nor the deadlin
 
 **What this changes for directors**
 
-The Law does not target the entity alone. Its management bodies approve the risk-management measures, oversee their implementation and are liable for infringements of Article 30 by the entity; their members must follow training (Article 31). Persons who represent the entity or exercise control over it are liable for failures in their duty to ensure compliance with the Law (Article 61).
+The Law also targets those who run the entity. Its management bodies approve the risk-management measures, oversee their implementation and are liable for infringements of Article 30 by the entity; their members must follow training (Article 31). Persons who represent the entity or exercise control over it are liable for failures in their duty to ensure compliance with the Law (Article 61).
 
 Administrative fines for an essential entity may reach EUR 10,000,000 or 2% of total worldwide annual turnover, whichever is higher (Article 59, point 5). If the measures required are not taken within the time limit set, the authority may also temporarily prohibit a manager from exercising managerial responsibilities in the entity (Article 60).
 
@@ -44,6 +44,6 @@ An essential entity has every reason to check its position under Articles 22 and
 
 18 April 2027 remains the statutory deadline for the final compliance level for essential entities identified as soon as the Law entered into force. The tolerance announced by the CCB until 18 April 2028 rests on a documented remediation plan, preferably backed by the important level, and does not change the law.
 
-Are you an essential entity or a provider to one and would you like to review your NIS2 obligations? Do not hesitate to contact us.
+An essential entity, or a service provider to one, preparing for the 18 April 2027 deadline can contact us.
 
 *Source: Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security (Belgian Official Gazette, 17 May 2024), Articles 30, 31, 39 and 59 to 61; Royal Decree of 9 June 2024 implementing the Law of 26 April 2024 (Belgian Official Gazette, 24 June 2024), Articles 4 to 8, 22 and 23; CCB, inspection service, communication to NIS2 essential entities (August 2026).*

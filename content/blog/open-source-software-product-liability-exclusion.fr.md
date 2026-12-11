@@ -19,7 +19,7 @@ Selon le considérant 14, développer un logiciel libre, y contribuer ou le publ
 
 La directive s'applique en revanche lorsque le logiciel est fourni contre un prix, ou contre des données à caractère personnel utilisées à d'autres fins que la seule amélioration de sa sécurité, de sa compatibilité ou de son interopérabilité. La gratuité ne suffit donc pas : la mise à disposition sur le marché vise toute fourniture « à titre onéreux ou gratuit » dans le cadre d'une activité commerciale (article 4, point 7).
 
-Certaines situations restent ouvertes. Prenons l'éditeur qui publie gratuitement une version communautaire de son logiciel et vend, à côté, une version entreprise ou un contrat d'assistance. Une première lecture s'en tient aux deux critères du considérant 14 : sans prix ni collecte de données à d'autres fins, la version gratuite resterait hors du régime. Une seconde lecture considère que cette version sert l'activité commerciale de l'éditeur et relève donc de la directive. Au 10 décembre 2026, ni la Cour de justice ni une juridiction belge n'avaient tranché.
+Certaines situations restent ouvertes. Un éditeur publie gratuitement une version communautaire de son logiciel et vend, à côté, une version entreprise ou un contrat d'assistance. Une première lecture s'en tient aux deux critères du considérant 14 : sans prix ni collecte de données à d'autres fins, la version gratuite resterait hors du régime. Une seconde lecture considère que cette version sert l'activité commerciale de l'éditeur et relève donc de la directive. Au 10 décembre 2026, ni la Cour de justice ni une juridiction belge n'avaient tranché.
 
 **Le logiciel libre intégré dans un produit**
 
@@ -41,6 +41,6 @@ L'éditeur qui publie lui-même du logiciel libre a intérêt à distinguer ce q
 
 Lorsqu'un logiciel libre est intégré dans un produit vendu, c'est le fabricant de ce produit qui répond de ses défauts envers la victime. L'exclusion ne protège que le développeur qui agit hors de toute activité commerciale.
 
-Vous intégrez ou publiez des logiciels libres et souhaitez mesurer votre exposition ? N'hésitez pas à nous contacter.
+Une entreprise qui intègre un logiciel libre dans son produit, ou qui publie elle-même du logiciel libre, peut nous contacter.
 
 *Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, articles 2, 3 et 4 et considérants 14 et 15 ; Chambre des représentants, DOC 56 1784/001 (projet de loi) et 1784/006 (texte adopté en commission, 2 décembre 2026) ; règlement (UE) 2024/2847 du 23 octobre 2024, articles 3, 13, 24 et 71.*

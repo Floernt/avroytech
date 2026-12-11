@@ -38,8 +38,8 @@ On 18 February 2026, the AEPD published guidance on agentic AI from a data prote
 
 **Key takeaways**
 
-A data breach carried out by an AI agent is still a breach within the meaning of the GDPR, with the same notification deadlines and the same documentation duty. In its blog post of 14 September 2026, the AEPD presented the facts as still to be analysed and was careful not to see a trend in them. The case illustrates the speed of such attacks, which detection and notification procedures must be able to keep up with.
+A data breach carried out by an AI agent is notified like any other: to the supervisory authority within 72 hours unless it is unlikely to result in a risk (Article 33 GDPR) and, for an entity covered by NIS2, with an early warning to the CCB within 24 hours.
 
-Would you like to check your data breach procedure or set a framework for the use of AI agents? Feel free to contact us.
+To review a data breach procedure or set a framework for the use of AI agents, contact us.
 
 *Source: AEPD, blog post of 14 September 2026, "Primera notificación de una brecha de datos personales causada por un ataque ejecutado mediante un agente de IA"; Regulation (EU) 2016/679, Articles 4 and 32 to 35; Directive (EU) 2022/2555, Article 23; Belgian Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security.*

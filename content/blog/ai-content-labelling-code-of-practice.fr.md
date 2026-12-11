@@ -43,8 +43,8 @@ Avant de signer, vérifiez votre rôle (fournisseur, déployeur ou les deux) et 
 
 **Ce qu'il faut retenir**
 
-Le signataire est contrôlé sur le respect du code et peut faire valoir ses engagements comme circonstance atténuante ; en contrepartie, il accepte l'ensemble des mesures de la section signée, dont certaines sont plus précises que le texte de l'article 50.
+Le code est volontaire, mais le signataire est contrôlé sur son respect et accepte toutes les mesures de la section qu'il signe, dont certaines sont plus précises que l'article 50. Le non-signataire doit démontrer sa conformité par d'autres moyens.
 
-Vous vous demandez s'il est opportun de signer le code pour votre activité ? N'hésitez pas à nous contacter.
+Pour décider s'il convient de signer le code, contactez-nous.
 
 *Sources : règlement (UE) 2024/1689 du 13 juin 2024, articles 50 et 99 ; code de bonnes pratiques sur la transparence des contenus générés par l'IA, version finale du 10 juin 2026 ; avis de la Commission sur l'évaluation du code, 8 juillet 2026 ; lignes directrices de la Commission sur l'article 50, C/2026/6005, JO C du 12 novembre 2026, points 146 à 149.*

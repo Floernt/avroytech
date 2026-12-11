@@ -11,7 +11,7 @@ Au 10 décembre 2026, la proposition en était au stade préparatoire au Parleme
 
 **Ce qui s'applique déjà**
 
-La publicité déguisée est déjà interdite en Belgique. Le livre VI du Code de droit économique qualifie d'omission trompeuse le fait de ne pas indiquer son intention commerciale lorsqu'elle ne ressort pas du contexte (article VI.99, § 2) et répute trompeur en toutes circonstances le fait de donner l'impression de ne pas agir à des fins professionnelles ou de se présenter faussement comme consommateur (article VI.100, 22°). Le règlement sur les services numériques (DSA) impose en outre aux plateformes en ligne d'offrir à leurs utilisateurs une fonctionnalité pour déclarer qu'un contenu constitue une communication commerciale (article 26, § 2).
+La publicité déguisée est déjà interdite en Belgique. Le livre VI du Code de droit économique qualifie d'omission trompeuse le fait de ne pas indiquer son intention commerciale lorsqu'elle ne ressort pas du contexte (article VI.99, § 2) et répute trompeur en toutes circonstances le fait de donner l'impression de ne pas agir à des fins professionnelles ou de se présenter faussement comme consommateur (article VI.100, 22°). Le règlement sur les services numériques (DSA) impose aussi aux plateformes en ligne d'offrir à leurs utilisateurs une fonctionnalité pour déclarer qu'un contenu constitue une communication commerciale (article 26, § 2).
 
 **Une définition et une mention obligatoire**
 
@@ -41,8 +41,8 @@ Sans attendre l'adoption du texte, l'obligation d'indiquer l'intention commercia
 
 **Ce qu'il faut retenir**
 
-La proposition fixerait la manière de signaler une collaboration commerciale, protégerait les mineurs, fermerait le marketing d'influence aux produits interdits de publicité ou dangereux et rendrait la marque ou l'agence responsable du respect de ces règles. Sa version finale dépendra des négociations.
+La proposition imposerait de signaler dès le début toute collaboration commerciale par la mention « publicité » ou « collaboration commerciale », et rendrait la marque ou l'agence responsable du respect de ces règles par le créateur. Elle n'est pas adoptée : sa version finale dépendra des négociations.
 
-Vous travaillez avec des créateurs de contenu et souhaitez revoir vos contrats ou vos campagnes ? N'hésitez pas à nous contacter.
+Pour revoir vos contrats et vos campagnes avec des créateurs de contenu, contactez-nous.
 
 *Sources : proposition de règlement « Digital Fairness Act », COM(2026) 1100 final du 11 novembre 2026, procédure 2026/0356(COD), articles 3, 7, 11, 35 et 40 et considérants 54 et 56 ; règlement (UE) 2022/2065, article 26, § 2 ; Code de droit économique, articles VI.99 et VI.100.*

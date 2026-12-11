@@ -43,8 +43,8 @@ An AI developer scanning books in Belgium cannot rely on the US rule: each repro
 
 **Key takeaways**
 
-Buying and reselling second-hand books in bulk is lawful. Scanning them without permission to train a model is allowed only within the limits of the text and data mining exception, and the outcome of the disputes over model training remains uncertain. The destruction of the copies largely falls outside copyright, but the export of valuable old books remains subject to a licence.
+Buying and reselling second-hand books in bulk is lawful. Scanning them to train a model is allowed only within the limits of the text and data mining exception, and the export of valuable old books remains subject to a licence.
 
-Are you a publisher, bookseller or AI developer with questions about these practices? Feel free to contact us.
+A publisher wishing to express its text and data mining reservation, a bookseller preparing a bulk export sale or an AI developer scanning books can contact us.
 
 *Source: U.S. District Court, N.D. California, order of 23 June 2025, No. C 24-05417 WHA, and order of 25 June 2025, No. 23-cv-03417-VC; Belgian Code of Economic Law, Articles XI.165 and XI.190; Directive (EU) 2019/790, Article 4; Regulation (EU) 2024/1689, Article 53; Council Regulation (EC) No 116/2009 of 18 December 2008; French Community decree of 17 March 2022.*

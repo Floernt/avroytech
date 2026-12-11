@@ -45,8 +45,8 @@ In Belgium, as at 10 December 2026, official sources entrusted the coordination 
 
 **Key takeaways**
 
-26 March 2027 mainly puts in place the authorities and the Commission's tools. The obligations of EHR system manufacturers and patients' rights follow in 2029 and 2031 depending on the data categories, and secondary access, useful for training AI models, opens only in 2029.
+26 March 2027 puts in place the authorities and the Commission's tools; the obligations of EHR system manufacturers and patients' rights follow in 2029 and 2031 depending on the data categories, and secondary access, useful for training AI models, opens only in 2029.
 
-Are you developing health software or an AI model trained on health data? Feel free to contact us.
+To place health software or an AI model trained on health data within this timeline, contact us.
 
 *Source: Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space, OJ L of 5 March 2025, Articles 2, 19, 25, 26, 28, 53 to 55, 70, 73, 75, 99 and 105.*

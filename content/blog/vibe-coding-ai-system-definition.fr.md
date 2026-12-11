@@ -39,8 +39,8 @@ L'examen porte sur le logiciel lui-même : infère-t-il quelque chose lorsqu'il 
 
 **Ce qu'il faut retenir**
 
-La position de l'AP sur les modèles appris à partir de données trouve un appui dans les lignes directrices. Son extension au code écrit avec une IA restait discutée au 10 décembre 2026. L'entreprise qui définit elle-même les règles de ses logiciels et en garde la trace est la mieux placée pour défendre leur qualification.
+Selon l'AP, un logiciel écrit avec un assistant de programmation peut être un système d'IA ; au 10 décembre 2026, ni une juridiction ni la Commission n'avaient tranché. Le risque est plus net si le logiciel appelle un modèle en fonctionnement ou si le développeur laisse le modèle choisir les règles.
 
-Vous développez des outils avec un assistant de programmation et vous vous interrogez sur leur qualification ? N'hésitez pas à nous contacter.
+Une équipe qui développe ses outils avec un assistant de programmation peut nous contacter pour déterminer si l'un d'eux est un système d'IA.
 
 *Sources : règlement (UE) 2024/1689 (AI Act), articles 3 et 6, annexe III, considérant 12 ; règlement (UE) 2026/1744, article 1er, point 40 ; règlement (UE) 2016/679, article 4 ; lignes directrices de la Commission C(2025) 5053 du 29 juillet 2025 ; COM(2021) 206, annexe I ; iBestuur, « AP: 'Meer systemen vallen onder de AI-verordening dan je denkt' », 25 novembre 2026.*

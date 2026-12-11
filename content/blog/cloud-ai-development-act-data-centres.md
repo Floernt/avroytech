@@ -41,6 +41,6 @@ An operator or investor preparing a project would do well to follow the legislat
 
 The proposal creates acceleration zones, an aggregated baseline permit per zone, a procedure capped at 12 months and a single information point. In Belgium, its implementation would run largely through the Regions.
 
-Are you preparing a data centre or cloud services project? Feel free to contact us.
+An operator or investor preparing a data centre or cloud services project can contact us to place the project in light of the proposal.
 
 *Sources: European Commission, proposal for a "Cloud and AI Development Act" regulation, COM(2026) 502 of 3 June 2026, procedure 2026/0138(COD), Articles 10 to 15 and 48, and financial statement; European Parliament, Legislative Observatory, procedure file 2026/0138(COD); Directive (EU) 2023/1791, Article 12; Delegated Regulation (EU) 2024/1364; Special Law on Institutional Reform of 8 August 1980, Article 6.*

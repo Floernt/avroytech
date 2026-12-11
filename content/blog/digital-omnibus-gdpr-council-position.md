@@ -39,8 +39,8 @@ Do not change your cookie banner, your notification procedure or your data-shari
 
 **Key takeaways**
 
-The Council keeps the definition of personal data, frames pseudonymisation, widens the consent exceptions for certain cookies and raises the threshold for breach notification. None of this applies before the regulation is adopted and the transitional periods have expired.
+Nothing changes until the regulation is adopted and applicable: notification within 72 hours and consent for non-essential cookies remain the rule. Under the Council's text, the notification threshold would become high risk, with a 96-hour deadline, 18 months after the regulation enters into force.
 
-Would you like to assess the effect of these changes on your data processing? Do not hesitate to contact us.
+A business that wants to assess the effect of these changes on its data processing can contact us.
 
 *Sources: proposal for a "Digital Omnibus" regulation, COM(2025) 837 of 19 November 2025, procedure 2025/0360(COD); Council of the European Union, mandate for negotiations with the European Parliament, document 14756/26 of 22 October 2026; Regulation (EU) 2016/679, Articles 4, 6, 9, 21, 33 and 34; Directive 2002/58/EC, Article 5(3).*

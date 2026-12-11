@@ -29,7 +29,7 @@ Au 10 décembre 2026, la gestion algorithmique n'avait pas d'équivalent aussi d
 
 Depuis l'arrêt *Faccini Dori* (C-91/92, 14 juillet 1994), la Cour de justice juge qu'en l'absence de transposition, un particulier ne peut pas invoquer une directive contre un autre particulier. Tant que la directive n'est pas transposée, un travailleur ne peut donc pas opposer l'article 10 ou l'article 11 à une plateforme privée comme s'ils étaient des règles belges.
 
-La directive produit pourtant des effets. Le juge belge doit interpréter le droit national, autant que possible, à la lumière de son texte et de sa finalité, sans aller jusqu'à une lecture contraire à la loi. L'État qui ne transpose pas s'expose en outre à une action en responsabilité. La mesure dans laquelle un juge s'appuiera sur la directive pour lire l'article 337/3 ou le RGPD reste incertaine.
+La directive produit pourtant des effets. Le juge belge doit interpréter le droit national, autant que possible, à la lumière de son texte et de sa finalité, sans aller jusqu'à une lecture contraire à la loi. L'État qui ne transpose pas s'expose à une action en responsabilité. La mesure dans laquelle un juge s'appuiera sur la directive pour lire l'article 337/3 ou le RGPD reste incertaine.
 
 > Exemple (fictif et simplifié) : une plateforme de livraison active à Bruxelles désactive automatiquement le compte d'un coursier indépendant dont la note moyenne passe sous un seuil. Au 10 décembre 2026, aucune loi belge n'imposait qu'une personne prenne cette décision. Le coursier peut toutefois contester son statut sur la base de l'article 337/3 et invoquer l'article 22 du RGPD contre une décision entièrement automatisée qui l'affecte de manière significative. Une fois la directive transposée, la désactivation devra être décidée par un être humain et motivée par écrit.
 
@@ -44,8 +44,8 @@ Une plateforme active en Belgique peut dès maintenant :
 
 **Ce qu'il faut retenir**
 
-La directive 2024/2831 devait être transposée au 2 décembre 2026 et ne l'était pas au 10 décembre 2026, date de rédaction de cet article. La présomption belge de l'article 337/3 s'applique depuis 2023, à côté des présomptions sectorielles que les juridictions du travail appliquent déjà. À cette date, les règles de gestion algorithmique attendaient la loi belge, ce qui n'empêche ni le RGPD de s'appliquer, ni le juge de lire le droit belge à la lumière de la directive.
+La directive 2024/2831 devait être transposée au 2 décembre 2026 et ne l'était pas au 10 décembre 2026. En attendant la loi belge, la présomption de l'article 337/3 s'applique depuis 2023, le RGPD continue de s'appliquer, et le juge peut lire le droit belge à la lumière de la directive.
 
-Vous exploitez une plateforme ou y recourez pour organiser du travail ? N'hésitez pas à nous contacter.
+Une plateforme, ou une entreprise qui y recourt pour organiser du travail, peut nous contacter.
 
 *Source : directive (UE) 2024/2831 du 23 octobre 2024, JO L du 11 novembre 2024 ; loi-programme (I) du 27 décembre 2006, articles 337/1 à 337/3 ; C.T. Bruxelles, 13 juin 2025, R.G. 2023/AB/119 et 2023/AB/191 ; C.J.C.E., 14 juillet 1994, Faccini Dori, C-91/92.*

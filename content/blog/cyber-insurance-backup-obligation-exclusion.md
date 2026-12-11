@@ -41,8 +41,8 @@ It is then useful to document what is actually done (backup frequency, storage l
 
 **Key takeaways**
 
-Cyber insurance covers only within the limits of the security obligations it imposes. Under Belgian law, the way those obligations are worded (exclusion, forfeiture or gross fault) changes what the insurer has to prove and can make the difference between compensation and refusal.
+Cyber insurance covers only within the limits of the security obligations it imposes. Under Belgian law, the way those obligations are worded (exclusion, forfeiture or gross fault) changes what the insurer has to prove.
 
-Would you like your cyber policy or IT contracts reviewed? Do not hesitate to contact us.
+To have the security obligations in your cyber policy analysed, send us the policy.
 
 *Source: Lyon Judicial Court (tribunal judiciaire), 20 August 2026, No 22/10048; Law of 4 April 2014 on insurance, Articles 56, 62 and 65; Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security, Article 30.*

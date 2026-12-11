@@ -43,6 +43,6 @@ Une entreprise qui intègre un chatbot vérifie comment le système obtient les 
 
 Pour l'avocat général, le droit voisin des éditeurs est en jeu lorsque le chatbot reprend de manière reconnaissable la forme d'expression des articles, et non les seuls faits. La Cour devra aussi dire ce que vaut le silence de l'éditeur.
 
-Vous êtes éditeur ou vous intégrez de l'IA générative dans vos services ? N'hésitez pas à nous contacter.
+Un éditeur de presse, ou une entreprise qui intègre de l'IA générative dans ses services, peut nous contacter.
 
 *Source : CJUE, aff. C-250/25, conclusions de l'avocat général M. Szpunar du 3 novembre 2026 (communiqué de presse n° 155/26) ; CJUE, aff. C-806/26, demande du Pécsi Törvényszék (Hongrie) du 20 juillet 2026, JO C/2026/5481 du 3 novembre 2026 ; directive (UE) 2019/790, articles 4 et 15 ; Code de droit économique, articles XI.216/1 à XI.216/3 et XI.217, 19°.*

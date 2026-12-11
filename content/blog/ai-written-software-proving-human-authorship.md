@@ -41,8 +41,8 @@ Adopt a policy on the use of coding assistants. Keep the conversation histories 
 
 **Key takeaways**
 
-The Antwerp decision of 4 November 2026 dismisses the claim because the code was not produced and adds, as a remark, that the party relying on its rights will have to demonstrate the human contribution to the code and how it acquired the rights. That proof is built during development.
+A party relying on copyright in software must be able to show the human contribution to the code and how it acquired the rights, as the president of the Antwerp Enterprise Court remarked in passing on 4 November 2026. Version control and assignment agreements supply the evidence.
 
-Are you developing software with AI and looking to secure your rights? Feel free to contact us.
+A business that develops its software with AI can contact us to check that its chain of title is documented.
 
 *Source: President of the Antwerp Enterprise Court (cessation), 4 November 2026, unpublished, reported on ictrechtswijzer.be; Belgian Code of Economic Law, Articles XI.167, XI.170, XI.294 to XI.296; Directive 2009/24/EC; CJEU, C-5/08 and C-145/10; Regulation (EU) 2024/2847, Annex I, Part II, and Article 71; Regulation (EU) 2024/1689, Articles 11 and 12.*

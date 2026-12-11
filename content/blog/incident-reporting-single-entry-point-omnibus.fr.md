@@ -16,7 +16,7 @@ Plusieurs actes de l'Union imposent de notifier le même événement à des auto
 - l'incident majeur lié aux TIC à son autorité compétente si elle est une entité financière soumise à DORA (article 19 du règlement (UE) 2022/2554) ;
 - et, pour un prestataire de services de confiance ou une entité critique, les incidents prévus par le règlement eIDAS (n° 910/2014) ou par la directive (UE) 2022/2557.
 
-Chaque texte a ses seuils, ses délais et ses formulaires. Les fabricants de produits numériques utilisent en outre, depuis le 11 septembre 2026, la plateforme unique de signalement de l'ENISA prévue par le Cyber Resilience Act (règlement (UE) 2024/2847).
+Chaque texte a ses seuils, ses délais et ses formulaires. Depuis le 11 septembre 2026, les fabricants de produits numériques utilisent aussi la plateforme unique de signalement de l'ENISA prévue par le Cyber Resilience Act (règlement (UE) 2024/2847).
 
 **La proposition de la Commission : un point unique européen**
 
@@ -34,7 +34,7 @@ L'obligation de notifier par le point d'entrée national s'appliquerait 30 mois 
 
 **Ce qui ne change pas**
 
-Le guichet unifie le canal, pas les obligations. Chaque texte garde ses critères et ses délais, sous réserve des modifications propres au RGPD (seuil de risque élevé et délai de 96 heures dans le texte du Conseil). Au 10 décembre 2026, le Parlement européen n'avait pas arrêté sa position, et le règlement n'était pas adopté : le texte final peut encore s'écarter du mandat du Conseil.
+Le guichet ne modifie que le canal de notification. Chaque texte garde ses critères et ses délais, sous réserve des modifications propres au RGPD (seuil de risque élevé et délai de 96 heures dans le texte du Conseil). Au 10 décembre 2026, le Parlement européen n'avait pas arrêté sa position, et le règlement n'était pas adopté : le texte final peut encore s'écarter du mandat du Conseil.
 
 > Exemple simplifié et fictif : une société liégeoise de services informatiques, entité importante au sens de NIS2, découvre un vendredi qu'un rançongiciel a chiffré ses serveurs et exfiltré les données de ses clients. Aujourd'hui, elle adresse une alerte précoce au CCB dans les 24 heures et notifie la violation à l'APD dans les 72 heures, par deux procédures distinctes. Si le texte du Conseil est adopté, elle pourrait, après le délai de 30 mois, déposer ses notifications par le point d'entrée belge, qui les acheminerait vers chacune des deux autorités, selon leurs délais respectifs.
 
@@ -46,6 +46,6 @@ En attendant, une entreprise a intérêt à cartographier les textes qui s'appli
 
 La Commission voulait un point de notification unique géré par l'ENISA ; le Conseil préfère des points d'entrée nationaux, utilisés 30 mois après l'entrée en vigueur du règlement. Dans les deux cas, les obligations de fond et les autorités compétentes restent celles de chaque texte.
 
-Vous souhaitez organiser vos procédures de notification d'incidents ? N'hésitez pas à nous contacter.
+Une entreprise soumise à plusieurs obligations de notification d'incident peut nous contacter pour organiser ses procédures.
 
 *Sources : proposition de règlement « omnibus numérique », COM(2025) 837 du 19 novembre 2025, procédure 2025/0360(COD) ; Conseil de l'Union européenne, mandat de négociation, document 14756/26 du 22 octobre 2026 (considérants 49 à 57, articles 6 à 9 et 11) ; directive (UE) 2022/2555, article 23 ; règlement (UE) 2016/679, article 33 ; règlement (UE) 2022/2554, article 19 ; règlement (UE) 2024/2847, article 14.*

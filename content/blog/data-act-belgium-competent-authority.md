@@ -41,8 +41,8 @@ Record in writing any refusal or suspension of sharing and the reasons for it, s
 
 **Key takeaways**
 
-At 10 December 2026, Belgium did not yet have a law designating the Data Act supervisory authority. The preliminary draft gives that role to BIPT, with the DPA keeping personal data. The Regulation's obligations already apply, and the courts remain the open route to enforce access rights.
+At 10 December 2026, no Belgian law designates the Data Act supervisory authority; the preliminary draft gives that role to BIPT, with the DPA keeping personal data. The Regulation's obligations already apply, and the courts remain the open route to enforce access rights.
 
-Do you hold or use data from connected products and have questions about your rights or obligations? Feel free to contact us.
+A business that holds or uses data from connected products can contact us to take stock of its access rights and obligations.
 
 *Source: Regulation (EU) 2023/2854 of 13 December 2023, Articles 4, 5, 37, 38 and 40; Belgian Chamber, DOC 56 1282/007 (general policy note on BIPT, 26 January 2026); Data Protection Authority, opinion No 103/2026 of 20 May 2026.*

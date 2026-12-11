@@ -45,8 +45,8 @@ The US judgment does not bind Belgian courts. It does show how a court assesses 
 
 **Key takeaways**
 
-A US federal appeals court has rejected fair use for training a non-generative AI on a competitor's content, in particular because that use deprives the rightholder of a developing licensing market. In Belgium, the text and data mining exception in Article XI.190, 20°, of the Code of Economic Law and the machine-readable reservation play a comparable role, and the AI Act requires providers of general-purpose models to adopt a copyright compliance policy.
+A US federal appeals court has rejected fair use for training a non-generative AI on a competitor's content, in particular because that use deprives the rightholder of a developing licensing market. In Belgium, the text and data mining exception (Article XI.190, 20°, of the Code of Economic Law) no longer applies where the rightholder has expressed a machine-readable reservation.
 
-Are you developing an AI-based product and want to secure your training data? Do not hesitate to contact us.
+A business that develops an AI-based product can contact us to secure its training data.
 
 *Source: United States Court of Appeals for the Third Circuit, 29 September 2026, no. 25-2153 (appeal from the U.S. District Court for the District of Delaware, no. 1:20-cv-00613).*

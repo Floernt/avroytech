@@ -41,8 +41,8 @@ Recenser les outils d'IA utilisés et les personnes qui s'en servent. Prévoir, 
 
 **Ce qu'il faut retenir**
 
-Depuis le 27 juillet 2026, l'article 4 de l'AI Act n'exige plus de garantir un niveau suffisant de maîtrise de l'IA, mais de prendre des mesures pour la favoriser, sans garantie d'un niveau individuel. Les exigences de compétence liées au contrôle humain des systèmes à haut risque restent entières.
+Depuis le 27 juillet 2026, l'article 4 de l'AI Act oblige à prendre des mesures pour favoriser la maîtrise de l'IA, sans garantir un niveau individuel. Pour les systèmes à haut risque de l'annexe III, les exigences de compétence liées au contrôle humain s'appliqueront à partir du 2 décembre 2027.
 
-Vous souhaitez organiser la formation de vos équipes à l'usage de l'IA ? N'hésitez pas à nous contacter.
+Pour organiser la formation de vos équipes à l'usage de l'IA, contactez-nous.
 
 *Source : règlement (UE) 2026/1744 du 8 juillet 2026, JO L du 24 juillet 2026, article 1er, points 5 et 40, et considérant 8 ; règlement (UE) 2024/1689 du 13 juin 2024, articles 3, 4, 14, 26 et 99.*

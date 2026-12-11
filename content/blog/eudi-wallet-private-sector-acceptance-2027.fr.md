@@ -41,8 +41,8 @@ Vérifiez d'abord la taille de l'entreprise au regard de la recommandation 2003/
 
 **Ce qu'il faut retenir**
 
-À partir du 24 décembre 2027, les entreprises privées tenues, par la loi ou par contrat, à une authentification forte de l'utilisateur pour l'identification en ligne, dont la portée exacte reste discutée, à l'exception des micro et petites entreprises, devront accepter le portefeuille européen d'identité numérique lorsque l'utilisateur le demande. Elles devront s'enregistrer comme parties utilisatrices et limiter les données demandées à celles déclarées.
+À partir du 24 décembre 2027, les entreprises privées autres que les micro et petites entreprises, tenues par la loi ou par contrat à une authentification forte de l'utilisateur pour l'identification en ligne, devront accepter le portefeuille européen d'identité numérique à la demande de l'utilisateur, après s'être enregistrées comme parties utilisatrices. La portée exacte de cette obligation reste discutée.
 
-Vous souhaitez vérifier si votre entreprise est visée et préparer son enregistrement ? N'hésitez pas à nous contacter.
+Pour vérifier si votre entreprise est visée et préparer son enregistrement, contactez-nous.
 
 *Sources : règlement (UE) n° 910/2014, modifié par le règlement (UE) 2024/1183 du 11 avril 2024 (JO L du 30 avril 2024), articles 3, point 51, 5 bis, 5 ter et 5 septies ; règlements d'exécution (UE) 2024/2977, 2024/2979, 2024/2980, 2024/2981 et 2024/2982 du 28 novembre 2024 (JO L du 4 décembre 2024) ; règlement d'exécution (UE) 2025/848 du 6 mai 2025 (JO L du 7 mai 2025) ; recommandation 2003/361/CE, annexe, article 2 ; directive (UE) 2015/2366, article 97.*

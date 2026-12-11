@@ -25,7 +25,7 @@ On the notion of current events itself, the Court states that reporting an event
 
 The limitation to short extracts is held to be compatible with the directive. The EU text sets no length, but use must remain proportionate to the informatory purpose. Reproducing a work in full may conflict with its normal exploitation, since the copy replaces the original publication, except for a text so short that quoting extracts is impossible.
 
-The exclusion of any commercial advantage, by contrast, is contrary to the directive. It has no basis in its wording, in which the extent justified by the informatory purpose concerns only the scope of the use. Moreover, media outlets carry on an economic activity in order to operate: denying them the exception on that ground would deprive it of effect and upset the balance between the protection of intellectual property and freedom of expression and of the press (Articles 17 and 11 of the Charter of Fundamental Rights).
+The exclusion of any commercial advantage, by contrast, is contrary to the directive. It has no basis in its wording, in which the extent justified by the informatory purpose concerns only the scope of the use. Media outlets carry on an economic activity in order to operate: denying them the exception on that ground would deprive it of effect and upset the balance between the protection of intellectual property and freedom of expression and of the press (Articles 17 and 11 of the Charter of Fundamental Rights).
 
 **What this means in Belgium**
 
@@ -47,8 +47,8 @@ Content posted on a social network is not free of rights merely because it is pu
 
 **Key takeaways**
 
-An opinion text posted on a social network can be a work, however short it is. A media outlet can reuse short extracts to report on current events, crediting the author, and the profit it makes from its activity does not deprive it of that possibility. In Belgium, where the exception is limited to short fragments, reproducing such a text in full in principle requires its author's permission.
+An opinion text posted on a social network can be a protected work, however short it is. In Belgium, where the news-reporting exception is limited to short fragments, reproducing such a text in full in principle requires its author's permission.
 
-Do you publish or share third-party content and want to make your practices safer? Please do not hesitate to contact us.
+A business that shares third-party content can contact us to review its reuse practices.
 
 *Source: CJEU, 3 September 2026, Case C-598/24, ECLI:EU:C:2026:682; Directive 2001/29/EC of 22 May 2001, Articles 2 and 5; Belgian Code of Economic Law, Articles XI.189 and XI.190.*

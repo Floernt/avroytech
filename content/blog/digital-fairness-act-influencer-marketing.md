@@ -41,8 +41,8 @@ Without waiting for the text to be adopted, the duty to identify commercial inte
 
 **Key takeaways**
 
-The proposal would set out how to disclose a commercial collaboration, protect minors, close influencer marketing to products that may not be advertised or are dangerous, and make the brand or agency responsible for compliance with these rules. Its final version will depend on the negotiations.
+The proposal would require any commercial collaboration to be flagged from the outset with the term "advertisement" or "commercial collaboration", and would make the brand or agency responsible for the creator's compliance with these rules. It has not been adopted: its final version will depend on the negotiations.
 
-Do you work with content creators and would like your contracts or campaigns reviewed? Do not hesitate to contact us.
+To review your contracts and campaigns with content creators, contact us.
 
 *Sources: proposal for a regulation "Digital Fairness Act", COM(2026) 1100 final of 11 November 2026, procedure 2026/0356(COD), Articles 3, 7, 11, 35 and 40 and recitals 54 and 56; Regulation (EU) 2022/2065, Article 26(2); Code of Economic Law, Articles VI.99 and VI.100.*

@@ -42,8 +42,8 @@ A business that develops, fine-tunes or distributes a model has good reason to t
 
 **Key takeaways**
 
-For the Munich court, a model that outputs a work recognisably contains it, and making it available is an act of communication to the public. As at 10 December 2026, the judgment was under appeal and the Court of Justice had not ruled on memorisation. In the meantime, the legal risk of a model is also measured by what it is able to output, and not only by how it was trained.
+For the Munich court, a model that outputs a work recognisably contains it, and making it available is an act of communication to the public. As at 10 December 2026, the judgment of 31 July 2026 was under appeal.
 
-Do you develop or integrate a generative AI model? Feel free to contact us.
+If you develop or integrate a generative AI model, write to us.
 
 *Source: Munich Regional Court I (Landgericht München I), 42nd civil chamber, judgment of 31 July 2026, No 42 O 763/25; Belgian Code of Economic Law, Articles XI.165, XI.189, XI.190 and XI.291; CJEU, Opinion of the Advocate General of 3 November 2026, Case C-250/25.*

@@ -27,7 +27,7 @@ In Belgium, the directive was transposed by the Law of 16 March 2026, published 
 
 Processing required by law has a legal basis under Article 6(1)(c) of the GDPR. It remains subject to the principles of Article 5: purpose limitation, data minimisation and storage limitation. The debate is therefore about the proportionality of the scheme and, in France, it is for the court deciding the merits to examine it.
 
-The Court of Justice has made clear that proportionality is no formality. On 3 September 2026 (Case C-798/24), it held that Articles 5 and 6 of the GDPR preclude making the personal data of all shareholders of a public limited company available to the public where access is not subject to any condition, such as showing a legitimate interest, even if doing so pursues an objective of general interest. The DAC8 situation is different: the data are communicated to tax authorities, not to the public. That judgment does not, therefore, indicate how a challenge to DAC8 would end, but it shows the method the Court applies to transparency imposed by law.
+The Court of Justice examines that proportionality closely. On 3 September 2026 (Case C-798/24), it held that Articles 5 and 6 of the GDPR preclude making the personal data of all shareholders of a public limited company available to the public where access is not subject to any condition, such as showing a legitimate interest, even if doing so pursues an objective of general interest. The DAC8 situation is different: the data are communicated to tax authorities, not to the public. That judgment does not, therefore, indicate how a challenge to DAC8 would end, but it shows the method the Court applies to transparency imposed by law.
 
 > Simplified, fictitious example: a taxpayer living in Namur holds crypto-assets on a platform established in another Member State and made several conversions into euros there in 2026. The platform collects her identity, her tax residence and the details of those transactions, then reports them to the authority of its Member State, which passes them on to the Belgian FPS Finance. The Belgian administration thus receives information it previously had to look for itself.
 
@@ -37,8 +37,8 @@ A provider established in Belgium or active on the Belgian market would do well 
 
 **Key takeaways**
 
-The French interim relief judge refused to suspend the DAC8 decree for lack of urgency, without ruling on its lawfulness under the GDPR. The scheme has applied since 1 January 2026 throughout the Union, including in Belgium, and its proportionality is a matter for the examination on the merits.
+The French interim relief judge refused to suspend the DAC8 decree for lack of urgency, without ruling on its lawfulness under the GDPR. The scheme has applied since 1 January 2026 throughout the Union, including in Belgium.
 
-Are you a crypto-asset service provider or an investor with questions about these reporting obligations? Feel free to contact us.
+A crypto-asset service provider or an investor can contact us to clarify its reporting obligations.
 
 *Sources: French Council of State, interim relief judge, order of 14 September 2026, No 519158; Directive (EU) 2023/2226 of 17 October 2023; Belgian Law of 16 March 2026 (Moniteur belge, 1 April 2026); CJEU, 3 September 2026, C-798/24; Regulation (EU) 2016/679, Articles 5, 6, 13, 14, 30 and 36.*

@@ -19,7 +19,7 @@ According to recital 14, developing, contributing to or publishing free and open
 
 The directive does apply, however, where the software is supplied in exchange for a price, or for personal data used other than exclusively for improving its security, compatibility or interoperability. Being free of charge is therefore not enough: making available on the market covers any supply "whether in return for payment or free of charge" in the course of a commercial activity (Article 4(7)).
 
-Some situations remain open. Take a publisher that releases a community edition of its software free of charge and sells, alongside it, an enterprise edition or a support contract. A first reading sticks to the two criteria in recital 14: with no price and no data collection for other purposes, the free edition would remain outside the regime. A second reading considers that this edition serves the publisher's commercial activity and therefore falls within the directive. As at 10 December 2026, neither the Court of Justice nor any Belgian court had settled the point.
+Some situations remain open. A publisher releases a community edition of its software free of charge and sells, alongside it, an enterprise edition or a support contract. A first reading sticks to the two criteria in recital 14: with no price and no data collection for other purposes, the free edition would remain outside the regime. A second reading considers that this edition serves the publisher's commercial activity and therefore falls within the directive. As at 10 December 2026, neither the Court of Justice nor any Belgian court had settled the point.
 
 **Open-source software integrated into a product**
 
@@ -41,6 +41,6 @@ A publisher that itself releases open-source software should distinguish what it
 
 Where open-source software is integrated into a product that is sold, the manufacturer of that product is liable to the injured person for its defects. The exclusion only protects the developer acting outside any commercial activity.
 
-Do you integrate or publish open-source software and want to assess your exposure? Please do not hesitate to contact us.
+A business that integrates open-source software into its product, or publishes open-source software itself, can contact us.
 
 *Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Articles 2, 3 and 4 and recitals 14 and 15; Belgian Chamber of Representatives, DOC 56 1784/001 (bill) and 1784/006 (text adopted in committee, 2 December 2026); Regulation (EU) 2024/2847 of 23 October 2024, Articles 3, 13, 24 and 71.*
