@@ -7,7 +7,7 @@ image: "/assets/img/blog/cloudflare-dns-resolver-belgium-blocking-order-cover.pn
 ---
 On 10 December 2026, Cloudflare announced that from 2 January 2027 its public DNS resolver 1.1.1.1 will stop answering queries from IP addresses geolocated in Belgium. The company presents the withdrawal as the only way to avoid the penalty payments attached to an order of the French-speaking Enterprise Court of Brussels, which requires it to block, at resolver level, access to sites that illegally stream sports competitions.
 
-For a Belgian business, the issue is very practical: a workstation, server, router or connected device that still queries 1.1.1.1 on 2 January will no longer be able to resolve any domain name. Websites and applications will stop loading, with no explicit error message.
+In a Belgian business, a workstation, server, router or connected device that still queries 1.1.1.1 on 2 January will no longer be able to resolve any domain name. Websites and applications will stop loading, with no explicit error message.
 
 **The order behind the withdrawal**
 
@@ -43,8 +43,8 @@ Check, on each network, whether queries go through 1.1.1.1: the page one.one.one
 
 **Key takeaways**
 
-On 2 January 2027, the 1.1.1.1 resolver will stop working for IP addresses geolocated in Belgium, as a result of a blocking order based on Articles XVII.34/1 et seq. of the Code of Economic Law and under appeal. Any infrastructure that still depends on it on that date will lose access to websites and applications. Taking stock and making the change takes little time if done before that date.
+From 2 January 2027, a query sent to 1.1.1.1 from an IP address treated as Belgian will receive an error, and, according to Cloudflare, the appeal cannot be heard before then. The resolver therefore needs to be changed before that date.
 
-Do you manage a network or sell connected devices in Belgium? Feel free to contact us.
+A manufacturer of connected devices whose resolver is hard-coded, or a business whose network provider no longer responds, can contact us.
 
 *Source: Cloudflare blog post on the withdrawal of 1.1.1.1 from Belgium, 10 December 2026 (blog.cloudflare.com/1111-withdrawal-from-belgium/); Belgian Code of Economic Law, Articles XVII.34/1 et seq., including Article XVII.34/1(1/1) and Article XVII.34/3(12), inserted by the Law of 20 April 2026; Directive 2001/29/EC of 22 May 2001, Article 8(3); Regulation (EU) 2022/2065 of 19 October 2022, Article 4 and Recital 29.*
