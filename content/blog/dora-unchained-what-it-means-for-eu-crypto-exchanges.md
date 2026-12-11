@@ -2,7 +2,7 @@
 title: "DORA Unchained : What it Means For EU Crypto Exchanges"
 date: 2023-12-08T10:27:48Z
 author: ""
-description: "DORA Unchained : What it Means For EU Crypto Exchanges  Overview of New EU Operational Resilience Requirements"
+description: "What DORA requires from EU crypto exchanges (CASPs): ICT risk management, incident reporting, resilience testing and third-party providers."
 image: "/assets/img/blog/dora-unchained-what-it-means-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---
