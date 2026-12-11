@@ -1,5 +1,6 @@
 ---
 title: "Les plateformes NFT et le dilemme européen de la lutte contre le blanchiment"
+seoTitle: "Plateformes NFT et lutte contre le blanchiment dans l'UE"
 date: 2023-11-16T08:47:11Z
 author: "Jerome Dickinson"
 description: "Évaluer l’impact du projet de règlement européen sur la lutte contre le blanchiment (AMLR) sur l’innovation Web3, et en particulier sur les plateformes NFT."

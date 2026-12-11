@@ -1,5 +1,6 @@
 ---
 title: "Le monde de DORA : ce que cela signifie pour les entreprises tech « critiques » au service des plateformes d’échange crypto européennes"
+seoTitle: "DORA et les prestataires tech « critiques » du secteur crypto"
 date: 2023-12-20T12:20:02Z
 author: ""
 description: "Les conséquences du règlement DORA pour les prestataires technologiques non réglementés qui fournissent des services « critiques » aux plateformes d’échange de crypto-actifs de l’Union."

@@ -1,5 +1,6 @@
 ---
 title: "DNS blocking: Cloudflare shuts down its 1.1.1.1 resolver in Belgium on 2 January 2027"
+seoTitle: "Cloudflare pulls 1.1.1.1 from Belgium on 2 January 2027"
 date: 2026-12-11T00:00:00+01:00
 author: "Avroy Tech"
 description: "Rather than block illegal streaming sites, Cloudflare is pulling 1.1.1.1 from Belgium on 2 January 2027. What the order says and what businesses should check."

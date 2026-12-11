@@ -1,5 +1,6 @@
 ---
 title: "Blocage DNS : Cloudflare coupe son résolveur 1.1.1.1 en Belgique le 2 janvier 2027"
+seoTitle: "Cloudflare coupe 1.1.1.1 en Belgique le 2 janvier 2027"
 date: 2026-12-11T00:00:00+01:00
 author: "Avroy Tech"
 description: "Plutôt que de bloquer des sites de streaming illégal, Cloudflare retire 1.1.1.1 de Belgique le 2 janvier 2027. Ce que dit l'ordonnance et ce qu'il faut vérifier."

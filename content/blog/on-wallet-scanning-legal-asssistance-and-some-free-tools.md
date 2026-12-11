@@ -1,5 +1,5 @@
 ---
-title: "On Wallet Scanning, Legal Asssistance, and some free tools"
+title: "On Wallet Scanning, Legal Assistance, and some free tools"
 date: 2023-07-06T14:00:00Z
 author: "Mathieu H."
 description: "Why wallet scanning is useful and some free tools to get you started. Also some free tools to keep you safe."

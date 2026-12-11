@@ -1,5 +1,6 @@
 ---
 title: "Arnaques aux crypto-actifs : comment les détecter et s’en protéger ?"
+seoTitle: "Arnaques aux crypto-actifs : les détecter et s'en protéger"
 date: 2023-11-09T14:37:04Z
 author: "Florian Ernotte"
 description: "Repérer et prévenir les arnaques à l’investissement et aux crypto-actifs : des conseils pour distinguer une offre légitime d’une escroquerie potentielle."

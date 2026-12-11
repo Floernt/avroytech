@@ -1,5 +1,6 @@
 ---
 title: "L’AI Act européen décodé : ce que les entreprises crypto doivent savoir"
+seoTitle: "L'AI Act décodé pour les entreprises crypto"
 date: 2024-01-25T10:31:17Z
 author: ""
 description: "Une présentation sur les effets possibles du règlement européen sur l’intelligence artificielle (AI Act) pour les entreprises du secteur des crypto-actifs : champ d’application, systèmes à haut risque et exigences de conformité."
