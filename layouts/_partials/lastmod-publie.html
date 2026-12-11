@@ -1,0 +1,21 @@
+{{- /*
+  Date de dernière modification à déclarer dans le plan du site.
+  Hugo calcule celle d'une rubrique (accueil, blog) en comptant les articles programmés,
+  absents du build : elle peut tomber dans le futur. On la recalcule ici sur les seules
+  pages publiées (contexte : une page, ou un site pour l'index des plans).
+*/ -}}
+{{- $pages := slice -}}
+{{- $date := time "0001-01-01T00:00:00Z" -}}
+{{- if eq (printf "%T" .) "*hugolib.Site" -}}
+  {{- $pages = .RegularPages -}}
+{{- else if .IsPage -}}
+  {{- $date = .Lastmod -}}
+{{- else if .IsHome -}}
+  {{- $pages = site.RegularPages -}}
+{{- else -}}
+  {{- $pages = .RegularPagesRecursive -}}
+{{- end -}}
+{{- range $pages -}}
+  {{- if and (le .Lastmod now) (gt .Lastmod $date) -}}{{- $date = .Lastmod -}}{{- end -}}
+{{- end -}}
+{{- return $date -}}
