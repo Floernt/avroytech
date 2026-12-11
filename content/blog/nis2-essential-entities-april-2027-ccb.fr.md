@@ -26,7 +26,7 @@ La communication précise qu'elle ne modifie ni les obligations ni les délais d
 
 **Ce que cela change pour les dirigeants**
 
-La loi ne vise pas que l'entité. Ses organes de direction approuvent les mesures de gestion des risques, supervisent leur mise en œuvre et sont responsables de la violation de l'article 30 par l'entité ; leurs membres doivent suivre une formation (article 31). Les personnes qui représentent l'entité ou exercent son contrôle sont responsables des manquements à leur devoir de veiller au respect de la loi (article 61).
+La loi vise aussi les dirigeants. Les organes de direction de l'entité approuvent les mesures de gestion des risques, supervisent leur mise en œuvre et sont responsables de la violation de l'article 30 par l'entité ; leurs membres doivent suivre une formation (article 31). Les personnes qui représentent l'entité ou exercent son contrôle sont responsables des manquements à leur devoir de veiller au respect de la loi (article 61).
 
 Les sanctions administratives d'une entité essentielle peuvent atteindre 10 000 000 EUR ou 2 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu (article 59, 5°). Si les mesures demandées ne sont pas prises dans le délai imparti, l'autorité peut aussi interdire temporairement à un dirigeant d'exercer ses responsabilités dans l'entité (article 60).
 
@@ -44,6 +44,6 @@ Une entité essentielle a intérêt à vérifier sa situation au regard des arti
 
 Le 18 avril 2027 reste l'échéance légale du niveau final de conformité pour les entités essentielles identifiées dès l'entrée en vigueur de la loi. La tolérance annoncée par le CCB jusqu'au 18 avril 2028 repose sur un plan de remédiation documenté, adossé de préférence au niveau important, et ne change pas la loi.
 
-Vous êtes une entité essentielle ou son prestataire et souhaitez faire le point sur vos obligations NIS2 ? N'hésitez pas à nous contacter.
+Une entité essentielle, ou un prestataire qui lui fournit des services, qui prépare l'échéance du 18 avril 2027 peut nous contacter.
 
 *Source : loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique (M.B. 17 mai 2024), articles 30, 31, 39, 59 à 61 ; arrêté royal du 9 juin 2024 exécutant la loi du 26 avril 2024 (M.B. 24 juin 2024), articles 4 à 8, 22 et 23 ; CCB, service d'inspection, communication aux entités essentielles NIS2 (août 2026).*

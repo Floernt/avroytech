@@ -37,8 +37,8 @@ Une place de marché a intérêt à vérifier comment ses pages présentent le v
 
 **Ce qu'il faut retenir**
 
-Depuis le 9 décembre 2026, une place de marché en ligne peut répondre d'un produit défectueux vendu par un tiers lorsqu'elle laisse croire qu'elle le fournit elle-même et ne désigne pas un responsable dans le mois de la demande de la victime. La transparence sur l'identité du vendeur et le respect du délai d'un mois permettent de l'éviter.
+Depuis le 9 décembre 2026, une place de marché en ligne peut répondre d'un produit défectueux vendu par un tiers lorsqu'elle laisse croire qu'elle le fournit elle-même et ne désigne pas un responsable dans le mois de la demande de la victime.
 
-Vous exploitez une place de marché ou vendez par l'intermédiaire de plateformes ? N'hésitez pas à nous contacter.
+Pour revoir la présentation des vendeurs tiers sur vos pages et le traitement des demandes d'identification, contactez-nous.
 
 *Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, article 8 et considérant 38 ; Chambre des représentants, DOC 56 1784/001 (projet de loi) et 1784/006 (texte adopté en commission, 2 décembre 2026) ; règlement (UE) 2022/2065 du 19 octobre 2022 (DSA), articles 6, 29 et 30.*

@@ -15,7 +15,7 @@ The EU package adopted on 31 May 2024 divides the subject differently. Regulatio
 
 **What becomes of the Belgian law**
 
-This division of roles allows a deduction: from 10 July 2027, the obligations of obliged entities will flow from the Regulation, and the Law of 18 September 2017 will have to be adapted so as to keep only what falls under national law (designation of authorities, penalties, organisation of the financial intelligence processing unit, options left to Member States). As at 10 December 2026, the consolidated version of the Law published on Justel, updated to 30 October 2026, did not yet contain any adaptation to Regulation 2024/1624. The Belgian text that will carry out this sorting may be adopted before the deadline; it will not change the Regulation's date of application, which depends on no national measure.
+It follows from this division of roles that from 10 July 2027, the obligations of obliged entities will flow from the Regulation, and that the Law of 18 September 2017 will have to be adapted so as to keep only what falls under national law (designation of authorities, penalties, organisation of the financial intelligence processing unit, options left to Member States). As at 10 December 2026, the consolidated version of the Law published on Justel, updated to 30 October 2026, did not yet contain any adaptation to Regulation 2024/1624. The Belgian text that will carry out this sorting may be adopted before the deadline; it will not change the Regulation's date of application, which depends on no national measure.
 
 National options remain on certain points. The EU limit on cash payments is EUR 10,000 (Article 80(1)), but lower national limits already in force continue to apply (Article 80(3)). Article 67(2) of the Law of 18 September 2017 sets that limit at EUR 3,000. Unless the law is amended, it is this Belgian ceiling that will remain relevant for a trader established in Belgium.
 
@@ -35,8 +35,8 @@ Before 10 July 2027, an obliged entity would be well advised to draw up a corres
 
 **Key takeaways**
 
-From 10 July 2027, the anti-money laundering obligations of obliged entities are laid down in a directly applicable regulation. The Belgian Law of 18 September 2017 should keep a role for national organisation and for the options the Regulation leaves to Member States, such as the EUR 3,000 limit on cash payments.
+From 10 July 2027, the anti-money laundering obligations of obliged entities will flow from Regulation 2024/1624, which is directly applicable, and internal procedures that refer to the Law of 18 September 2017 will have to be updated. That Law should keep a role for national organisation and for the options the Regulation leaves to Member States, such as the EUR 3,000 limit on cash payments.
 
-Are you an obliged entity looking to prepare your procedures for the EU Regulation? Do not hesitate to contact us.
+To adapt an obliged entity's procedures to the EU Regulation, contact us.
 
 *Source: Regulation (EU) 2024/1624 of 31 May 2024 (OJ L, 2024/1624, 19.6.2024), Articles 3, 19, 20, 52, 63, 80 and 90; Directive (EU) 2024/1640 of 31 May 2024 (OJ L, 2024/1640, 19.6.2024), Articles 77 and 78; Regulation (EU) 2024/1620 of 31 May 2024 (OJ L, 2024/1620, 19.6.2024); Law of 18 September 2017 (Belgian Official Gazette, 6 October 2017), Article 67.*

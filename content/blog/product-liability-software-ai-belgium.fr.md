@@ -11,7 +11,7 @@ La Belgique n'a pas tenu l'échéance. Le projet de loi de transposition (DOC 56
 
 **Ce que prévoit le texte belge**
 
-Le projet réécrit les articles 6.41 à 6.54 du Code civil et insère un article 877/1 dans le Code judiciaire. Le principe demeure : la victime est indemnisée sans devoir prouver une faute.
+Le projet réécrit les articles 6.41 à 6.54 du Code civil et insère un article 877/1 dans le Code judiciaire. La victime reste indemnisée sans devoir prouver une faute.
 
 **Le logiciel devient un produit**
 
@@ -39,8 +39,8 @@ Repérez les produits et logiciels mis sur le marché ou en service depuis le 9 
 
 **Ce qu'il faut retenir**
 
-Pour tout ce qui est mis sur le marché à partir du 9 décembre 2026, logiciels et systèmes d'IA relèvent de la responsabilité sans faute du fait des produits. La loi belge, inscrite à l'ordre du jour de la séance plénière du 10 décembre 2026, n'était pas publiée à cette date, mais le texte adopté en commission fait remonter ses règles de fond au 9 décembre 2026.
+Les logiciels et systèmes d'IA mis sur le marché à partir du 9 décembre 2026 relèvent de la responsabilité sans faute du fait des produits. La loi belge n'était pas encore publiée au 10 décembre 2026, mais ses règles de fond remonteront à cette date.
 
-Vous développez, intégrez ou distribuez des produits numériques et souhaitez mesurer votre exposition au nouveau régime ? N'hésitez pas à nous contacter.
+Une entreprise qui développe, intègre ou distribue des produits numériques peut nous contacter pour mesurer son exposition au nouveau régime.
 
 *Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024 ; Chambre des représentants, DOC 56 1784/001 (projet de loi, 16 octobre 2026), 1784/004 (amendements), 1784/005 (rapport de deuxième lecture) et 1784/006 (texte adopté en commission, 2 décembre 2026).*

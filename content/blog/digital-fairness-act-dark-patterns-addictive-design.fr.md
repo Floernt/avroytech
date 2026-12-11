@@ -53,8 +53,8 @@ Rien ne change aujourd'hui, mais une interface trompeuse peut déjà être sanct
 
 **Ce qu'il faut retenir**
 
-La proposition ajouterait au droit des pratiques déloyales dix interfaces trompeuses interdites, un droit de désactiver les fonctionnalités addictives et des règles sur les abonnements, les jeux et les mineurs. Sa version finale dépendra des négociations.
+Rien ne change aujourd'hui : ni le Parlement ni le Conseil n'avaient arrêté leur position début décembre 2026, et le règlement s'appliquerait douze mois après son entrée en vigueur. Il interdirait dix interfaces trompeuses en toutes circonstances et donnerait au consommateur le droit de désactiver certaines fonctionnalités addictives.
 
-Vous concevez une application ou une plateforme destinée aux consommateurs et souhaitez examiner vos parcours au regard de ces règles ? N'hésitez pas à nous contacter.
+Si vous concevez une application ou une plateforme destinée aux consommateurs, écrivez-nous pour examiner vos parcours au regard de ces règles.
 
 *Sources : proposition de règlement « Digital Fairness Act », COM(2026) 1100 final du 11 novembre 2026, procédure 2026/0356(COD), et son annexe I ; Code de droit économique, livre VI, articles VI.93, VI.95, VI.100 et VI.103.*

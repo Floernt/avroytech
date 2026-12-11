@@ -45,8 +45,8 @@ Map what is personalised in your customer journeys (prices, discounts, rankings,
 
 **Key takeaways**
 
-The proposal would not prohibit personalisation in general. It would close targeted advertising aimed at minors or based on sensitive data to all traders, prohibit personalised prices that harm minors and vulnerable consumers, and require transparency for dynamic prices in ticketing and virtual queues. Its final version will depend on the negotiations.
+Personalisation would remain permitted for an adult who is not in a vulnerable situation, subject to the information requirement that already applies to personalised prices. Personalised prices that harm minors and vulnerable consumers would be prohibited for all traders, as would targeted advertising aimed at minors or based on sensitive data.
 
-Do you use personalised prices or offers and would like to assess the impact of these rules? Do not hesitate to contact us.
+A business that uses personalised prices or offers can contact us to assess the impact of these rules.
 
 *Sources: proposal for a regulation "Digital Fairness Act", COM(2026) 1100 final of 11 November 2026, procedure 2026/0356(COD), Articles 12, 13, 18, 19 and 40 and recitals 59 and 60; Regulation (EU) 2022/2065, Articles 26(3) and 28(2); Directive 2011/83/EU, Article 6(1)(ea), inserted by Directive (EU) 2019/2161; Code of Economic Law, Articles VI.45 and VI.64.*

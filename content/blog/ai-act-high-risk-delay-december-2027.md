@@ -40,8 +40,8 @@ Map the AI systems developed or used and assign each to a category (Annex III, A
 
 **Key takeaways**
 
-The high-risk requirements will apply on 2 December 2027 (Annex III) and 2 August 2028 (Annex I); the prohibitions, AI literacy and transparency rules already apply. The delay is for classifying, documenting and allocating roles; an existing system substantially changed after the deadline will have to comply.
+The high-risk requirements will apply on 2 December 2027 for Annex III and 2 August 2028 for Annex I; the prohibitions, AI literacy and transparency rules already apply. A system already on the market is subject to them only if it undergoes significant changes in its design.
 
-Are you developing or using an AI system that may be high-risk? Feel free to contact us.
+A provider or deployer whose AI system may fall under Annex III can contact us to classify it before 2 December 2027.
 
 *Source: Regulation (EU) 2024/1689 of 13 June 2024, in particular Articles 6, 25 to 27, 111 and 113 and Annexes I and III, as amended by Regulation (EU) 2026/1744 of 8 July 2026 (OJ L of 24 July 2026), recitals 39 and 40; European Commission, draft guidelines on the classification of high-risk AI systems, 19 May 2026.*

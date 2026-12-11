@@ -15,7 +15,7 @@ Le paquet européen adopté le 31 mai 2024 répartit autrement la matière. Le r
 
 **Ce que devient la loi belge**
 
-Le partage des rôles permet une déduction : à partir du 10 juillet 2027, les obligations des entités assujetties découleront du règlement, et la loi du 18 septembre 2017 devra être adaptée pour ne garder que ce qui relève du droit national (désignation des autorités, sanctions, organisation de la cellule de traitement des informations financières, options laissées aux États membres). Au 10 décembre 2026, la version consolidée de la loi publiée sur Justel, mise à jour au 30 octobre 2026, ne contenait encore aucune adaptation au règlement 2024/1624. Le texte belge qui opérera ce tri peut être adopté d'ici l'échéance ; il ne modifiera pas la date d'application du règlement, qui ne dépend d'aucune mesure nationale.
+Il se déduit de ce partage des rôles qu'à partir du 10 juillet 2027, les obligations des entités assujetties découleront du règlement, et que la loi du 18 septembre 2017 devra être adaptée pour ne garder que ce qui relève du droit national (désignation des autorités, sanctions, organisation de la cellule de traitement des informations financières, options laissées aux États membres). Au 10 décembre 2026, la version consolidée de la loi publiée sur Justel, mise à jour au 30 octobre 2026, ne contenait encore aucune adaptation au règlement 2024/1624. Le texte belge qui opérera ce tri peut être adopté d'ici l'échéance ; il ne modifiera pas la date d'application du règlement, qui ne dépend d'aucune mesure nationale.
 
 Les options nationales subsistent sur certains points. La limite européenne des paiements en espèces est de 10 000 EUR (article 80, paragraphe 1), mais les limites nationales inférieures déjà en vigueur continuent de s'appliquer (paragraphe 3). L'article 67, § 2, de la loi du 18 septembre 2017 fixe cette limite à 3 000 euros. Sauf modification législative, c'est ce plafond belge qui restera pertinent pour un commerçant établi en Belgique.
 
@@ -35,8 +35,8 @@ Avant le 10 juillet 2027, une entité assujettie a intérêt à établir une tab
 
 **Ce qu'il faut retenir**
 
-À partir du 10 juillet 2027, les obligations de lutte contre le blanchiment des entités assujetties figurent dans un règlement directement applicable. La loi belge du 18 septembre 2017 devrait garder un rôle pour l'organisation nationale et les options que le règlement laisse aux États membres, comme la limite de 3 000 euros pour les paiements en espèces.
+À partir du 10 juillet 2027, les obligations de lutte contre le blanchiment des entités assujetties découleront du règlement 2024/1624, directement applicable, et les procédures internes qui renvoient à la loi du 18 septembre 2017 devront être mises à jour. Cette loi devrait garder un rôle pour l'organisation nationale et pour les options que le règlement laisse aux États membres, comme la limite de 3 000 euros pour les paiements en espèces.
 
-Vous êtes une entité assujettie et souhaitez préparer vos procédures au règlement européen ? N'hésitez pas à nous contacter.
+Pour adapter les procédures d'une entité assujettie au règlement européen, contactez-nous.
 
 *Source : règlement (UE) 2024/1624 du 31 mai 2024 (JO L, 2024/1624, 19.6.2024), articles 3, 19, 20, 52, 63, 80 et 90 ; directive (UE) 2024/1640 du 31 mai 2024 (JO L, 2024/1640, 19.6.2024), articles 77 et 78 ; règlement (UE) 2024/1620 du 31 mai 2024 (JO L, 2024/1620, 19.6.2024) ; loi du 18 septembre 2017 (M.B. 6 octobre 2017), article 67.*

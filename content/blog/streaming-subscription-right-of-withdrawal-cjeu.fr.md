@@ -44,8 +44,8 @@ Une entreprise qui vend à des consommateurs un abonnement à un service en lign
 
 **Ce qu'il faut retenir**
 
-Un abonnement de streaming dont l'offre est dynamique et personnalisée est un service numérique : l'abonné garde son droit de rétractation de quatorze jours, et le professionnel ne peut réclamer qu'une compensation pour ce qui a déjà été fourni. Il revient aux juridictions nationales d'appliquer ce critère à chaque offre.
+Un abonnement de streaming à l'offre dynamique et personnalisée est un service numérique : le droit de rétractation de quatorze jours subsiste, et le professionnel ne peut réclamer qu'une compensation pour ce qui a déjà été fourni.
 
-Vous proposez un service en ligne par abonnement et souhaitez faire vérifier vos conditions générales ? N'hésitez pas à nous contacter.
+Une entreprise qui propose un service en ligne par abonnement peut nous contacter pour faire vérifier ses conditions générales.
 
 *Source : CJUE, 9 juillet 2026, aff. C-234/25 ; directive 2011/83/UE du 25 octobre 2011, articles 2, 14 et 16 ; Code de droit économique, articles VI.46 à VI.53.*

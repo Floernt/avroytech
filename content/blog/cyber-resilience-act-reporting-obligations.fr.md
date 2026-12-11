@@ -43,8 +43,8 @@ Désigner une personne responsable et une permanence capable de réagir dans les
 
 **Ce qu'il faut retenir**
 
-Depuis le 11 septembre 2026, tout fabricant d'un produit comportant des éléments numériques, y compris un produit mis sur le marché avant le 11 décembre 2027, doit signaler en 24 heures, puis 72 heures, les vulnérabilités activement exploitées et les incidents graves, par la plateforme unique de l'ENISA. Les exigences de conception suivront le 11 décembre 2027, mais l'organisation du signalement ne peut pas attendre cette date.
+Depuis le 11 septembre 2026, tout fabricant d'un produit comportant des éléments numériques, y compris un produit mis sur le marché avant le 11 décembre 2027, doit signaler en 24 heures, puis 72 heures, les vulnérabilités activement exploitées et les incidents graves, par la plateforme unique de l'ENISA. Les exigences de conception ne suivront que le 11 décembre 2027.
 
-Vous fabriquez ou commercialisez des produits connectés ou des logiciels dans l'Union ? N'hésitez pas à nous contacter.
+Une entreprise qui fabrique ou commercialise des produits connectés ou des logiciels dans l'Union peut nous contacter pour mettre en place son signalement.
 
 *Source : règlement (UE) 2024/2847 du 23 octobre 2024, JO L du 20 novembre 2024, articles 2, 3, 14, 64, 69 et 71 ; Commission européenne, page « CRA reporting », mise à jour du 23 novembre 2026 ; ENISA, communiqué du 11 septembre 2026.*

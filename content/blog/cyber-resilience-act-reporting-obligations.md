@@ -43,8 +43,8 @@ Appoint a responsible person and an on-call team able to react within 24 hours, 
 
 **Key takeaways**
 
-Since 11 September 2026, every manufacturer of a product with digital elements, including a product placed on the market before 11 December 2027, must report actively exploited vulnerabilities and severe incidents within 24 hours, then 72 hours, through ENISA's single reporting platform. The design requirements will follow on 11 December 2027, but organising reporting cannot wait until then.
+Since 11 September 2026, every manufacturer of a product with digital elements, including a product placed on the market before 11 December 2027, must report actively exploited vulnerabilities and severe incidents within 24 hours, then 72 hours, through ENISA's single reporting platform. The design requirements will only follow on 11 December 2027.
 
-Do you manufacture or sell connected products or software in the Union? Feel free to contact us.
+A business that manufactures or sells connected products or software in the Union can contact us to set up its reporting.
 
 *Source: Regulation (EU) 2024/2847 of 23 October 2024, OJ L of 20 November 2024, Articles 2, 3, 14, 64, 69 and 71; European Commission, "CRA reporting" page, updated 23 November 2026; ENISA, press release of 11 September 2026.*

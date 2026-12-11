@@ -39,8 +39,8 @@ Preserve the evidence first: screenshots, links, dates and, ideally, a bailiff's
 
 **Key takeaways**
 
-A court can compel a platform to reveal who is using a person's cloned voice, provided the intended action is plausible and the measure proportionate. In Belgium, the application rests on the Judicial Code and falls within the framework of Article 10 of the DSA. The subsequent action can rely on privacy and the GDPR; the neighbouring-rights basis remains uncertain.
+A court can order a platform to reveal who is using a cloned voice, if the intended action is not manifestly bound to fail and the measure is proportionate. In Belgium, the application goes through the Judicial Code (Articles 584 and 877) and falls within Article 10 of the DSA.
 
-Is your voice or image being used without permission in AI-generated content? Feel free to contact us.
+A person whose voice or image circulates without permission in AI-generated content can write to us to prepare the identification request.
 
 *Source: Paris Judicial Court, interim order of 2 July 2026, RG No 26/53258; Regulation (EU) 2022/2065, Articles 10 and 16; Regulation (EU) 2024/1689, Article 50(4); Judicial Code, Articles 584 and 877; Code of Economic Law, Articles XI.174 and XI.205.*

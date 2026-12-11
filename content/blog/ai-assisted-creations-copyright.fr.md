@@ -15,7 +15,7 @@ En droit de l'Union, une création n'est protégée que si elle est **originale*
 
 Le droit belge le dit expressément : « Le titulaire originaire du droit d'auteur est la personne physique qui a créé l'oeuvre » (article XI.170 du Code de droit économique). Une société peut acquérir les droits par contrat, sans pouvoir être auteur ; un système d'IA non plus.
 
-D'autres ordres juridiques suivent la même ligne. Le tribunal municipal de Prague, dans un jugement du 11 octobre 2023 (10 C 13/2023), a rejeté la demande faute de preuve et relevé, en outre, qu'une image générée par une IA n'était pas une œuvre protégée, faute d'être la création d'une personne physique. L'Italie a modifié sa loi sur le droit d'auteur par la loi n° 132 du 23 septembre 2025 : elle protège désormais les œuvres de l'esprit « humain », y compris lorsqu'elles sont créées avec l'aide d'outils d'IA, pour autant qu'elles résultent du travail intellectuel de l'auteur.
+D'autres ordres juridiques suivent la même ligne. Le tribunal municipal de Prague, dans un jugement du 11 octobre 2023 (10 C 13/2023), a rejeté la demande faute de preuve et relevé qu'une image générée par une IA n'était pas une œuvre protégée, faute d'être la création d'une personne physique. L'Italie a modifié sa loi sur le droit d'auteur par la loi n° 132 du 23 septembre 2025 : elle protège désormais les œuvres de l'esprit « humain », y compris lorsqu'elles sont créées avec l'aide d'outils d'IA, pour autant qu'elles résultent du travail intellectuel de l'auteur.
 
 **Une instruction ne suffit pas, en règle**
 
@@ -43,8 +43,8 @@ Documenter le processus créatif lorsque l'IA intervient : versions successives,
 
 **Ce qu'il faut retenir**
 
-Un contenu généré par une IA sans apport créatif humain n'est pas protégé par le droit d'auteur. Un contenu créé avec l'aide de l'IA peut l'être, dans la mesure où il porte l'empreinte des choix libres et créatifs d'une personne physique. La frontière s'apprécie au cas par cas.
+Un contenu généré par une IA sans apport créatif humain n'est pas protégé par le droit d'auteur. Celui qui porte l'empreinte des choix libres et créatifs d'une personne physique peut l'être, pour cette part seulement.
 
-Vous utilisez l'IA pour créer des contenus et souhaitez sécuriser vos droits ou vos contrats ? N'hésitez pas à nous contacter.
+Une agence ou une entreprise qui livre à ses clients des contenus produits avec l'IA peut nous contacter pour revoir la clause de droits exclusifs de ses contrats.
 
 *Source : Code de droit économique, articles XI.167 et XI.170 ; CJUE, 16 juillet 2009, C-5/08 ; CJUE, 1er décembre 2011, C-145/10 ; CJUE, 12 septembre 2019, C-683/17 ; règlement (UE) 2024/1689, articles 50 et 111, tel que modifié par le règlement (UE) 2026/1744 ; U.S. Copyright Office, Copyright and Artificial Intelligence, Part 2: Copyrightability, 29 janvier 2025.*

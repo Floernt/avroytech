@@ -47,8 +47,8 @@ In Belgium, as at 10 December 2026, the Health Data Agency presented itself as t
 
 **Key takeaways**
 
-From 2029 (2031 for certain categories of data), the EHDS will open a supervised route to health data for AI training, with its own constraints. Before those dates, the applicable framework remains the one described in [the article on the Regulation's timetable](/blog/european-health-data-space-26-march-2027/).
+From 2029 (2031 for certain categories of data), an AI developer will be able to apply for access to health data to train an algorithm, in a secure processing environment, with the results published in anonymised form and without the uses that Article 54 prohibits. Before those dates, the applicable framework remains the one described in [the article on the Regulation's timetable](/blog/european-health-data-space-26-march-2027/).
 
-Are you planning to train an AI model on health data? Feel free to contact us.
+An AI developer planning to train a model on health data can write to us to prepare its access application.
 
 *Source: Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space, OJ L of 5 March 2025, Articles 51 to 55, 61, 62, 66 to 68, 71, 73 and 105.*

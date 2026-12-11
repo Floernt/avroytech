@@ -23,7 +23,7 @@ Un générateur d'images généraliste n'est donc pas interdit en soi, mais son 
 
 **L'utilisateur : professionnel ou particulier**
 
-L'utilisation n'est interdite que si le déployeur se sert du système dans le but de produire ce matériel (paragraphe 1 bis, point b). Une production accidentelle n'est pas visée. Or le règlement ne s'applique pas aux obligations des particuliers qui utilisent un système dans un cadre strictement personnel (article 2, paragraphe 10 ; article 3, point 4). Dans cette lecture, le particulier qui fabrique une telle image chez lui échappe à l'AI Act. Il n'échappe pas au droit pénal : selon une étude de l'Institut pour l'égalité des femmes et des hommes, le droit pénal belge punit déjà la création et la diffusion, sans consentement, d'images à caractère sexuel manipulées. La directive (UE) 2024/1385 sur la violence à l'égard des femmes impose en outre aux États membres d'incriminer la production ou la manipulation, puis la diffusion, de tels contenus (article 5), au plus tard le 14 juin 2027.
+L'utilisation n'est interdite que si le déployeur se sert du système dans le but de produire ce matériel (paragraphe 1 bis, point b). Une production accidentelle n'est pas visée. Or le règlement ne s'applique pas aux obligations des particuliers qui utilisent un système dans un cadre strictement personnel (article 2, paragraphe 10 ; article 3, point 4). Dans cette lecture, le particulier qui fabrique une telle image chez lui échappe à l'AI Act. Il n'échappe pas au droit pénal : selon une étude de l'Institut pour l'égalité des femmes et des hommes, le droit pénal belge punit déjà la création et la diffusion, sans consentement, d'images à caractère sexuel manipulées. La directive (UE) 2024/1385 sur la violence à l'égard des femmes impose aussi aux États membres d'incriminer la production ou la manipulation, puis la diffusion, de tels contenus (article 5), au plus tard le 14 juin 2027.
 
 **La plateforme qui héberge les images**
 
@@ -41,8 +41,8 @@ Pour un fournisseur d'outils génératifs : documenter les garde-fous, tester le
 
 **Ce qu'il faut retenir**
 
-Le fournisseur répond s'il a conçu le système pour produire de telles images ou omis des garde-fous adéquats. L'utilisateur professionnel répond s'il s'en sert dans ce but, le particulier relève du droit pénal, et la plateforme qui héberge les images relève du DSA.
+Depuis le 2 décembre 2026, l'article 5 de l'AI Act interdit les systèmes d'IA qui génèrent des images intimes sans consentement ou du matériel pédopornographique, sous peine d'une amende pouvant aller jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial. Le fournisseur répond s'il a conçu le système à cette fin ou omis des garde-fous adéquats ; l'utilisateur professionnel, s'il s'en sert dans ce but.
 
-Vous développez ou intégrez un outil d'IA générative et souhaitez vérifier vos garde-fous ? N'hésitez pas à nous contacter.
+Si vous développez ou intégrez un outil d'IA générative, contactez-nous pour vérifier vos garde-fous.
 
 *Source : règlement (UE) 2026/1744 du 8 juillet 2026, JO L du 24 juillet 2026, article 1er, points 7 et 40, et considérant 12 ; règlement (UE) 2024/1689 du 13 juin 2024, articles 2, 3, 5 et 99 ; règlement (UE) 2022/2065, articles 6 et 16 ; directive (UE) 2024/1385 du 14 mai 2024, articles 5 et 49.*

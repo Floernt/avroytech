@@ -11,7 +11,7 @@ Belgium missed the deadline. The transposing bill (DOC 56 1784), tabled in the C
 
 **What the Belgian text provides**
 
-The bill rewrites Articles 6.41 to 6.54 of the Civil Code and inserts an Article 877/1 into the Judicial Code. The principle remains: the injured person is compensated without having to prove fault.
+The bill rewrites Articles 6.41 to 6.54 of the Civil Code and inserts an Article 877/1 into the Judicial Code. The injured person remains entitled to compensation without having to prove fault.
 
 **Software becomes a product**
 
@@ -39,8 +39,8 @@ Identify the products and software placed on the market or put into service sinc
 
 **Key takeaways**
 
-For anything placed on the market from 9 December 2026, software and AI systems fall under strict product liability. The Belgian law, placed on the agenda of the plenary session of 10 December 2026, had not been published by that date, but the text adopted in committee backdates its substantive rules to 9 December 2026.
+Software and AI systems placed on the market from 9 December 2026 fall under strict product liability. The Belgian law had not yet been published at 10 December 2026, but its substantive rules will take effect on 9 December 2026.
 
-Do you develop, integrate or distribute digital products and want to assess your exposure under the new regime? Please do not hesitate to contact us.
+A business that develops, integrates or distributes digital products can contact us to assess its exposure under the new regime.
 
 *Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024; Belgian Chamber of Representatives, DOC 56 1784/001 (bill, 16 October 2026), 1784/004 (amendments), 1784/005 (second-reading report) and 1784/006 (text adopted in committee, 2 December 2026).*

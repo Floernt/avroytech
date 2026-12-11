@@ -25,7 +25,7 @@ Sur la notion même d'actualité, la Cour précise que rendre compte d'un évén
 
 La limitation aux courts extraits est jugée compatible avec la directive. Le texte européen ne fixe aucune longueur, mais l'utilisation doit rester proportionnée au but d'information. Reproduire une œuvre en entier peut porter atteinte à son exploitation normale, puisque la copie remplace la publication d'origine, sauf pour un texte si court qu'en citer des extraits est impossible.
 
-L'exclusion de tout avantage commercial est, à l'inverse, contraire à la directive. Elle ne trouve aucun appui dans son texte, où la mesure justifiée par le but d'information ne concerne que l'étendue de l'utilisation. Les médias exercent en outre une activité économique pour fonctionner : leur refuser l'exception pour ce motif la priverait d'effet et romprait l'équilibre entre la protection de la propriété intellectuelle et la liberté d'expression et de la presse (articles 17 et 11 de la Charte des droits fondamentaux).
+L'exclusion de tout avantage commercial est, à l'inverse, contraire à la directive. Elle ne trouve aucun appui dans son texte, où la mesure justifiée par le but d'information ne concerne que l'étendue de l'utilisation. Les médias exercent une activité économique pour fonctionner : leur refuser l'exception pour ce motif la priverait d'effet et romprait l'équilibre entre la protection de la propriété intellectuelle et la liberté d'expression et de la presse (articles 17 et 11 de la Charte des droits fondamentaux).
 
 **Ce que cela change en Belgique**
 
@@ -47,8 +47,8 @@ Un contenu publié sur un réseau social n'est pas libre de droits du seul fait 
 
 **Ce qu'il faut retenir**
 
-Un texte d'opinion publié sur un réseau social peut être une œuvre, quelle que soit sa brièveté. Un média peut en reprendre de courts extraits pour rendre compte de l'actualité, en citant l'auteur, et le profit qu'il tire de son activité ne le prive pas de cette faculté. En Belgique, où l'exception est limitée aux courts fragments, la reproduction intégrale d'un tel texte suppose en principe l'autorisation de son auteur.
+Un texte d'opinion publié sur un réseau social peut être une œuvre protégée, quelle que soit sa brièveté. En Belgique, où l'exception d'actualité est limitée aux courts fragments, reproduire un tel texte en entier suppose en principe l'autorisation de son auteur.
 
-Vous publiez ou relayez des contenus de tiers et souhaitez sécuriser vos pratiques ? N'hésitez pas à nous contacter.
+Une entreprise qui relaie des contenus de tiers peut nous contacter pour revoir ses pratiques de reprise.
 
 *Source : CJUE, 3 septembre 2026, aff. C-598/24, ECLI:EU:C:2026:682 ; directive 2001/29/CE du 22 mai 2001, articles 2 et 5 ; Code de droit économique, articles XI.189 et XI.190.*

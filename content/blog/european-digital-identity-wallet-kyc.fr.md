@@ -41,8 +41,8 @@ Recensez vos parcours d'identification : imposez-vous une authentification forte
 
 **Ce qu'il faut retenir**
 
-Le 24 décembre 2026 est une échéance pour les États membres. Pour les entreprises privées soumises à une authentification forte, l'obligation d'accepter le portefeuille arrive le 24 décembre 2027, et l'AMLR en fait un moyen reconnu de vérification d'identité à partir du 10 juillet 2027.
+Le 24 décembre 2026 est l'échéance des États membres. Pour les entreprises privées soumises à une authentification forte, l'acceptation du portefeuille devient obligatoire le 24 décembre 2027, et l'AMLR le reconnaît comme moyen de vérification d'identité à partir du 10 juillet 2027.
 
-Vous préparez vos procédures d'entrée en relation et de vigilance pour 2027 ? N'hésitez pas à nous contacter.
+Une entreprise qui prépare ses procédures d'entrée en relation et de vigilance pour 2027 peut nous contacter.
 
 *Sources : règlement (UE) 2024/1183 du 11 avril 2024, JO L du 30 avril 2024, articles 5 bis, 5 ter et 5 septies du règlement (UE) n° 910/2014 ; règlements d'exécution (UE) 2024/2977, 2024/2979, 2024/2980, 2024/2981 et 2024/2982 du 28 novembre 2024, JO L du 4 décembre 2024 ; règlement (UE) 2024/1624 du 31 mai 2024, article 22 ; Chambre des représentants, DOC 56 0856/030 (24 avril 2025).*

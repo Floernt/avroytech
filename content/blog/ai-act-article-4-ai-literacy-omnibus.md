@@ -41,8 +41,8 @@ List the AI tools in use and the people who use them. For each use, plan proport
 
 **Key takeaways**
 
-Since 27 July 2026, Article 4 of the AI Act no longer requires a sufficient level of AI literacy to be ensured, but measures to be taken to support it, with no guarantee of an individual level. The competence requirements linked to human oversight of high-risk systems remain in full.
+Since 27 July 2026, Article 4 of the AI Act requires measures to promote AI literacy, without guaranteeing an individual level. For Annex III high-risk systems, the competence requirements tied to human oversight will apply from 2 December 2027.
 
-Would you like to organise your teams' training in the use of AI? Do not hesitate to contact us.
+To organise your teams' training in the use of AI, contact us.
 
 *Source: Regulation (EU) 2026/1744 of 8 July 2026, OJ L of 24 July 2026, Article 1, points 5 and 40, and recital 8; Regulation (EU) 2024/1689 of 13 June 2024, Articles 3, 4, 14, 26 and 99.*

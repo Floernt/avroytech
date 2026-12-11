@@ -21,7 +21,7 @@ Les obligations sont connues. Le responsable du traitement notifie la violation 
 
 **Les obligations qui peuvent s'ajouter**
 
-Une entité qui relève de la loi du 26 avril 2024 transposant la directive NIS2 doit en outre notifier tout incident significatif au Centre pour la cybersécurité Belgique (CCB) selon un calendrier plus serré, issu de l'article 23 de la directive (UE) 2022/2555 : une alerte précoce dans les 24 heures, une notification d'incident dans les 72 heures, puis un rapport final au plus tard un mois après. Les deux notifications, à l'APD et au CCB, sont distinctes et ont chacune leurs critères.
+Une entité qui relève de la loi du 26 avril 2024 transposant la directive NIS2 doit aussi notifier tout incident significatif au Centre pour la cybersécurité Belgique (CCB) selon un calendrier plus serré, issu de l'article 23 de la directive (UE) 2022/2555 : une alerte précoce dans les 24 heures, une notification d'incident dans les 72 heures, puis un rapport final au plus tard un mois après. Les deux notifications, à l'APD et au CCB, sont distinctes et ont chacune leurs critères.
 
 > Exemple fictif et simplifié : une société belge édite une plateforme de facturation pour des indépendants. Un vendredi soir, ses journaux montrent qu'un compte de test, dont le mot de passe n'avait jamais été changé, a servi à une série de requêtes inhabituellement rapides, qui ont fini par modifier les coordonnées bancaires de plusieurs clients et télécharger des factures. Que l'attaque ait été menée à la main ou par un agent, la société doit évaluer le risque, notifier l'APD dans les 72 heures si le risque n'est pas improbable, informer les clients si le risque est élevé (un changement d'IBAN peut détourner des paiements) et, si elle relève de NIS2, adresser une alerte précoce au CCB dans les 24 heures.
 
@@ -38,8 +38,8 @@ L'AEPD a publié le 18 février 2026 des orientations sur l'IA agentique du poin
 
 **Ce qu'il faut retenir**
 
-Une violation de données exécutée par un agent d'IA reste une violation au sens du RGPD, avec les mêmes délais de notification et la même obligation de documentation. Dans son billet du 14 septembre 2026, l'AEPD présentait les faits comme restant à analyser et se gardait d'y voir une tendance. Le cas illustre la vitesse de ces attaques, que les procédures de détection et de notification doivent pouvoir suivre.
+Une violation de données exécutée par un agent d'IA se notifie comme toute autre : à l'autorité de contrôle dans les 72 heures, sauf absence de risque (article 33 du RGPD), et, pour une entité soumise à NIS2, par une alerte précoce au CCB dans les 24 heures.
 
-Vous souhaitez vérifier votre procédure de gestion des violations de données ou encadrer l'usage d'agents d'IA ? N'hésitez pas à nous contacter.
+Pour vérifier une procédure de gestion des violations de données ou encadrer l'usage d'agents d'IA, contactez-nous.
 
 *Source : AEPD, billet de blog du 14 septembre 2026, « Primera notificación de una brecha de datos personales causada por un ataque ejecutado mediante un agente de IA » ; règlement (UE) 2016/679, articles 4, 32 à 35 ; directive (UE) 2022/2555, article 23 ; loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique.*

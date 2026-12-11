@@ -41,8 +41,8 @@ Consigner par écrit les refus ou suspensions de partage et leurs motifs, de man
 
 **Ce qu'il faut retenir**
 
-Au 10 décembre 2026, la Belgique n'avait pas encore de loi désignant l'autorité de contrôle du Data Act. L'avant-projet confie ce rôle à l'IBPT, l'APD gardant les données à caractère personnel. Les obligations du règlement s'appliquent déjà, et le juge reste la voie ouverte pour faire respecter les droits d'accès.
+Au 10 décembre 2026, aucune loi belge ne désigne l'autorité de contrôle du Data Act ; l'avant-projet confie ce rôle à l'IBPT, l'APD gardant les données à caractère personnel. Les obligations du règlement s'appliquent déjà, et le juge reste la voie ouverte pour faire respecter les droits d'accès.
 
-Vous détenez ou utilisez des données issues d'objets connectés et vous vous interrogez sur vos droits ou obligations ? N'hésitez pas à nous contacter.
+Une entreprise qui détient ou utilise des données issues d'objets connectés peut nous contacter pour faire le point sur ses droits d'accès et ses obligations.
 
 *Source : règlement (UE) 2023/2854 du 13 décembre 2023, articles 4, 5, 37, 38 et 40 ; Chambre, DOC 56 1282/007 (note de politique générale IBPT, 26 janvier 2026) ; Autorité de protection des données, avis n° 103/2026 du 20 mai 2026.*

@@ -31,8 +31,8 @@ Une entité NIS2 a intérêt à classer ses fournisseurs directs selon leur crit
 
 **Ce qu'il faut retenir**
 
-La loi NIS2 rend l'entité responsable de la sécurité de ses relations avec ses fournisseurs directs, et c'est par le contrat que ces exigences atteignent un prestataire qui n'est pas lui-même soumis à la loi. CyFun 2025 et le règlement d'exécution 2024/2690 offrent une grille des clauses à prévoir.
+L'entité NIS2 reste responsable de la sécurité de ses relations avec ses fournisseurs directs (loi du 26 avril 2024, articles 30 et 32). Le prestataire informatique qui n'est pas lui-même soumis à la loi tient ses engagements de sécurité envers l'entité du contrat.
 
-Vous êtes une entité NIS2 ou un prestataire informatique et souhaitez revoir vos contrats ? N'hésitez pas à nous contacter.
+Si vous êtes une entité NIS2 ou un prestataire informatique, contactez-nous pour revoir les clauses de sécurité de vos contrats.
 
 *Source : loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique (M.B. 17 mai 2024), articles 3, 30 et 32 ; règlement d'exécution (UE) 2024/2690 de la Commission du 17 octobre 2024 (JO L, 2024/2690, 18.10.2024), annexe, point 5.1 ; CCB, CyberFundamentals Framework 2025 (version 2025-10-01), mesure GV.SC-05 ; CCB, modalités de transition CyFun 2023-2025 et documents d'information NIS2 (consultés le 10 décembre 2026).*

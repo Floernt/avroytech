@@ -47,8 +47,8 @@ En Belgique, au 10 décembre 2026, l'Agence des données de (soins de) santé se
 
 **Ce qu'il faut retenir**
 
-L'EHDS ouvrira à partir de 2029 (2031 pour certaines catégories de données) une voie d'accès encadrée aux données de santé pour l'entraînement d'IA, avec ses contraintes propres. Avant ces dates, le cadre applicable reste celui décrit dans [l'article consacré au calendrier du règlement](/fr/blog/european-health-data-space-26-march-2027/).
+À partir de 2029 (2031 pour certaines catégories de données), un développeur d'IA pourra demander l'accès à des données de santé pour entraîner un algorithme, dans un environnement de traitement sécurisé, avec publication des résultats sous forme anonymisée et sans les usages que l'article 54 interdit. Avant ces dates, le cadre applicable reste celui décrit dans [l'article consacré au calendrier du règlement](/fr/blog/european-health-data-space-26-march-2027/).
 
-Vous envisagez d'entraîner un modèle d'IA sur des données de santé ? N'hésitez pas à nous contacter.
+Un développeur d'IA qui envisage d'entraîner un modèle sur des données de santé peut nous écrire pour préparer sa demande d'accès.
 
 *Source : règlement (UE) 2025/327 du 11 février 2025 relatif à l'espace européen des données de santé, JO L du 5 mars 2025, articles 51 à 55, 61, 62, 66 à 68, 71, 73 et 105.*

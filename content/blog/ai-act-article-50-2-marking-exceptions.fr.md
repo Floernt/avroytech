@@ -44,8 +44,8 @@ Les dispenses du point 87 reposent sur des conditions de fait (nombre d'utilisat
 
 **Ce qu'il faut retenir**
 
-L'article 50, § 2, s'applique à tous les systèmes d'IA générative depuis le 2 décembre 2026 au plus tard. Les lignes directrices de la Commission en retirent le code source, les sorties très courtes, les échanges entre machines et les étapes intermédiaires de production, et ouvrent des dispenses encadrées pour les usages industriels et B2B et pour les contenus éphémères. Ces dispenses reposent sur des conditions qu'il faut pouvoir prouver, et sur une interprétation que la Cour de justice n'a pas encore confirmée.
+L'article 50, § 2, s'applique à tous les systèmes d'IA générative depuis le 2 décembre 2026 au plus tard. Les exclusions et dispenses des lignes directrices de la Commission (code source, sorties très courtes, usages industriels et B2B, contenus éphémères) reposent sur des conditions qu'il faut pouvoir prouver, et sur une interprétation que la Cour de justice n'a pas encore confirmée.
 
-Vous fournissez un système d'IA générative et vous vous demandez si ses sorties doivent être marquées ? N'hésitez pas à nous contacter.
+Un fournisseur de système d'IA générative qui se demande si ses sorties doivent être marquées peut nous contacter.
 
 *Source : Communication de la Commission, lignes directrices relatives aux obligations de transparence de l'article 50 du règlement (UE) 2024/1689, JO C/2026/6005 du 12 novembre 2026 ; règlement (UE) 2024/1689, article 50, § 2.*

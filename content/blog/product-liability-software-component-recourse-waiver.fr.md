@@ -44,8 +44,8 @@ Pour le fabricant, la clause signifie assumer seul le risque du logiciel envers 
 
 **Ce qu'il faut retenir**
 
-La renonciation au recours n'a d'effet légal certain que si l'éditeur du composant logiciel était une micro ou petite entreprise lors de la mise sur le marché du composant et si elle a été convenue par contrat. Hors de ce cas, son effet dépend du droit commun des contrats et reste discuté. Envers la victime, le fabricant du produit répond de tout.
+La renonciation au recours n'a d'effet légal certain que si l'éditeur du composant logiciel était une micro ou petite entreprise lors de la mise sur le marché du composant et si elle a été convenue par contrat. Envers la victime, le fabricant du produit répond de tout.
 
-Vous fabriquez un produit qui intègre un logiciel ou vous fournissez un composant logiciel ? N'hésitez pas à nous contacter.
+Un fabricant qui intègre un logiciel dans son produit, ou un éditeur qui fournit un composant logiciel, peut nous contacter.
 
 *Source : directive (UE) 2024/2853 du 23 octobre 2024, articles 12, 14 et 15 et considérant 54 ; recommandation 2003/361/CE de la Commission du 6 mai 2003, annexe, article 2 ; Chambre des représentants, DOC 56 1784/001 (projet de loi, 16 octobre 2026) et 1784/006 (texte adopté en commission, 2 décembre 2026), article 11 (article 6.48 du Code civil) ; Code civil, article 5.89 ; Code de droit économique, articles VI.91/3 et VI.91/5.*

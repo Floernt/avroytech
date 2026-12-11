@@ -21,7 +21,7 @@ In Belgium, as at 10 December 2026, the transposing bill (DOC 56 1784) had been 
 
 Book 6 of the Belgian Civil Code, in force since 1 January 2025, lays down the principle that every person is liable for the damage they cause to another through their fault (Article 6.5). Fault is a breach of a legal rule requiring or prohibiting specific conduct, or of the general duty of care (Article 6.6(1)). It follows that failure to comply with a specific obligation under the AI Act, such as the provider's obligation to design a system that interacts with people so that they know they are dealing with an AI (Article 50(1)), may be relied on as a fault. This remedy is open to everyone, businesses included, and for all types of damage, but the fault and its link to the damage must be proved.
 
-In addition, the keeper of a "tangible thing" affected by a defect is liable without fault for the damage it causes (Article 6.16). A robot or a connected device may be covered; software on its own, in principle, not. As at 10 December 2026, how this regime applies to an object whose defect lies in its software remained for the courts to clarify.
+The keeper of a "tangible thing" affected by a defect is also liable without fault for the damage it causes (Article 6.16). A robot or a connected device may be covered; software on its own, in principle, not. As at 10 December 2026, how this regime applies to an object whose defect lies in its software remained for the courts to clarify.
 
 **Contract and the GDPR**
 
@@ -41,8 +41,8 @@ Documenting testing, updates and human oversight serves both compliance and the 
 
 **Key takeaways**
 
-A person harmed by AI combines product liability, which is limited to natural persons and certain types of damage, fault-based liability, contract and the GDPR, depending on who they are, the nature of the damage and the evidence available.
+Directive (EU) 2024/2853 on defective products applies to products placed on the market from 9 December 2026, but only to natural persons and for certain types of damage. Outside that regime, the victim brings a fault-based claim (Article 6.5 of the Civil Code), or relies on the contract or the GDPR.
 
-Have you suffered damage linked to AI, or do you want to assess your company's exposure? Feel free to contact us.
+A person or business that has suffered damage caused by an AI tool can contact us to choose the basis for its action.
 
 *Sources: OJ C/2025/5423 of 6 October 2025; COM(2022) 496; COM(2025) 45, Annex IV; Directive (EU) 2024/2853, Articles 2, 5, 6, 9, 10 and 15, and corrigendum, OJ L 2026/90364 of 7 May 2026; Belgian Chamber, DOC 56 1784/004 and 1784/006; Belgian Civil Code, Articles 6.5, 6.6, 6.16, 8.4 and 8.6; Belgian Judicial Code, Article 877; GDPR, Article 82; Regulation (EU) 2024/1689, Articles 50, 85, 86 and 113; Regulation (EU) 2026/1744.*

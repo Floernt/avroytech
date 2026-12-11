@@ -44,8 +44,8 @@ The point 87 exemptions rest on factual conditions (number of users, segregation
 
 **Key takeaways**
 
-Article 50(2) has applied to all generative AI systems since 2 December 2026 at the latest. The Commission's guidelines take source code, very short outputs, machine-to-machine exchanges and intermediate production steps out of its scope, and open supervised exemptions for industrial and B2B uses and for ephemeral content. These exemptions rest on conditions that must be provable, and on an interpretation the Court of Justice has not yet confirmed.
+Article 50(2) has applied to all generative AI systems since 2 December 2026 at the latest. The exclusions and exemptions in the Commission's guidelines (source code, very short outputs, industrial and B2B uses, ephemeral content) rest on conditions that must be provable, and on an interpretation the Court of Justice has not yet confirmed.
 
-Do you provide a generative AI system and wonder whether its outputs must be marked? Do not hesitate to contact us.
+A provider of a generative AI system that wonders whether its outputs must be marked can contact us.
 
 *Source: Commission Communication, guidelines on the transparency obligations under Article 50 of Regulation (EU) 2024/1689, OJ C/2026/6005 of 12 November 2026; Regulation (EU) 2024/1689, Article 50(2).*

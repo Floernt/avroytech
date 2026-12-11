@@ -45,8 +45,8 @@ Recensez ce qui est personnalisé dans vos parcours : prix, remises, classements
 
 **Ce qu'il faut retenir**
 
-La proposition n'interdirait pas la personnalisation en général. Elle fermerait la publicité ciblée sur les mineurs ou fondée sur des données sensibles à tous les professionnels, interdirait les prix personnalisés préjudiciables aux mineurs et aux consommateurs vulnérables et imposerait la transparence des prix dynamiques dans la billetterie et les files d'attente. Sa version finale dépendra des négociations.
+La personnalisation resterait permise à l'égard d'un adulte qui n'est pas en situation de vulnérabilité, sous réserve de l'information déjà exigée sur le prix personnalisé. Seraient interdits à tous les professionnels les prix personnalisés préjudiciables aux mineurs et aux consommateurs vulnérables, ainsi que la publicité ciblée sur les mineurs ou fondée sur des données sensibles.
 
-Vous utilisez des prix ou des offres personnalisés et souhaitez mesurer l'effet de ces règles ? N'hésitez pas à nous contacter.
+Une entreprise qui utilise des prix ou des offres personnalisés peut nous contacter pour mesurer l'effet de ces règles.
 
 *Sources : proposition de règlement « Digital Fairness Act », COM(2026) 1100 final du 11 novembre 2026, procédure 2026/0356(COD), articles 12, 13, 18, 19 et 40 et considérants 59 et 60 ; règlement (UE) 2022/2065, articles 26, § 3, et 28, § 2 ; directive 2011/83/UE, article 6, § 1er, e bis), inséré par la directive (UE) 2019/2161 ; Code de droit économique, articles VI.45 et VI.64.*

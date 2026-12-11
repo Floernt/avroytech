@@ -43,8 +43,8 @@ Before 12 September 2027, a business would be well advised to list its data cont
 
 **Key takeaways**
 
-On 12 September 2027, the Data Act's unfair-terms review will reach older data contracts of indefinite or long duration. An unfair term imposed unilaterally will no longer bind the other party, even if the contract was signed before the Regulation became applicable.
+On 12 September 2027, Chapter IV of the Data Act will apply to data contracts concluded on or before 12 September 2025 if they are of indefinite duration or expire no earlier than 11 January 2034. An unfair term imposed unilaterally will not bind the business on which it was imposed.
 
-Would you like your data contracts reviewed before this deadline? Do not hesitate to contact us.
+A business whose data contracts are of indefinite duration can write to us to have them reviewed before 12 September 2027.
 
 *Source: Regulation (EU) 2023/2854 of 13 December 2023 (OJ L, 2023/2854, 22.12.2023), Articles 13, 41 and 50; Commission Recommendation (EU) 2026/2394 of 29 October 2026 (OJ L, 2026/2394, 6.11.2026); Code of Economic Law, Articles VI.91/3 to VI.91/5.*

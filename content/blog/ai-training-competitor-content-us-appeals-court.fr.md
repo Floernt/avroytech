@@ -45,8 +45,8 @@ Le **règlement (UE) 2024/1689 sur l'intelligence artificielle** pousse dans le 
 
 **Ce qu'il faut retenir**
 
-Une cour fédérale d'appel américaine refuse le fair use pour l'entraînement d'une IA non générative sur les contenus d'un concurrent, notamment parce que cet usage prive le titulaire d'un marché de licences en développement. En Belgique, l'exception de fouille de textes et de données de l'article XI.190, 20°, du Code de droit économique et la réserve lisible par machine jouent un rôle comparable, et l'AI Act impose aux fournisseurs de modèles à usage général une politique de respect du droit d'auteur.
+Une cour fédérale d'appel américaine refuse le fair use pour l'entraînement d'une IA non générative sur les contenus d'un concurrent, notamment parce que cet usage prive le titulaire d'un marché de licences en développement. En Belgique, l'exception de fouille de textes et de données (article XI.190, 20°, du Code de droit économique) ne joue plus lorsque le titulaire a exprimé une réserve lisible par machine.
 
-Vous développez un produit fondé sur l'IA et souhaitez sécuriser vos données d'entraînement ? N'hésitez pas à nous contacter.
+Une entreprise qui développe un produit fondé sur l'IA peut nous contacter pour sécuriser ses données d'entraînement.
 
 *Source : United States Court of Appeals for the Third Circuit, 29 septembre 2026, n° 25-2153 (appel de l'U.S. District Court for the District of Delaware, n° 1:20-cv-00613).*

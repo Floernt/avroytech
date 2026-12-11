@@ -31,8 +31,8 @@ A NIS2 entity would be well advised to rank its direct suppliers by criticality,
 
 **Key takeaways**
 
-The NIS2 Law makes the entity responsible for the security of its relationships with its direct suppliers, and it is through the contract that these requirements reach a service provider that is not itself subject to the Law. CyFun 2025 and Implementing Regulation 2024/2690 offer a checklist of the clauses to provide for.
+The NIS2 entity remains responsible for the security of its relationships with its direct suppliers (Law of 26 April 2024, Articles 30 and 32). An IT service provider that is not itself subject to the Law derives its security commitments to the entity from the contract.
 
-Are you a NIS2 entity or an IT service provider looking to review your contracts? Do not hesitate to contact us.
+If you are a NIS2 entity or an IT service provider, contact us to review the security clauses of your contracts.
 
 *Source: Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security (Belgian Official Gazette, 17 May 2024), Articles 3, 30 and 32; Commission Implementing Regulation (EU) 2024/2690 of 17 October 2024 (OJ L, 2024/2690, 18.10.2024), Annex, point 5.1; CCB, CyberFundamentals Framework 2025 (version 2025-10-01), measure GV.SC-05; CCB, CyFun 2023-2025 transition arrangements and NIS2 guidance material (consulted on 10 December 2026).*

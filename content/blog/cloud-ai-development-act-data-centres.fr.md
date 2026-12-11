@@ -41,6 +41,6 @@ Un exploitant ou un investisseur qui prépare un projet a intérêt à suivre la
 
 La proposition crée des zones d'accélération, un permis de base agrégé par zone, une procédure plafonnée à 12 mois et un point d'information unique. En Belgique, sa mise en œuvre passerait largement par les Régions.
 
-Vous préparez un projet de centre de données ou de services de cloud ? N'hésitez pas à nous contacter.
+Un exploitant ou un investisseur qui prépare un centre de données ou un service de cloud peut nous contacter pour situer son projet au regard de la proposition.
 
 *Sources : Commission européenne, proposition de règlement « Cloud and AI Development Act », COM(2026) 502 du 3 juin 2026, procédure 2026/0138(COD), articles 10 à 15 et 48, et fiche financière ; Parlement européen, Observatoire législatif, fiche de procédure 2026/0138(COD) ; directive (UE) 2023/1791, article 12 ; règlement délégué (UE) 2024/1364 ; loi spéciale de réformes institutionnelles du 8 août 1980, article 6.*

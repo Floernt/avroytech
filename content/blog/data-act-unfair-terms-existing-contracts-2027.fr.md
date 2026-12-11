@@ -43,8 +43,8 @@ Avant le 12 septembre 2027, une entreprise a intérêt à inventorier ses contra
 
 **Ce qu'il faut retenir**
 
-Le 12 septembre 2027, le contrôle des clauses abusives du Data Act atteindra les contrats de données antérieurs à durée indéterminée ou de longue durée. Une clause abusive imposée unilatéralement ne liera plus l'autre partie, même si le contrat a été signé avant l'entrée en application du règlement.
+Le 12 septembre 2027, le chapitre IV du Data Act s'appliquera aux contrats de données conclus le 12 septembre 2025 ou avant cette date, s'ils sont à durée indéterminée ou s'ils expirent au plus tôt le 11 janvier 2034. Une clause abusive imposée unilatéralement ne liera pas l'entreprise à laquelle elle a été imposée.
 
-Vous souhaitez faire relire vos contrats de données avant cette échéance ? N'hésitez pas à nous contacter.
+Une entreprise dont les contrats de données sont à durée indéterminée peut nous écrire pour les faire relire avant le 12 septembre 2027.
 
 *Source : règlement (UE) 2023/2854 du 13 décembre 2023 (JO L, 2023/2854, 22.12.2023), articles 13, 41 et 50 ; recommandation (UE) 2026/2394 de la Commission du 29 octobre 2026 (JO L, 2026/2394, 6.11.2026) ; Code de droit économique, articles VI.91/3 à VI.91/5.*

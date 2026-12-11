@@ -46,8 +46,8 @@ For a model provider: keep the documentation under Articles 53 and 55 up to date
 
 **Key takeaways**
 
-Since 2 August 2026, the Commission can impose fines on providers of general-purpose AI models of up to 3% of worldwide turnover or EUR 15 million. Belgian businesses that use these models without becoming their providers are not exposed to these fines, but they have a right to complain and a right to information that are worth exercising.
+Since 2 August 2026, the Commission can fine providers of general-purpose AI models up to 3% of worldwide turnover or EUR 15 million. A business that integrates a model without becoming its provider is not targeted, but it can complain to the AI Office if the information its provider owes it is missing.
 
-Are you developing or integrating a general-purpose AI model and want to check your position? Feel free to contact us.
+A business that builds a general-purpose AI model into its product can contact us to check whether it has become a provider.
 
 *Source: Regulation (EU) 2024/1689 of 13 June 2024, Articles 53, 55, 88 to 93, 101, 111 and 113; Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026, OJ L of 21 July 2026; Commission guidelines of 18 July 2025 on general-purpose AI models; European Commission, press release IP/26/1714 of 31 July 2026; speech by Executive Vice-President Henna Virkkunen in Dublin of 14 October 2026 (SPEECH/26/2150).*

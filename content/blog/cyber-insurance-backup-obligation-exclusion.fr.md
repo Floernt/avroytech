@@ -41,8 +41,8 @@ Il est ensuite utile de documenter ce qui est réellement fait (fréquence des s
 
 **Ce qu'il faut retenir**
 
-Une assurance cyber ne couvre que dans les limites des obligations de sécurité qu'elle impose. En droit belge, la rédaction de ces obligations (exclusion, déchéance ou faute lourde) change ce que l'assureur doit prouver et peut faire la différence entre une indemnisation et un refus.
+Une assurance cyber ne couvre que dans les limites des obligations de sécurité qu'elle impose. En droit belge, la rédaction de ces obligations (exclusion, déchéance ou faute lourde) change ce que l'assureur doit prouver.
 
-Vous souhaitez faire analyser votre police cyber ou vos contrats informatiques ? N'hésitez pas à nous contacter.
+Pour faire analyser les obligations de sécurité de votre police cyber, transmettez-nous la police.
 
 *Source : TJ Lyon, 20 août 2026, n° 22/10048 ; loi du 4 avril 2014 relative aux assurances, articles 56, 62 et 65 ; loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique, article 30.*

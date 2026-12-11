@@ -39,8 +39,8 @@ Keep an inventory of the AI systems used or placed on the market, recording for 
 
 **Key takeaways**
 
-At 10 December 2026, Belgium had notified no market surveillance authority for the AI Act (Commission list updated on 25 November 2026), whereas the Regulation expected their contact details by 2 August 2025. The obligations nonetheless apply, and the GDPR and court routes remain open.
+At 10 December 2026, Belgium had notified no market surveillance authority for the AI Act, whereas the Regulation expected their contact details by 2 August 2025. The obligations nonetheless apply, and the GDPR and court routes remain open.
 
-Do you use or develop AI systems and want to review your obligations? Feel free to contact us.
+To review the obligations attached to your AI systems, contact us.
 
 *Source: Regulation (EU) 2024/1689 of 13 June 2024, Articles 70, 74, 75, 85, 99 and 113, as amended by Regulation (EU) 2026/1744; European Commission, list of market surveillance authorities under the AI Act, update of 25 November 2026.*

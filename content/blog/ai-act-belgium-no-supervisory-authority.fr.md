@@ -39,8 +39,8 @@ Tenir un inventaire des systèmes d'IA utilisés ou mis sur le marché, avec pou
 
 **Ce qu'il faut retenir**
 
-Au 10 décembre 2026, la Belgique n'avait notifié aucune autorité de surveillance du marché pour l'AI Act (liste de la Commission mise à jour le 25 novembre 2026), alors que le règlement attendait leurs coordonnées pour le 2 août 2025. Les obligations s'appliquent pourtant, et les voies du RGPD et du juge restent ouvertes.
+Au 10 décembre 2026, la Belgique n'avait notifié aucune autorité de surveillance du marché pour l'AI Act, alors que le règlement attendait leurs coordonnées pour le 2 août 2025. Les obligations s'appliquent pourtant, et les voies du RGPD et du juge restent ouvertes.
 
-Vous utilisez ou développez des systèmes d'IA et souhaitez faire le point sur vos obligations ? N'hésitez pas à nous contacter.
+Pour faire le point sur les obligations attachées à vos systèmes d'IA, contactez-nous.
 
 *Source : règlement (UE) 2024/1689 du 13 juin 2024, articles 70, 74, 75, 85, 99 et 113, tel que modifié par le règlement (UE) 2026/1744 ; Commission européenne, liste des autorités de surveillance du marché au titre de l'AI Act, mise à jour du 25 novembre 2026.*

@@ -42,8 +42,8 @@ Une entreprise qui développe, affine ou distribue un modèle a intérêt à tes
 
 **Ce qu'il faut retenir**
 
-Pour le tribunal de Munich, un modèle qui restitue une œuvre de manière reconnaissable la contient, et sa mise à disposition est un acte de communication au public. Au 10 décembre 2026, ce jugement était frappé d'appel et la Cour de justice ne s'était pas prononcée sur la mémorisation. Dans l'intervalle, le risque juridique d'un modèle se mesure aussi à ce qu'il est capable de restituer, et pas seulement à la manière dont il a été entraîné.
+Pour le tribunal de Munich, un modèle qui restitue une œuvre de manière reconnaissable la contient, et sa mise à disposition est un acte de communication au public. Au 10 décembre 2026, le jugement du 31 juillet 2026 était frappé d'appel.
 
-Vous développez ou intégrez un modèle d'IA générative ? N'hésitez pas à nous contacter.
+Si vous développez ou intégrez un modèle d'IA générative, écrivez-nous.
 
 *Source : tribunal régional de Munich I (Landgericht München I), 42e chambre civile, jugement du 31 juillet 2026, n° 42 O 763/25 ; Code de droit économique, articles XI.165, XI.189, XI.190 et XI.291 ; CJUE, conclusions de l'avocat général du 3 novembre 2026, aff. C-250/25.*

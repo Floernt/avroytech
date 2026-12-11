@@ -43,8 +43,8 @@ Repérer les projets d'IA pas encore sur le marché pour lesquels une question r
 
 **Ce qu'il faut retenir**
 
-Les règles communes des bacs à sable s'appliquent depuis le 1er décembre 2026 et chaque État membre doit en ouvrir un au plus tard le 2 août 2027. Au 10 décembre 2026, la Belgique n'avait notifié à la Commission aucune autorité de surveillance du marché au titre de l'AI Act, préalable à un bac à sable belge. Une entreprise belge peut se porter candidate ailleurs dans l'Union.
+Les règles communes des bacs à sable s'appliquent depuis le 1er décembre 2026, et chaque État membre doit en ouvrir un au plus tard le 2 août 2027. Au 10 décembre 2026, la Belgique n'avait notifié à la Commission aucune autorité de surveillance du marché au titre de l'AI Act ; une entreprise belge peut se porter candidate ailleurs dans l'Union.
 
-Vous développez un système d'IA et envisagez de le tester dans un bac à sable réglementaire ? N'hésitez pas à nous contacter.
+Un fournisseur dont le système d'IA n'est pas encore sur le marché et soulève une question de classification, de qualité des données ou de contrôle humain peut nous contacter avant de candidater à un bac à sable.
 
 *Source : règlement (UE) 2024/1689 du 13 juin 2024, articles 57 et 75, tel que modifié par le règlement (UE) 2026/1744 du 8 juillet 2026 ; règlement d'exécution (UE) 2026/2487 de la Commission du 10 novembre 2026 (JO L du 11 novembre 2026) ; Commission européenne, liste des autorités de surveillance du marché au titre de l'AI Act, mise à jour du 25 novembre 2026.*

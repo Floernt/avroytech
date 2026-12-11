@@ -53,8 +53,8 @@ Nothing changes today, but a dark pattern can already be penalised as a misleadi
 
 **Key takeaways**
 
-The proposal would add to the law on unfair practices ten prohibited dark patterns, a right to switch off addictive features and rules on subscriptions, games and minors. Its final version will depend on the negotiations.
+Nothing changes today: neither the Parliament nor the Council had adopted a position in early December 2026, and the regulation would apply twelve months after its entry into force. It would prohibit ten dark patterns in all circumstances and give consumers the right to switch off certain addictive features.
 
-Do you design an app or platform for consumers and want to review your user journeys against these rules? Do not hesitate to contact us.
+If you design an app or platform for consumers, write to us to review your user journeys against these rules.
 
 *Sources: proposal for a regulation (Digital Fairness Act), COM(2026) 1100 final of 11 November 2026, procedure 2026/0356(COD), and its Annex I; Belgian Code of Economic Law, Book VI, Articles VI.93, VI.95, VI.100 and VI.103.*

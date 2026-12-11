@@ -27,7 +27,7 @@ The explanatory memorandum cites as existing measures restricted access, inspect
 
 **The price of refusal**
 
-New Article 6.46 of the Civil Code presumes the product to be defective where the economic operator fails to disclose relevant evidence in accordance with Article 877/1 (§ 2, point 1). The defendant may rebut that presumption (§ 5). A refusal on confidentiality grounds may thus prove more costly than disclosure under protective measures.
+New Article 6.46 of the Civil Code presumes the product to be defective where the economic operator fails to disclose relevant evidence in accordance with Article 877/1 (§ 2, point 1). The defendant may rebut that presumption (§ 5).
 
 **Temporal scope**
 
@@ -43,8 +43,8 @@ A manufacturer or integrator of digital products has every reason to organise it
 
 **Key takeaways**
 
-Once the law is published, Article 877/1 will allow the court to order disclosure of technical evidence in disputes over defective products placed on the market since 9 December 2026. Trade secrets will be protected through the measures the court orders, and a refusal to disclose will lead to a presumption of defect. See also [the new product liability regime](/blog/product-liability-software-ai-belgium/).
+Once the law is published, Article 877/1 will allow the court to order disclosure of technical evidence in disputes over defective products placed on the market since 9 December 2026, and a refusal to disclose will lead to a presumption of defect. See also [the new product liability regime](/blog/product-liability-software-ai-belgium/).
 
-Would you like to prepare your technical documentation for a disclosure request? Do not hesitate to contact us.
+A manufacturer preparing its technical documentation for a disclosure request can contact us.
 
 *Source: Belgian Chamber of Representatives, DOC 56 1784/001 (bill and explanatory memorandum, 16 October 2026), 1784/004 (amendments) and 1784/006 (text adopted at second reading by the Justice Committee, 2 December 2026); Directive (EU) 2024/2853 of 23 October 2024, Article 9 and recitals 42 and 43.*

@@ -45,8 +45,8 @@ En Belgique, au 10 décembre 2026, les sources officielles confiaient la coordin
 
 **Ce qu'il faut retenir**
 
-Le 26 mars 2027 met surtout en place les autorités et les outils de la Commission. Les obligations des fabricants de systèmes de DME et les droits des patients suivent en 2029 et 2031 selon les catégories de données, et l'accès secondaire, utile à l'entraînement de modèles d'IA, ne s'ouvre qu'en 2029.
+Le 26 mars 2027 met en place les autorités et les outils de la Commission ; les obligations des fabricants de systèmes de DME et les droits des patients suivent en 2029 et 2031 selon les catégories de données, et l'accès secondaire, utile à l'entraînement de modèles d'IA, ne s'ouvre qu'en 2029.
 
-Vous développez un logiciel de santé ou un modèle d'IA entraîné sur des données de santé ? N'hésitez pas à nous contacter.
+Pour situer un logiciel de santé ou un modèle d'IA entraîné sur des données de santé dans ce calendrier, contactez-nous.
 
 *Source : règlement (UE) 2025/327 du 11 février 2025 relatif à l'espace européen des données de santé, JO L du 5 mars 2025, articles 2, 19, 25, 26, 28, 53 à 55, 70, 73, 75, 99 et 105.*

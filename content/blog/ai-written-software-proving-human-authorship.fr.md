@@ -41,8 +41,8 @@ Adopter une politique d'usage des assistants de programmation. Conserver avec le
 
 **Ce qu'il faut retenir**
 
-La décision anversoise du 4 novembre 2026 rejette la demande faute de production du code et ajoute, à titre d'observation, que celui qui invoque ses droits devra démontrer la part humaine du code et la manière dont il en a acquis les droits. Cette preuve se construit pendant le développement.
+Celui qui invoque le droit d'auteur sur un logiciel doit pouvoir montrer la part humaine du code et la manière dont il en a acquis les droits, comme l'a relevé à titre incident le président du tribunal de l'entreprise d'Anvers le 4 novembre 2026. Le versionnement et les contrats de cession en fournissent les éléments.
 
-Vous développez des logiciels avec l'IA et souhaitez sécuriser vos droits ? N'hésitez pas à nous contacter.
+Une entreprise qui développe son logiciel avec l'IA peut nous contacter pour vérifier que la chaîne de ses droits est documentée.
 
 *Source : Prés. trib. entr. Anvers (cessation), 4 novembre 2026, inédit, rapporté sur ictrechtswijzer.be ; Code de droit économique, articles XI.167, XI.170, XI.294 à XI.296 ; directive 2009/24/CE ; CJUE, C-5/08 et C-145/10 ; règlement (UE) 2024/2847, annexe I, partie II, et article 71 ; règlement (UE) 2024/1689, articles 11 et 12.*

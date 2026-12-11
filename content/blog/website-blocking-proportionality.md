@@ -43,8 +43,8 @@ Identify the content at issue precisely: URLs, dated screenshots. Contact the au
 
 **Key takeaways**
 
-For defamatory or harassing statements, these decisions reserve the blocking of an entire website for cases where the site is entirely unlawful and no other party is available. For isolated content, the proportionate measure is targeted removal, to be prepared first.
+The blocking of an entire website is reserved for a site that is entirely unlawful and whose publisher and host cannot be reached. For isolated content, the proportionate measure is targeted removal, to be requested first.
 
-Are you targeted by defamatory content online? Feel free to contact us.
+A business targeted by defamatory content online can contact us to prepare its removal request.
 
 *Sources: Paris judicial court, 9 September 2026, No 26/53134; Paris judicial court (interim relief), 7 September 2026, No 26/54431; Paris judicial court, 31 August 2026, No 26/53322; CJEU, 27 March 2014, C-314/12; ECtHR, 18 December 2012, No 3111/10; Regulation (EU) 2022/2065, Articles 9 and 16.*

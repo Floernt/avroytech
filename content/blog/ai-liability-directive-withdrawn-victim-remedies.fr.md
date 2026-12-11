@@ -21,7 +21,7 @@ En Belgique, au 10 décembre 2026, le projet de loi de transposition (DOC 56 178
 
 Le livre 6 du Code civil, en vigueur depuis le 1er janvier 2025, pose le principe : « Toute personne est responsable du dommage qu'elle cause à autrui par sa faute » (article 6.5). La faute est un manquement à une règle légale imposant ou interdisant un comportement déterminé, ou à la norme générale de prudence (article 6.6, § 1er). Il s'en déduit que le non-respect d'une obligation précise de l'AI Act, comme celle du fournisseur de concevoir un système qui interagit avec des personnes de façon qu'elles sachent avoir affaire à une IA (article 50, paragraphe 1), pourra être invoqué comme une faute. Cette voie est ouverte à tous, entreprises comprises, et pour tous les dommages, mais la faute et son lien avec le dommage doivent être prouvés.
 
-Le gardien d'une « chose corporelle » affectée d'un vice répond en outre sans faute du dommage qu'elle cause (article 6.16). Un robot ou un appareil connecté peut être concerné ; un logiciel seul, a priori, non. Au 10 décembre 2026, l'application de ce régime à un objet dont le vice tient à son logiciel restait à préciser par les juridictions.
+Le gardien d'une « chose corporelle » affectée d'un vice répond aussi sans faute du dommage qu'elle cause (article 6.16). Un robot ou un appareil connecté peut être concerné ; un logiciel seul, a priori, non. Au 10 décembre 2026, l'application de ce régime à un objet dont le vice tient à son logiciel restait à préciser par les juridictions.
 
 **Le contrat et le RGPD**
 
@@ -41,8 +41,8 @@ Documenter les tests, les mises à jour et le contrôle humain sert à la fois l
 
 **Ce qu'il faut retenir**
 
-La victime d'une IA combine la responsabilité du fait des produits, réservée aux personnes physiques et à certains dommages, la responsabilité pour faute, le contrat et le RGPD, selon sa qualité, la nature du dommage et les preuves accessibles.
+La directive (UE) 2024/2853 sur les produits défectueux s'applique aux produits mis sur le marché à partir du 9 décembre 2026, mais seulement aux personnes physiques et pour certains dommages. Hors de ce régime, la victime agit pour faute (article 6.5 du Code civil), sur le contrat ou sur le RGPD.
 
-Vous avez subi un dommage lié à une IA, ou voulez mesurer l'exposition de votre entreprise ? N'hésitez pas à nous contacter.
+Une personne ou une entreprise qui a subi un dommage causé par un outil d'IA peut nous contacter pour choisir le fondement de son action.
 
 *Sources : JO C/2025/5423 du 6 octobre 2025 ; COM(2022) 496 ; COM(2025) 45, annexe IV ; directive (UE) 2024/2853, articles 2, 5, 6, 9, 10 et 15, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; Chambre, DOC 56 1784/004 et 1784/006 ; Code civil, articles 6.5, 6.6, 6.16, 8.4 et 8.6 ; Code judiciaire, article 877 ; RGPD, article 82 ; règlement (UE) 2024/1689, articles 50, 85, 86 et 113 ; règlement (UE) 2026/1744.*

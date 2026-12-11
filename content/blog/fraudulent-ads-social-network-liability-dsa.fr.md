@@ -41,8 +41,8 @@ Conserver chaque annonce (capture, date, lien vers le registre public des public
 
 **Ce qu'il faut retenir**
 
-Le tribunal de Francfort a privé un grand réseau social de l'exonération des hébergeurs parce qu'il contrôle, par ses enchères et ses algorithmes, la diffusion des publicités frauduleuses. Ce raisonnement s'appuie sur un arrêt de la Cour de justice et peut être invoqué en Belgique, mais sa portée sous le DSA reste discutée.
+Le tribunal de Francfort a refusé l'exonération des hébergeurs à un réseau social qui contrôle la diffusion des annonces par ses enchères et ses algorithmes ; sa portée sous le DSA reste discutée. Même un hébergeur exonéré doit retirer promptement un contenu illicite dont il a connaissance (article 6, paragraphe 1, point b).
 
-Votre entreprise ou votre dirigeant est victime de publicités frauduleuses ? N'hésitez pas à nous contacter.
+Une entreprise dont le nom, la marque ou le dirigeant servent à des publicités frauduleuses peut nous écrire avec ses captures et ses signalements.
 
 *Source : Landgericht Frankfurt am Main, 16 septembre 2026, aff. 2-06 O 234/25, et communiqué du 17 septembre 2026 ; CJUE (gde ch.), 16 juin 2026, aff. jointes C-188/24 et C-190/24 ; CJUE, 12 juillet 2011, aff. C-324/09 ; règlement (UE) 2022/2065, articles 6, 16, 26, 27, 39 et 53.*
