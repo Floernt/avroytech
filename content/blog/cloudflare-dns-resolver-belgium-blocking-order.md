@@ -23,6 +23,8 @@ Since the Law of 19 June 2022, Articles XVII.34/1 et seq. of the Belgian Code of
 
 This mechanism builds on Article 8(3) of Directive 2001/29/EC, which requires Member States to allow rightholders to apply for an injunction against intermediaries whose services are used by a third party to infringe their rights. Regulation (EU) 2022/2065 on digital services (DSA) points the same way: the "mere conduit" liability exemption (Article 4) does not prevent a court injunction, and Recital 29 expressly lists DNS services among the intermediary services concerned.
 
+The Law of 20 April 2026, in force since 17 May 2026, widened this regime. The President can now order measures against the infringer and against any intermediary whose services are used where the infringement has not yet begun but is imminent (Article XVII.34/1(1/1)). The President can also authorise the Service's officials to issue, themselves, to certain intermediary service providers, identified by reference to Article 3 of the DSA, orders to act against illegal content and orders to provide information within the meaning of Articles 9 and 10 of the DSA (Article XVII.34/3(12)). The text does not mention DNS resolvers as such.
+
 Two readings of these texts are in conflict. For rightholders, a public resolver is an intermediary like any other, and DNS blocking is a simple measure. For resolver operators, the measure is ineffective, since a user can switch resolver in seconds, and disproportionate, since it forces a global unfiltered service to become a service filtered country by country. European courts are not ruling uniformly: according to Cloudflare, a German court rejected a comparable request, and the Quad9 resolver withdrew from France in a similar context. The Brussels Court of Appeal will have to rule on the proportionality of the measure.
 
 **What the withdrawal changes for a Belgian business**
@@ -45,4 +47,4 @@ On 2 January 2027, the 1.1.1.1 resolver will stop working for IP addresses geolo
 
 Do you manage a network or sell connected devices in Belgium? Feel free to contact us.
 
-*Source: Cloudflare blog post on the withdrawal of 1.1.1.1 from Belgium, 10 December 2026 (blog.cloudflare.com/1111-withdrawal-from-belgium/); Belgian Code of Economic Law, Articles XVII.34/1 et seq.; Directive 2001/29/EC of 22 May 2001, Article 8(3); Regulation (EU) 2022/2065 of 19 October 2022, Article 4 and Recital 29.*
+*Source: Cloudflare blog post on the withdrawal of 1.1.1.1 from Belgium, 10 December 2026 (blog.cloudflare.com/1111-withdrawal-from-belgium/); Belgian Code of Economic Law, Articles XVII.34/1 et seq., including Article XVII.34/1(1/1) and Article XVII.34/3(12), inserted by the Law of 20 April 2026; Directive 2001/29/EC of 22 May 2001, Article 8(3); Regulation (EU) 2022/2065 of 19 October 2022, Article 4 and Recital 29.*
