@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Software and AI systems placed on the market since 9 December 2026 fall under strict product liability. The Belgian law transposing the rules is running late."
 image: "/assets/img/blog/product-liability-software-ai-belgium-cover.png"
 ---
-The deadline for transposing **Directive (EU) 2024/2853** of 23 October 2024 on liability for defective products expired on 9 December 2026. The directive replaces Directive 85/374/EEC and applies to products placed on the market or put into service from that date.
+The deadline for transposing **Directive (EU) 2024/2853** of 23 October 2024 on [liability for defective products](/it-disputes/) expired on 9 December 2026. The directive replaces Directive 85/374/EEC and applies to products placed on the market or put into service from that date.
 
 Belgium missed the deadline. The transposing bill (DOC 56 1784), tabled in the Chamber of Representatives on 16 October 2026, was adopted unanimously, at second reading, by the Justice Committee on 25 November 2026, and was then placed on the agenda of the plenary session of 10 December 2026. As at 10 December 2026, the law had been neither assented to nor published in the Belgian Official Gazette (Moniteur belge). The delay has limited consequences, for the reasons set out below.
 

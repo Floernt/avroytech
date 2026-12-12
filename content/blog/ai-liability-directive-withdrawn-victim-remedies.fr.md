@@ -7,7 +7,7 @@ image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.
 ---
 Le 6 octobre 2025, la Commission européenne a publié au Journal officiel (C/2025/5423) le retrait de la proposition de directive sur la responsabilité en matière d'intelligence artificielle (COM(2022) 496), annoncé dès son programme de travail du 11 février 2025 faute d'accord prévisible. Ce texte devait alléger la charge de la preuve des victimes d'une IA, par une présomption de causalité et un accès facilité aux preuves des fournisseurs de systèmes à haut risque.
 
-Au 10 décembre 2026, aucune nouvelle proposition n'avait été présentée : il n'existe pas de régime européen propre aux dommages causés par l'IA. Une victime en Belgique dispose de plusieurs voies.
+Au 10 décembre 2026, aucune nouvelle proposition n'avait été présentée : il n'existe pas de régime européen propre aux dommages causés par l'IA. Une [victime en Belgique dispose de plusieurs voies](/fr/it-disputes/).
 
 **La responsabilité du fait des produits défectueux**
 

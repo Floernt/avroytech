@@ -11,7 +11,7 @@ The post surrounds this information with caveats. The facts come from the notifi
 
 **What an AI agent is, and what changes**
 
-An AI agent does more than answer a question: it plans, uses tools, runs code and adapts its approach to achieve the goal it has been given. The AEPD notes that AI does not create new threats; it increases the speed, scale and adaptability of known techniques. The time available to detect and contain an intrusion shrinks accordingly. The authority calls on controllers, processors and data protection officers to include attacks assisted or carried out by AI explicitly in their risk analysis: a generic reference to malware, phishing or unauthorised access is not enough.
+An AI agent does more than answer a question: it plans, uses tools, runs code and adapts its approach to achieve the goal it has been given. The AEPD notes that AI does not create new threats; it increases the speed, scale and adaptability of known techniques. The time available to detect and contain an intrusion shrinks accordingly. The authority calls on [controllers, processors](/tech-contracts/) and data protection officers to include attacks assisted or carried out by AI explicitly in their risk analysis: a generic reference to malware, phishing or unauthorised access is not enough.
 
 **A data breach is still a data breach**
 

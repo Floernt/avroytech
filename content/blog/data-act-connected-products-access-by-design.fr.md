@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Un objet connecté mis sur le marché après le 12 septembre 2026 doit être conçu pour rendre ses données accessibles à l'utilisateur. Portée et exemptions."
 image: "/assets/img/blog/data-act-connected-products-access-by-design-cover.fr.png"
 ---
-Le règlement (UE) 2023/2854 du 13 décembre 2023, dit Data Act, s'applique depuis le 12 septembre 2025. Une de ses obligations a toutefois été différée d'un an : selon l'article 50, troisième alinéa, l'obligation de conception prévue à l'article 3, paragraphe 1, vise les produits connectés et les services connexes **mis sur le marché après le 12 septembre 2026**.
+Le règlement (UE) 2023/2854 du 13 décembre 2023, dit [Data Act](/fr/tech-contracts/), s'applique depuis le 12 septembre 2025. Une de ses obligations a toutefois été différée d'un an : selon l'article 50, troisième alinéa, l'obligation de conception prévue à l'article 3, paragraphe 1, vise les produits connectés et les services connexes **mis sur le marché après le 12 septembre 2026**.
 
 **Ce que prévoit l'article 3**
 

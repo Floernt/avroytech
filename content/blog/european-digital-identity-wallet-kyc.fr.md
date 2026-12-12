@@ -7,7 +7,7 @@ image: "/assets/img/blog/european-digital-identity-wallet-kyc-cover.fr.png"
 ---
 Le 24 décembre 2026, chaque État membre de l'Union doit mettre à la disposition de ses citoyens et résidents au moins un **portefeuille européen d'identité numérique**. L'échéance découle du **règlement (UE) 2024/1183** du 11 avril 2024, qui a modifié le règlement eIDAS (n° 910/2014) : l'article 5 bis, § 1, donne aux États vingt-quatre mois à compter de l'entrée en vigueur des actes d'exécution techniques. Ces règlements d'exécution de la Commission, datés du 28 novembre 2024 et publiés au Journal officiel le 4 décembre 2024, sont entrés en vigueur le 24 décembre 2024.
 
-L'obligation pèse sur les États. Les entreprises sont concernées en aval, comme « parties utilisatrices » qui acceptent le portefeuille pour identifier leurs clients. Pour les banques, les prestataires de services sur crypto-actifs et les plateformes, c'est un futur canal d'entrée en relation (*onboarding*) et de vigilance à l'égard de la clientèle (*KYC*).
+L'obligation pèse sur les États. Les entreprises sont concernées en aval, comme « parties utilisatrices » qui acceptent le portefeuille pour identifier leurs clients. Pour les banques, les [prestataires de services sur crypto-actifs](/fr/mica-authorisation-belgium/) et les plateformes, c'est un futur canal d'entrée en relation (*onboarding*) et de vigilance à l'égard de la clientèle (*KYC*).
 
 **Ce qu'est le portefeuille**
 

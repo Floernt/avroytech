@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Since 27 July 2026, Article 4 of the AI Act no longer requires a sufficient level of AI literacy, only measures to support it. What changes and what remains."
 image: "/assets/img/blog/ai-act-article-4-ai-literacy-omnibus-cover.png"
 ---
-On 24 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", was published in the Official Journal. It entered into force three days later, on 27 July 2026. One of its amendments to Regulation (EU) 2024/1689 on artificial intelligence (the AI Act) concerns every business that uses an AI tool: Article 4, on AI literacy, has been replaced in its entirety.
+On 24 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", was published in the Official Journal. It entered into force three days later, on 27 July 2026. One of its amendments to Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)) concerns every business that uses an AI tool: Article 4, on AI literacy, has been replaced in its entirety.
 
 **The old text: ensuring a sufficient level**
 

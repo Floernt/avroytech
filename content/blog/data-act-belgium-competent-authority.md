@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The Data Act has applied since September 2025. BIPT is set to become its supervisor, the DPA keeps personal data. Where the file stands and what remedies exist."
 image: "/assets/img/blog/data-act-belgium-competent-authority-cover.png"
 ---
-On 20 May 2026, the Belgian Data Protection Authority (DPA) delivered its opinion No 103/2026 on the Belgian preliminary draft law implementing Regulation (EU) 2023/2854, known as the Data Act. That text is meant to designate the authority responsible for supervising in Belgium a regulation that has applied since 12 September 2025. At 10 December 2026, no law making that designation had been published in the Belgian Official Gazette.
+On 20 May 2026, the Belgian Data Protection Authority (DPA) delivered its opinion No 103/2026 on the Belgian preliminary draft law implementing Regulation (EU) 2023/2854, known as the [Data Act](/tech-contracts/). That text is meant to designate the authority responsible for supervising in Belgium a regulation that has applied since 12 September 2025. At 10 December 2026, no law making that designation had been published in the Belgian Official Gazette.
 
 **What the Regulation expects of Member States**
 

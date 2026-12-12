@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Le code de bonnes pratiques sur la transparence des contenus IA est jugé adéquat depuis juillet 2026. Ce que la signature apporte, et ce qu'elle engage."
 image: "/assets/img/blog/ai-content-labelling-code-of-practice-cover.fr.png"
 ---
-Le 8 juillet 2026, la Commission européenne a conclu que le code de bonnes pratiques sur la transparence des contenus générés par l'IA couvre de manière adéquate les obligations de l'article 50, § 2, § 4 et § 5, du **règlement (UE) 2024/1689 sur l'intelligence artificielle** (AI Act). Le Comité européen de l'IA a adopté la même évaluation le lendemain. Le code lui-même avait été publié le 10 juin 2026, et environ 190 organisations l'avaient signé à la fin juillet, selon la Commission.
+Le 8 juillet 2026, la Commission européenne a conclu que le code de bonnes pratiques sur la transparence des contenus générés par l'IA couvre de manière adéquate les obligations de l'article 50, § 2, § 4 et § 5, du **règlement (UE) 2024/1689 sur l'intelligence artificielle** ([AI Act](/fr/ai-act-compliance/)). Le Comité européen de l'IA a adopté la même évaluation le lendemain. Le code lui-même avait été publié le 10 juin 2026, et environ 190 organisations l'avaient signé à la fin juillet, selon la Commission.
 
 Ce code est volontaire : ne pas le signer n'est pas une infraction à l'AI Act. Reste à savoir ce que la signature apporte, et à quoi elle engage.
 

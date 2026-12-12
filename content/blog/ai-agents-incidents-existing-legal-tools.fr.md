@@ -13,7 +13,7 @@ Pour une entreprise belge qui conçoit ou utilise des agents d'IA, reste à savo
 
 **Une grille connue : la proportionnalité**
 
-L'article 52, paragraphe 1, de la Charte des droits fondamentaux de l'Union européenne n'admet de limitation des droits que si elle est prévue par la loi et proportionnée. Le règlement (UE) 2024/1689 sur l'intelligence artificielle (l'AI Act) applique cette logique en modulant les obligations selon le risque.
+L'article 52, paragraphe 1, de la Charte des droits fondamentaux de l'Union européenne n'admet de limitation des droits que si elle est prévue par la loi et proportionnée. Le règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) applique cette logique en modulant les obligations selon le risque.
 
 **Les outils qui existent**
 

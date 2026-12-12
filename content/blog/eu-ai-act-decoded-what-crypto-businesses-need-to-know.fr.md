@@ -7,7 +7,7 @@ description: "Une présentation sur les effets possibles du règlement européen
 image: "/assets/img/blog/eu-ai-act-decoded-what-crypto-businesses-need-to-know-cover.png"
 legacy: true
 ---
-Avroytech est enfin de retour cette année, avec une présentation consacrée aux effets possibles de l’AI Act européen sur le secteur des crypto-actifs.
+Avroytech est enfin de retour cette année, avec une présentation consacrée aux effets possibles de l’[AI Act européen](/fr/ai-act-compliance/) sur le secteur des crypto-actifs.
 
 **Points clés :**
 

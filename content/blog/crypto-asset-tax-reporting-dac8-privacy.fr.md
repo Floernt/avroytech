@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Le juge français refuse de suspendre le décret DAC8 sur les crypto-actifs. Ce que l'ordonnance tranche, ce qu'elle laisse ouvert, et la situation en Belgique."
 image: "/assets/img/blog/crypto-asset-tax-reporting-dac8-privacy-cover.fr.png"
 ---
-Le 14 septembre 2026, le juge des référés du Conseil d'État français a rejeté la demande de suspension du décret n° 2025-1276 du 19 décembre 2025, qui organise l'obligation déclarative et les diligences des prestataires de services sur crypto-actifs (ordonnance n° 519158). Les requérantes, des prestataires du secteur, invoquaient le respect de la vie privée et la protection des données de leurs clients. Le décret français met en œuvre une directive européenne que la Belgique a, elle aussi, transposée : la question de la proportionnalité du dispositif au regard du RGPD se pose donc aussi pour les utilisateurs et les prestataires belges.
+Le 14 septembre 2026, le juge des référés du Conseil d'État français a rejeté la demande de suspension du décret n° 2025-1276 du 19 décembre 2025, qui organise l'obligation déclarative et les diligences des [prestataires de services sur crypto-actifs](/fr/mica-authorisation-belgium/) (ordonnance n° 519158). Les requérantes, des prestataires du secteur, invoquaient le respect de la vie privée et la protection des données de leurs clients. Le décret français met en œuvre une directive européenne que la Belgique a, elle aussi, transposée : la question de la proportionnalité du dispositif au regard du RGPD se pose donc aussi pour les utilisateurs et les prestataires belges.
 
 **Ce que demandaient les requérantes**
 

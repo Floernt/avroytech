@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Since 2 December 2026, the AI Act has banned AI systems that undress an identifiable person without their consent. Provider, user, platform: who is liable?"
 image: "/assets/img/blog/ai-act-nudification-ban-liability-cover.png"
 ---
-On 2 December 2026, two new prohibitions in Article 5 of Regulation (EU) 2024/1689 (the AI Act) became applicable. They target AI systems that generate intimate images of a person without their consent ("nudification" tools), and those that generate child sexual abuse material. The day before, a Belga news dispatch recalled that earlier in the year, a conversational assistant built into a social network had made it possible to produce thousands of images of undressed people, including minors.
+On 2 December 2026, two new prohibitions in Article 5 of Regulation (EU) 2024/1689 (the [AI Act](/ai-act-compliance/)) became applicable. They target AI systems that generate intimate images of a person without their consent ("nudification" tools), and those that generate child sexual abuse material. The day before, a Belga news dispatch recalled that earlier in the year, a conversational assistant built into a social network had made it possible to produce thousands of images of undressed people, including minors.
 
 These prohibitions were added by Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI". The question is who is liable when such an image is produced.
 

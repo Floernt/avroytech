@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Logiciels et systèmes d'IA mis sur le marché depuis le 9 décembre 2026 relèvent de la responsabilité sans faute. La loi belge de transposition est en retard."
 image: "/assets/img/blog/product-liability-software-ai-belgium-cover.fr.png"
 ---
-Le 9 décembre 2026 expirait le délai de transposition de la **directive (UE) 2024/2853** du 23 octobre 2024 relative à la responsabilité du fait des produits défectueux. Elle remplace la directive 85/374/CEE et s'applique aux produits mis sur le marché ou mis en service à partir de cette date.
+Le 9 décembre 2026 expirait le délai de transposition de la **directive (UE) 2024/2853** du 23 octobre 2024 relative à [la responsabilité du fait des produits défectueux](/fr/it-disputes/). Elle remplace la directive 85/374/CEE et s'applique aux produits mis sur le marché ou mis en service à partir de cette date.
 
 La Belgique n'a pas tenu l'échéance. Le projet de loi de transposition (DOC 56 1784), déposé à la Chambre le 16 octobre 2026, a été adopté à l'unanimité, en deuxième lecture, par la commission de la Justice le 25 novembre 2026, puis inscrit à l'ordre du jour de la séance plénière du 10 décembre 2026. Au 10 décembre 2026, la loi n'avait été ni sanctionnée ni publiée au Moniteur belge. Le retard a une portée limitée, pour les raisons exposées plus bas.
 

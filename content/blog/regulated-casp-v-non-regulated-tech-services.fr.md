@@ -8,7 +8,7 @@ legacy: true
 ---
 ***Votre entreprise a-t-elle vraiment besoin d’un enregistrement ou d’une licence de PSCA dans l’Union européenne ?***
 
-Dans cette présentation, nous examinons pourquoi tant d’entreprises crypto européennes demandent un enregistrement ou une licence de prestataire de services sur crypto-actifs (PSCA) « *au cas où* », alors qu’elles n’en ont peut-être pas besoin.
+Dans cette présentation, nous examinons pourquoi tant d’entreprises crypto européennes demandent un enregistrement ou une licence de [prestataire de services sur crypto-actifs (PSCA)](/fr/mica-authorisation-belgium/) « *au cas où* », alors qu’elles n’en ont peut-être pas besoin.
 
 Voici les principaux enseignements de la présentation :
 

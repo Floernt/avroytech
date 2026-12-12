@@ -11,7 +11,7 @@ La décision est française, mais la difficulté qu'elle règle se pose dans les
 
 **Ce que le juge parisien a ordonné**
 
-Le comédien agissait sur la base de l'article 145 du code de procédure civile français, qui permet d'obtenir avant tout procès une mesure d'instruction lorsqu'il existe un « motif légitime ». Le juge a retenu ce motif : l'action envisagée, fondée sur les droits de l'artiste-interprète, n'était pas manifestement vouée à l'échec, et l'anonymat de la chaîne empêchait le comédien de l'intenter.
+Le comédien agissait sur la base de l'article 145 du code de procédure civile français, qui permet d'obtenir avant tout procès une [mesure d'instruction](/fr/it-disputes/) lorsqu'il existe un « motif légitime ». Le juge a retenu ce motif : l'action envisagée, fondée sur les droits de l'artiste-interprète, n'était pas manifestement vouée à l'échec, et l'anonymat de la chaîne empêchait le comédien de l'intenter.
 
 Sur le fond, l'ordonnance reste prudente. Elle constate qu'aucune loi et aucune jurisprudence, française ou européenne, ne qualifie de reproduction (ni n'exclut de cette qualification) l'utilisation d'enregistrements d'un artiste pour générer une voix par IA. Le juge ne tranche pas la question.
 

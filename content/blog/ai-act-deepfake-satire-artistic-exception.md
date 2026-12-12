@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Satire, fiction, creative works: the AI Act eases deep fake disclosure without removing it. What the Commission requires to benefit, with worked examples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.png"
 ---
-Since 2 August 2026, a business that publishes an AI-produced **deep fake** must disclose that it has been artificially generated or manipulated. That is the obligation in the first subparagraph of Article 50(4) of Regulation (EU) 2024/1689 (the AI Act). The same provision lays down a lighter regime for deep fakes that form part of an "evidently" artistic, creative, satirical or fictional work or programme. The Commission's guidelines on Article 50, published in the Official Journal on 12 November 2026 (C/2026/6005), set out its contours, which are narrow.
+Since 2 August 2026, a business that publishes an AI-produced **deep fake** must disclose that it has been artificially generated or manipulated. That is the obligation in the first subparagraph of Article 50(4) of Regulation (EU) 2024/1689 (the [AI Act](/ai-act-compliance/)). The same provision lays down a lighter regime for deep fakes that form part of an "evidently" artistic, creative, satirical or fictional work or programme. The Commission's guidelines on Article 50, published in the Official Journal on 12 November 2026 (C/2026/6005), set out its contours, which are narrow.
 
 **What a deep fake is**
 

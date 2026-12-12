@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Le Data Act s'applique depuis septembre 2025. L'IBPT doit en devenir l'autorité de contrôle, l'APD garde les données personnelles. État du dossier et recours."
 image: "/assets/img/blog/data-act-belgium-competent-authority-cover.fr.png"
 ---
-Le 20 mai 2026, l'Autorité de protection des données (APD) a rendu son avis n° 103/2026 sur l'avant-projet de loi belge mettant en œuvre le règlement (UE) 2023/2854, dit Data Act. Ce texte doit désigner l'autorité chargée de contrôler en Belgique un règlement applicable depuis le 12 septembre 2025. Au 10 décembre 2026, aucune loi opérant cette désignation n'avait été publiée au Moniteur belge.
+Le 20 mai 2026, l'Autorité de protection des données (APD) a rendu son avis n° 103/2026 sur l'avant-projet de loi belge mettant en œuvre le règlement (UE) 2023/2854, dit [Data Act](/fr/tech-contracts/). Ce texte doit désigner l'autorité chargée de contrôler en Belgique un règlement applicable depuis le 12 septembre 2025. Au 10 décembre 2026, aucune loi opérant cette désignation n'avait été publiée au Moniteur belge.
 
 **Ce que le règlement attend des États membres**
 

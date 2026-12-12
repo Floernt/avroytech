@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The code of practice on transparency of AI-generated content has been deemed adequate since July 2026. What signing brings, and what it commits you to."
 image: "/assets/img/blog/ai-content-labelling-code-of-practice-cover.png"
 ---
-On 8 July 2026 the European Commission concluded that the Code of Practice on Transparency of AI-generated Content adequately covers the obligations in Article 50(2), (4) and (5) of **Regulation (EU) 2024/1689 on artificial intelligence** (the AI Act). The European Artificial Intelligence Board adopted the same assessment the following day. The code itself had been published on 10 June 2026, and about 190 organisations had signed it by the end of July, according to the Commission.
+On 8 July 2026 the European Commission concluded that the Code of Practice on Transparency of AI-generated Content adequately covers the obligations in Article 50(2), (4) and (5) of **Regulation (EU) 2024/1689 on artificial intelligence** (the [AI Act](/ai-act-compliance/)). The European Artificial Intelligence Board adopted the same assessment the following day. The code itself had been published on 10 June 2026, and about 190 organisations had signed it by the end of July, according to the Commission.
 
 The code is voluntary: not signing it is not an infringement of the AI Act. The question is what signing brings, and what it commits you to.
 

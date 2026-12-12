@@ -7,7 +7,7 @@ description: "DORA déchaîné : ce que le règlement européen sur la résilien
 image: "/assets/img/blog/dora-unchained-what-it-means-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---
-Nous examinons le règlement européen sur la résilience opérationnelle numérique (DORA) et ses conséquences pour les plateformes d’échange crypto européennes (prestataires de services sur crypto-actifs, PSCA) qui veulent garder la tête hors de l’eau face à ce dernier « *tsunami* » réglementaire.
+Nous examinons le règlement européen sur la résilience opérationnelle numérique (DORA) et ses conséquences pour les plateformes d’échange crypto européennes ([prestataires de services sur crypto-actifs, PSCA](/fr/mica-authorisation-belgium/)) qui veulent garder la tête hors de l’eau face à ce dernier « *tsunami* » réglementaire.
 
 **Principaux enseignements :**
 

@@ -7,7 +7,7 @@ description: "L’Autorité de lutte contre le blanchiment de capitaux et le fin
 image: "/assets/img/blog/what-the-new-eu-aml-authority-nbsp-means-for-crypto-exchanges-cover.fr.png"
 legacy: true
 ---
-C’est officiel : la nouvelle Autorité de lutte contre le blanchiment de capitaux et le financement du terrorisme (AMLA) sera établie à Francfort. Ce nouveau régulateur à l’échelle de l’Union aura pour mission d’unifier l’application des règles anti-blanchiment dans toute l’Union et de surveiller directement les grands acteurs réglementés, dont les plateformes d’échange crypto.
+C’est officiel : la nouvelle Autorité de lutte contre le blanchiment de capitaux et le financement du terrorisme (AMLA) sera établie à Francfort. Ce nouveau régulateur à l’échelle de l’Union aura pour mission d’unifier l’application des règles anti-blanchiment dans toute l’Union et de surveiller directement les grands acteurs réglementés, dont les [plateformes d’échange crypto](/fr/mica-authorisation-belgium/).
 
 **Points clés :**
 

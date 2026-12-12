@@ -13,7 +13,7 @@ According to the report, a decision tree trained on historical data is an AI sys
 
 **What the text says**
 
-Article 3(1) of **Regulation (EU) 2024/1689** (the AI Act) defines an AI system as a machine-based system that, for explicit or implicit objectives, "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions". Regulation (EU) 2026/1744 of 8 July 2026 (the "digital omnibus on AI") did not amend it.
+Article 3(1) of **Regulation (EU) 2024/1689** (the [AI Act](/ai-act-compliance/)) defines an AI system as a machine-based system that, for explicit or implicit objectives, "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions". Regulation (EU) 2026/1744 of 8 July 2026 (the "digital omnibus on AI") did not amend it.
 
 Recital 12 excludes "systems that are based on the rules defined solely by natural persons to automatically execute operations" and links the capability to infer to techniques used "while building an AI system", such as machine learning. The Commission's proposal of April 2021 (COM(2021) 206), by contrast, referred to an Annex I listing techniques, including logic-based and statistical approaches; the Center for Data Innovation pointed out in December 2021 that a simple Excel macro checking the address of an applicant to a school would then be a high-risk AI system. The annex was dropped from the adopted text.
 

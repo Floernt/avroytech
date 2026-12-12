@@ -8,7 +8,7 @@ legacy: true
 ---
 ***Does your business really need a CASP registration / license in the EU?***
 
-In this presentation, we look at why so many EU crypto businesses ask for CASP registrations/licenses "*just in case*" when they might not actually need one.
+In this presentation, we look at why so many EU crypto businesses ask for [CASP registrations](/mica-authorisation-belgium/)/licenses "*just in case*" when they might not actually need one.
 
 The key insights you will find in this presentation are:
 

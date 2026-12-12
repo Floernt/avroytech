@@ -6,7 +6,7 @@ description: "The EU AI Act and crypto businesses: scope, AI trading bots and KY
 image: "/assets/img/blog/eu-ai-act-decoded-what-crypto-businesses-need-to-know-cover.png"
 legacy: true
 ---
-Avroytech is finally back this year, this time with a presentation diving into the EU AI Act’s potential impact on the crypto landscape. 📊
+Avroytech is finally back this year, this time with a presentation diving into the [EU AI Act](/ai-act-compliance/)’s potential impact on the crypto landscape. 📊
 
 🔑 **Key Highlights:**
 

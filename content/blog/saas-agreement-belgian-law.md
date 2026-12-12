@@ -7,7 +7,7 @@ description: "SaaS agreements under Belgian law: best efforts or result, limitat
 image: "/assets/img/blog/saas-agreement-belgian-law-cover.png"
 draft: false
 ---
-From 12 January 2027, a software-as-a-service (SaaS) provider will no longer be able to charge switching fees to a customer that leaves it for a competitor or for its own servers (Regulation (EU) 2023/2854, the Data Act, Article 29). Yet many SaaS agreements still provide for exit fees, long notice periods or return of data at the provider's discretion. Most guides available online reason under French or common law; Belgian law has its own rules.
+From 12 January 2027, a software-as-a-service (SaaS) provider will no longer be able to charge switching fees to a customer that leaves it for a competitor or for its own servers (Regulation (EU) 2023/2854, the Data Act, Article 29). Yet many [SaaS agreements](/tech-contracts/) still provide for exit fees, long notice periods or return of data at the provider's discretion. Most guides available online reason under French or common law; Belgian law has its own rules.
 
 A SaaS agreement has no specific legal regime under Belgian law. It is governed by general contract law (Book 5 of the Civil Code, in force since 1 January 2023), the control of unfair terms between businesses (Code of Economic Law), the GDPR and the Data Act. Five clauses carry most of the risk: service levels, liability, unilateral changes, customer data and exit.
 

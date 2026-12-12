@@ -7,7 +7,7 @@ image: "/assets/img/blog/european-digital-identity-wallet-kyc-cover.png"
 ---
 By 24 December 2026, every EU Member State must make at least one **European Digital Identity Wallet** available to its citizens and residents. The deadline stems from **Regulation (EU) 2024/1183** of 11 April 2024, which amended the eIDAS Regulation (No 910/2014): Article 5a(1) gives Member States twenty-four months from the entry into force of the technical implementing acts. Those Commission implementing regulations, dated 28 November 2024 and published in the Official Journal on 4 December 2024, entered into force on 24 December 2024.
 
-The obligation rests on the Member States. Businesses are affected downstream, as "relying parties" that accept the wallet to identify their customers. For banks, crypto-asset service providers and platforms, it is a future channel for onboarding and customer due diligence (KYC).
+The obligation rests on the Member States. Businesses are affected downstream, as "relying parties" that accept the wallet to identify their customers. For banks, [crypto-asset service providers](/mica-authorisation-belgium/) and platforms, it is a future channel for onboarding and customer due diligence (KYC).
 
 **What the wallet is**
 

@@ -7,7 +7,7 @@ image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.
 ---
 On 6 October 2025, the European Commission published in the Official Journal (C/2025/5423) the withdrawal of the proposed directive on liability for artificial intelligence (COM(2022) 496), announced as early as its work programme of 11 February 2025 because no agreement was foreseeable. That text was intended to ease the burden of proof for people harmed by AI, through a presumption of causality and easier access to evidence held by providers of high-risk systems.
 
-As at 10 December 2026, no new proposal had been presented: there is no European regime specific to damage caused by AI. A victim in Belgium has several remedies.
+As at 10 December 2026, no new proposal had been presented: there is no European regime specific to damage caused by AI. A [victim in Belgium has several remedies](/it-disputes/).
 
 **Liability for defective products**
 

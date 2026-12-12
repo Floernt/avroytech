@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The AI omnibus pushes high-risk rules back to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). What is postponed, what is not, and what to prepare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.png"
 ---
-On 27 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", entered into force. It postponed the heaviest deadline of Regulation (EU) 2024/1689 on artificial intelligence (the AI Act): the requirements applicable to **high-risk AI systems**, expected on 2 August 2026 (Annex III) and 2 August 2027 (Annex I), will apply on 2 December 2027 and 2 August 2028 respectively.
+On 27 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", entered into force. It postponed the heaviest deadline of Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)): the requirements applicable to **high-risk AI systems**, expected on 2 August 2026 (Annex III) and 2 August 2027 (Annex I), will apply on 2 December 2027 and 2 August 2028 respectively.
 
 **What is postponed**
 

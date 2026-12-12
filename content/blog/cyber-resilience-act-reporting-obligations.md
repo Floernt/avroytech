@@ -39,7 +39,7 @@ Article 64 leaves it to Member States to lay down the rules on penalties, but ca
 
 **In practice**
 
-Appoint a responsible person and an on-call team able to react within 24 hours, weekends included. Determine the Member State of the main establishment and, for a manufacturer outside the Union, the applicable order of attachment. Prepare templates for the early warning, the notification and the final report. Include in contracts with component suppliers an obligation to report any exploited vulnerability promptly. Organise communication to the users of products already sold.
+Appoint a responsible person and an on-call team able to react within 24 hours, weekends included. Determine the Member State of the main establishment and, for a manufacturer outside the Union, the applicable order of attachment. Prepare templates for the early warning, the notification and the final report. Include in [contracts with component suppliers](/tech-contracts/) an obligation to report any exploited vulnerability promptly. Organise communication to the users of products already sold.
 
 **Key takeaways**
 

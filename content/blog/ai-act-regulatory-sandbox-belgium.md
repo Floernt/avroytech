@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Each Member State must open an AI regulatory sandbox by 2 August 2027. The common rules are now set; Belgium still has to organise itself to meet the date."
 image: "/assets/img/blog/ai-act-regulatory-sandbox-belgium-cover.png"
 ---
-On 11 November 2026, the European Commission published in the Official Journal Implementing Regulation (EU) 2026/2487 of 10 November 2026, which lays down the common operating rules for the **AI regulatory sandboxes** provided for by Regulation (EU) 2024/1689 on artificial intelligence (the AI Act). It has been in force since 1 December 2026. What remains to be seen is who, in Belgium, will open the sandbox that every Member State must have operational by 2 August 2027.
+On 11 November 2026, the European Commission published in the Official Journal Implementing Regulation (EU) 2026/2487 of 10 November 2026, which lays down the common operating rules for the **AI regulatory sandboxes** provided for by Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)). It has been in force since 1 December 2026. What remains to be seen is who, in Belgium, will open the sandbox that every Member State must have operational by 2 August 2027.
 
 **What a regulatory sandbox is**
 

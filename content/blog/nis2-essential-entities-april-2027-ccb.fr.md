@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Le 18 avril 2027, les entités essentielles NIS2 doivent atteindre le niveau de conformité final. Le CCB tolère un plan de remédiation jusqu'en avril 2028."
 image: "/assets/img/blog/nis2-essential-entities-april-2027-ccb-cover.fr.png"
 ---
-Le 18 avril 2027 tombe la deuxième échéance que l'arrêté royal du 9 juin 2024 impose aux entités essentielles soumises à la loi belge NIS2. Après l'étape intermédiaire du 18 avril 2026, elle vise le niveau final de conformité. En août 2026, le service d'inspection du Centre pour la cybersécurité Belgique (CCB) a adressé aux entités essentielles une communication qui précise ce qu'il attendra de celles qui ne seront pas prêtes.
+Le 18 avril 2027 tombe la deuxième échéance que l'arrêté royal du 9 juin 2024 impose aux entités essentielles soumises à la [loi belge NIS2](/fr/tech-contracts/). Après l'étape intermédiaire du 18 avril 2026, elle vise le niveau final de conformité. En août 2026, le service d'inspection du Centre pour la cybersécurité Belgique (CCB) a adressé aux entités essentielles une communication qui précise ce qu'il attendra de celles qui ne seront pas prêtes.
 
 **Le calendrier de l'arrêté royal**
 

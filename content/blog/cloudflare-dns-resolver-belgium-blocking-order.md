@@ -6,7 +6,7 @@ author: "Avroy Tech"
 description: "Rather than block illegal streaming sites, Cloudflare is pulling 1.1.1.1 from Belgium on 2 January 2027. What the order says and what businesses should check."
 image: "/assets/img/blog/cloudflare-dns-resolver-belgium-blocking-order-cover.png"
 ---
-On 10 December 2026, Cloudflare announced that from 2 January 2027 its public DNS resolver 1.1.1.1 will stop answering queries from IP addresses geolocated in Belgium. The company presents the withdrawal as the only way to avoid the penalty payments attached to an order of the French-speaking Enterprise Court of Brussels, which requires it to block, at resolver level, access to sites that illegally stream sports competitions.
+On 10 December 2026, Cloudflare announced that from 2 January 2027 its public DNS resolver 1.1.1.1 will stop answering queries from IP addresses geolocated in Belgium. The company presents the withdrawal as the only way to avoid the penalty payments attached to an [order of the French-speaking Enterprise Court](/it-disputes/) of Brussels, which requires it to block, at resolver level, access to sites that illegally stream sports competitions.
 
 In a Belgian business, a workstation, server, router or connected device that still queries 1.1.1.1 on 2 January will no longer be able to resolve any domain name. Websites and applications will stop loading, with no explicit error message.
 

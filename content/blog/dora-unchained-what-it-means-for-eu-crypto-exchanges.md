@@ -6,7 +6,7 @@ description: "What DORA requires from EU crypto exchanges (CASPs): ICT risk mana
 image: "/assets/img/blog/dora-unchained-what-it-means-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---
-We delve into the EU Digital Operational Resilience Act (DORA) and its implications for EU crypto exchanges (CASPs) that want to stay afloat of this latest regulatory “*tsunami*”
+We delve into the EU Digital Operational Resilience Act (DORA) and its implications for EU [crypto exchanges (CASPs)](/mica-authorisation-belgium/) that want to stay afloat of this latest regulatory “*tsunami*”
 
 **Key insights include:**
 

@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Chatbots, generated content, deep fakes: the transparency obligations in Article 50 of the AI Act now apply, and the last transitional period has ended."
 image: "/assets/img/blog/ai-act-article-50-transparency-obligations-cover.png"
 ---
-On 2 December 2026 the only transitional period granted for Article 50 of **Regulation (EU) 2024/1689 on artificial intelligence** (the AI Act) came to an end. That article, which imposes transparency on conversational and generative AI systems, has applied since 2 August 2026, whenever the system was placed on the market. Regulation (EU) 2026/1744 of 8 July 2026 (the "Digital Omnibus on AI") had only allowed four months, for marking by systems already on the market.
+On 2 December 2026 the only transitional period granted for Article 50 of **Regulation (EU) 2024/1689 on artificial intelligence** (the [AI Act](/ai-act-compliance/)) came to an end. That article, which imposes transparency on conversational and generative AI systems, has applied since 2 August 2026, whenever the system was placed on the market. Regulation (EU) 2026/1744 of 8 July 2026 (the "Digital Omnibus on AI") had only allowed four months, for marking by systems already on the market.
 
 The Commission published its guidelines in the Official Journal on 12 November 2026 (C/2026/6005). They do not bind the courts.
 

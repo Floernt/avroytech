@@ -7,7 +7,7 @@ description: "Pourquoi une plateforme d’échange de crypto-actifs peut avoir i
 image: "/assets/img/blog/benefits-of-emi-licensing-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---
-Dans cette présentation, nous examinons pourquoi les plateformes d’échange de crypto-actifs pourraient envisager de devenir des établissements de monnaie électronique (EME) agréés. Cette stratégie paraît particulièrement intéressante pour mieux maîtriser leurs circuits de paiement en euros.
+Dans cette présentation, nous examinons pourquoi les [plateformes d’échange de crypto-actifs](/fr/mica-authorisation-belgium/) pourraient envisager de devenir des établissements de monnaie électronique (EME) agréés. Cette stratégie paraît particulièrement intéressante pour mieux maîtriser leurs circuits de paiement en euros.
 
 Voici les principaux enseignements de la présentation :
 

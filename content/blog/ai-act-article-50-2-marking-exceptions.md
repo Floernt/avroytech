@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Source code, B2B uses, ephemeral content: the Commission's guidelines widen the cases in which AI-generated content does not need to be machine-readably marked."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.png"
 ---
-On 2 December 2026, the last grace period granted to providers of generative AI for marking their content expired. Regulation (EU) 2026/1744 had given systems placed on the market before 2 August 2026 until that date; all others have been bound since 2 August. The Commission's guidelines on Article 50 of Regulation (EU) 2024/1689 (the AI Act), published in the Official Journal on 12 November 2026 (C/2026/6005), set out what must be marked. They exclude from marking several categories of content that the text of the regulation does not mention.
+On 2 December 2026, the last grace period granted to providers of generative AI for marking their content expired. Regulation (EU) 2026/1744 had given systems placed on the market before 2 August 2026 until that date; all others have been bound since 2 August. The Commission's guidelines on Article 50 of Regulation (EU) 2024/1689 (the [AI Act](/ai-act-compliance/)), published in the Official Journal on 12 November 2026 (C/2026/6005), set out what must be marked. They exclude from marking several categories of content that the text of the regulation does not mention.
 
 **The rule**
 

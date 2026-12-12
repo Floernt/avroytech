@@ -7,7 +7,7 @@ description: "Contrat SaaS en droit belge : obligation de moyens ou de résultat
 image: "/assets/img/blog/saas-agreement-belgian-law-cover.fr.png"
 draft: false
 ---
-À partir du 12 janvier 2027, un fournisseur de logiciel en tant que service (SaaS) ne pourra plus facturer de frais de changement au client qui le quitte pour un concurrent ou pour ses propres serveurs (règlement (UE) 2023/2854, dit Data Act, article 29). Beaucoup de contrats SaaS prévoient pourtant encore des frais de sortie, des préavis longs ou une restitution des données à la discrétion du fournisseur. La plupart des guides disponibles en ligne raisonnent en droit français ; le droit belge a ses propres règles.
+À partir du 12 janvier 2027, un fournisseur de logiciel en tant que service (SaaS) ne pourra plus facturer de frais de changement au client qui le quitte pour un concurrent ou pour ses propres serveurs (règlement (UE) 2023/2854, dit Data Act, article 29). Beaucoup de [contrats SaaS](/fr/tech-contracts/) prévoient pourtant encore des frais de sortie, des préavis longs ou une restitution des données à la discrétion du fournisseur. La plupart des guides disponibles en ligne raisonnent en droit français ; le droit belge a ses propres règles.
 
 Le contrat SaaS n'a pas de régime propre en droit belge. Il relève du droit commun des contrats (livre 5 du Code civil, en vigueur depuis le 1er janvier 2023), du contrôle des clauses abusives entre entreprises (Code de droit économique), du RGPD et du Data Act. Cinq clauses concentrent l'essentiel du risque : les niveaux de service, la responsabilité, les modifications unilatérales, les données du client et la sortie.
 

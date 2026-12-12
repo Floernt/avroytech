@@ -6,7 +6,7 @@ author: "Avroy Tech"
 description: "Plutôt que de bloquer des sites de streaming illégal, Cloudflare retire 1.1.1.1 de Belgique le 2 janvier 2027. Ce que dit l'ordonnance et ce qu'il faut vérifier."
 image: "/assets/img/blog/cloudflare-dns-resolver-belgium-blocking-order-cover.fr.png"
 ---
-Le 10 décembre 2026, Cloudflare a annoncé qu'à partir du 2 janvier 2027 son résolveur DNS public 1.1.1.1 ne répondrait plus aux requêtes provenant d'adresses IP géolocalisées en Belgique. L'entreprise présente ce retrait comme la seule manière d'échapper aux astreintes attachées à une ordonnance du tribunal de l'entreprise francophone de Bruxelles, qui lui impose de bloquer au niveau de son résolveur l'accès à des sites diffusant illégalement des compétitions sportives.
+Le 10 décembre 2026, Cloudflare a annoncé qu'à partir du 2 janvier 2027 son résolveur DNS public 1.1.1.1 ne répondrait plus aux requêtes provenant d'adresses IP géolocalisées en Belgique. L'entreprise présente ce retrait comme la seule manière d'échapper aux astreintes attachées à [une ordonnance du tribunal de l'entreprise francophone](/fr/it-disputes/) de Bruxelles, qui lui impose de bloquer au niveau de son résolveur l'accès à des sites diffusant illégalement des compétitions sportives.
 
 Dans une entreprise belge, un poste, un serveur, un routeur ou un objet connecté qui interroge encore 1.1.1.1 le 2 janvier ne pourra plus résoudre aucun nom de domaine. Les sites et les applications cesseront de se charger, sans message d'erreur explicite.
 

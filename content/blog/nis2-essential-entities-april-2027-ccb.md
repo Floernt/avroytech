@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "By 18 April 2027, NIS2 essential entities must reach the final compliance level. The CCB will accept a remediation plan running to 2028, on conditions."
 image: "/assets/img/blog/nis2-essential-entities-april-2027-ccb-cover.png"
 ---
-18 April 2027 is the second deadline that the Royal Decree of 9 June 2024 sets for essential entities subject to the Belgian NIS2 Law. After the intermediate step of 18 April 2026, it concerns the final level of compliance. In August 2026, the inspection service of the Centre for Cybersecurity Belgium (CCB) sent essential entities a communication setting out what it will expect from those that are not ready.
+18 April 2027 is the second deadline that the Royal Decree of 9 June 2024 sets for essential entities subject to the [Belgian NIS2 Law](/tech-contracts/). After the intermediate step of 18 April 2026, it concerns the final level of compliance. In August 2026, the inspection service of the Centre for Cybersecurity Belgium (CCB) sent essential entities a communication setting out what it will expect from those that are not ready.
 
 **The Royal Decree timetable**
 

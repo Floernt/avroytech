@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Chaque État membre doit ouvrir un bac à sable réglementaire de l'IA d'ici le 2 août 2027. Les règles communes sont fixées ; la Belgique doit encore s'organiser."
 image: "/assets/img/blog/ai-act-regulatory-sandbox-belgium-cover.fr.png"
 ---
-Le 11 novembre 2026, la Commission européenne a publié au Journal officiel le règlement d'exécution (UE) 2026/2487 du 10 novembre 2026, qui fixe les règles communes de fonctionnement des **bacs à sable réglementaires de l'IA** prévus par le règlement (UE) 2024/1689 sur l'intelligence artificielle (l'AI Act). Il est en vigueur depuis le 1er décembre 2026. Reste à savoir qui, en Belgique, ouvrira le bac à sable que chaque État membre doit rendre opérationnel au plus tard le 2 août 2027.
+Le 11 novembre 2026, la Commission européenne a publié au Journal officiel le règlement d'exécution (UE) 2026/2487 du 10 novembre 2026, qui fixe les règles communes de fonctionnement des **bacs à sable réglementaires de l'IA** prévus par le règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)). Il est en vigueur depuis le 1er décembre 2026. Reste à savoir qui, en Belgique, ouvrira le bac à sable que chaque État membre doit rendre opérationnel au plus tard le 2 août 2027.
 
 **Ce qu'est un bac à sable réglementaire**
 

@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Chatbots, contenus générés, hypertrucages : les obligations de transparence de l'article 50 de l'AI Act s'appliquent, et le dernier sursis a pris fin."
 image: "/assets/img/blog/ai-act-article-50-transparency-obligations-cover.fr.png"
 ---
-Le 2 décembre 2026 a pris fin le seul sursis accordé pour l'article 50 du **règlement (UE) 2024/1689 sur l'intelligence artificielle** (AI Act). Cet article, qui impose la transparence aux systèmes d'IA conversationnels et génératifs, s'applique depuis le 2 août 2026, quelle que soit la date de mise sur le marché du système. Le règlement (UE) 2026/1744 du 8 juillet 2026 (« omnibus numérique sur l'IA ») n'avait ménagé qu'un délai de quatre mois, pour le marquage par les systèmes déjà sur le marché.
+Le 2 décembre 2026 a pris fin le seul sursis accordé pour l'article 50 du **règlement (UE) 2024/1689 sur l'intelligence artificielle** ([AI Act](/fr/ai-act-compliance/)). Cet article, qui impose la transparence aux systèmes d'IA conversationnels et génératifs, s'applique depuis le 2 août 2026, quelle que soit la date de mise sur le marché du système. Le règlement (UE) 2026/1744 du 8 juillet 2026 (« omnibus numérique sur l'IA ») n'avait ménagé qu'un délai de quatre mois, pour le marquage par les systèmes déjà sur le marché.
 
 La Commission a publié ses lignes directrices au Journal officiel le 12 novembre 2026 (C/2026/6005). Elles ne lient pas le juge.
 

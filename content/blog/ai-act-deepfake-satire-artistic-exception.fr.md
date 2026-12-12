@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Satire, fiction, création : l'AI Act allège le signalement des hypertrucages sans le supprimer. Ce que la Commission exige pour en bénéficier, avec exemples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.fr.png"
 ---
-Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 (AI Act). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
+Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 ([AI Act](/fr/ai-act-compliance/)). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
 
 **Ce qu'est un hypertrucage**
 

@@ -13,7 +13,7 @@ For a Belgian business that builds or uses AI agents, the question is which rule
 
 **A familiar yardstick: proportionality**
 
-Article 52(1) of the Charter of Fundamental Rights of the European Union only allows limitations of rights that are provided for by law and proportionate. Regulation (EU) 2024/1689 on artificial intelligence (the AI Act) applies the same logic by scaling obligations to risk.
+Article 52(1) of the Charter of Fundamental Rights of the European Union only allows limitations of rights that are provided for by law and proportionate. Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)) applies the same logic by scaling obligations to risk.
 
 **The tools that exist**
 

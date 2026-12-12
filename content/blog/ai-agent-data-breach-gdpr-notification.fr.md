@@ -11,7 +11,7 @@ Le billet entoure l'information de réserves. Les faits proviennent de la notifi
 
 **Ce qu'est un agent d'IA, et ce qui change**
 
-Un agent d'IA ne se contente pas de répondre à une question : il planifie, utilise des outils, exécute du code et adapte sa démarche pour atteindre l'objectif qu'on lui a fixé. L'AEPD relève que l'IA ne crée pas de menace nouvelle ; elle augmente la vitesse, l'échelle et la capacité d'adaptation de techniques connues. Le temps disponible pour détecter et contenir une intrusion se réduit d'autant. L'autorité appelle les responsables du traitement, les sous-traitants et les délégués à la protection des données à intégrer explicitement les attaques assistées ou exécutées par l'IA dans leur analyse de risques : une référence générique aux logiciels malveillants, à l'hameçonnage ou à l'accès non autorisé ne suffit pas.
+Un agent d'IA ne se contente pas de répondre à une question : il planifie, utilise des outils, exécute du code et adapte sa démarche pour atteindre l'objectif qu'on lui a fixé. L'AEPD relève que l'IA ne crée pas de menace nouvelle ; elle augmente la vitesse, l'échelle et la capacité d'adaptation de techniques connues. Le temps disponible pour détecter et contenir une intrusion se réduit d'autant. L'autorité appelle [les responsables du traitement, les sous-traitants](/fr/tech-contracts/) et les délégués à la protection des données à intégrer explicitement les attaques assistées ou exécutées par l'IA dans leur analyse de risques : une référence générique aux logiciels malveillants, à l'hameçonnage ou à l'accès non autorisé ne suffit pas.
 
 **Une violation de données reste une violation de données**
 
