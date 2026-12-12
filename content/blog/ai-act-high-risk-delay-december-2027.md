@@ -16,7 +16,7 @@ The new Article 113, third paragraph, point (c), covers Sections 1 to 3 of Chapt
 
 **What is not postponed**
 
-The prohibited practices in Article 5 have applied since 2 February 2025 (2 December 2026 for those added by the omnibus), as has the AI literacy obligation in Article 4, rewritten since 27 July 2026. The transparency rules in Article 50 have applied since 2 August 2026. A high-risk system may therefore already fall under other obligations of the Regulation.
+The prohibited practices in Article 5 have applied since 2 February 2025 (2 December 2026 for those added by the omnibus), as has the {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}AI literacy obligation in Article 4{{< /lien >}}, rewritten since 27 July 2026. {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}The transparency rules in Article 50{{< /lien >}} have applied since 2 August 2026. A high-risk system may therefore already fall under other obligations of the Regulation.
 
 **What happens to systems already on the market**
 

@@ -29,7 +29,7 @@ SaaS terms often reserve the provider's right to change features, terms or price
 
 **What happens to the customer's data?**
 
-Three questions arise. The first is use: may the provider reuse the customer's data, for instance to improve its products or train an AI model? The contract should say so. Between businesses, the Data Act presumes unfair a unilaterally imposed clause that prevents the other party from using the data it provided or generated, or from obtaining a copy (Article 13(5)).
+Three questions arise. The first is use: may the provider reuse the customer's data, for instance to improve its products or train an AI model? The contract should say so. Between businesses, the Data Act {{< lien "/blog/data-act-unfair-terms-existing-contracts-2027" >}}presumes unfair a unilaterally imposed clause{{< /lien >}} that prevents the other party from using the data it provided or generated, or from obtaining a copy (Article 13(5)).
 
 The second is the GDPR: a provider processing personal data on the customer's behalf is its processor, and a contract complying with Article 28 is mandatory, with its rules on engaging other processors.
 

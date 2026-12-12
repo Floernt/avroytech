@@ -20,7 +20,7 @@ The key insights you will find in this presentation are:
 
 4️⃣ **Non-Regulated Crypto Services:** These will typically include non-custodial & support solutions, like crypto wallet infrastructures, Staking-as-a-Service, blockchain analytics, etc.
 
-5️⃣ **Impact of DORA:** Note that the above crypto services may still be regulated under the EU Digital Operational Resilience Act (DORA) as "*critical*" ICT third-party services offered to regulated entities (e.g., banks, financial institutions, crypto exchanges).
+5️⃣ **Impact of DORA:** Note that the above crypto services may still be regulated under the EU Digital Operational Resilience Act (DORA) as "*critical*" {{< lien "/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges" >}}ICT third-party services offered to regulated entities{{< /lien >}} (e.g., banks, financial institutions, crypto exchanges).
 
 **Clear Understanding, Clear Path:** Knowing and articulating your crypto business's classification can be the difference between smooth sailing and regulatory entanglement. Stay sharp, stay informed, and navigate the regulatory landscape with confidence!
 

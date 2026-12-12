@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The Digital Fairness Act proposed on 11 November 2026 targets dark patterns, addictive design and subscriptions. What the Commission's draft text contains."
 image: "/assets/img/blog/digital-fairness-act-dark-patterns-addictive-design-cover.png"
 ---
-On 11 November 2026 the European Commission presented its proposal for a **Digital Fairness Act** (COM(2026) 1100, procedure 2026/0356(COD)). The text takes the form of a regulation that would repeal Directive 2005/29/EC on unfair commercial practices, carrying over its content and adding a chapter on digital fairness: dark patterns, addictive design, influencer marketing, personalisation, virtual currencies and subscriptions.
+On 11 November 2026 the European Commission presented its proposal for a **Digital Fairness Act** (COM(2026) 1100, procedure 2026/0356(COD)). The text takes the form of a regulation that would repeal Directive 2005/29/EC on unfair commercial practices, carrying over its content and adding a chapter on digital fairness: dark patterns, addictive design, {{< lien "/blog/digital-fairness-act-influencer-marketing" >}}influencer marketing{{< /lien >}}, personalisation, virtual currencies and subscriptions.
 
 The European Parliament and the Council may still amend this proposal substantially, but it shows which practices are targeted.
 

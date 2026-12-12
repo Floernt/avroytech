@@ -21,7 +21,7 @@ Since there was no urgency, the judge did not rule on serious doubt. The order t
 
 **Directive (EU) 2023/2226 of 17 October 2023**, known as DAC8, amends Directive 2011/16/EU on administrative cooperation in the field of taxation. It draws on the OECD's Crypto-Asset Reporting Framework. Reporting crypto-asset service providers (exchanges, brokers, conversion services) collect information on their clients and their transactions, then pass it to the tax authority of their Member State, which exchanges it with the other Member States. The rules have applied since 1 January 2026.
 
-In Belgium, the directive was transposed by the Law of 16 March 2026, published in the Belgian Official Gazette (Moniteur belge) on 1 April 2026. According to the Federal Public Service Finance, reporting providers send the required information to the FPS Finance, and those without an authorisation under Regulation (EU) 2023/1114 (MiCA) must register, unless they have already done so in another Member State.
+In Belgium, the directive was {{< lien "/blog/dac8-belgium-first-reporting-june-2027" >}}transposed by the Law of 16 March 2026{{< /lien >}}, published in the Belgian Official Gazette (Moniteur belge) on 1 April 2026. According to the Federal Public Service Finance, reporting providers send the required information to the FPS Finance, and those without an authorisation under Regulation (EU) 2023/1114 (MiCA) must register, unless they have already done so in another Member State.
 
 **The data protection framework**
 

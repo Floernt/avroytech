@@ -35,7 +35,7 @@ The business remains liable, under the ordinary rules, for any harm caused to th
 
 The sandbox must be set up by the Member State's "competent authorities". As at 10 December 2026, however, Belgium had not notified the Commission of any market surveillance authority under the AI Act (Commission list updated on 25 November 2026), as explained in an [earlier article](/blog/ai-act-belgium-no-supervisory-authority/). The FPS Economy page on the Regulation (updated on 3 September 2026) does not announce a Belgian sandbox. It follows that the opening of a Belgian sandbox depends first on the law that will designate the competent authorities. The situation may change before 2 August 2027: it should be checked when a project arises.
 
-> Example (fictional and simplified): a start-up based in Liège develops an AI tool that assesses the creditworthiness of individuals on behalf of lenders. This type of system falls under Annex III (point 5(b)) and will be subject to the high-risk requirements from 2 December 2027. With no sandbox open in Belgium, it can apply in another Member State. It will remain liable for any harm that a badly conducted test causes to a borrower.
+> Example (fictional and simplified): a start-up based in Liège develops an AI tool that assesses the creditworthiness of individuals on behalf of lenders. This type of system falls under Annex III (point 5(b)) and will be subject to the {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}high-risk requirements{{< /lien >}} from 2 December 2027. With no sandbox open in Belgium, it can apply in another Member State. It will remain liable for any harm that a badly conducted test causes to a borrower.
 
 **In practice**
 

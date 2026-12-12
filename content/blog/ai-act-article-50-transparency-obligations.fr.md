@@ -23,7 +23,7 @@ L'information doit être claire, reconnaissable, et donnée au plus tard lors de
 
 L'exception pour l'interaction « évidente » est étroite : il ne doit rester presque aucun doute pour une personne raisonnablement informée du public visé. Un chatbot d'assistance intégré à une plateforme en ligne n'en bénéficie pas (point 45).
 
-Pour les contenus générés, le marquage du § 2 est technique (filigranes, métadonnées, empreintes) et peut s'appuyer sur la solution du fournisseur du modèle en amont, sans décharger le fournisseur du système de sa responsabilité (point 74). Le déployeur qui publie un hypertrucage ne peut pas se reposer sur ce marquage invisible : il doit afficher une mention perceptible (point 117).
+Pour les contenus générés, {{< lien "/blog/ai-act-article-50-2-marking-exceptions" >}}le marquage du § 2{{< /lien >}} est technique (filigranes, métadonnées, empreintes) et peut s'appuyer sur la solution du fournisseur du modèle en amont, sans décharger le fournisseur du système de sa responsabilité (point 74). Le déployeur qui {{< lien "/blog/ai-act-deepfake-satire-artistic-exception" >}}publie un hypertrucage{{< /lien >}} ne peut pas se reposer sur ce marquage invisible : il doit afficher une mention perceptible (point 117).
 
 Les textes d'intérêt public échappent à l'obligation lorsqu'ils ont fait l'objet d'une relecture humaine ou d'un contrôle éditorial et qu'une personne en assume la responsabilité éditoriale. Une correction orthographique ou une validation de pure forme ne suffit pas : la vérification des faits est un minimum (points 133 à 135).
 

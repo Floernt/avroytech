@@ -17,13 +17,13 @@ It is an app, provided or recognised by the State, that allows its holder to ide
 
 Very large online platforms within the meaning of the Digital Services Act that require authentication must accept the wallet at the user's request, with no separate deadline set by the text (Article 5f(3)).
 
-Other private relying parties must accept it no later than thirty-six months after the entry into force of the implementing acts, i.e. by 24 December 2027, where the law or a contract requires them to use strong user authentication for online identification. Article 5f(2) mentions, among others, banking, financial services, energy, transport, health and telecommunications. Micro and small enterprises are exempt.
+Other {{< lien "/blog/eudi-wallet-private-sector-acceptance-2027" >}}private relying parties must accept it{{< /lien >}} no later than thirty-six months after the entry into force of the implementing acts, i.e. by 24 December 2027, where the law or a contract requires them to use strong user authentication for online identification. Article 5f(2) mentions, among others, banking, financial services, energy, transport, health and telecommunications. Micro and small enterprises are exempt.
 
 A business that wishes to rely on the wallet must register as a relying party in the Member State where it is established, stating the data it intends to request, and may not request any other data (Article 5b(1) to (3)).
 
 **The link with anti-money laundering rules**
 
-**Regulation (EU) 2024/1624** on anti-money laundering (the AMLR) applies from 10 July 2027. Its Article 22(6) allows a customer's identity to be verified by presenting an identity document or by using electronic identification means that meet the eIDAS requirements for assurance level "substantial" or "high", together with the relevant qualified trust services. According to its recital 66, eIDAS electronic identification should be taken into account and accepted by obliged entities, and its use may, with appropriate risk-mitigation measures, reduce the level of risk to standard or even low.
+**Regulation (EU) 2024/1624** on {{< lien "/blog/amlr-july-2027-belgian-aml-law" >}}anti-money laundering (the AMLR){{< /lien >}} applies from 10 July 2027. Its Article 22(6) allows a customer's identity to be verified by presenting an identity document or by using electronic identification means that meet the eIDAS requirements for assurance level "substantial" or "high", together with the relevant qualified trust services. According to its recital 66, eIDAS electronic identification should be taken into account and accepted by obliged entities, and its use may, with appropriate risk-mitigation measures, reduce the level of risk to standard or even low.
 
 Until then, customer identification in Belgium remains governed by the Act of 18 September 2017 on the prevention of money laundering and terrorist financing and on the restriction of the use of cash.
 

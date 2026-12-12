@@ -14,7 +14,7 @@ We delve into the EU Digital Operational Resilience Act (DORA) and its implicati
 
 2️⃣ **DORA’s Mandates:** CASPs must manage ICT risks, report significant incidents to regulators, and conduct regular resilience testing.
 
-3️⃣ **Third-party risks:** crucially, a focus on managing ICT third-party providers, particularly for “critical” and “important” business functions like wallet infrastructure, Blockchain analytics, Staking-as-a-Service, Travel rule providers, and KYC services.
+3️⃣ **Third-party risks:** crucially, a focus on {{< lien "/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges" >}}managing ICT third-party providers{{< /lien >}}, particularly for “critical” and “important” business functions like wallet infrastructure, Blockchain analytics, Staking-as-a-Service, Travel rule providers, and KYC services.
 
 4️⃣ **Impact of DORA:** Often overshadowed by MiCA, DORA presents substantial challenges and compliance costs for CASPs.
 

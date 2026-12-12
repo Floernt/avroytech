@@ -21,7 +21,7 @@ Faute d'urgence, le juge ne s'est pas prononcé sur le doute sérieux. L'ordonna
 
 La **directive (UE) 2023/2226 du 17 octobre 2023**, dite DAC8, modifie la directive 2011/16/UE relative à la coopération administrative dans le domaine fiscal. Elle s'inspire du cadre de déclaration des crypto-actifs de l'OCDE. Les prestataires de services sur crypto-actifs déclarants (plateformes d'échange, courtiers, services de conversion) collectent des informations sur leurs clients et sur leurs opérations, puis les transmettent à l'administration fiscale de leur État, qui les échange avec les autres États membres. Les règles s'appliquent depuis le 1er janvier 2026.
 
-En Belgique, la transposition résulte de la loi du 16 mars 2026, publiée au Moniteur belge le 1er avril 2026. Selon le SPF Finances, les prestataires déclarants transmettent les informations requises au SPF Finances, et ceux qui ne disposent pas d'un agrément au titre du règlement (UE) 2023/1114 (MiCA) doivent s'enregistrer, sauf s'ils l'ont déjà fait dans un autre État membre.
+En Belgique, {{< lien "/blog/dac8-belgium-first-reporting-june-2027" >}}la transposition résulte de la loi{{< /lien >}} du 16 mars 2026, publiée au Moniteur belge le 1er avril 2026. Selon le SPF Finances, les prestataires déclarants transmettent les informations requises au SPF Finances, et ceux qui ne disposent pas d'un agrément au titre du règlement (UE) 2023/1114 (MiCA) doivent s'enregistrer, sauf s'ils l'ont déjà fait dans un autre État membre.
 
 **Le cadre de protection des données**
 

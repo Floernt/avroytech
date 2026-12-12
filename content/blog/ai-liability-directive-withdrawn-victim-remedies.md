@@ -11,7 +11,7 @@ As at 10 December 2026, no new proposal had been presented: there is no European
 
 **Liability for defective products**
 
-**Directive (EU) 2024/2853** of 23 October 2024 treats software, including AI systems, as a product. It applies to products placed on the market or put into service from 9 December 2026 (Article 2(1), as corrected in OJ L 2026/90364 of 7 May 2026: "after 8 December 2026"). The victim does not have to prove fault, but must prove the defect, the damage and the causal link, helped by the disclosure of evidence (Article 9) and by presumptions (Article 10).
+**Directive (EU) 2024/2853** of 23 October 2024 treats software, including AI systems, as a product. It applies to products placed on the market or put into service from 9 December 2026 (Article 2(1), as corrected in OJ L 2026/90364 of 7 May 2026: "after 8 December 2026"). The victim does not have to prove fault, but must prove the defect, the damage and the causal link, helped by {{< lien "/blog/judicial-code-877-1-evidence-disclosure-trade-secrets" >}}the disclosure of evidence{{< /lien >}} (Article 9) and by presumptions (Article 10).
 
 This regime is limited to natural persons (Article 5) and covers only death and personal injury, including medically recognised psychological harm; damage to property, except in particular the product itself and property used exclusively for professional purposes; and the destruction or corruption of non-professional data (Article 6).
 

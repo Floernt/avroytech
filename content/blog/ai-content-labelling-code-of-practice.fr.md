@@ -11,7 +11,7 @@ Ce code est volontaire : ne pas le signer n'est pas une infraction à l'AI Act. 
 
 **Rappel : les obligations visées**
 
-L'article 50 de l'AI Act s'applique depuis le 2 août 2026. Il impose au fournisseur d'un système d'IA générative de marquer les contenus produits dans un format lisible par machine (§ 2), et au déployeur de signaler les hypertrucages (*deep fakes*) et les textes générés publiés pour informer le public sur des questions d'intérêt public (§ 4), de manière claire et au plus tard lors de la première exposition (§ 5). Ces obligations sont présentées en détail dans [un article distinct](/fr/blog/ai-act-article-50-transparency-obligations/).
+L'article 50 de l'AI Act s'applique depuis le 2 août 2026. Il impose au fournisseur d'un système d'IA générative de {{< lien "/blog/ai-act-article-50-2-marking-exceptions" >}}marquer les contenus produits{{< /lien >}} dans un format lisible par machine (§ 2), et au déployeur de signaler les hypertrucages (*deep fakes*) et les textes générés publiés pour informer le public sur des questions d'intérêt public (§ 4), de manière claire et au plus tard lors de la première exposition (§ 5). Ces obligations sont présentées en détail dans [un article distinct](/fr/blog/ai-act-article-50-transparency-obligations/).
 
 Le code comprend deux sections, qui suivent cette répartition : la première s'adresse aux fournisseurs (marquage et détection), la seconde aux déployeurs (étiquetage). Une section se signe en bloc, sans tri entre les engagements. L'entreprise qui est à la fois fournisseur et déployeur est invitée à signer les deux sections.
 
@@ -31,7 +31,7 @@ S'y ajoutent l'engagement de s'efforcer de préserver les marquages existants et
 
 **Ce que la section 2 engage (déployeurs)**
 
-Le déployeur signataire signale les hypertrucages et les textes publiés au moyen de l'icône européenne « AI », disponible librement, ou d'une icône équivalente qui respecte les spécifications du code. L'icône doit être perceptible immédiatement, sans action de l'utilisateur, et rester visible assez longtemps, par exemple dans le coin supérieur droit d'une image ou d'une vidéo. Un contenu uniquement sonore s'ouvre sur une brève mention audible.
+Le déployeur signataire {{< lien "/blog/ai-act-deepfake-satire-artistic-exception" >}}signale les hypertrucages{{< /lien >}} et les textes publiés au moyen de l'icône européenne « AI », disponible librement, ou d'une icône équivalente qui respecte les spécifications du code. L'icône doit être perceptible immédiatement, sans action de l'utilisateur, et rester visible assez longtemps, par exemple dans le coin supérieur droit d'une image ou d'une vidéo. Un contenu uniquement sonore s'ouvre sur une brève mention audible.
 
 Le déployeur met aussi en place une procédure interne documentée et sensibilise les personnes chargées de l'étiquetage (engagement 2). S'il veut publier des textes générés sans les signaler, en invoquant la relecture humaine ou le contrôle éditorial, il adopte une politique écrite qui désigne la personne qui assume la responsabilité éditoriale et en publie les coordonnées (engagement 4). Les éditeurs de services de médias peuvent s'appuyer sur leurs procédures éditoriales existantes.
 

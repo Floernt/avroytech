@@ -29,7 +29,7 @@ Les conditions générales SaaS réservent souvent au fournisseur le droit de fa
 
 **Que devient la donnée du client ?**
 
-Trois questions se posent. La première est l'usage : le fournisseur peut-il réutiliser les données du client, par exemple pour améliorer ses produits ou entraîner un modèle d'IA ? Le contrat doit le dire. Entre entreprises, le Data Act présume abusive la clause imposée unilatéralement qui empêche l'autre partie d'utiliser les données qu'elle a fournies ou générées, ou d'en obtenir une copie (article 13, paragraphe 5).
+Trois questions se posent. La première est l'usage : le fournisseur peut-il réutiliser les données du client, par exemple pour améliorer ses produits ou entraîner un modèle d'IA ? Le contrat doit le dire. Entre entreprises, le Data Act {{< lien "/blog/data-act-unfair-terms-existing-contracts-2027" >}}présume abusive la clause imposée unilatéralement{{< /lien >}} qui empêche l'autre partie d'utiliser les données qu'elle a fournies ou générées, ou d'en obtenir une copie (article 13, paragraphe 5).
 
 La deuxième est le RGPD : le fournisseur qui traite des données à caractère personnel pour le compte du client est son sous-traitant, et un contrat conforme à l'article 28 est obligatoire, avec ses règles sur le recours à d'autres sous-traitants.
 

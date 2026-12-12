@@ -29,7 +29,7 @@ Elle admet enfin trois tempéraments fondés sur la proportionnalité. Les appli
 
 **La portée de ces assouplissements**
 
-Les lignes directrices ne sont pas contraignantes : seule la Cour de justice de l'Union européenne peut donner une interprétation qui fait autorité (point 5). Une autorité de surveillance du marché ou un juge pourrait donc retenir une lecture plus stricte. Les sanctions prévues pour un manquement à l'article 50 vont jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu ; pour les PME et jeunes entreprises, c'est le montant le moins élevé (point 152, renvoyant à l'article 99).
+Les lignes directrices ne sont pas contraignantes : seule la Cour de justice de l'Union européenne peut donner une interprétation qui fait autorité (point 5). Une autorité de surveillance du marché ou un juge pourrait donc retenir une lecture plus stricte. Les sanctions prévues pour {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}un manquement à l'article 50{{< /lien >}} vont jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu ; pour les PME et jeunes entreprises, c'est le montant le moins élevé (point 152, renvoyant à l'article 99).
 
 Les dispenses du point 87 reposent sur des conditions de fait (nombre d'utilisateurs, cloisonnement, absence de diffusion externe) que le fournisseur doit pouvoir démontrer. Une sortie qui quitte le périmètre prévu fait perdre le bénéfice de la dispense.
 

@@ -11,7 +11,7 @@ Au 10 décembre 2026, aucune nouvelle proposition n'avait été présentée : il
 
 **La responsabilité du fait des produits défectueux**
 
-La **directive (UE) 2024/2853** du 23 octobre 2024 range les logiciels, y compris les systèmes d'IA, parmi les produits. Elle s'applique aux produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 2, paragraphe 1, tel que rectifié au JO L 2026/90364 du 7 mai 2026 : « après le 8 décembre 2026 »). La victime n'a pas à prouver une faute, mais le défaut, le dommage et le lien causal, aidée par la divulgation des preuves (article 9) et par des présomptions (article 10).
+La **directive (UE) 2024/2853** du 23 octobre 2024 range les logiciels, y compris les systèmes d'IA, parmi les produits. Elle s'applique aux produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 2, paragraphe 1, tel que rectifié au JO L 2026/90364 du 7 mai 2026 : « après le 8 décembre 2026 »). La victime n'a pas à prouver une faute, mais le défaut, le dommage et le lien causal, aidée par {{< lien "/blog/judicial-code-877-1-evidence-disclosure-trade-secrets" >}}la divulgation des preuves{{< /lien >}} (article 9) et par des présomptions (article 10).
 
 Ce régime est réservé aux personnes physiques (article 5) et ne couvre que la mort et les lésions corporelles, y compris psychologiques médicalement reconnues, les dommages aux biens, à l'exception notamment du produit lui-même et des biens à usage exclusivement professionnel, et la destruction ou la corruption de données non professionnelles (article 6).
 

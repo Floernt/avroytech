@@ -35,7 +35,7 @@ Le fabricant doit aussi informer les utilisateurs touchés de la vulnérabilité
 
 **Le risque en cas de manquement**
 
-L'article 64 laisse aux États membres le soin de fixer le régime des sanctions, mais plafonne l'amende administrative pour une violation de l'article 14 à 15 millions d'euros ou, pour une entreprise, à 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Le même événement peut, en outre, appeler d'autres notifications : une notification d'incident au titre de NIS2 si le fabricant est lui-même une entité visée par cette législation, ou une notification de violation de données à l'Autorité de protection des données (article 33 du RGPD). Ces régimes ne se remplacent pas.
+L'article 64 laisse aux États membres le soin de fixer le régime des sanctions, mais plafonne l'amende administrative pour une violation de l'article 14 à 15 millions d'euros ou, pour une entreprise, à 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Le même événement peut, en outre, {{< lien "/blog/incident-reporting-single-entry-point-omnibus" >}}appeler d'autres notifications{{< /lien >}} : une notification d'incident au titre de NIS2 si le fabricant est lui-même une entité visée par cette législation, ou une notification de violation de données à l'Autorité de protection des données (article 33 du RGPD). Ces régimes ne se remplacent pas.
 
 **En pratique**
 

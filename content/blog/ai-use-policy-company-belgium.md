@@ -8,7 +8,7 @@ image: "/assets/img/blog/ai-use-policy-company-belgium-cover.png"
 ---
 Since 27 July 2026, Article 4 of Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)), as rewritten by Regulation (EU) 2026/1744, has required providers and deployers of AI systems to "take measures to foster" AI literacy among their staff. A company that gives its teams a chatbot assistant is a deployer: it uses an AI system under its own authority, in a professional context (Article 3(4)). An AI use policy is often the first of these measures. Most templates found online are written for French law and refer to the French works committee (CSE), which does not exist in Belgium.
 
-No Belgian text requires a company to adopt an AI use policy as such. The AI Act does, however, require AI literacy measures, and Belgian employment law governs how these tools are introduced and how their use is monitored: collective labour agreement (CLA) No 39 for informing the works council, CLA No 81 for monitoring, and the work rules for sanctions.
+No Belgian text requires a company to adopt an AI use policy as such. The AI Act does, however, {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}require AI literacy measures{{< /lien >}}, and Belgian employment law governs how these tools are introduced and how their use is monitored: collective labour agreement (CLA) No 39 for informing the works council, CLA No 81 for monitoring, and the work rules for sanctions.
 
 **Is an AI use policy mandatory?**
 
@@ -20,7 +20,7 @@ The policy first answers practical questions: which tools are approved, and who 
 
 Three legal rules dictate some of the answers. Personal data entered into a tool remain subject to the GDPR, and a provider processing them on the company's behalf is its processor, bound by a contract complying with Article 28. Confidential information is protected as a trade secret only if its holder has taken reasonable steps to keep it secret (Directive (EU) 2016/943, Article 2): feeding it into a consumer tool without control weakens that protection. Finally, since 2 February 2025 the AI Act has prohibited emotion recognition systems in the workplace, except for medical or safety reasons (Article 5(1)(f)): an employer's policy should mention it.
 
-The policy may also address transparency towards the outside world. A deployer that publishes a deep fake, or text generated to inform the public on matters of public interest, must disclose it, unless, for text, it has undergone human review under a person's editorial responsibility (Article 50(4)).
+The policy may also address {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}transparency towards the outside world{{< /lien >}}. A deployer that publishes a deep fake, or text generated to inform the public on matters of public interest, must disclose it, unless, for text, it has undergone human review under a person's editorial responsibility (Article 50(4)).
 
 **Must the works council be informed?**
 

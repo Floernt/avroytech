@@ -34,7 +34,7 @@ Les sanctions administratives d'une entité essentielle peuvent atteindre 10 000
 
 **La chaîne d'approvisionnement**
 
-Les mesures de l'article 30 couvrent la sécurité de la chaîne d'approvisionnement, y compris les relations avec les fournisseurs et prestataires de services directs (article 30, § 3, 4°). Une entité essentielle peut donc être amenée à répercuter une partie de ces exigences sur ses prestataires informatiques, même non soumis à NIS2.
+Les mesures de l'article 30 couvrent la sécurité de la chaîne d'approvisionnement, y compris les relations avec les fournisseurs et prestataires de services directs (article 30, § 3, 4°). Une entité essentielle peut donc être amenée à {{< lien "/blog/nis2-cyfun-ict-supplier-contracts" >}}répercuter une partie de ces exigences{{< /lien >}} sur ses prestataires informatiques, même non soumis à NIS2.
 
 **En pratique**
 

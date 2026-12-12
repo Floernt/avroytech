@@ -25,7 +25,7 @@ Sur ce dernier point, la cour retient deux préjudices. Le premier touche le mar
 
 Seul le deuxième facteur, la nature des œuvres, penchait légèrement en faveur de la jeune entreprise : des résumés de décisions de justice sont des œuvres à caractère largement factuel.
 
-La cour distingue expressément cette affaire des litiges en cours sur les modèles d'IA générative, qui produisent une expression nouvelle et où la question du caractère transformatif se pose autrement. L'arrêt ne tranche donc pas ces litiges.
+La cour distingue expressément cette affaire des litiges en cours sur les {{< lien "/blog/ai-model-memorisation-copyright-reproduction" >}}modèles d'IA générative{{< /lien >}}, qui produisent une expression nouvelle et où la question du caractère transformatif se pose autrement. L'arrêt ne tranche donc pas ces litiges.
 
 **Ce qui vaut en Belgique**
 

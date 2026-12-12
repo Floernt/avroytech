@@ -29,7 +29,7 @@ Finally, it accepts three adjustments based on proportionality. **Industrial or 
 
 **How far these relaxations go**
 
-The guidelines are not binding: only the Court of Justice of the European Union can give an authoritative interpretation (point 5). A market surveillance authority or a court could therefore take a stricter reading. Penalties for breaching Article 50 reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher; for SMEs and start-ups, whichever is lower (point 152, referring to Article 99).
+The guidelines are not binding: only the Court of Justice of the European Union can give an authoritative interpretation (point 5). A market surveillance authority or a court could therefore take a stricter reading. Penalties for {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}breaching Article 50{{< /lien >}} reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher; for SMEs and start-ups, whichever is lower (point 152, referring to Article 99).
 
 The point 87 exemptions rest on factual conditions (number of users, segregation, no external dissemination) that the provider must be able to demonstrate. An output that leaves the intended perimeter loses the benefit of the exemption.
 

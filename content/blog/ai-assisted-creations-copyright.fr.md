@@ -7,7 +7,7 @@ image: "/assets/img/blog/ai-assisted-creations-copyright-cover.fr.png"
 ---
 Depuis le 2 décembre 2026, tous les fournisseurs d'IA générative, y compris ceux dont l'outil était sur le marché avant le 2 août 2026, doivent marquer leurs contenus comme générés ou manipulés par une IA (article 50, paragraphe 2, du règlement (UE) 2024/1689, dit AI Act, et article 111, paragraphe 4, inséré par le règlement (UE) 2026/1744). L'AI Act ne dit rien, en revanche, de leur protection par le droit d'auteur.
 
-La question se pose pourtant chaque jour : logo conçu avec un générateur d'images, visuels produits par un assistant d'IA, code écrit en partie par un modèle. Ces contenus sont-ils protégés, et au profit de qui ?
+La question se pose pourtant chaque jour : logo conçu avec un générateur d'images, visuels produits par un assistant d'IA, {{< lien "/blog/ai-written-software-proving-human-authorship" >}}code écrit en partie par un modèle{{< /lien >}}. Ces contenus sont-ils protégés, et au profit de qui ?
 
 **Le principe : pas d'auteur sans personne physique**
 

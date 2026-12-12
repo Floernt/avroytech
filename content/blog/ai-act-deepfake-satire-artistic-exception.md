@@ -15,7 +15,7 @@ The obligation falls on the **deployer**, the person using the system in a profe
 
 **A lighter disclosure, but still a disclosure**
 
-For deep fakes that form part of an evidently artistic, creative, satirical, fictional or analogous work, the obligation is only attenuated: disclosure is still required, but it can be made "in an appropriate manner" that does not hamper the display or enjoyment of the work (points 119 and 123). Article 50(5) still requires clear and distinguishable information at the latest at the time of first exposure (points 141 to 143). Disclosure at the start of the content is not always enough, for instance where viewers may join a video part-way through.
+For deep fakes that form part of an evidently artistic, creative, satirical, fictional or analogous work, the obligation is only attenuated: disclosure is still required, but it can be made "in an appropriate manner" that does not hamper the display or enjoyment of the work (points 119 and 123). Article 50(5) still requires {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}clear and distinguishable information{{< /lien >}} at the latest at the time of first exposure (points 141 to 143). Disclosure at the start of the content is not always enough, for instance where viewers may join a video part-way through.
 
 Each category is defined (point 120). A satirical work criticises society, politics, business or public figures through humorous techniques: irony, sarcasm, mockery, pastiche. A fictional work features persons or events in an imaginary but plausible setting.
 
@@ -31,7 +31,7 @@ The lighter regime leaves third-party rights intact: the data protection of the 
 
 **Who supervises in Belgium?**
 
-Supervision of Article 50 lies, as a rule, with national market surveillance authorities (point 151). As at 10 December 2026, the list kept by the Commission, updated on 25 November 2026, showed no designated authority for Belgium. The obligation applies nonetheless. Fines under Article 99 reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher, and whichever is lower for SMEs (point 152). The guidelines are not binding: only the Court of Justice can give an authoritative interpretation (point 5).
+Supervision of Article 50 lies, as a rule, with national market surveillance authorities (point 151). As at 10 December 2026, the list kept by the Commission, updated on 25 November 2026, showed {{< lien "/blog/ai-act-belgium-no-supervisory-authority" >}}no designated authority for Belgium{{< /lien >}}. The obligation applies nonetheless. Fines under Article 99 reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher, and whichever is lower for SMEs (point 152). The guidelines are not binding: only the Court of Justice can give an authoritative interpretation (point 5).
 
 **In practice**
 

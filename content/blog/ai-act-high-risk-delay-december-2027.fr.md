@@ -16,7 +16,7 @@ Le nouvel article 113, troisième alinéa, point c), vise les sections 1 à 3 du
 
 **Ce qui n'est pas reporté**
 
-Les pratiques interdites de l'article 5 s'appliquent depuis le 2 février 2025 (le 2 décembre 2026 pour celles ajoutées par l'omnibus), tout comme l'obligation de maîtrise de l'IA de l'article 4, réécrite depuis le 27 juillet 2026. La transparence de l'article 50 s'applique depuis le 2 août 2026. Un système à haut risque peut donc déjà relever d'autres obligations du règlement.
+Les pratiques interdites de l'article 5 s'appliquent depuis le 2 février 2025 (le 2 décembre 2026 pour celles ajoutées par l'omnibus), tout comme l'obligation de {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}maîtrise de l'IA de l'article 4{{< /lien >}}, réécrite depuis le 27 juillet 2026. {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}La transparence de l'article 50{{< /lien >}} s'applique depuis le 2 août 2026. Un système à haut risque peut donc déjà relever d'autres obligations du règlement.
 
 **Le sort des systèmes déjà sur le marché**
 

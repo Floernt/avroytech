@@ -16,7 +16,7 @@ Several Union acts require the same event to be notified to different authoritie
 - the major ICT-related incident to its competent authority if it is a financial entity subject to DORA (Article 19 of Regulation (EU) 2022/2554);
 - and, for a trust service provider or a critical entity, the incidents provided for by the eIDAS Regulation (No 910/2014) or by Directive (EU) 2022/2557.
 
-Each text has its own thresholds, deadlines and forms. Since 11 September 2026, manufacturers of digital products have also used ENISA's single reporting platform set up under the Cyber Resilience Act (Regulation (EU) 2024/2847).
+Each text has its own thresholds, deadlines and forms. Since 11 September 2026, manufacturers of digital products have also used {{< lien "/blog/cyber-resilience-act-reporting-obligations" >}}ENISA's single reporting platform{{< /lien >}} set up under the Cyber Resilience Act (Regulation (EU) 2024/2847).
 
 **The Commission's proposal: a single European entry point**
 

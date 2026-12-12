@@ -34,7 +34,7 @@ Administrative fines for an essential entity may reach EUR 10,000,000 or 2% of t
 
 **The supply chain**
 
-The Article 30 measures cover supply-chain security, including relationships with direct suppliers and service providers (Article 30(3), point 4). An essential entity may therefore need to pass some of these requirements on to its IT service providers, even those not subject to NIS2.
+The Article 30 measures cover supply-chain security, including relationships with direct suppliers and service providers (Article 30(3), point 4). An essential entity may therefore need to {{< lien "/blog/nis2-cyfun-ict-supplier-contracts" >}}pass some of these requirements on{{< /lien >}} to its IT service providers, even those not subject to NIS2.
 
 **In practice**
 

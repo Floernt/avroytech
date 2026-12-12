@@ -11,7 +11,7 @@ The code is voluntary: not signing it is not an infringement of the AI Act. The 
 
 **The obligations concerned**
 
-Article 50 of the AI Act has applied since 2 August 2026. It requires the provider of a generative AI system to mark the content it produces in a machine-readable format (paragraph 2), and the deployer to disclose deep fakes and generated texts published to inform the public on matters of public interest (paragraph 4), clearly and at the latest at the time of first exposure (paragraph 5). These obligations are discussed in detail in [a separate article](/blog/ai-act-article-50-transparency-obligations/).
+Article 50 of the AI Act has applied since 2 August 2026. It requires the provider of a generative AI system to {{< lien "/blog/ai-act-article-50-2-marking-exceptions" >}}mark the content it produces{{< /lien >}} in a machine-readable format (paragraph 2), and the deployer to disclose deep fakes and generated texts published to inform the public on matters of public interest (paragraph 4), clearly and at the latest at the time of first exposure (paragraph 5). These obligations are discussed in detail in [a separate article](/blog/ai-act-article-50-transparency-obligations/).
 
 The code has two sections that follow this division: the first is addressed to providers (marking and detection), the second to deployers (labelling). A section is signed as a whole, without picking among its commitments. A business that is both provider and deployer is invited to sign both sections.
 
@@ -31,7 +31,7 @@ On top of this come best efforts to preserve existing markings and a prohibition
 
 **What Section 2 commits you to (deployers)**
 
-A signatory deployer discloses deep fakes and published texts using the EU "AI" icon, which is freely available, or an equivalent icon that meets the code's specifications. The icon must be perceivable immediately, without any user action, and remain visible long enough, for example in the top right corner of an image or video. Audio-only content opens with a short audible disclaimer.
+A signatory deployer {{< lien "/blog/ai-act-deepfake-satire-artistic-exception" >}}discloses deep fakes{{< /lien >}} and published texts using the EU "AI" icon, which is freely available, or an equivalent icon that meets the code's specifications. The icon must be perceivable immediately, without any user action, and remain visible long enough, for example in the top right corner of an image or video. Audio-only content opens with a short audible disclaimer.
 
 The deployer also puts in place a documented internal procedure and raises awareness among the people responsible for labelling (Commitment 2). If it wishes to publish generated texts without disclosure, relying on human review or editorial control, it adopts a written policy that designates the person who holds editorial responsibility and publishes their contact details (Commitment 4). Media service providers may rely on their existing editorial procedures.
 
