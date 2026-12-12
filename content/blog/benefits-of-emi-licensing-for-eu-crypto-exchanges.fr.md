@@ -3,7 +3,7 @@ title: "Les avantages d’une licence d’établissement de monnaie électroniqu
 seoTitle: "Licence EME : les avantages pour une plateforme crypto"
 date: 2023-11-28T12:41:24Z
 author: "Jerome Dickinson"
-description: "Pourquoi une plateforme d’échange de crypto-actifs peut avoir intérêt à devenir établissement de monnaie électronique (EME) agréé, notamment pour mieux maîtriser ses flux en euros."
+description: "Pourquoi une plateforme d’échange crypto peut avoir intérêt à devenir établissement de monnaie électronique (EME), notamment pour l’euro."
 image: "/assets/img/blog/benefits-of-emi-licensing-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---

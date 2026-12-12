@@ -2,7 +2,7 @@
 title: "Why are we launching avroy tech?"
 date: 2023-05-02T16:15:00Z
 author: "Mathieu H."
-description: "To put our tech and tech regulations expertise together to offer it at scale, with an approach of co-creation over mere “legal advice”, and let’s productize it when possible"
+description: "Why we launched Avroy Tech: pooling tech and tech-regulation expertise, co-creating with clients rather than handing over legal advice."
 image: "/assets/img/blog/why-are-we-launching-avroytech-cover.jpg"
 legacy: true
 ---

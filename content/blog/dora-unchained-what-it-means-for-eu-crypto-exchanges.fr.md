@@ -3,7 +3,7 @@ title: "DORA déchaîné : ce que cela signifie pour les plateformes d’échang
 seoTitle: "DORA : ce que le règlement impose aux plateformes crypto"
 date: 2023-12-08T10:27:48Z
 author: ""
-description: "DORA déchaîné : ce que le règlement européen sur la résilience opérationnelle numérique impose aux plateformes d’échange de crypto-actifs. Aperçu des nouvelles exigences."
+description: "Ce que DORA impose aux plateformes d’échange crypto : risques TIC, notification des incidents, tests de résilience et prestataires tiers."
 image: "/assets/img/blog/dora-unchained-what-it-means-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---

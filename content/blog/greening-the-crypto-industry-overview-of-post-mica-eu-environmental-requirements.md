@@ -3,7 +3,7 @@ title: "Greening the Crypto Industry: Overview of Post-MiCA EU Environmental Req
 seoTitle: "Greening crypto: EU environmental requirements after MiCA"
 date: 2023-11-07T07:06:47Z
 author: "Jerome Dickinson"
-description: "This article aims to provide an overview of these latest EU initiatives at the intersection of crypto and environmental regulations, as well as the industry’s likely responses to meet the Environmental, Social, and Governance (hereinafter, “ESG”) imperative."
+description: "EU measures linking crypto and the environment (MiCA, CSRD, proposed CSDDD) and how the industry may respond to the ESG imperative."
 image: "/assets/img/blog/greening-the-crypto-industry-overview-of-post-mica-eu-environmental-requirements-cover.png"
 legacy: true
 ---

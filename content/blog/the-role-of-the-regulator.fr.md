@@ -2,7 +2,7 @@
 title: "Le rôle du régulateur"
 date: 2023-06-05T11:43:07Z
 author: "Mathieu H."
-description: "Quelle est la mission du régulateur et comment l’exécuter ? Plaidoyer pour une approche externe de la régulation, fondée sur le dialogue et les consultations publiques, notamment dans le secteur des crypto-actifs."
+description: "Quelle est la mission du régulateur ? Plaidoyer pour une régulation fondée sur le dialogue et la consultation, notamment pour les crypto-actifs."
 image: "/assets/img/blog/the-role-of-the-regulator-cover.png"
 legacy: true
 ---

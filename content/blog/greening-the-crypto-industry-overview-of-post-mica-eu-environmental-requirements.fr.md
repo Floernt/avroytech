@@ -3,7 +3,7 @@ title: "Verdir l’industrie crypto : aperçu des exigences environnementales eu
 seoTitle: "Verdir la crypto : les exigences environnementales après MiCA"
 date: 2023-11-07T07:06:47Z
 author: "Jerome Dickinson"
-description: "Un aperçu des dernières initiatives européennes à la croisée de la réglementation des crypto-actifs et du droit de l’environnement, et des réponses probables du secteur à l’impératif ESG."
+description: "Les initiatives européennes à la croisée des crypto-actifs et de l’environnement (MiCA, CSRD, CSDDD) et les réponses probables du secteur."
 image: "/assets/img/blog/greening-the-crypto-industry-overview-of-post-mica-eu-environmental-requirements-cover.png"
 legacy: true
 ---

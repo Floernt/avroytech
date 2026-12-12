@@ -2,7 +2,7 @@
 title: "Pourquoi lançons-nous avroy tech ?"
 date: 2023-05-02T16:15:00Z
 author: "Mathieu H."
-description: "Réunir nos compétences en technologie et en réglementation tech pour les proposer à grande échelle, privilégier la co-création au simple « conseil juridique », et en faire des produits chaque fois que c’est possible."
+description: "Pourquoi nous avons lancé Avroy Tech : réunir expertise tech et réglementaire, co-créer avec les clients plutôt que livrer un simple avis."
 image: "/assets/img/blog/why-are-we-launching-avroytech-cover.jpg"
 legacy: true
 ---
