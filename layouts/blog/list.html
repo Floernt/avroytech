@@ -3,10 +3,10 @@
   <div class="wrap">
     <h1 class="section-title as-h2">{{ .Params.h1 | default .Title }}</h1>
     <ul class="blog-grid">
-      {{- range .Pages.ByDate.Reverse }}
+      {{- range $p := .Pages.ByDate.Reverse }}
       <li>
         <a class="thumb" href="{{ .RelPermalink }}">
-          {{- with .Params.image }}<img src="{{ . }}" alt="" loading="lazy">{{ end -}}
+          {{- with .Params.image }}<img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy">{{ end -}}
         </a>
         <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (i18n "dateFormat") }}</time></p>
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
