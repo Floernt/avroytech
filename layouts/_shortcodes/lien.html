@@ -1,0 +1,14 @@
+{{- /*
+  Lien interne vers une page qui n'est peut-être pas encore publiée (article programmé).
+  Usage : {{< lien "/blog/slug" >}}texte de l'ancre{{< /lien >}}
+  La page est cherchée dans la langue courante. Si elle est publiée, le texte devient un lien ;
+  sinon (date future, brouillon), seul le texte s'affiche. Le site étant reconstruit chaque
+  matin, le lien apparaît le jour de la parution de l'article.
+*/ -}}
+{{- $path := .Get 0 -}}
+{{- $txt := .Inner | strings.TrimSpace -}}
+{{- with site.GetPage $path -}}
+<a href="{{ .RelPermalink }}">{{ $txt }}</a>
+{{- else -}}
+{{ $txt }}
+{{- end -}}
