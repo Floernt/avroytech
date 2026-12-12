@@ -18,7 +18,7 @@ En voici un petit tour d’horizon.
 
 __________________________
 
-# ***IOSCO (international)***
+## ***IOSCO (international)***
 
 L’Organisation internationale des commissions de valeurs (OICV, IOSCO en anglais) [a lancé une consultation pour obtenir des recommandations détaillées sur la manière de réglementer les crypto-actifs à l’échelle mondiale](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD734.pdf). Cette initiative vise à améliorer les normes internationales de réglementation des crypto-actifs, en décrivant comment les clients devraient être protégés et comment les échanges de crypto-actifs devraient répondre aux normes qui s’appliquent aux marchés.
 
@@ -37,13 +37,13 @@ IOSCO a ouvert une consultation publique sur ses recommandations et entend les f
 
 Elle attend ensuite des différentes juridictions qu’elles examinent leur cadre réglementaire pour s’assurer qu’il est conforme aux normes et, le cas échéant, qu’elles comblent rapidement les lacunes réglementaires.
 
-# ***FSB (international)***
+## ***FSB (international)***
 
 Le Conseil de stabilité financière (CSF, FSB en anglais) est un organisme international qui surveille le système financier mondial et formule des recommandations à son sujet.
 
 Le FSB promeut la stabilité financière internationale en coordonnant les autorités financières nationales et les organismes internationaux de normalisation qui s’efforcent d’élaborer des politiques solides en matière de réglementation, de surveillance et d’autres politiques du secteur financier. Les politiques élaborées dans le cadre de ce programme sont mises en œuvre par les juridictions et les autorités nationales.
 
-## ***Cadre réglementaire mondial du FSB pour les activités liées aux crypto-actifs***
+### ***Cadre réglementaire mondial du FSB pour les activités liées aux crypto-actifs***
 
 Le FSB a mis en place un cadre mondial pour réguler les activités liées aux crypto-monnaies. Ce cadre suit le principe « même activité, même risque, même règle » pour s’assurer que les activités liées aux crypto-monnaies et aux monnaies stables sont régulées de manière uniforme et complète.
 
@@ -51,7 +51,7 @@ Il y a deux parties dans ce cadre : une pour réguler, superviser et surveiller 
 
 Le FSB et les groupes qui fixent les normes pour chaque secteur ont créé un plan de travail pour 2023 et les années suivantes. Ce plan vise à développer un cadre réglementaire mondial qui complète les lois et règlements actuels et futurs.
 
-### ***Recommandations de haut niveau pour la réglementation, la supervision et la surveillance des activités et des marchés des crypto-actifs***
+#### ***Recommandations de haut niveau pour la réglementation, la supervision et la surveillance des activités et des marchés des crypto-actifs***
 
 Le FSB a publié [un rapport consultatif sur la réglementation, la supervision et la surveillance des activités et des marchés de crypto-actifs](https://www.fsb.org/wp-content/uploads/P170723-2.pdf), comprenant une série de recommandations.
 
@@ -68,7 +68,7 @@ Rappelons que le FSB a pour mission d’élaborer et de promouvoir des politique
 
 Qu’est-ce que cela signifie pour vous ? C’est simple. Si vous participez à l’écosystème, vous devez connaître ces recommandations. Elles vous aideront à comprendre les règles du jeu et à vous conformer.
 
-### ***Recommandations de haut niveau pour la réglementation, la supervision et la surveillance des accords mondiaux sur les monnaies stables (Global Stablecoin Arrangements)***
+#### ***Recommandations de haut niveau pour la réglementation, la supervision et la surveillance des accords mondiaux sur les monnaies stables (Global Stablecoin Arrangements)***
 
 Le FSB [a publié un examen de ses recommandations qui visent à promouvoir une réglementation, une supervision et une surveillance cohérentes et efficaces des dispositifs mondiaux de paiement en monnaie stable](https://www.fsb.org/wp-content/uploads/P170723-3.pdf) (Global Stablecoin Arrangements - GSC) dans l’ensemble des juridictions, afin de faire face aux risques potentiels qu’ils posent pour la stabilité financière, tant au niveau national qu’international, tout en soutenant une innovation responsable et en offrant suffisamment de souplesse aux juridictions pour mettre en œuvre des approches nationales.
 
@@ -95,7 +95,7 @@ Le rapport comprend également des annexes utiles contenant des considérations 
 
 Quelle est la conclusion à en tirer ? Si vous êtes impliqué dans les stablecoins, ces recommandations doivent être intégrées dans votre feuille de route tout en tenant compte du règlement européen MiCA qui encadre (sévèrement) l’émission de stablecoins.
 
-# ***ESMA (UE)***
+## ***ESMA (UE)***
 
 L’ESMA, l’institution européenne de régulation financière, a lancé une consultation publique sur certaines normes techniques relatives à la mise en œuvre du règlement MiCA. [Elle a publié un document de consultation](https://www.esma.europa.eu/sites/default/files/2023-07/ESMA74-449133380-425_MiCA_Consultation_Paper_1st_package.pdf) et invite toutes les parties prenantes intéressées à y répondre.
 

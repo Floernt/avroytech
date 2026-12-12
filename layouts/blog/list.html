@@ -1,6 +1,7 @@
 {{ define "main" }}
 <section class="section white">
   <div class="wrap">
+    <h1 class="section-title as-h2">{{ .Params.h1 | default .Title }}</h1>
     <ul class="blog-grid">
       {{- range .Pages.ByDate.Reverse }}
       <li>

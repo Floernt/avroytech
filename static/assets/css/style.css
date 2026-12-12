@@ -36,6 +36,10 @@ h1 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
 h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); }
 h3 { font-size: clamp(1.25rem, 2.2vw, 1.6rem); }
 h4 { font-size: 1.15rem; }
+/* Titre dont la balise diffère de la taille affichée (gabarits repris de Squarespace) : un seul h1 par page, sans changer le rendu. */
+.as-h1 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
+.as-h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.as-h3 { font-size: clamp(1.25rem, 2.2vw, 1.6rem); }
 p { margin: 0 0 1em; }
 strong { font-weight: 500; }
 img { max-width: 100%; height: auto; display: block; }

@@ -18,7 +18,7 @@ Here is a brief overview.
 
 __________________________
 
-# ***IOSCO (international)***
+## ***IOSCO (international)***
 
 The International Organization of Securities Commissions (IOSCO) [launched a consultation for detailed recommendations on how to regulate crypto-assets globally](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD734.pdf). This initiative aims to improve international standards for the regulation of crypto-assets, outlining how customers should be protected and how crypto-asset exchanges should meet the standards that apply to markets.
 
@@ -37,13 +37,13 @@ IOSCO has opened a public consultation on its recommendations and intends to fin
 
 It then expects individual jurisdictions to review their regulatory framework to ensure that it is up to standard and, where necessary, to quickly close regulatory gaps.
 
-# ***FSB (international)***
+## ***FSB (international)***
 
 The Financial Stability Board (FSB) is an international body that monitors the global financial system and makes recommendations about it.
 
 The FSB promotes international financial stability by coordinating national financial authorities and international standards bodies that strive to develop sound regulatory, supervisory, and other financial sector policies. The policies developed under this program are implemented by national courts and authorities.
 
-## ***FSB Global Regulatory Framework for Crypto-Asset Activities***
+### ***FSB Global Regulatory Framework for Crypto-Asset Activities***
 
 The FSB has established a global framework to regulate activities related to cryptocurrencies. This framework follows the principle of "same business, same risk, same rule" to ensure that activities related to cryptocurrencies and stablecoins are regulated in a uniform and comprehensive manner.
 
@@ -51,7 +51,7 @@ There are two parts to this framework: one for regulating, supervising and monit
 
 The FSB and the groups that set the standards for each sector have created a work plan for 2023 and beyond. This plan aims to develop a global regulatory framework that complements current and future laws and regulations.
 
-### ***High level recommendations for the regulation, supervision and monitoring of crypto-asset activities and markets***
+#### ***High level recommendations for the regulation, supervision and monitoring of crypto-asset activities and markets***
 
 The FSB released[an advisory report on the regulation, supervision and monitoring of crypto-asset activities and markets](https://www.fsb.org/wp-content/uploads/P170723-2.pdf), including a series of recommendations.
 
@@ -68,7 +68,7 @@ Remember that the FSB's mission is to develop and promote effective financial po
 
 What does this mean to you ? It's simple. If you participate in the ecosystem, you should know these recommendations. They will help you understand the rules of the game and comply.
 
-### ***High Level Recommendations for the Regulation, Supervision and Oversight of Global Stablecoin Arrangements***
+#### ***High Level Recommendations for the Regulation, Supervision and Oversight of Global Stablecoin Arrangements***
 
 And the FSB [published a review of its recommendations which aim to promote consistent and effective regulation, supervision and oversight of global stablecoin payment arrangements](https://www.fsb.org/wp-content/uploads/P170723-3.pdf)(Global Stablecoin Arrangements - GSC) in all jurisdictions, in order to address the potential risks they pose to financial stability, both domestically and internationally, while supporting responsible innovation and providing sufficient flexibility jurisdictions to implement national approaches.
 
@@ -95,7 +95,7 @@ The report also includes helpful appendices with key considerations on the desig
 
 What is the conclusion to be drawn from this? If you are involved in stablecoins, these recommendations must be integrated into your roadmap while taking into account the European MICA regulation which (strictly) regulates the issuance of stablecoins.
 
-# ***ESMA (EU)***
+## ***ESMA (EU)***
 
 ESMA, the European financial regulatory institution, has launched a public consultation on certain technical standards relating to the implementation of the MiCA regulation. [It published a consultation document](https://www.esma.europa.eu/sites/default/files/2023-07/ESMA74-449133380-425_MiCA_Consultation_Paper_1st_package.pdf) and invites all interested stakeholders to respond.
 
