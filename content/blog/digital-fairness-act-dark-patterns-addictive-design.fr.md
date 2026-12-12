@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "La proposition de Digital Fairness Act du 11 novembre 2026 vise les interfaces trompeuses, la conception addictive et les abonnements. Ce qu'elle contient."
 image: "/assets/img/blog/digital-fairness-act-dark-patterns-addictive-design-cover.fr.png"
 ---
-Le 11 novembre 2026, la Commission européenne a présenté sa proposition de **Digital Fairness Act** (COM(2026) 1100, procédure 2026/0356(COD)). Le texte prend la forme d'un règlement qui abrogerait la directive 2005/29/CE sur les pratiques commerciales déloyales, en reprenant son contenu et en y ajoutant un chapitre consacré à l'équité numérique : interfaces trompeuses, conception addictive, marketing d'influence, personnalisation, monnaies virtuelles, abonnements.
+Le 11 novembre 2026, la Commission européenne a présenté sa proposition de **Digital Fairness Act** (COM(2026) 1100, procédure 2026/0356(COD)). Le texte prend la forme d'un règlement qui abrogerait la directive 2005/29/CE sur les pratiques commerciales déloyales, en reprenant son contenu et en y ajoutant un chapitre consacré à l'équité numérique : interfaces trompeuses, conception addictive, {{< lien "/blog/digital-fairness-act-influencer-marketing" >}}marketing d'influence{{< /lien >}}, personnalisation, monnaies virtuelles, abonnements.
 
 Le Parlement européen et le Conseil peuvent encore amender sensiblement cette proposition, qui indique toutefois les pratiques visées.
 

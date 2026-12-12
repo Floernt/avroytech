@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Le 12 septembre 2027, le contrôle des clauses abusives du Data Act s'étend à certains contrats de données antérieurs. Lesquels, et quelles clauses revoir."
 image: "/assets/img/blog/data-act-unfair-terms-existing-contracts-2027-cover.fr.png"
 ---
-Le règlement (UE) 2023/2854 du 13 décembre 2023, dit Data Act, s'applique depuis le 12 septembre 2025. Son chapitre IV, qui écarte les clauses contractuelles abusives en matière de données entre entreprises, ne visait jusqu'ici que les contrats conclus après cette date. Le **12 septembre 2027**, il s'étendra à une partie des contrats plus anciens (article 50).
+Le règlement (UE) 2023/2854 du 13 décembre 2023, dit Data Act, s'applique depuis le 12 septembre 2025. Son chapitre IV, qui écarte les [clauses contractuelles abusives en matière de données](/fr/tech-contracts/) entre entreprises, ne visait jusqu'ici que les contrats conclus après cette date. Le **12 septembre 2027**, il s'étendra à une partie des contrats plus anciens (article 50).
 
 **Les contrats visés**
 

@@ -7,7 +7,7 @@ image: "/assets/img/blog/european-digital-identity-wallet-kyc-cover.fr.png"
 ---
 Le 24 décembre 2026, chaque État membre de l'Union doit mettre à la disposition de ses citoyens et résidents au moins un **portefeuille européen d'identité numérique**. L'échéance découle du **règlement (UE) 2024/1183** du 11 avril 2024, qui a modifié le règlement eIDAS (n° 910/2014) : l'article 5 bis, § 1, donne aux États vingt-quatre mois à compter de l'entrée en vigueur des actes d'exécution techniques. Ces règlements d'exécution de la Commission, datés du 28 novembre 2024 et publiés au Journal officiel le 4 décembre 2024, sont entrés en vigueur le 24 décembre 2024.
 
-L'obligation pèse sur les États. Les entreprises sont concernées en aval, comme « parties utilisatrices » qui acceptent le portefeuille pour identifier leurs clients. Pour les banques, les prestataires de services sur crypto-actifs et les plateformes, c'est un futur canal d'entrée en relation (*onboarding*) et de vigilance à l'égard de la clientèle (*KYC*).
+L'obligation pèse sur les États. Les entreprises sont concernées en aval, comme « parties utilisatrices » qui acceptent le portefeuille pour identifier leurs clients. Pour les banques, les [prestataires de services sur crypto-actifs](/fr/mica-authorisation-belgium/) et les plateformes, c'est un futur canal d'entrée en relation (*onboarding*) et de vigilance à l'égard de la clientèle (*KYC*).
 
 **Ce qu'est le portefeuille**
 
@@ -17,13 +17,13 @@ Il s'agit d'une application, fournie par l'État ou reconnue par lui, qui permet
 
 Les très grandes plateformes en ligne au sens du règlement sur les services numériques qui exigent une authentification doivent accepter le portefeuille à la demande de l'utilisateur, sans délai propre fixé par le texte (article 5 septies, § 3).
 
-Les autres parties utilisatrices privées doivent l'accepter au plus tard trente-six mois après l'entrée en vigueur des actes d'exécution, soit le 24 décembre 2027, lorsque le droit ou un contrat leur impose une authentification forte de l'utilisateur pour l'identification en ligne. L'article 5 septies, § 2, cite notamment la banque, les services financiers, l'énergie, les transports, la santé et les télécommunications. Les micro et petites entreprises en sont dispensées.
+Les autres {{< lien "/blog/eudi-wallet-private-sector-acceptance-2027" >}}parties utilisatrices privées doivent l'accepter{{< /lien >}} au plus tard trente-six mois après l'entrée en vigueur des actes d'exécution, soit le 24 décembre 2027, lorsque le droit ou un contrat leur impose une authentification forte de l'utilisateur pour l'identification en ligne. L'article 5 septies, § 2, cite notamment la banque, les services financiers, l'énergie, les transports, la santé et les télécommunications. Les micro et petites entreprises en sont dispensées.
 
 L'entreprise qui veut recourir au portefeuille doit s'enregistrer comme partie utilisatrice dans l'État membre où elle est établie, en indiquant les données qu'elle compte demander, et ne peut pas en demander d'autres (article 5 ter, §§ 1er à 3).
 
 **Le lien avec la lutte contre le blanchiment**
 
-Le **règlement (UE) 2024/1624** relatif à la lutte contre le blanchiment de capitaux (AMLR) s'applique à partir du 10 juillet 2027. Son article 22, § 6, permet de vérifier l'identité d'un client par la présentation d'un document d'identité ou par l'utilisation de moyens d'identification électronique conformes au règlement eIDAS, de niveau « substantiel » ou « élevé », et des services de confiance qualifiés pertinents. Selon son considérant 66, l'identification électronique prévue par eIDAS devrait être prise en considération et acceptée par les entités assujetties, et son usage peut, avec des mesures d'atténuation adaptées, ramener le risque à un niveau normal, voire faible.
+Le **règlement (UE) 2024/1624** relatif à la {{< lien "/blog/amlr-july-2027-belgian-aml-law" >}}lutte contre le blanchiment de capitaux (AMLR){{< /lien >}} s'applique à partir du 10 juillet 2027. Son article 22, § 6, permet de vérifier l'identité d'un client par la présentation d'un document d'identité ou par l'utilisation de moyens d'identification électronique conformes au règlement eIDAS, de niveau « substantiel » ou « élevé », et des services de confiance qualifiés pertinents. Selon son considérant 66, l'identification électronique prévue par eIDAS devrait être prise en considération et acceptée par les entités assujetties, et son usage peut, avec des mesures d'atténuation adaptées, ramener le risque à un niveau normal, voire faible.
 
 Jusqu'à cette date, l'identification des clients en Belgique reste régie par la loi du 18 septembre 2017 relative à la prévention du blanchiment de capitaux et du financement du terrorisme et à la limitation de l'utilisation des espèces.
 

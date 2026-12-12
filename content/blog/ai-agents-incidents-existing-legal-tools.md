@@ -13,7 +13,7 @@ For a Belgian business that builds or uses AI agents, the question is which rule
 
 **A familiar yardstick: proportionality**
 
-Article 52(1) of the Charter of Fundamental Rights of the European Union only allows limitations of rights that are provided for by law and proportionate. Regulation (EU) 2024/1689 on artificial intelligence (the AI Act) applies the same logic by scaling obligations to risk.
+Article 52(1) of the Charter of Fundamental Rights of the European Union only allows limitations of rights that are provided for by law and proportionate. Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)) applies the same logic by scaling obligations to risk.
 
 **The tools that exist**
 
@@ -21,11 +21,11 @@ To address the risk of a system acting without control, the AI Act first provide
 
 The GDPR gives every person the right (Article 22) not to be subject to a decision based solely on automated processing which produces legal effects concerning them or similarly significantly affects them, subject to exceptions.
 
-As for providers of general-purpose AI models with systemic risk, Article 55 of the AI Act has required them since 2 August 2025 to evaluate their models through adversarial testing, to mitigate systemic risks, to report serious incidents to the AI Office and to ensure their cybersecurity. The Regulation does, however, exclude from its scope research, testing and development activities carried out before a model is placed on the market (Article 2(8)). An incident during an internal test is therefore not necessarily covered by these obligations; it all depends on the status of the model involved.
+As for providers of {{< lien "/blog/ai-act-gpai-commission-fines-article-101" >}}general-purpose AI models with systemic risk{{< /lien >}}, Article 55 of the AI Act has required them since 2 August 2025 to evaluate their models through adversarial testing, to mitigate systemic risks, to report serious incidents to the AI Office and to ensure their cybersecurity. The Regulation does, however, exclude from its scope research, testing and development activities carried out before a model is placed on the market (Article 2(8)). An incident during an internal test is therefore not necessarily covered by these obligations; it all depends on the status of the model involved.
 
 **What is postponed, and what is not**
 
-Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", which entered into force on 27 July 2026, postponed the requirements for high-risk systems. Those for Annex III systems (recruitment or credit, for example) will apply from 2 December 2027; those for systems linked to Annex I products, from 2 August 2028 (Article 113, point (c), as amended). Articles 14 and 26 follow this timetable.
+Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", which entered into force on 27 July 2026, {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}postponed the requirements for high-risk systems{{< /lien >}}. Those for Annex III systems (recruitment or credit, for example) will apply from 2 December 2027; those for systems linked to Annex I products, from 2 August 2028 (Article 113, point (c), as amended). Articles 14 and 26 follow this timetable.
 
 The postponement does not affect the transparency obligations in Article 50, which have applied since 2 August 2026. The provider of a conversational agent must ensure that the people it interacts with know they are dealing with an AI (Article 50(1)). The only grace period covered the marking of generated content (Article 50(2)) for systems placed on the market before 2 August 2026: it expired on 2 December 2026 (Article 111(4)).
 

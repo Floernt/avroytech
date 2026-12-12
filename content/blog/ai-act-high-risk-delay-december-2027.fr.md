@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "L'omnibus IA reporte le haut risque au 2 décembre 2027 (annexe III) et au 2 août 2028 (annexe I). Ce qui est reporté, ce qui ne l'est pas, ce qui se prépare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.fr.png"
 ---
-Le 27 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », est entré en vigueur. Il a reporté l'échéance la plus lourde du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'AI Act) : les exigences applicables aux **systèmes d'IA à haut risque**, attendues pour le 2 août 2026 (annexe III) et le 2 août 2027 (annexe I), s'appliqueront respectivement le 2 décembre 2027 et le 2 août 2028.
+Le 27 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », est entré en vigueur. Il a reporté l'échéance la plus lourde du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) : les exigences applicables aux **systèmes d'IA à haut risque**, attendues pour le 2 août 2026 (annexe III) et le 2 août 2027 (annexe I), s'appliqueront respectivement le 2 décembre 2027 et le 2 août 2028.
 
 **Ce qui est reporté**
 
@@ -16,7 +16,7 @@ Le nouvel article 113, troisième alinéa, point c), vise les sections 1 à 3 du
 
 **Ce qui n'est pas reporté**
 
-Les pratiques interdites de l'article 5 s'appliquent depuis le 2 février 2025 (le 2 décembre 2026 pour celles ajoutées par l'omnibus), tout comme l'obligation de maîtrise de l'IA de l'article 4, réécrite depuis le 27 juillet 2026. La transparence de l'article 50 s'applique depuis le 2 août 2026. Un système à haut risque peut donc déjà relever d'autres obligations du règlement.
+Les pratiques interdites de l'article 5 s'appliquent depuis le 2 février 2025 (le 2 décembre 2026 pour celles ajoutées par l'omnibus), tout comme l'obligation de {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}maîtrise de l'IA de l'article 4{{< /lien >}}, réécrite depuis le 27 juillet 2026. {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}La transparence de l'article 50{{< /lien >}} s'applique depuis le 2 août 2026. Un système à haut risque peut donc déjà relever d'autres obligations du règlement.
 
 **Le sort des systèmes déjà sur le marché**
 

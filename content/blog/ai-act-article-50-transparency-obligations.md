@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Chatbots, generated content, deep fakes: the transparency obligations in Article 50 of the AI Act now apply, and the last transitional period has ended."
 image: "/assets/img/blog/ai-act-article-50-transparency-obligations-cover.png"
 ---
-On 2 December 2026 the only transitional period granted for Article 50 of **Regulation (EU) 2024/1689 on artificial intelligence** (the AI Act) came to an end. That article, which imposes transparency on conversational and generative AI systems, has applied since 2 August 2026, whenever the system was placed on the market. Regulation (EU) 2026/1744 of 8 July 2026 (the "Digital Omnibus on AI") had only allowed four months, for marking by systems already on the market.
+On 2 December 2026 the only transitional period granted for Article 50 of **Regulation (EU) 2024/1689 on artificial intelligence** (the [AI Act](/ai-act-compliance/)) came to an end. That article, which imposes transparency on conversational and generative AI systems, has applied since 2 August 2026, whenever the system was placed on the market. Regulation (EU) 2026/1744 of 8 July 2026 (the "Digital Omnibus on AI") had only allowed four months, for marking by systems already on the market.
 
 The Commission published its guidelines in the Official Journal on 12 November 2026 (C/2026/6005). They do not bind the courts.
 
@@ -23,7 +23,7 @@ The information must be clear and distinguishable, and given at the latest at th
 
 The exception for "obvious" interaction is narrow: almost no doubt must remain for a reasonably well-informed person in the target audience. An assistance chatbot built into an online platform does not qualify (point 45).
 
-For generated content, the marking under paragraph 2 is technical (watermarks, metadata, fingerprints) and may rely on the solution offered by the upstream model provider, without relieving the provider of the system of its responsibility (point 74). A deployer that publishes a deep fake cannot rely on that invisible marking: it must display a perceptible notice (point 117).
+For generated content, {{< lien "/blog/ai-act-article-50-2-marking-exceptions" >}}the marking under paragraph 2{{< /lien >}} is technical (watermarks, metadata, fingerprints) and may rely on the solution offered by the upstream model provider, without relieving the provider of the system of its responsibility (point 74). A deployer that {{< lien "/blog/ai-act-deepfake-satire-artistic-exception" >}}publishes a deep fake{{< /lien >}} cannot rely on that invisible marking: it must display a perceptible notice (point 117).
 
 Texts on matters of public interest are exempt where they have undergone human review or editorial control and a person holds editorial responsibility for them. A spell-check or a purely formal sign-off is not enough: fact-checking is a minimum (points 133 to 135).
 

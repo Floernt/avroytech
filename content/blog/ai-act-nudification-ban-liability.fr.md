@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Depuis le 2 décembre 2026, l'AI Act interdit les systèmes qui dénudent une personne sans son accord. Fournisseur, utilisateur, plateforme : qui répond ?"
 image: "/assets/img/blog/ai-act-nudification-ban-liability-cover.fr.png"
 ---
-Le 2 décembre 2026, deux nouvelles interdictions de l'article 5 du règlement (UE) 2024/1689 (l'AI Act) sont devenues applicables. Elles visent les systèmes d'IA qui génèrent des images intimes d'une personne sans son consentement (outils de « nudification »), et ceux qui génèrent du matériel pédopornographique. La veille, une dépêche Belga rappelait qu'en début d'année, un assistant conversationnel intégré à un réseau social avait permis de produire des milliers d'images de personnes dénudées, dont des mineurs.
+Le 2 décembre 2026, deux nouvelles interdictions de l'article 5 du règlement (UE) 2024/1689 (l'[AI Act](/fr/ai-act-compliance/)) sont devenues applicables. Elles visent les systèmes d'IA qui génèrent des images intimes d'une personne sans son consentement (outils de « nudification »), et ceux qui génèrent du matériel pédopornographique. La veille, une dépêche Belga rappelait qu'en début d'année, un assistant conversationnel intégré à un réseau social avait permis de produire des milliers d'images de personnes dénudées, dont des mineurs.
 
 Ces interdictions ont été ajoutées par le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA ». Reste à savoir qui répond d'une telle image.
 

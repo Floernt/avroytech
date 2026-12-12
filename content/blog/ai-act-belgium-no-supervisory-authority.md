@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The AI Act applies, but at 10 December 2026 Belgium had designated no supervisory authority. What already applies, what is missing, which remedies remain."
 image: "/assets/img/blog/ai-act-belgium-no-supervisory-authority-cover.png"
 ---
-On 25 November 2026, the European Commission updated its list of the market surveillance authorities designated by the Member States under Regulation (EU) 2024/1689 on artificial intelligence (the AI Act). Next to Belgium, the list shows only a dash: no market surveillance authority, no single point of contact.
+On 25 November 2026, the European Commission updated its list of the market surveillance authorities designated by the Member States under Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)). Next to Belgium, the list shows only a dash: no market surveillance authority, no single point of contact.
 
 The Regulation, however, applies. The prohibited practices in Article 5 have applied since 2 February 2025, the transparency obligations in Article 50 since 2 August 2026 (2 December 2026 for the marking of content by systems already on the market), and new prohibitions since 2 December 2026. A Belgian business must therefore comply with them even though, at 10 December 2026, no Belgian authority was in charge of checking that it does. The Regulation's timeline is covered in a [separate article](/blog/eu-ai-act-timeline/).
 

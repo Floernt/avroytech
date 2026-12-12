@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Produits défectueux : l'article 877/1 en projet du Code judiciaire permettra au juge d'ordonner la production de preuves, en protégeant le secret d'affaires."
 image: "/assets/img/blog/judicial-code-877-1-evidence-disclosure-trade-secrets-cover.fr.png"
 ---
-Le projet de loi qui transpose la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux a été adopté en deuxième lecture par la commission de la Justice de la Chambre ; le texte adopté a été publié le 2 décembre 2026 (DOC 56 1784/006). Outre la réécriture des articles 6.41 et suivants du Code civil, il insère dans le Code judiciaire un **article 877/1**, consacré à la production d'éléments de preuve. Cette disposition peut obliger un fabricant de logiciels, d'objets connectés ou de systèmes d'IA à ouvrir sa documentation technique à la victime qui l'attaque.
+Le projet de loi qui transpose la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux a été adopté en deuxième lecture par la commission de la Justice de la Chambre ; le texte adopté a été publié le 2 décembre 2026 (DOC 56 1784/006). Outre la réécriture des articles 6.41 et suivants du Code civil, il insère dans le Code judiciaire un **article 877/1**, consacré à la [production d'éléments de preuve](/fr/it-disputes/). Cette disposition peut obliger un fabricant de logiciels, d'objets connectés ou de systèmes d'IA à ouvrir sa documentation technique à la victime qui l'attaque.
 
 Au 10 décembre 2026, le texte adopté en commission attendait son vote en séance plénière. L'article 877/1 entre en vigueur le jour de la publication de la loi au Moniteur belge ; la version publiée fera foi.
 

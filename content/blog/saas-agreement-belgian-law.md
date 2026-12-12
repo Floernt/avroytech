@@ -7,7 +7,7 @@ description: "SaaS agreements under Belgian law: best efforts or result, limitat
 image: "/assets/img/blog/saas-agreement-belgian-law-cover.png"
 draft: false
 ---
-From 12 January 2027, a software-as-a-service (SaaS) provider will no longer be able to charge switching fees to a customer that leaves it for a competitor or for its own servers (Regulation (EU) 2023/2854, the Data Act, Article 29). Yet many SaaS agreements still provide for exit fees, long notice periods or return of data at the provider's discretion. Most guides available online reason under French or common law; Belgian law has its own rules.
+From 12 January 2027, a software-as-a-service (SaaS) provider will no longer be able to charge switching fees to a customer that leaves it for a competitor or for its own servers (Regulation (EU) 2023/2854, the Data Act, Article 29). Yet many [SaaS agreements](/tech-contracts/) still provide for exit fees, long notice periods or return of data at the provider's discretion. Most guides available online reason under French or common law; Belgian law has its own rules.
 
 A SaaS agreement has no specific legal regime under Belgian law. It is governed by general contract law (Book 5 of the Civil Code, in force since 1 January 2023), the control of unfair terms between businesses (Code of Economic Law), the GDPR and the Data Act. Five clauses carry most of the risk: service levels, liability, unilateral changes, customer data and exit.
 
@@ -29,7 +29,7 @@ SaaS terms often reserve the provider's right to change features, terms or price
 
 **What happens to the customer's data?**
 
-Three questions arise. The first is use: may the provider reuse the customer's data, for instance to improve its products or train an AI model? The contract should say so. Between businesses, the Data Act presumes unfair a unilaterally imposed clause that prevents the other party from using the data it provided or generated, or from obtaining a copy (Article 13(5)).
+Three questions arise. The first is use: may the provider reuse the customer's data, for instance to improve its products or train an AI model? The contract should say so. Between businesses, the Data Act {{< lien "/blog/data-act-unfair-terms-existing-contracts-2027" >}}presumes unfair a unilaterally imposed clause{{< /lien >}} that prevents the other party from using the data it provided or generated, or from obtaining a copy (Article 13(5)).
 
 The second is the GDPR: a provider processing personal data on the customer's behalf is its processor, and a contract complying with Article 28 is mandatory, with its rules on engaging other processors.
 

@@ -20,7 +20,7 @@ Les responsables sont tenus solidairement envers la victime. Celui qui l'a indem
 L'article 6.48, § 2, prive le fabricant qui intègre un composant logiciel de tout recours contre le fabricant du composant défectueux lorsque :
 
 1. au moment de la mise sur le marché du composant, son fabricant était une microentreprise ou une petite entreprise au sens de la recommandation 2003/361/CE de la Commission, compte tenu, le cas échéant, de ses entreprises partenaires et liées ;
-2. le fabricant du produit a contractuellement convenu avec lui de renoncer à ce recours.
+2. le fabricant du produit a [contractuellement convenu avec lui](/fr/tech-contracts/) de renoncer à ce recours.
 
 La recommandation fixe les seuils à moins de 10 personnes occupées et un chiffre d'affaires ou un total du bilan annuel n'excédant pas 2 millions d'euros pour la microentreprise, à moins de 50 personnes et 10 millions d'euros pour la petite entreprise. Une jeune pousse détenue par un grand groupe peut dépasser ces seuils.
 

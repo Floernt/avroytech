@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Each Member State must open an AI regulatory sandbox by 2 August 2027. The common rules are now set; Belgium still has to organise itself to meet the date."
 image: "/assets/img/blog/ai-act-regulatory-sandbox-belgium-cover.png"
 ---
-On 11 November 2026, the European Commission published in the Official Journal Implementing Regulation (EU) 2026/2487 of 10 November 2026, which lays down the common operating rules for the **AI regulatory sandboxes** provided for by Regulation (EU) 2024/1689 on artificial intelligence (the AI Act). It has been in force since 1 December 2026. What remains to be seen is who, in Belgium, will open the sandbox that every Member State must have operational by 2 August 2027.
+On 11 November 2026, the European Commission published in the Official Journal Implementing Regulation (EU) 2026/2487 of 10 November 2026, which lays down the common operating rules for the **AI regulatory sandboxes** provided for by Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)). It has been in force since 1 December 2026. What remains to be seen is who, in Belgium, will open the sandbox that every Member State must have operational by 2 August 2027.
 
 **What a regulatory sandbox is**
 
@@ -35,7 +35,7 @@ The business remains liable, under the ordinary rules, for any harm caused to th
 
 The sandbox must be set up by the Member State's "competent authorities". As at 10 December 2026, however, Belgium had not notified the Commission of any market surveillance authority under the AI Act (Commission list updated on 25 November 2026), as explained in an [earlier article](/blog/ai-act-belgium-no-supervisory-authority/). The FPS Economy page on the Regulation (updated on 3 September 2026) does not announce a Belgian sandbox. It follows that the opening of a Belgian sandbox depends first on the law that will designate the competent authorities. The situation may change before 2 August 2027: it should be checked when a project arises.
 
-> Example (fictional and simplified): a start-up based in Liège develops an AI tool that assesses the creditworthiness of individuals on behalf of lenders. This type of system falls under Annex III (point 5(b)) and will be subject to the high-risk requirements from 2 December 2027. With no sandbox open in Belgium, it can apply in another Member State. It will remain liable for any harm that a badly conducted test causes to a borrower.
+> Example (fictional and simplified): a start-up based in Liège develops an AI tool that assesses the creditworthiness of individuals on behalf of lenders. This type of system falls under Annex III (point 5(b)) and will be subject to the {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}high-risk requirements{{< /lien >}} from 2 December 2027. With no sandbox open in Belgium, it can apply in another Member State. It will remain liable for any harm that a badly conducted test causes to a borrower.
 
 **In practice**
 

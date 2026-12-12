@@ -35,11 +35,11 @@ The manufacturer must also inform the affected users of the vulnerability or inc
 
 **The risk in case of breach**
 
-Article 64 leaves it to Member States to lay down the rules on penalties, but caps the administrative fine for a breach of Article 14 at EUR 15 million or, for an undertaking, 2.5% of total worldwide annual turnover, whichever is higher. The same event may also call for other notifications: an incident notification under NIS2 if the manufacturer is itself an entity covered by that legislation, or a personal data breach notification to the Data Protection Authority (Article 33 GDPR). These regimes do not replace one another.
+Article 64 leaves it to Member States to lay down the rules on penalties, but caps the administrative fine for a breach of Article 14 at EUR 15 million or, for an undertaking, 2.5% of total worldwide annual turnover, whichever is higher. The same event may also {{< lien "/blog/incident-reporting-single-entry-point-omnibus" >}}call for other notifications{{< /lien >}}: an incident notification under NIS2 if the manufacturer is itself an entity covered by that legislation, or a personal data breach notification to the Data Protection Authority (Article 33 GDPR). These regimes do not replace one another.
 
 **In practice**
 
-Appoint a responsible person and an on-call team able to react within 24 hours, weekends included. Determine the Member State of the main establishment and, for a manufacturer outside the Union, the applicable order of attachment. Prepare templates for the early warning, the notification and the final report. Include in contracts with component suppliers an obligation to report any exploited vulnerability promptly. Organise communication to the users of products already sold.
+Appoint a responsible person and an on-call team able to react within 24 hours, weekends included. Determine the Member State of the main establishment and, for a manufacturer outside the Union, the applicable order of attachment. Prepare templates for the early warning, the notification and the final report. Include in [contracts with component suppliers](/tech-contracts/) an obligation to report any exploited vulnerability promptly. Organise communication to the users of products already sold.
 
 **Key takeaways**
 

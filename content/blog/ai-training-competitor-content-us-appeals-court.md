@@ -25,7 +25,7 @@ On that last point, the court identifies two harms. The first concerns the origi
 
 Only the second factor, the nature of the works, leaned slightly in the start-up's favour: summaries of court judgments are largely factual works.
 
-The court expressly distinguishes this case from pending litigation over generative AI models, which produce new expression and where the question of transformative use arises differently. The judgment therefore does not decide that litigation.
+The court expressly distinguishes this case from pending {{< lien "/blog/ai-model-memorisation-copyright-reproduction" >}}litigation over generative AI models{{< /lien >}}, which produce new expression and where the question of transformative use arises differently. The judgment therefore does not decide that litigation.
 
 **What applies in Belgium**
 

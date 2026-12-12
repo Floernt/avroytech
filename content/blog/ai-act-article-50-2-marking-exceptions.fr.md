@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Code source, usages B2B, contenus éphémères : les lignes directrices de la Commission élargissent les cas où le marquage des contenus IA n'est pas requis."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.fr.png"
 ---
-Le 2 décembre 2026, le dernier sursis accordé aux fournisseurs d'IA générative pour marquer leurs contenus a expiré. Le règlement (UE) 2026/1744 avait laissé jusqu'à cette date aux systèmes mis sur le marché avant le 2 août 2026 ; les autres y sont tenus depuis le 2 août. Les lignes directrices de la Commission sur l'article 50 du règlement (UE) 2024/1689 (AI Act), publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), précisent ce qui doit être marqué. Elles écartent du marquage plusieurs catégories de contenus que le texte du règlement ne mentionne pas.
+Le 2 décembre 2026, le dernier sursis accordé aux fournisseurs d'IA générative pour marquer leurs contenus a expiré. Le règlement (UE) 2026/1744 avait laissé jusqu'à cette date aux systèmes mis sur le marché avant le 2 août 2026 ; les autres y sont tenus depuis le 2 août. Les lignes directrices de la Commission sur l'article 50 du règlement (UE) 2024/1689 ([AI Act](/fr/ai-act-compliance/)), publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), précisent ce qui doit être marqué. Elles écartent du marquage plusieurs catégories de contenus que le texte du règlement ne mentionne pas.
 
 **La règle**
 
@@ -29,7 +29,7 @@ Elle admet enfin trois tempéraments fondés sur la proportionnalité. Les appli
 
 **La portée de ces assouplissements**
 
-Les lignes directrices ne sont pas contraignantes : seule la Cour de justice de l'Union européenne peut donner une interprétation qui fait autorité (point 5). Une autorité de surveillance du marché ou un juge pourrait donc retenir une lecture plus stricte. Les sanctions prévues pour un manquement à l'article 50 vont jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu ; pour les PME et jeunes entreprises, c'est le montant le moins élevé (point 152, renvoyant à l'article 99).
+Les lignes directrices ne sont pas contraignantes : seule la Cour de justice de l'Union européenne peut donner une interprétation qui fait autorité (point 5). Une autorité de surveillance du marché ou un juge pourrait donc retenir une lecture plus stricte. Les sanctions prévues pour {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}un manquement à l'article 50{{< /lien >}} vont jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu ; pour les PME et jeunes entreprises, c'est le montant le moins élevé (point 152, renvoyant à l'article 99).
 
 Les dispenses du point 87 reposent sur des conditions de fait (nombre d'utilisateurs, cloisonnement, absence de diffusion externe) que le fournisseur doit pouvoir démontrer. Une sortie qui quitte le périmètre prévu fait perdre le bénéfice de la dispense.
 

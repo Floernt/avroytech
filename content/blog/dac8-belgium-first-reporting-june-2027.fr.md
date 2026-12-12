@@ -9,7 +9,7 @@ La loi du 16 mars 2026, publiée au Moniteur belge le 1er avril 2026, transpose 
 
 **Qui déclare**
 
-L'obligation pèse sur les prestataires de services sur crypto-actifs déclarants, au sens de l'article 326/12, 8°, du CIR 92, lorsqu'ils présentent avec la Belgique l'un des liens prévus par l'article 326/14. Elle vise les prestataires agréés au titre du règlement (UE) 2023/1114 (MiCA) et des opérateurs qui n'en relèvent pas. Ces derniers doivent, selon le SPF Finances, s'enregistrer auprès de l'autorité compétente belge, sauf s'ils se sont déjà enregistrés dans un autre État membre : l'enregistrement est unique dans l'Union (article 326/13 du CIR 92).
+L'obligation pèse sur les [prestataires de services sur crypto-actifs](/fr/mica-authorisation-belgium/) déclarants, au sens de l'article 326/12, 8°, du CIR 92, lorsqu'ils présentent avec la Belgique l'un des liens prévus par l'article 326/14. Elle vise les prestataires agréés au titre du règlement (UE) 2023/1114 (MiCA) et des opérateurs qui n'en relèvent pas. Ces derniers doivent, selon le SPF Finances, s'enregistrer auprès de l'autorité compétente belge, sauf s'ils se sont déjà enregistrés dans un autre État membre : l'enregistrement est unique dans l'Union (article 326/13 du CIR 92).
 
 **Quoi**
 

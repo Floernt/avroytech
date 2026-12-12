@@ -13,7 +13,7 @@ Selon le compte rendu, un arbre de décision entraîné sur des données histori
 
 **Ce que dit le texte**
 
-L'article 3, point 1, du **règlement (UE) 2024/1689** (AI Act) définit le système d'IA comme un système automatisé qui, pour des objectifs explicites ou implicites, « déduit, à partir des entrées qu'il reçoit, la manière de générer des sorties telles que des prédictions, du contenu, des recommandations ou des décisions ». Le règlement (UE) 2026/1744 du 8 juillet 2026 (« omnibus numérique sur l'IA ») ne l'a pas modifiée.
+L'article 3, point 1, du **règlement (UE) 2024/1689** ([AI Act](/fr/ai-act-compliance/)) définit le système d'IA comme un système automatisé qui, pour des objectifs explicites ou implicites, « déduit, à partir des entrées qu'il reçoit, la manière de générer des sorties telles que des prédictions, du contenu, des recommandations ou des décisions ». Le règlement (UE) 2026/1744 du 8 juillet 2026 (« omnibus numérique sur l'IA ») ne l'a pas modifiée.
 
 Le considérant 12 exclut « les systèmes fondés sur les règles définies uniquement par les personnes physiques pour exécuter automatiquement des opérations » et rattache la capacité d'inférence à des techniques utilisées « lors de la construction d'un système d'IA », comme l'apprentissage automatique. La proposition de la Commission d'avril 2021 (COM(2021) 206) renvoyait au contraire à une annexe I énumérant des techniques, dont les approches logiques et statistiques ; le Center for Data Innovation relevait en décembre 2021 qu'une simple macro Excel vérifiant l'adresse d'un candidat à une école serait alors un système d'IA à haut risque. L'annexe a disparu du texte adopté.
 

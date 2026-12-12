@@ -8,7 +8,7 @@ legacy: true
 ---
 ***Votre entreprise a-t-elle vraiment besoin d’un enregistrement ou d’une licence de PSCA dans l’Union européenne ?***
 
-Dans cette présentation, nous examinons pourquoi tant d’entreprises crypto européennes demandent un enregistrement ou une licence de prestataire de services sur crypto-actifs (PSCA) « *au cas où* », alors qu’elles n’en ont peut-être pas besoin.
+Dans cette présentation, nous examinons pourquoi tant d’entreprises crypto européennes demandent un enregistrement ou une licence de [prestataire de services sur crypto-actifs (PSCA)](/fr/mica-authorisation-belgium/) « *au cas où* », alors qu’elles n’en ont peut-être pas besoin.
 
 Voici les principaux enseignements de la présentation :
 
@@ -20,7 +20,7 @@ Voici les principaux enseignements de la présentation :
 
 4. **Les services crypto non réglementés :** il s’agit généralement des solutions non dépositaires et des solutions de support, comme les infrastructures de portefeuilles, le Staking-as-a-Service, l’analyse de la blockchain, etc.
 
-5. **L’impact de DORA :** les services crypto cités ci-dessus peuvent néanmoins être réglementés par le règlement européen sur la résilience opérationnelle numérique (DORA), en tant que services TIC tiers « *critiques* » fournis à des entités réglementées (banques, établissements financiers, plateformes d’échange crypto, par exemple).
+5. **L’impact de DORA :** les services crypto cités ci-dessus peuvent néanmoins être réglementés par le règlement européen sur la résilience opérationnelle numérique (DORA), en tant que {{< lien "/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges" >}}services TIC tiers{{< /lien >}} « *critiques* » fournis à des entités réglementées (banques, établissements financiers, plateformes d’échange crypto, par exemple).
 
 **Une compréhension claire, une voie claire :** connaître et savoir exposer la qualification de votre activité crypto peut faire toute la différence entre une navigation sereine et un enchevêtrement réglementaire. Restez vigilant, restez informé, et avancez avec assurance dans le paysage réglementaire.
 

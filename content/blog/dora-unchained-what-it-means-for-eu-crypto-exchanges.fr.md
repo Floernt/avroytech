@@ -1,12 +1,13 @@
 ---
 title: "DORA déchaîné : ce que cela signifie pour les plateformes d’échange crypto européennes"
+seoTitle: "DORA : ce que le règlement impose aux plateformes crypto"
 date: 2023-12-08T10:27:48Z
 author: ""
 description: "DORA déchaîné : ce que le règlement européen sur la résilience opérationnelle numérique impose aux plateformes d’échange de crypto-actifs. Aperçu des nouvelles exigences."
 image: "/assets/img/blog/dora-unchained-what-it-means-for-eu-crypto-exchanges-cover.png"
 legacy: true
 ---
-Nous examinons le règlement européen sur la résilience opérationnelle numérique (DORA) et ses conséquences pour les plateformes d’échange crypto européennes (prestataires de services sur crypto-actifs, PSCA) qui veulent garder la tête hors de l’eau face à ce dernier « *tsunami* » réglementaire.
+Nous examinons le règlement européen sur la résilience opérationnelle numérique (DORA) et ses conséquences pour les plateformes d’échange crypto européennes ([prestataires de services sur crypto-actifs, PSCA](/fr/mica-authorisation-belgium/)) qui veulent garder la tête hors de l’eau face à ce dernier « *tsunami* » réglementaire.
 
 **Principaux enseignements :**
 
@@ -14,7 +15,7 @@ Nous examinons le règlement européen sur la résilience opérationnelle numér
 
 2. **Les obligations imposées par DORA :** les PSCA doivent gérer leurs risques liés aux TIC, notifier les incidents importants aux régulateurs et procéder régulièrement à des tests de résilience.
 
-3. **Les risques liés aux tiers :** point essentiel, l’accent est mis sur la gestion des prestataires tiers de services TIC, en particulier pour les fonctions « critiques » et « importantes » comme l’infrastructure de portefeuilles, l’analyse de la blockchain, le Staking-as-a-Service, les prestataires de la « règle de voyage » (Travel Rule) et les services KYC.
+3. **Les risques liés aux tiers :** point essentiel, l’accent est mis sur la {{< lien "/blog/finding-dora-what-it-means-for-critical-tech-businesses-supporting-eu-crypto-exchanges" >}}gestion des prestataires tiers de services TIC{{< /lien >}}, en particulier pour les fonctions « critiques » et « importantes » comme l’infrastructure de portefeuilles, l’analyse de la blockchain, le Staking-as-a-Service, les prestataires de la « règle de voyage » (Travel Rule) et les services KYC.
 
 4. **L’impact de DORA :** souvent éclipsé par MiCA, DORA pose aux PSCA des défis importants et entraîne des coûts de conformité considérables.
 

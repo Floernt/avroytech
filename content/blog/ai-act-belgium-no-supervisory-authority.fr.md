@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "L'AI Act s'applique, mais au 10 décembre 2026 la Belgique n'avait désigné aucune autorité de surveillance. Ce qui vaut déjà, ce qui manque, les recours ouverts."
 image: "/assets/img/blog/ai-act-belgium-no-supervisory-authority-cover.fr.png"
 ---
-Le 25 novembre 2026, la Commission européenne a mis à jour la liste des autorités de surveillance du marché désignées par les États membres au titre du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'AI Act). Face à la Belgique, la liste ne mentionne qu'un tiret : ni autorité de surveillance, ni point de contact unique.
+Le 25 novembre 2026, la Commission européenne a mis à jour la liste des autorités de surveillance du marché désignées par les États membres au titre du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)). Face à la Belgique, la liste ne mentionne qu'un tiret : ni autorité de surveillance, ni point de contact unique.
 
 Le règlement, lui, s'applique. Les pratiques interdites de l'article 5 le sont depuis le 2 février 2025, les obligations de transparence de l'article 50 depuis le 2 août 2026 (le 2 décembre 2026 pour le marquage des contenus par les systèmes déjà sur le marché), et de nouvelles interdictions depuis le 2 décembre 2026. Une entreprise belge doit donc les respecter alors qu'au 10 décembre 2026, aucune autorité belge n'était chargée de le vérifier. Le calendrier du règlement fait l'objet d'un [article distinct](/fr/blog/eu-ai-act-timeline/).
 

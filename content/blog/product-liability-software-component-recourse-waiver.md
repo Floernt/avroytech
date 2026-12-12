@@ -20,7 +20,7 @@ Those liable are jointly and severally liable to the injured person. Whoever has
 Article 6.48(2) deprives the manufacturer that integrates a software component of any recourse against the manufacturer of the defective component where:
 
 1. when the component was placed on the market, its manufacturer was a microenterprise or a small enterprise within the meaning of Commission Recommendation 2003/361/EC, taking into account, where applicable, its partner and linked enterprises;
-2. the manufacturer of the product contractually agreed with it to waive that recourse.
+2. the manufacturer of the product [contractually agreed with it](/tech-contracts/) to waive that recourse.
 
 The Recommendation sets the thresholds at fewer than 10 persons employed and annual turnover or balance sheet total not exceeding EUR 2 million for a microenterprise, and fewer than 50 persons and EUR 10 million for a small enterprise. A start-up owned by a large group may exceed these thresholds.
 

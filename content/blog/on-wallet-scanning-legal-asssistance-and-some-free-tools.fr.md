@@ -1,5 +1,6 @@
 ---
 title: "Analyse de portefeuilles, assistance juridique et quelques outils gratuits"
+seoTitle: "Analyse de portefeuilles crypto, aide juridique et outils gratuits"
 date: 2023-07-06T14:00:00Z
 author: "Mathieu H."
 description: "Pourquoi analyser un portefeuille crypto, quelques outils gratuits pour commencer, et d’autres pour vous protéger."

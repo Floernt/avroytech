@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Source code, B2B uses, ephemeral content: the Commission's guidelines widen the cases in which AI-generated content does not need to be machine-readably marked."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.png"
 ---
-On 2 December 2026, the last grace period granted to providers of generative AI for marking their content expired. Regulation (EU) 2026/1744 had given systems placed on the market before 2 August 2026 until that date; all others have been bound since 2 August. The Commission's guidelines on Article 50 of Regulation (EU) 2024/1689 (the AI Act), published in the Official Journal on 12 November 2026 (C/2026/6005), set out what must be marked. They exclude from marking several categories of content that the text of the regulation does not mention.
+On 2 December 2026, the last grace period granted to providers of generative AI for marking their content expired. Regulation (EU) 2026/1744 had given systems placed on the market before 2 August 2026 until that date; all others have been bound since 2 August. The Commission's guidelines on Article 50 of Regulation (EU) 2024/1689 (the [AI Act](/ai-act-compliance/)), published in the Official Journal on 12 November 2026 (C/2026/6005), set out what must be marked. They exclude from marking several categories of content that the text of the regulation does not mention.
 
 **The rule**
 
@@ -29,7 +29,7 @@ Finally, it accepts three adjustments based on proportionality. **Industrial or 
 
 **How far these relaxations go**
 
-The guidelines are not binding: only the Court of Justice of the European Union can give an authoritative interpretation (point 5). A market surveillance authority or a court could therefore take a stricter reading. Penalties for breaching Article 50 reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher; for SMEs and start-ups, whichever is lower (point 152, referring to Article 99).
+The guidelines are not binding: only the Court of Justice of the European Union can give an authoritative interpretation (point 5). A market surveillance authority or a court could therefore take a stricter reading. Penalties for {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}breaching Article 50{{< /lien >}} reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher; for SMEs and start-ups, whichever is lower (point 152, referring to Article 99).
 
 The point 87 exemptions rest on factual conditions (number of users, segregation, no external dissemination) that the provider must be able to demonstrate. An output that leaves the intended perimeter loses the benefit of the exemption.
 

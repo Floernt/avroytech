@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Any connected product placed on the EU market after 12 September 2026 must be designed to make its data accessible to the user. Its scope and exemptions."
 image: "/assets/img/blog/data-act-connected-products-access-by-design-cover.png"
 ---
-Regulation (EU) 2023/2854 of 13 December 2023, known as the Data Act, has applied since 12 September 2025. One of its obligations, however, was deferred by a year: under the third paragraph of Article 50, the design obligation in Article 3(1) applies to connected products and related services **placed on the market after 12 September 2026**.
+Regulation (EU) 2023/2854 of 13 December 2023, known as the [Data Act](/tech-contracts/), has applied since 12 September 2025. One of its obligations, however, was deferred by a year: under the third paragraph of Article 50, the design obligation in Article 3(1) applies to connected products and related services **placed on the market after 12 September 2026**.
 
 **What Article 3 requires**
 

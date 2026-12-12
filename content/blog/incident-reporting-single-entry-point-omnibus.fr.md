@@ -16,7 +16,7 @@ Plusieurs actes de l'Union imposent de notifier le même événement à des auto
 - l'incident majeur lié aux TIC à son autorité compétente si elle est une entité financière soumise à DORA (article 19 du règlement (UE) 2022/2554) ;
 - et, pour un prestataire de services de confiance ou une entité critique, les incidents prévus par le règlement eIDAS (n° 910/2014) ou par la directive (UE) 2022/2557.
 
-Chaque texte a ses seuils, ses délais et ses formulaires. Depuis le 11 septembre 2026, les fabricants de produits numériques utilisent aussi la plateforme unique de signalement de l'ENISA prévue par le Cyber Resilience Act (règlement (UE) 2024/2847).
+Chaque texte a ses seuils, ses délais et ses formulaires. Depuis le 11 septembre 2026, les fabricants de produits numériques utilisent aussi la {{< lien "/blog/cyber-resilience-act-reporting-obligations" >}}plateforme unique de signalement de l'ENISA{{< /lien >}} prévue par le Cyber Resilience Act (règlement (UE) 2024/2847).
 
 **La proposition de la Commission : un point unique européen**
 

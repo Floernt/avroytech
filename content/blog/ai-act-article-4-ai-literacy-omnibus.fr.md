@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Depuis le 27 juillet 2026, l'article 4 de l'AI Act n'exige plus un niveau suffisant de maîtrise de l'IA, mais des mesures pour la favoriser. Ce qui change."
 image: "/assets/img/blog/ai-act-article-4-ai-literacy-omnibus-cover.fr.png"
 ---
-Le 24 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », a été publié au Journal officiel. Il est entré en vigueur trois jours plus tard, le 27 juillet 2026. L'une de ses modifications du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'AI Act) touche toute entreprise qui utilise un outil d'IA : l'article 4, consacré à la maîtrise de l'IA, a été entièrement remplacé.
+Le 24 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », a été publié au Journal officiel. Il est entré en vigueur trois jours plus tard, le 27 juillet 2026. L'une de ses modifications du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) touche toute entreprise qui utilise un outil d'IA : l'article 4, consacré à la maîtrise de l'IA, a été entièrement remplacé.
 
 **L'ancien texte : garantir un niveau suffisant**
 

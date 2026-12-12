@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The AI omnibus pushes high-risk rules back to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). What is postponed, what is not, and what to prepare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.png"
 ---
-On 27 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", entered into force. It postponed the heaviest deadline of Regulation (EU) 2024/1689 on artificial intelligence (the AI Act): the requirements applicable to **high-risk AI systems**, expected on 2 August 2026 (Annex III) and 2 August 2027 (Annex I), will apply on 2 December 2027 and 2 August 2028 respectively.
+On 27 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", entered into force. It postponed the heaviest deadline of Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)): the requirements applicable to **high-risk AI systems**, expected on 2 August 2026 (Annex III) and 2 August 2027 (Annex I), will apply on 2 December 2027 and 2 August 2028 respectively.
 
 **What is postponed**
 
@@ -16,7 +16,7 @@ The new Article 113, third paragraph, point (c), covers Sections 1 to 3 of Chapt
 
 **What is not postponed**
 
-The prohibited practices in Article 5 have applied since 2 February 2025 (2 December 2026 for those added by the omnibus), as has the AI literacy obligation in Article 4, rewritten since 27 July 2026. The transparency rules in Article 50 have applied since 2 August 2026. A high-risk system may therefore already fall under other obligations of the Regulation.
+The prohibited practices in Article 5 have applied since 2 February 2025 (2 December 2026 for those added by the omnibus), as has the {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}AI literacy obligation in Article 4{{< /lien >}}, rewritten since 27 July 2026. {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}The transparency rules in Article 50{{< /lien >}} have applied since 2 August 2026. A high-risk system may therefore already fall under other obligations of the Regulation.
 
 **What happens to systems already on the market**
 

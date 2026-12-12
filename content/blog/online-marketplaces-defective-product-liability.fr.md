@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Une place de marché peut répondre d'un produit défectueux vendu par un tiers. Les trois conditions du nouveau régime, et le délai d'un mois pour y échapper."
 image: "/assets/img/blog/online-marketplaces-defective-product-liability-cover.fr.png"
 ---
-Pour les produits mis sur le marché depuis le 9 décembre 2026, la **directive (UE) 2024/2853** du 23 octobre 2024 sur la responsabilité du fait des produits défectueux ajoute un nouveau responsable possible : la plateforme en ligne qui permet aux consommateurs d'acheter auprès de professionnels (article 8, paragraphe 4). En Belgique, le projet de loi de transposition adopté en commission de la Justice le 2 décembre 2026 (DOC 56 1784/006) reprend la règle au nouvel article 6.47, § 3, 2°, du Code civil, avec effet au 9 décembre 2026 (article 20). Au 10 décembre 2026, le texte n'était pas encore publié au Moniteur belge : la loi publiée fera foi.
+Pour les produits mis sur le marché depuis le 9 décembre 2026, la **directive (UE) 2024/2853** du 23 octobre 2024 sur {{< lien "/blog/product-liability-software-ai-belgium" >}}la responsabilité du fait des produits défectueux{{< /lien >}} ajoute un nouveau responsable possible : la plateforme en ligne qui permet aux consommateurs d'acheter auprès de professionnels (article 8, paragraphe 4). En Belgique, le projet de loi de transposition adopté en commission de la Justice le 2 décembre 2026 (DOC 56 1784/006) reprend la règle au nouvel article 6.47, § 3, 2°, du Code civil, avec effet au 9 décembre 2026 (article 20). Au 10 décembre 2026, le texte n'était pas encore publié au Moniteur belge : la loi publiée fera foi.
 
 **La plateforme n'est pas, en principe, un opérateur économique**
 

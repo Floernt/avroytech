@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Le juge français refuse de suspendre le décret DAC8 sur les crypto-actifs. Ce que l'ordonnance tranche, ce qu'elle laisse ouvert, et la situation en Belgique."
 image: "/assets/img/blog/crypto-asset-tax-reporting-dac8-privacy-cover.fr.png"
 ---
-Le 14 septembre 2026, le juge des référés du Conseil d'État français a rejeté la demande de suspension du décret n° 2025-1276 du 19 décembre 2025, qui organise l'obligation déclarative et les diligences des prestataires de services sur crypto-actifs (ordonnance n° 519158). Les requérantes, des prestataires du secteur, invoquaient le respect de la vie privée et la protection des données de leurs clients. Le décret français met en œuvre une directive européenne que la Belgique a, elle aussi, transposée : la question de la proportionnalité du dispositif au regard du RGPD se pose donc aussi pour les utilisateurs et les prestataires belges.
+Le 14 septembre 2026, le juge des référés du Conseil d'État français a rejeté la demande de suspension du décret n° 2025-1276 du 19 décembre 2025, qui organise l'obligation déclarative et les diligences des [prestataires de services sur crypto-actifs](/fr/mica-authorisation-belgium/) (ordonnance n° 519158). Les requérantes, des prestataires du secteur, invoquaient le respect de la vie privée et la protection des données de leurs clients. Le décret français met en œuvre une directive européenne que la Belgique a, elle aussi, transposée : la question de la proportionnalité du dispositif au regard du RGPD se pose donc aussi pour les utilisateurs et les prestataires belges.
 
 **Ce que demandaient les requérantes**
 
@@ -21,7 +21,7 @@ Faute d'urgence, le juge ne s'est pas prononcé sur le doute sérieux. L'ordonna
 
 La **directive (UE) 2023/2226 du 17 octobre 2023**, dite DAC8, modifie la directive 2011/16/UE relative à la coopération administrative dans le domaine fiscal. Elle s'inspire du cadre de déclaration des crypto-actifs de l'OCDE. Les prestataires de services sur crypto-actifs déclarants (plateformes d'échange, courtiers, services de conversion) collectent des informations sur leurs clients et sur leurs opérations, puis les transmettent à l'administration fiscale de leur État, qui les échange avec les autres États membres. Les règles s'appliquent depuis le 1er janvier 2026.
 
-En Belgique, la transposition résulte de la loi du 16 mars 2026, publiée au Moniteur belge le 1er avril 2026. Selon le SPF Finances, les prestataires déclarants transmettent les informations requises au SPF Finances, et ceux qui ne disposent pas d'un agrément au titre du règlement (UE) 2023/1114 (MiCA) doivent s'enregistrer, sauf s'ils l'ont déjà fait dans un autre État membre.
+En Belgique, {{< lien "/blog/dac8-belgium-first-reporting-june-2027" >}}la transposition résulte de la loi{{< /lien >}} du 16 mars 2026, publiée au Moniteur belge le 1er avril 2026. Selon le SPF Finances, les prestataires déclarants transmettent les informations requises au SPF Finances, et ceux qui ne disposent pas d'un agrément au titre du règlement (UE) 2023/1114 (MiCA) doivent s'enregistrer, sauf s'ils l'ont déjà fait dans un autre État membre.
 
 **Le cadre de protection des données**
 

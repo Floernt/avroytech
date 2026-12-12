@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "An online marketplace can be liable for a defective product sold by a third party. The three conditions of the new regime, and the one-month window to avoid it."
 image: "/assets/img/blog/online-marketplaces-defective-product-liability-cover.png"
 ---
-For products placed on the market since 9 December 2026, **Directive (EU) 2024/2853** of 23 October 2024 on liability for defective products adds a new potentially liable party: the online platform that allows consumers to buy from traders (Article 8(4)). In Belgium, the transposition bill adopted by the Justice Committee on 2 December 2026 (DOC 56 1784/006) takes over the rule in new Article 6.47(3)(2°) of the Civil Code, with effect from 9 December 2026 (Article 20). As at 10 December 2026, the text had not yet been published in the Belgian Official Gazette: the published law will be authoritative.
+For products placed on the market since 9 December 2026, **Directive (EU) 2024/2853** of 23 October 2024 on {{< lien "/blog/product-liability-software-ai-belgium" >}}liability for defective products{{< /lien >}} adds a new potentially liable party: the online platform that allows consumers to buy from traders (Article 8(4)). In Belgium, the transposition bill adopted by the Justice Committee on 2 December 2026 (DOC 56 1784/006) takes over the rule in new Article 6.47(3)(2°) of the Civil Code, with effect from 9 December 2026 (Article 20). As at 10 December 2026, the text had not yet been published in the Belgian Official Gazette: the published law will be authoritative.
 
 **The platform is not, in principle, an economic operator**
 

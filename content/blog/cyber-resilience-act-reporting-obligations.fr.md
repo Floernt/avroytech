@@ -35,11 +35,11 @@ Le fabricant doit aussi informer les utilisateurs touchés de la vulnérabilité
 
 **Le risque en cas de manquement**
 
-L'article 64 laisse aux États membres le soin de fixer le régime des sanctions, mais plafonne l'amende administrative pour une violation de l'article 14 à 15 millions d'euros ou, pour une entreprise, à 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Le même événement peut, en outre, appeler d'autres notifications : une notification d'incident au titre de NIS2 si le fabricant est lui-même une entité visée par cette législation, ou une notification de violation de données à l'Autorité de protection des données (article 33 du RGPD). Ces régimes ne se remplacent pas.
+L'article 64 laisse aux États membres le soin de fixer le régime des sanctions, mais plafonne l'amende administrative pour une violation de l'article 14 à 15 millions d'euros ou, pour une entreprise, à 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Le même événement peut, en outre, {{< lien "/blog/incident-reporting-single-entry-point-omnibus" >}}appeler d'autres notifications{{< /lien >}} : une notification d'incident au titre de NIS2 si le fabricant est lui-même une entité visée par cette législation, ou une notification de violation de données à l'Autorité de protection des données (article 33 du RGPD). Ces régimes ne se remplacent pas.
 
 **En pratique**
 
-Désigner une personne responsable et une permanence capable de réagir dans les 24 heures, week-ends compris. Déterminer l'État de l'établissement principal et, pour un fabricant hors Union, l'ordre de rattachement applicable. Préparer des modèles d'alerte précoce, de notification et de rapport final. Prévoir dans les contrats avec les fournisseurs de composants une obligation d'informer rapidement de toute vulnérabilité exploitée. Organiser la communication vers les utilisateurs des produits déjà vendus.
+Désigner une personne responsable et une permanence capable de réagir dans les 24 heures, week-ends compris. Déterminer l'État de l'établissement principal et, pour un fabricant hors Union, l'ordre de rattachement applicable. Préparer des modèles d'alerte précoce, de notification et de rapport final. Prévoir dans les [contrats avec les fournisseurs de composants](/fr/tech-contracts/) une obligation d'informer rapidement de toute vulnérabilité exploitée. Organiser la communication vers les utilisateurs des produits déjà vendus.
 
 **Ce qu'il faut retenir**
 

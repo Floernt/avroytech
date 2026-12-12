@@ -11,7 +11,7 @@ The decision is French, but the problem it solves arises in the same terms in Be
 
 **What the Paris judge ordered**
 
-The actor relied on Article 145 of the French Code of Civil Procedure, which allows a pre-action measure of inquiry where there is a "legitimate reason". The judge accepted that reason: the intended action, based on performers' rights, was not manifestly bound to fail, and the anonymity of the channel prevented the actor from bringing it.
+The actor relied on Article 145 of the French Code of Civil Procedure, which allows a [pre-action measure of inquiry](/it-disputes/) where there is a "legitimate reason". The judge accepted that reason: the intended action, based on performers' rights, was not manifestly bound to fail, and the anonymity of the channel prevented the actor from bringing it.
 
 On the merits, the order remains cautious. It notes that no statute and no case law, French or European, classifies as reproduction (or excludes from that classification) the use of a performer's recordings to generate a voice with AI. The judge does not settle the question.
 

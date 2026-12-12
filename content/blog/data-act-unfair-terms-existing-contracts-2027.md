@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "On 12 September 2027, the Data Act's unfair-terms test extends to certain older data contracts. Which contracts are caught, and which clauses to review."
 image: "/assets/img/blog/data-act-unfair-terms-existing-contracts-2027-cover.png"
 ---
-Regulation (EU) 2023/2854 of 13 December 2023, known as the Data Act, has applied since 12 September 2025. Its Chapter IV, which sets aside unfair contractual terms on data between businesses, has so far covered only contracts concluded after that date. On **12 September 2027**, it will extend to some older contracts (Article 50).
+Regulation (EU) 2023/2854 of 13 December 2023, known as the Data Act, has applied since 12 September 2025. Its Chapter IV, which sets aside [unfair contractual terms on data](/tech-contracts/) between businesses, has so far covered only contracts concluded after that date. On **12 September 2027**, it will extend to some older contracts (Article 50).
 
 **The contracts concerned**
 

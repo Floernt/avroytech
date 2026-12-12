@@ -9,7 +9,7 @@ A foreign politician considers himself defamed by a website. He asks the Paris j
 
 **Three decisions, one line**
 
-Two other decisions of the same court shed light on this refusal. On 7 September 2026 (No 26/54431), the interim relief judge ordered the access providers to block a forum entirely devoted to exchanges between child sex offenders: since no publisher or host could be identified to act against, blocking was the only adequate, necessary and proportionate means of ending the harm. On 31 August 2026 (No 26/53322), the court ordered the removal of harassing content posted on a social network account, but refused to delete the entire account: the defamatory allegations were not manifestly unlawful as long as their author had not been able to defend himself. It also rejected keyword filtering, which was liable to block lawful content.
+Two other decisions of the same court shed light on this refusal. On 7 September 2026 (No 26/54431), the [interim relief judge](/it-disputes/) ordered the access providers to block a forum entirely devoted to exchanges between child sex offenders: since no publisher or host could be identified to act against, blocking was the only adequate, necessary and proportionate means of ending the harm. On 31 August 2026 (No 26/53322), the court ordered the removal of harassing content posted on a social network account, but refused to delete the entire account: the defamatory allegations were not manifestly unlawful as long as their author had not been able to defend himself. It also rejected keyword filtering, which was liable to block lawful content.
 
 These decisions apply French law, but their principle, proportionality, is found in European and Belgian law.
 

@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "Satire, fiction, création : l'AI Act allège le signalement des hypertrucages sans le supprimer. Ce que la Commission exige pour en bénéficier, avec exemples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.fr.png"
 ---
-Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 (AI Act). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
+Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 ([AI Act](/fr/ai-act-compliance/)). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
 
 **Ce qu'est un hypertrucage**
 
@@ -15,7 +15,7 @@ L'obligation pèse sur le **déployeur**, celui qui utilise le système à titre
 
 **Un signalement allégé, mais toujours dû**
 
-Pour les hypertrucages qui font partie d'une œuvre manifestement artistique, créative, satirique, fictive ou analogue, l'obligation n'est qu'atténuée : le signalement reste dû, mais il peut être fait « de manière appropriée », sans entraver l'affichage ou la jouissance de l'œuvre (points 119 et 123). L'article 50, § 5, continue d'exiger une information claire et distinguable au plus tard lors de la première exposition (points 141 à 143). Un signalement en début de contenu ne suffit pas toujours, par exemple si le public peut prendre la vidéo en cours de route.
+Pour les hypertrucages qui font partie d'une œuvre manifestement artistique, créative, satirique, fictive ou analogue, l'obligation n'est qu'atténuée : le signalement reste dû, mais il peut être fait « de manière appropriée », sans entraver l'affichage ou la jouissance de l'œuvre (points 119 et 123). L'article 50, § 5, continue d'exiger {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}une information claire et distinguable{{< /lien >}} au plus tard lors de la première exposition (points 141 à 143). Un signalement en début de contenu ne suffit pas toujours, par exemple si le public peut prendre la vidéo en cours de route.
 
 Chaque catégorie est définie (point 120). Une œuvre satirique critique la société, la politique, les entreprises ou des personnalités publiques par des procédés humoristiques : ironie, sarcasme, moquerie, pastiche. Une œuvre fictive met en scène des personnes ou des événements dans un cadre imaginaire mais vraisemblable.
 
@@ -31,7 +31,7 @@ Le régime allégé laisse intacts les droits des tiers : protection des donnée
 
 **Qui contrôle en Belgique ?**
 
-Le contrôle de l'article 50 revient en règle générale aux autorités nationales de surveillance du marché (point 151). Au 10 décembre 2026, la liste tenue par la Commission, mise à jour le 25 novembre 2026, ne mentionnait aucune autorité désignée pour la Belgique. L'obligation s'applique néanmoins. Les amendes de l'article 99 vont jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu, et le moins élevé pour les PME (point 152). Les lignes directrices ne sont pas contraignantes : seule la Cour de justice peut donner une interprétation qui fait autorité (point 5).
+Le contrôle de l'article 50 revient en règle générale aux autorités nationales de surveillance du marché (point 151). Au 10 décembre 2026, la liste tenue par la Commission, mise à jour le 25 novembre 2026, ne mentionnait {{< lien "/blog/ai-act-belgium-no-supervisory-authority" >}}aucune autorité désignée pour la Belgique{{< /lien >}}. L'obligation s'applique néanmoins. Les amendes de l'article 99 vont jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu, et le moins élevé pour les PME (point 152). Les lignes directrices ne sont pas contraignantes : seule la Cour de justice peut donner une interprétation qui fait autorité (point 5).
 
 **En pratique**
 

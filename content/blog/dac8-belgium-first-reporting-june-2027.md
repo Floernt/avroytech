@@ -9,7 +9,7 @@ The Belgian Law of 16 March 2026, published in the Moniteur belge on 1 April 202
 
 **Who reports**
 
-The obligation falls on reporting crypto-asset service providers within the meaning of Article 326/12, 8°, CIR 92, where they have one of the links with Belgium laid down in Article 326/14. It covers providers authorised under Regulation (EU) 2023/1114 (MiCA) and operators that fall outside it. According to the FPS Finance, the latter must register with the Belgian competent authority unless they have already registered in another Member State: registration is single across the Union (Article 326/13 CIR 92).
+The obligation falls on reporting [crypto-asset service providers](/mica-authorisation-belgium/) within the meaning of Article 326/12, 8°, CIR 92, where they have one of the links with Belgium laid down in Article 326/14. It covers providers authorised under Regulation (EU) 2023/1114 (MiCA) and operators that fall outside it. According to the FPS Finance, the latter must register with the Belgian competent authority unless they have already registered in another Member State: registration is single across the Union (Article 326/13 CIR 92).
 
 **What**
 

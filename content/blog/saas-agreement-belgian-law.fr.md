@@ -7,7 +7,7 @@ description: "Contrat SaaS en droit belge : obligation de moyens ou de résultat
 image: "/assets/img/blog/saas-agreement-belgian-law-cover.fr.png"
 draft: false
 ---
-À partir du 12 janvier 2027, un fournisseur de logiciel en tant que service (SaaS) ne pourra plus facturer de frais de changement au client qui le quitte pour un concurrent ou pour ses propres serveurs (règlement (UE) 2023/2854, dit Data Act, article 29). Beaucoup de contrats SaaS prévoient pourtant encore des frais de sortie, des préavis longs ou une restitution des données à la discrétion du fournisseur. La plupart des guides disponibles en ligne raisonnent en droit français ; le droit belge a ses propres règles.
+À partir du 12 janvier 2027, un fournisseur de logiciel en tant que service (SaaS) ne pourra plus facturer de frais de changement au client qui le quitte pour un concurrent ou pour ses propres serveurs (règlement (UE) 2023/2854, dit Data Act, article 29). Beaucoup de [contrats SaaS](/fr/tech-contracts/) prévoient pourtant encore des frais de sortie, des préavis longs ou une restitution des données à la discrétion du fournisseur. La plupart des guides disponibles en ligne raisonnent en droit français ; le droit belge a ses propres règles.
 
 Le contrat SaaS n'a pas de régime propre en droit belge. Il relève du droit commun des contrats (livre 5 du Code civil, en vigueur depuis le 1er janvier 2023), du contrôle des clauses abusives entre entreprises (Code de droit économique), du RGPD et du Data Act. Cinq clauses concentrent l'essentiel du risque : les niveaux de service, la responsabilité, les modifications unilatérales, les données du client et la sortie.
 
@@ -29,7 +29,7 @@ Les conditions générales SaaS réservent souvent au fournisseur le droit de fa
 
 **Que devient la donnée du client ?**
 
-Trois questions se posent. La première est l'usage : le fournisseur peut-il réutiliser les données du client, par exemple pour améliorer ses produits ou entraîner un modèle d'IA ? Le contrat doit le dire. Entre entreprises, le Data Act présume abusive la clause imposée unilatéralement qui empêche l'autre partie d'utiliser les données qu'elle a fournies ou générées, ou d'en obtenir une copie (article 13, paragraphe 5).
+Trois questions se posent. La première est l'usage : le fournisseur peut-il réutiliser les données du client, par exemple pour améliorer ses produits ou entraîner un modèle d'IA ? Le contrat doit le dire. Entre entreprises, le Data Act {{< lien "/blog/data-act-unfair-terms-existing-contracts-2027" >}}présume abusive la clause imposée unilatéralement{{< /lien >}} qui empêche l'autre partie d'utiliser les données qu'elle a fournies ou générées, ou d'en obtenir une copie (article 13, paragraphe 5).
 
 La deuxième est le RGPD : le fournisseur qui traite des données à caractère personnel pour le compte du client est son sous-traitant, et un contrat conforme à l'article 28 est obligatoire, avec ses règles sur le recours à d'autres sous-traitants.
 

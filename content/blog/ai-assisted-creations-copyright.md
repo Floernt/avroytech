@@ -7,7 +7,7 @@ image: "/assets/img/blog/ai-assisted-creations-copyright-cover.png"
 ---
 Since 2 December 2026, all generative AI providers, including those whose tool was on the market before 2 August 2026, must mark their content as generated or manipulated by AI (Article 50(2) of Regulation (EU) 2024/1689, known as the AI Act, and Article 111(4), inserted by Regulation (EU) 2026/1744). The AI Act says nothing, however, about whether that content is protected by copyright.
 
-Yet the question arises every day: a logo designed with an image generator, visuals produced by an AI assistant, code partly written by a model. Is this content protected, and for whose benefit?
+Yet the question arises every day: a logo designed with an image generator, visuals produced by an AI assistant, {{< lien "/blog/ai-written-software-proving-human-authorship" >}}code partly written by a model{{< /lien >}}. Is this content protected, and for whose benefit?
 
 **The principle: no author without a natural person**
 

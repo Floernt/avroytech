@@ -1,12 +1,13 @@
 ---
 title: "Verdir l’industrie crypto : aperçu des exigences environnementales européennes après MiCA"
+seoTitle: "Verdir la crypto : les exigences environnementales après MiCA"
 date: 2023-11-07T07:06:47Z
 author: "Jerome Dickinson"
 description: "Un aperçu des dernières initiatives européennes à la croisée de la réglementation des crypto-actifs et du droit de l’environnement, et des réponses probables du secteur à l’impératif ESG."
 image: "/assets/img/blog/greening-the-crypto-industry-overview-of-post-mica-eu-environmental-requirements-cover.png"
 legacy: true
 ---
-L’Union européenne s’emploie activement à cadrer le débat sur l’impact environnemental de l’industrie crypto. L’étude ci-dessous, et la présentation qui la résume, examinent les principales mesures de l’Union dans ce domaine, dont le règlement sur les marchés de crypto-actifs (« MiCA »), la directive sur la publication d’informations en matière de durabilité par les entreprises (« CSRD ») et le projet de directive sur le devoir de vigilance des entreprises en matière de durabilité (« CSDDD »), ainsi que ce qu’elles pourraient signifier plus largement pour l’industrie crypto.
+L’Union européenne s’emploie activement à cadrer le débat sur l’impact environnemental de l’industrie crypto. L’étude ci-dessous, et la présentation qui la résume, examinent les principales mesures de l’Union dans ce domaine, dont le [règlement sur les marchés de crypto-actifs](/fr/mica-authorisation-belgium/) (« MiCA »), la directive sur la publication d’informations en matière de durabilité par les entreprises (« CSRD ») et le projet de directive sur le devoir de vigilance des entreprises en matière de durabilité (« CSDDD »), ainsi que ce qu’elles pourraient signifier plus largement pour l’industrie crypto.
 
 Sur le fond, ces initiatives traduisent la volonté de l’Union d’assurer la transparence, la responsabilité et la durabilité dans le secteur crypto (c’est-à-dire surtout pour les plateformes d’échange et les émetteurs), et de pousser les grands acteurs vers un devoir de vigilance encore plus exigeant en matière d’environnement et de droits humains. Au milieu de ces évolutions réglementaires, l’industrie crypto, en particulier les mineurs de bitcoin, se trouve à la pointe de l’innovation durable et remet en cause les idées reçues sur son impact environnemental réel. Dans le cas des mineurs de bitcoin, leur recours toujours plus important aux énergies renouvelables et leur adoption de matériel économe en énergie laissent d’ailleurs entrevoir une synergie intéressante entre la technologie blockchain et les objectifs de développement durable. Quoi qu’il en soit, le débat est ouvert et promet d’être animé.
 

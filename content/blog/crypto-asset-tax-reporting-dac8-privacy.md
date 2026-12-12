@@ -5,7 +5,7 @@ author: "Avroy Tech"
 description: "The French Council of State refused to suspend the DAC8 crypto-asset decree. What the order decides, what it leaves open, and the position in Belgium."
 image: "/assets/img/blog/crypto-asset-tax-reporting-dac8-privacy-cover.png"
 ---
-On 14 September 2026, the interim relief judge of the French Council of State (Conseil d'État) dismissed an application to suspend Decree No 2025-1276 of 19 December 2025, which governs the reporting and due diligence obligations of crypto-asset service providers (order No 519158). The applicants, providers from the sector, relied on their clients' right to privacy and to the protection of their personal data. The French decree implements a European directive that Belgium has also transposed, so the question of the scheme's proportionality under the GDPR also arises for Belgian users and providers.
+On 14 September 2026, the interim relief judge of the French Council of State (Conseil d'État) dismissed an application to suspend Decree No 2025-1276 of 19 December 2025, which governs the reporting and due diligence obligations of [crypto-asset service providers](/mica-authorisation-belgium/) (order No 519158). The applicants, providers from the sector, relied on their clients' right to privacy and to the protection of their personal data. The French decree implements a European directive that Belgium has also transposed, so the question of the scheme's proportionality under the GDPR also arises for Belgian users and providers.
 
 **What the applicants sought**
 
@@ -21,7 +21,7 @@ Since there was no urgency, the judge did not rule on serious doubt. The order t
 
 **Directive (EU) 2023/2226 of 17 October 2023**, known as DAC8, amends Directive 2011/16/EU on administrative cooperation in the field of taxation. It draws on the OECD's Crypto-Asset Reporting Framework. Reporting crypto-asset service providers (exchanges, brokers, conversion services) collect information on their clients and their transactions, then pass it to the tax authority of their Member State, which exchanges it with the other Member States. The rules have applied since 1 January 2026.
 
-In Belgium, the directive was transposed by the Law of 16 March 2026, published in the Belgian Official Gazette (Moniteur belge) on 1 April 2026. According to the Federal Public Service Finance, reporting providers send the required information to the FPS Finance, and those without an authorisation under Regulation (EU) 2023/1114 (MiCA) must register, unless they have already done so in another Member State.
+In Belgium, the directive was {{< lien "/blog/dac8-belgium-first-reporting-june-2027" >}}transposed by the Law of 16 March 2026{{< /lien >}}, published in the Belgian Official Gazette (Moniteur belge) on 1 April 2026. According to the Federal Public Service Finance, reporting providers send the required information to the FPS Finance, and those without an authorisation under Regulation (EU) 2023/1114 (MiCA) must register, unless they have already done so in another Member State.
 
 **The data protection framework**
 
