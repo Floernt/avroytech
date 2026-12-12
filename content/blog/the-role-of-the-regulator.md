@@ -2,7 +2,7 @@
 title: "The role of the regulator"
 date: 2023-06-05T11:43:07Z
 author: "Mathieu H."
-description: "Regulation then becomes a place of dialogue between government services, justice, researchers from all disciplines, associations and Internet users."
+description: "What should a regulator do? A case for dialogue between government services, justice, researchers, associations and internet users."
 image: "/assets/img/blog/the-role-of-the-regulator-cover.png"
 legacy: true
 ---

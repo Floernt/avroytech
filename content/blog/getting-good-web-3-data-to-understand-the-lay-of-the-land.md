@@ -2,7 +2,7 @@
 title: "Getting good Crypto data to understand the lay of the land"
 date: 2023-07-01T19:32:56Z
 author: "Mathieu H."
-description: "Understanding on-chain activity is crucial for making informed decisions. A plethora of tools and platforms exist to aid in this endeavor, each offering unique insights into the complex dynamics of the market and user behaviours. Find a list and a table of our favorites here."
+description: "Where to find and query on-chain data: the explorers, analytics tools and data platforms we keep coming back to, as a list and a table."
 image: "/assets/img/blog/getting-good-web-3-data-to-understand-the-lay-of-the-land-cover.png"
 legacy: true
 ---

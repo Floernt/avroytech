@@ -3,7 +3,7 @@ title: "Ce que la nouvelle autorité européenne de lutte contre le blanchiment 
 seoTitle: "AMLA : ce que l'autorité antiblanchiment change pour la crypto"
 date: 2024-02-23T09:58:15Z
 author: ""
-description: "L’Autorité de lutte contre le blanchiment de capitaux et le financement du terrorisme (AMLA) s’installe à Francfort : mission, pouvoirs, calendrier et conséquences pour les plateformes d’échange de crypto-actifs."
+description: "L’AMLA, nouvelle autorité européenne anti-blanchiment, s’installe à Francfort : sa mission et ses effets sur les plateformes d’échange crypto."
 image: "/assets/img/blog/what-the-new-eu-aml-authority-nbsp-means-for-crypto-exchanges-cover.fr.png"
 legacy: true
 ---

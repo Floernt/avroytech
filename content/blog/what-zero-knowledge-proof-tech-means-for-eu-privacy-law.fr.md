@@ -3,7 +3,7 @@ title: "Ce que les preuves à divulgation nulle de connaissance changent pour le
 seoTitle: "Preuves à divulgation nulle de connaissance et RGPD"
 date: 2024-02-13T10:34:34Z
 author: ""
-description: "Comment les preuves à divulgation nulle de connaissance (zero-knowledge proofs) renforcent la protection des données dès la conception exigée par le RGPD."
+description: "Comment les preuves à divulgation nulle de connaissance renforcent la protection des données dès la conception prévue par le RGPD."
 image: "/assets/img/blog/what-zero-knowledge-proof-tech-means-for-eu-privacy-law-cover.png"
 legacy: true
 ---

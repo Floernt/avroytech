@@ -2,7 +2,7 @@
 title: "NFT Platforms & the EU AML Dilemma"
 date: 2023-11-16T08:47:11Z
 author: "Jerome Dickinson"
-description: "Assessing the Impact of the proposed AMLR on Web3 Innovation"
+description: "The proposed EU AML Regulation (AMLR) and NFT platforms: why non-financial uses of NFTs should not automatically fall under financial rules."
 image: "/assets/img/blog/nft-platforms-amp-the-eu-aml-dilemma-cover.png"
 legacy: true
 ---
