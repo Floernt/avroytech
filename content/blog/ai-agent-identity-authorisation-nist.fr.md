@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Identité et autorisations des agents d'IA : les principes en cours d'élaboration au NIST"
 seoTitle: "Identité et autorisations des agents d'IA : les principes du NIST"
 date: 2027-01-27T00:00:00+01:00

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Gouverner les agents d'IA en entreprise : cadre juridique et référentiels"
 seoTitle: "Agents d'IA en entreprise : cadre juridique et référentiels"
 date: 2027-01-13T00:00:00+01:00

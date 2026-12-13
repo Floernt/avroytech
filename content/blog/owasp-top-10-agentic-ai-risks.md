@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "The OWASP top ten risks for AI agents, and the obligations they touch"
 seoTitle: "OWASP Top 10 for AI agents: risks and legal duties"
 date: 2027-02-03T00:00:00+01:00

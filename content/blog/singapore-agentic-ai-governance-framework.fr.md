@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Le cadre singapourien pour l'IA agentique : ce qu'une entreprise européenne peut en reprendre"
 seoTitle: "Agents d'IA : le cadre de gouvernance de Singapour"
 date: 2027-01-20T00:00:00+01:00

@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Les dix risques des agents d'IA selon l'OWASP, et les obligations qu'ils touchent"
 seoTitle: "OWASP Top 10 agents d'IA : risques et obligations"
 date: 2027-02-03T00:00:00+01:00
