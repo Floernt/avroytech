@@ -3,7 +3,7 @@ draft: true
 title: "Singapore's framework for agentic AI: what a European business can take from it"
 date: 2027-01-20T00:00:00+01:00
 author: "Avroy Tech"
-description: "Singapore's IMDA framework for agentic AI, in four dimensions: what it recommends, and what a Belgian business can take from it alongside the AI Act."
+description: "Singapore's IMDA framework for agentic AI, in four dimensions: what it recommends, and what a Belgian business can usefully take from it alongside the AI Act."
 image: "/assets/img/blog/singapore-agentic-ai-governance-framework-cover.png"
 ---
 On 22 January 2026, in Davos, Singapore's Infocomm Media Development Authority (IMDA) launched a *Model AI Governance Framework for Agentic AI*. Version 1.5, published on 20 May 2026 and updated on 5 June 2026, adds in particular systemic and multi-agent risks, practices against automation bias and a section on the loss of skills. The text is not a law: it collects good practices for organisations that develop AI agents or use third-party agentic solutions. It is nonetheless of interest to a Belgian business, because it details measures that the [AI Act](/ai-act-compliance/) mostly provides for only in respect of high-risk systems. The article [Governing AI agents in a company](/blog/ai-agents-governance-company/) places this framework among the other reference documents.
