@@ -1,5 +1,5 @@
 ---
-title: "What the New EU AML Authority   Means For Crypto Exchanges"
+title: "What the New EU AML Authority Means For Crypto Exchanges"
 date: 2024-02-23T09:58:15Z
 author: ""
 description: "The new EU Anti-Money Laundering Authority (AMLA) will sit in Frankfurt: its tasks, its powers and its direct supervision of crypto exchanges."
