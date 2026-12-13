@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "Gouverner les agents d'IA en entreprise : cadre juridique et référentiels"
+seoTitle: "Agents d'IA en entreprise : cadre juridique et référentiels"
 date: 2027-01-13T00:00:00+01:00
 author: "Avroy Tech"
 description: "Registre, périmètre, validation humaine, traces, arrêt : encadrer des agents d'IA selon l'AI Act, le RGPD et les référentiels de l'IMDA, du NIST et de l'OWASP."

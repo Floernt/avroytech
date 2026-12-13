@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "Le cadre singapourien pour l'IA agentique : ce qu'une entreprise européenne peut en reprendre"
+seoTitle: "Agents d'IA : le cadre de gouvernance de Singapour"
 date: 2027-01-20T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le cadre de l'IMDA de Singapour pour l'IA agentique, en quatre dimensions : ce qu'il recommande, et ce qu'une entreprise belge peut en reprendre face à l'AI Act."

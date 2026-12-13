@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "Identity and authorisation of AI agents: the principles being developed at NIST"
+seoTitle: "AI agent identity and authorisation: the NIST principles"
 date: 2027-01-27T00:00:00+01:00
 author: "Avroy Tech"
 description: "In October 2026 NIST published ten proposed design tenets for AI agent identity. What they say, what they are not, and how they relate to the AI Act."

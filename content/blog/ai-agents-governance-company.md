@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "Governing AI agents in the company: legal framework and reference frameworks"
+seoTitle: "Governing AI agents: legal framework and key standards"
 date: 2027-01-13T00:00:00+01:00
 author: "Avroy Tech"
 description: "Register, scope, human approval, logs, shutdown: how to govern AI agents under the AI Act, the GDPR and the IMDA, NIST and OWASP reference frameworks."

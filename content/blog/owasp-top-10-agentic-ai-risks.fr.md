@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "Les dix risques des agents d'IA selon l'OWASP, et les obligations qu'ils touchent"
+seoTitle: "OWASP Top 10 agents d'IA : risques et obligations"
 date: 2027-02-03T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le Top 10 de l'OWASP pour les applications agentiques, rattaché au RGPD (art. 32), à NIS2, au Cyber Resilience Act et à l'AI Act : où sont les obligations."

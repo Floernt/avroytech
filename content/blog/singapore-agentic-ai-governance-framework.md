@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "Singapore's framework for agentic AI: what a European business can take from it"
+seoTitle: "Singapore's agentic AI governance framework explained"
 date: 2027-01-20T00:00:00+01:00
 author: "Avroy Tech"
 description: "Singapore's IMDA framework for agentic AI, in four dimensions: what it recommends, and what a Belgian business can usefully take from it alongside the AI Act."

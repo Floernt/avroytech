@@ -1,6 +1,7 @@
 ---
 draft: true
 title: "The OWASP top ten risks for AI agents, and the obligations they touch"
+seoTitle: "OWASP Top 10 for AI agents: risks and legal duties"
 date: 2027-02-03T00:00:00+01:00
 author: "Avroy Tech"
 description: "The OWASP Top 10 for agentic applications, mapped to the GDPR (art. 32), NIS2, the Cyber Resilience Act and the AI Act: where the obligations apply in practice."
