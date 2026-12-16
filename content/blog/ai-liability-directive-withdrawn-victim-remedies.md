@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "The proposed AI liability directive was withdrawn in 2025. The remedies available under Belgian law to a person harmed by an AI system, and their limits."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.png"
 ---
+Directive (EU) 2024/2853 on defective products applies to products placed on the market from 9 December 2026, but only to natural persons and for certain types of damage. Outside that regime, the victim brings a fault-based claim (Article 6.5 of the Civil Code), or relies on the contract or the GDPR.
+
 On 6 October 2025, the European Commission published in the Official Journal (C/2025/5423) the withdrawal of the proposed directive on liability for artificial intelligence (COM(2022) 496), announced as early as its work programme of 11 February 2025 because no agreement was foreseeable. That text was intended to ease the burden of proof for people harmed by AI, through a presumption of causality and easier access to evidence held by providers of high-risk systems.
 
 As at 10 December 2026, no new proposal had been presented: there is no European regime specific to damage caused by AI. A [victim in Belgium has several remedies](/it-disputes/).
 
-**Liability for defective products**
+**Directive 2024/2853, limited to natural persons**
 
 **Directive (EU) 2024/2853** of 23 October 2024 treats software, including AI systems, as a product. It applies to products placed on the market or put into service from 9 December 2026 (Article 2(1), as corrected in OJ L 2026/90364 of 7 May 2026: "after 8 December 2026"). The victim does not have to prove fault, but must prove the defect, the damage and the causal link, helped by {{< lien "/blog/judicial-code-877-1-evidence-disclosure-trade-secrets" >}}the disclosure of evidence{{< /lien >}} (Article 9) and by presumptions (Article 10).
 
@@ -17,17 +19,17 @@ This regime is limited to natural persons (Article 5) and covers only death and 
 
 In Belgium, as at 10 December 2026, the transposing bill (DOC 56 1784) had been adopted by the Justice Committee and was awaiting a plenary vote. The text adopted in committee gives its substantive rules effect from 9 December 2026 and inserts an Article 877/1 into the Judicial Code on the disclosure of evidence (see [the article on this regime](/blog/product-liability-software-ai-belgium/)); the law as published will be authoritative.
 
-**Fault-based liability**
+**Fault and custody of tangible objects**
 
 Book 6 of the Belgian Civil Code, in force since 1 January 2025, lays down the principle that every person is liable for the damage they cause to another through their fault (Article 6.5). Fault is a breach of a legal rule requiring or prohibiting specific conduct, or of the general duty of care (Article 6.6(1)). It follows that failure to comply with a specific obligation under the AI Act, such as the provider's obligation to design a system that interacts with people so that they know they are dealing with an AI (Article 50(1)), may be relied on as a fault. This remedy is open to everyone, businesses included, and for all types of damage, but the fault and its link to the damage must be proved.
 
 The keeper of a "tangible thing" affected by a defect is also liable without fault for the damage it causes (Article 6.16). A robot or a connected device may be covered; software on its own, in principle, not. As at 10 December 2026, how this regime applies to an object whose defect lies in its software remained for the courts to clarify.
 
-**Contract and the GDPR**
+**Contractual claims and GDPR compensation**
 
 The supplier's customer sues on the contract, subject to its limitation clauses. Processing of personal data in breach of the GDPR gives a right to compensation against the controller or processor (Article 82).
 
-**Evidence**
+**Burden of proof and cooperation between parties**
 
 Book 8 of the Civil Code requires the parties to cooperate in producing evidence and allows the court, exceptionally and by a specially reasoned judgment, to allocate the burden of proof differently (Article 8.4). Where certain proof is impossible or unreasonable, likelihood may suffice (Article 8.6). The court may order a document to be produced where there are serious and specific indications that it is held (Article 877 of the Judicial Code).
 
@@ -35,13 +37,9 @@ The AI Act does not create a right to compensation; it allows a complaint to the
 
 > Simplified, fictitious example: in March 2027, after an update, an AI document management tool placed on the market in January 2027 deletes the files of a self-employed architect and her family photos. For the photos, she can sue the manufacturer without proving fault. For the professional files, that regime is excluded: she will have to sue on the contract or prove fault, such as the failure to test the update.
 
-**In practice**
+**Documentation, contracts and preserved evidence**
 
 Documenting testing, updates and human oversight serves both compliance and the defence of claims. Contracts allocate responsibilities between provider, integrator and user, bearing in mind that product liability cannot be excluded or limited in relation to the injured person (Article 15 of the directive). A victim should keep the available traces from the moment of the incident.
-
-**Key takeaways**
-
-Directive (EU) 2024/2853 on defective products applies to products placed on the market from 9 December 2026, but only to natural persons and for certain types of damage. Outside that regime, the victim brings a fault-based claim (Article 6.5 of the Civil Code), or relies on the contract or the GDPR.
 
 A person or business that has suffered damage caused by an AI tool can contact us to choose the basis for its action.
 

@@ -5,19 +5,21 @@ author: "Avroy Tech"
 description: "Pour la Cour de justice, un streaming dont l'offre s'adapte à l'abonné est un service numérique : la clause supprimant le droit de rétractation est sans effet."
 image: "/assets/img/blog/streaming-subscription-right-of-withdrawal-cjeu-cover.fr.png"
 ---
+Un abonnement de streaming à l'offre dynamique et personnalisée est un service numérique : le droit de rétractation de quatorze jours subsiste, et le professionnel ne peut réclamer qu'une compensation pour ce qui a déjà été fourni.
+
 Le 9 juillet 2026, la Cour de justice de l'Union européenne a jugé qu'un abonnement de streaming dont l'offre s'adapte au comportement de l'abonné relève de la fourniture d'un **service numérique** (arrêt du 9 juillet 2026, aff. C-234/25). La qualification a une conséquence directe : le professionnel ne peut pas priver le consommateur de son droit de rétractation de quatorze jours au motif que le visionnage a commencé.
 
-**Les faits**
+**La clause d'un opérateur autrichien**
 
 Un opérateur autrichien de télévision payante proposait en ligne des abonnements de streaming consacrés au sport, au direct et à la fiction. Pour s'abonner, le client devait accepter une clause selon laquelle l'exécution du contrat commençait avant la fin du délai de rétractation, ce qui lui faisait perdre ce droit. Une association de consommateurs a contesté la clause. L'opérateur soutenait fournir un contenu numérique, l'association un service numérique. La Cour suprême autrichienne a interrogé la Cour de justice.
 
-**Pourquoi la qualification compte**
+**Contenu numérique ou service numérique**
 
 La directive 2011/83/UE relative aux droits des consommateurs accorde au consommateur quatorze jours pour se rétracter d'un contrat conclu à distance. Parmi les exceptions figure la fourniture d'un **contenu numérique** non fourni sur un support matériel : lorsque l'exécution a commencé avec l'accord préalable exprès du consommateur, qui a reconnu perdre son droit, la rétractation n'est plus possible (article 16, premier alinéa, m)). Aucune exception comparable ne vise le service numérique, c'est-à-dire le service qui permet au consommateur de créer, de traiter ou de stocker des données sous forme numérique ou d'y accéder, ou de partager des données ou d'interagir avec elles (article 2, point 16, de la directive 2011/83, qui renvoie à la directive (UE) 2019/770).
 
 En droit belge, ces règles figurent dans le livre VI du Code de droit économique : le délai de quatorze jours à l'article VI.47, l'exception pour les contenus numériques à l'article VI.53, 13°.
 
-**Le critère de la Cour : une offre dynamique**
+**Le critère de l'offre dynamique**
 
 La Cour écarte d'abord deux pistes : ni le moyen technique de transfert des données ni la durée continue de leur fourniture ne suffisent, à eux seuls, à distinguer contenu et service numériques. Elle retient le degré d'implication du professionnel. Le service numérique se caractérise par le caractère dynamique de l'offre, qui dépasse la simple mise à disposition stable de contenus déterminés. C'est le cas notamment lorsque, à partir du suivi des contenus regardés, des listes de lecture ou des favoris, l'offre est conçue pour s'adapter au comportement ou aux attentes du consommateur, par exemple au moyen de recommandations.
 
@@ -25,7 +27,7 @@ En l'espèce, un catalogue varié, décliné en abonnements adaptés à des prof
 
 On peut en déduire que le critère laisse une marge d'appréciation : un accès ponctuel à un fichier déterminé, sans personnalisation ni renouvellement de l'offre, paraît plus proche du contenu numérique, et la qualification devra sans doute se faire offre par offre.
 
-**Le professionnel n'est pas sans protection**
+**Compensation due pour le service déjà fourni**
 
 L'opérateur invoquait un risque d'abus : s'abonner pour un match ou une saison de série, puis se rétracter. La Cour répond que le consommateur qui a demandé que le service commence pendant le délai de rétractation, puis se rétracte, doit une compensation appropriée. Celle-ci se calcule en principe selon la durée d'utilisation, mais peut aussi, le cas échéant, tenir compte de la valeur économique des contenus visionnés.
 
@@ -33,7 +35,7 @@ En droit belge, l'article VI.51, § 3, prévoit un montant proportionnel à ce q
 
 > Exemple simplifié et fictif : une plateforme belge de vidéo à la demande propose un abonnement mensuel avec des recommandations personnalisées. Une cliente s'abonne, demande à pouvoir regarder tout de suite, visionne une série entière en trois jours puis se rétracte. Elle récupère son paiement, sous déduction d'un montant qui tient compte de ce qu'elle a consommé, à condition que la plateforme ait recueilli sa demande expresse et l'ait correctement informée de son droit.
 
-**En pratique**
+**Information, demande expresse et mode de calcul**
 
 Une entreprise qui vend à des consommateurs un abonnement à un service en ligne (streaming, application, plateforme de formation, jeu en ligne) a intérêt à revoir son parcours de commande sur quatre points :
 
@@ -41,10 +43,6 @@ Une entreprise qui vend à des consommateurs un abonnement à un service en lign
 - l'information précontractuelle : si l'entreprise omet d'informer le consommateur de son droit de rétractation, le délai est prolongé de douze mois (article VI.48) ;
 - la demande expresse du consommateur de commencer l'exécution pendant le délai, recueillie et confirmée sur un support durable ;
 - une méthode de calcul de la compensation, annoncée avant la commande et défendable au regard de l'arrêt.
-
-**Ce qu'il faut retenir**
-
-Un abonnement de streaming à l'offre dynamique et personnalisée est un service numérique : le droit de rétractation de quatorze jours subsiste, et le professionnel ne peut réclamer qu'une compensation pour ce qui a déjà été fourni.
 
 Une entreprise qui propose un service en ligne par abonnement peut nous contacter pour faire vérifier ses conditions générales.
 

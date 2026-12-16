@@ -5,9 +5,11 @@ author: "Avroy Tech"
 description: "Le 18 avril 2027, les entités essentielles NIS2 doivent atteindre le niveau de conformité final. Le CCB tolère un plan de remédiation jusqu'en avril 2028."
 image: "/assets/img/blog/nis2-essential-entities-april-2027-ccb-cover.fr.png"
 ---
+Le 18 avril 2027 reste l'échéance légale du niveau final de conformité pour les entités essentielles identifiées dès l'entrée en vigueur de la loi. La tolérance annoncée par le Centre pour la cybersécurité Belgique (CCB) jusqu'au 18 avril 2028 repose sur un plan de remédiation documenté, adossé de préférence au niveau important, et ne change pas la loi.
+
 Le 18 avril 2027 tombe la deuxième échéance que l'arrêté royal du 9 juin 2024 impose aux entités essentielles soumises à la [loi belge NIS2](/fr/tech-contracts/). Après l'étape intermédiaire du 18 avril 2026, elle vise le niveau final de conformité. En août 2026, le service d'inspection du Centre pour la cybersécurité Belgique (CCB) a adressé aux entités essentielles une communication qui précise ce qu'il attendra de celles qui ne seront pas prêtes.
 
-**Le calendrier de l'arrêté royal**
+**Deux échéances : avril 2026 et avril 2027**
 
 La **loi du 26 avril 2024** établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique, qui transpose la directive NIS2, est entrée en vigueur le 18 octobre 2024. Elle soumet les entités essentielles à une évaluation périodique de la conformité de leurs mesures de gestion des risques (article 39). Elles choisissent entre une évaluation par un organisme agréé par le CCB et une inspection par le CCB.
 
@@ -18,13 +20,13 @@ L'**arrêté royal du 9 juin 2024** exécutant cette loi retient deux cadres de 
 
 Pour une entité identifiée dès l'entrée en vigueur de la loi, ces délais expirent le 18 avril 2026 et le 18 avril 2027. Une entité identifiée plus tard calcule ses propres échéances à partir de son identification.
 
-**La communication du CCB**
+**Un plan de remédiation jusqu'en avril 2028**
 
 Selon les comptes rendus publiés de cette communication, une entité essentielle qui ne peut pas démontrer au 18 avril 2027 des mesures équivalentes au niveau essentiel de CyFun, ou à une certification ISO/IEC 27001, est invitée à remettre un plan de remédiation décrivant le chemin vers le niveau essentiel au plus tard le 18 avril 2028. Le CCB recommanderait d'y documenter les mesures déjà en place, de préférence au niveau important de CyFun ou à un niveau équivalent ; le niveau exact attendu est à vérifier auprès du CCB. L'approche vaut pour les trois voies d'évaluation.
 
 La communication précise qu'elle ne modifie ni les obligations ni les délais du cadre légal NIS2. Le 18 avril 2028 exprime donc une ligne de conduite du service d'inspection ; le délai légal reste celui de l'arrêté. Une entité qui s'appuie sur cette tolérance reste hors délai au regard de l'arrêté et dépend de la manière dont le CCB exercera ses pouvoirs.
 
-**Ce que cela change pour les dirigeants**
+**Rôle des dirigeants et sanctions de l'entité**
 
 La loi vise aussi les dirigeants. Les organes de direction de l'entité approuvent les mesures de gestion des risques, supervisent leur mise en œuvre et sont responsables de la violation de l'article 30 par l'entité ; leurs membres doivent suivre une formation (article 31). Les personnes qui représentent l'entité ou exercent son contrôle sont responsables des manquements à leur devoir de veiller au respect de la loi (article 61).
 
@@ -32,17 +34,13 @@ Les sanctions administratives d'une entité essentielle peuvent atteindre 10 000
 
 > Exemple simplifié et fictif : une entreprise de distribution d'eau, entité essentielle depuis octobre 2024, a choisi CyFun. En avril 2026, elle a obtenu une vérification au niveau important. En février 2027, son prestataire l'informe que la certification au niveau essentiel ne pourra pas être obtenue avant l'automne. Elle prépare un plan de remédiation qui joint l'attestation de niveau important, détaille les mesures manquantes et fixe un calendrier antérieur au 18 avril 2028. Son conseil d'administration approuve le plan et en suit l'exécution.
 
-**La chaîne d'approvisionnement**
+**Relations avec les fournisseurs directs**
 
 Les mesures de l'article 30 couvrent la sécurité de la chaîne d'approvisionnement, y compris les relations avec les fournisseurs et prestataires de services directs (article 30, § 3, 4°). Une entité essentielle peut donc être amenée à {{< lien "/blog/nis2-cyfun-ict-supplier-contracts" >}}répercuter une partie de ces exigences{{< /lien >}} sur ses prestataires informatiques, même non soumis à NIS2.
 
-**En pratique**
+**Plan approuvé et étapes datées**
 
 Une entité essentielle a intérêt à vérifier sa situation au regard des articles 22 et 23 de l'arrêté royal et, si le niveau final ne sera pas atteint le 18 avril 2027, à préparer un plan de remédiation documenté et approuvé par l'organe de direction. Dater chaque étape de la mise en conformité permettra de répondre aux demandes du service d'inspection.
-
-**Ce qu'il faut retenir**
-
-Le 18 avril 2027 reste l'échéance légale du niveau final de conformité pour les entités essentielles identifiées dès l'entrée en vigueur de la loi. La tolérance annoncée par le CCB jusqu'au 18 avril 2028 repose sur un plan de remédiation documenté, adossé de préférence au niveau important, et ne change pas la loi.
 
 Une entité essentielle, ou un prestataire qui lui fournit des services, qui prépare l'échéance du 18 avril 2027 peut nous contacter.
 

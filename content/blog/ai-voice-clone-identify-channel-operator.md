@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "A Paris judge ordered a video platform to reveal who was using an actor's AI-cloned voice. What routes exist in Belgium to identify the person behind it?"
 image: "/assets/img/blog/ai-voice-clone-identify-channel-operator-cover.png"
 ---
+A court can order a platform to reveal who is using a cloned voice, if the intended action is not manifestly bound to fail and the measure is proportionate. In Belgium, the application goes through the Judicial Code (Articles 584 and 877) and falls within Article 10 of the Digital Services Act (DSA).
+
 On 2 July 2026, the judge hearing urgent applications at the Paris Judicial Court (*tribunal judiciaire*) ordered the operator of a major video-sharing platform to disclose the identification data of the holder of an anonymous channel (RG No 26/53258). The channel published readings of philosophy texts voiced by a synthetic voice. An actor recognised it as his own; a private expert report concluded that the voice matched his and had been produced with a voice generator. Yet he could take action against no one: neither the channel nor its videos said who was publishing them.
 
 The decision is French, but the problem it solves arises in the same terms in Belgium.
 
-**What the Paris judge ordered**
+**The Paris order of 2 July 2026**
 
 The actor relied on Article 145 of the French Code of Civil Procedure, which allows a [pre-action measure of inquiry](/it-disputes/) where there is a "legitimate reason". The judge accepted that reason: the intended action, based on performers' rights, was not manifestly bound to fail, and the anonymity of the channel prevented the actor from bringing it.
 
@@ -17,13 +19,13 @@ On the merits, the order remains cautious. It notes that no statute and no case 
 
 The measures ordered are graduated. The platform must disclose the surname, first name, address, email addresses and telephone numbers entered by the account holder. IP addresses and connection data are due only as a fallback, for reasons of proportionality. The judge also postponed, for up to one year, the notice to the account holder required by Article 10(5) of Regulation (EU) 2022/2065 on digital services (the DSA), so that the holder could not strengthen their anonymity. The costs were left with the applicant, as the measure served only his evidentiary interests.
 
-**Obtaining the identity under Belgian law**
+**Interim relief and document production in Belgium**
 
 The DSA applies in Belgium as it does in France. Its Article 10 does not create the power to order disclosure of data: it frames orders to provide information about a specific user, issued by a judicial or administrative authority on the basis of Union or national law. The platform must inform the authority of the effect given to the order and, as a rule, the user concerned.
 
 The national basis lies in the Judicial Code. In urgent cases, the president of the court hearing interim applications may order provisional measures (Article 584). Once proceedings have been brought, the court may order a third party to produce a document where there are serious, specific and consistent presumptions that it holds evidence of a relevant fact (Articles 877 et seq.). As in Paris, the application should be limited to the data strictly needed: the General Data Protection Regulation (GDPR) does not prevent disclosure ordered by a court, but it requires data minimisation.
 
-**What the victim can then rely on**
+**Performer's right, personality and disclosure duty**
 
 Book XI of the Code of Economic Law gives performers the exclusive right to authorise the reproduction of their performance (Article XI.205). The question the Paris judge left open therefore also arises under Belgian law: is generating a voice from recordings a reproduction? As at 10 December 2026, no published Belgian decision had settled it.
 
@@ -33,13 +35,9 @@ Finally, since 2 August 2026, Article 50(4) of Regulation (EU) 2024/1689 (the AI
 
 > Example (fictitious and simplified): a Brussels dubbing actress discovers that a podcast channel publishes "bedtime stories" read in her cloned voice, with no mention of AI. She has a bailiff record the content, notifies it to the platform, then applies to court for disclosure of the account holder's identity. Once the operator is known, she can take action against them on the basis of privacy and the GDPR, and argue that her recorded performances were reproduced without authorisation, bearing in mind that this last point remains disputed.
 
-**In practice**
+**Evidence, notice and data to request**
 
 Preserve the evidence first: screenshots, links, dates and, ideally, a bailiff's report. Report the content through the notice mechanism of Article 16 of the DSA. If the author remains unknown, target the identification request at the useful data (declared identity, email address, telephone) before IP addresses, and expect that the costs of this preliminary step may stay with the applicant.
-
-**Key takeaways**
-
-A court can order a platform to reveal who is using a cloned voice, if the intended action is not manifestly bound to fail and the measure is proportionate. In Belgium, the application goes through the Judicial Code (Articles 584 and 877) and falls within Article 10 of the DSA.
 
 A person whose voice or image circulates without permission in AI-generated content can write to us to prepare the identification request.
 

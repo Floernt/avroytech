@@ -6,6 +6,8 @@ author: "Avroy Tech"
 description: "Cloudflare retire 1.1.1.1 de Belgique le 2 janvier 2027 plutôt que de bloquer des sites de streaming illégal. Ce qu'il faut vérifier."
 image: "/assets/img/blog/cloudflare-dns-resolver-belgium-blocking-order-cover.fr.png"
 ---
+Une entreprise belge dont le réseau interroge le résolveur DNS 1.1.1.1 de Cloudflare doit en changer avant le 2 janvier 2027 : à partir de cette date, ses requêtes recevront une erreur. Selon Cloudflare, l'appel formé contre l'ordonnance de blocage ne pourra pas être examiné avant.
+
 Le 10 décembre 2026, Cloudflare a annoncé qu'à partir du 2 janvier 2027 son résolveur DNS public 1.1.1.1 ne répondrait plus aux requêtes provenant d'adresses IP géolocalisées en Belgique. L'entreprise présente ce retrait comme la seule manière d'échapper aux astreintes attachées à [une ordonnance du tribunal de l'entreprise francophone](/fr/it-disputes/) de Bruxelles, qui lui impose de bloquer au niveau de son résolveur l'accès à des sites diffusant illégalement des compétitions sportives.
 
 Dans une entreprise belge, un poste, un serveur, un routeur ou un objet connecté qui interroge encore 1.1.1.1 le 2 janvier ne pourra plus résoudre aucun nom de domaine. Les sites et les applications cesseront de se charger, sans message d'erreur explicite.
@@ -18,7 +20,7 @@ Selon Cloudflare, l'ordonnance a été rendue en mars 2025, à la demande de DAZ
 
 Le texte de l'ordonnance n'est pas publié. Les éléments qui précèdent viennent de la communication de Cloudflare et de la presse spécialisée.
 
-**La base légale : l'injonction dynamique du Code de droit économique**
+**L'injonction dynamique du Code de droit économique**
 
 Depuis la loi du 19 juin 2022, les articles XVII.34/1 et suivants du Code de droit économique permettent au président du tribunal de l'entreprise de Bruxelles d'ordonner des mesures provisoires contre les atteintes en ligne au droit d'auteur et aux droits voisins, y compris à l'égard des intermédiaires dont les services sont utilisés pour commettre l'atteinte. Ces mesures sont dites « dynamiques » : un service spécialisé du SPF Économie peut être chargé de les adapter aux nouveaux noms de domaine ou aux copies des sites visés, sans nouvelle procédure.
 
@@ -28,7 +30,7 @@ La loi du 20 avril 2026, en vigueur depuis le 17 mai 2026, a élargi ce régime.
 
 Deux lectures s'opposent sur la portée de ces textes. Pour les titulaires de droits, un résolveur public est un intermédiaire comme un autre, et le blocage DNS est une mesure simple. Pour les opérateurs de résolveurs, la mesure est inefficace, puisqu'un utilisateur change de résolveur en quelques secondes, et disproportionnée, puisqu'elle oblige à transformer un service mondial non filtré en service filtré pays par pays. Les juridictions européennes ne tranchent pas de manière uniforme : selon Cloudflare, un tribunal allemand a rejeté une demande comparable, et le résolveur Quad9 s'est retiré de France dans un contexte proche. La cour d'appel de Bruxelles devra se prononcer sur {{< lien "/blog/website-blocking-proportionality" >}}la proportionnalité de la mesure{{< /lien >}}.
 
-**Ce que le retrait change pour une entreprise belge**
+**Postes, objets connectés et contrat d'infogérance**
 
 À partir du 2 janvier 2027, une requête adressée à 1.1.1.1 depuis une adresse IP considérée comme belge recevra une erreur. La géolocalisation des adresses IP étant imparfaite, Cloudflare prévient que des utilisateurs du nord de la France ou du sud des Pays-Bas pourraient aussi être touchés. Ses services Zero Trust et WARP ne sont pas concernés.
 
@@ -38,13 +40,9 @@ Le risque ne se limite pas aux ordinateurs. Cloudflare relève que son résolveu
 
 Le contrat peut aussi être en cause. Un prestataire informatique chargé de la gestion du réseau qui a configuré 1.1.1.1 devra, selon les termes de son contrat, procéder au changement. Un fabricant d'objets connectés dont le résolveur ne peut pas être modifié devra proposer une mise à jour, faute de quoi la conformité du produit pourrait être discutée.
 
-**En pratique**
+**Vérification du réseau et remplacement du résolveur**
 
 Vérifier, sur chaque réseau, si les requêtes passent par 1.1.1.1 : la page one.one.one.one/help indique « Connected to 1.1.1.1 : Yes » si c'est le cas. Contrôler ensuite les paramètres DHCP, les redirecteurs DNS des pare-feu et des serveurs, et la configuration des appareils fixes (imprimantes, caméras, capteurs, équipements industriels). Remplacer 1.1.1.1 par le résolveur du fournisseur d'accès ou par un autre résolveur avant le 2 janvier 2027. Interroger les fabricants des appareils dont le résolveur ne peut pas être modifié. Prévenir le service d'assistance interne, pour qu'une panne de résolution début janvier soit identifiée rapidement.
-
-**Ce qu'il faut retenir**
-
-À partir du 2 janvier 2027, une requête adressée à 1.1.1.1 depuis une adresse IP considérée comme belge recevra une erreur, et, selon Cloudflare, l'appel ne pourra pas être examiné avant. Le changement de résolveur doit donc être fait avant cette date.
 
 Un fabricant d'objets connectés dont le résolveur est inscrit en dur, ou une entreprise dont le prestataire réseau ne répond plus, peut nous contacter.
 

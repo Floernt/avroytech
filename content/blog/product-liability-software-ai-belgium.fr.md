@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "Logiciels et systèmes d'IA mis sur le marché depuis le 9 décembre 2026 relèvent de la responsabilité sans faute. La loi belge de transposition est en retard."
 image: "/assets/img/blog/product-liability-software-ai-belgium-cover.fr.png"
 ---
+Les logiciels et systèmes d'IA mis sur le marché à partir du 9 décembre 2026 relèvent de la responsabilité sans faute du fait des produits. La loi belge n'était pas encore publiée au 10 décembre 2026, mais ses règles de fond remonteront à cette date.
+
 Le 9 décembre 2026 expirait le délai de transposition de la **directive (UE) 2024/2853** du 23 octobre 2024 relative à [la responsabilité du fait des produits défectueux](/fr/it-disputes/). Elle remplace la directive 85/374/CEE et s'applique aux produits mis sur le marché ou mis en service à partir de cette date.
 
 La Belgique n'a pas tenu l'échéance. Le projet de loi de transposition (DOC 56 1784), déposé à la Chambre le 16 octobre 2026, a été adopté à l'unanimité, en deuxième lecture, par la commission de la Justice le 25 novembre 2026, puis inscrit à l'ordre du jour de la séance plénière du 10 décembre 2026. Au 10 décembre 2026, la loi n'avait été ni sanctionnée ni publiée au Moniteur belge. Le retard a une portée limitée, pour les raisons exposées plus bas.
 
-**Ce que prévoit le texte belge**
+**Réforme du Code civil et du Code judiciaire**
 
 Le projet réécrit les articles 6.41 à 6.54 du Code civil et insère un article 877/1 dans le Code judiciaire. La victime reste indemnisée sans devoir prouver une faute.
 
-**Le logiciel devient un produit**
+**Le logiciel parmi les produits défectueux**
 
 Le nouvel article 6.42 du Code civil range parmi les produits les logiciels et les fichiers de fabrication numériques, à l'exception des logiciels libres et ouverts développés ou fournis en dehors d'une activité économique. L'exposé des motifs renvoie au considérant 13 de la directive, qui cite les systèmes d'exploitation, les applications et les systèmes d'IA, quel que soit leur mode de fourniture, y compris en tant que service (SaaS).
 
@@ -27,19 +29,15 @@ Le juge pourra ordonner la production des éléments de preuve pertinents, dans 
 
 La destruction ou la corruption de données utilisées à des fins privées devient un dommage réparable (article 6.45) et les clauses limitant la responsabilité envers la victime sont nulles (article 6.51).
 
-**La question du calendrier**
+**Effet au 9 décembre 2026**
 
 Le projet initial rattachait le nouveau régime à l'entrée en vigueur de la loi. Les amendements adoptés en commission (DOC 56 1784/004) retiennent le critère de la directive : la loi vise les produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 19) et ses règles de fond produisent leurs effets à cette date (article 20). Selon le rapport de commission, la ministre a justifié cette rétroactivité limitée par la sécurité juridique, les entreprises connaissant la date depuis novembre 2024. L'article 877/1 du Code judiciaire ne s'appliquera, lui, qu'à partir de l'entrée en vigueur de la loi, et seulement aux demandes portant sur ces nouveaux produits ; la présomption tirée du refus de produire des preuves ne pourra donc jouer qu'à partir de cette date. La loi publiée au Moniteur belge fera foi.
 
 > Exemple simplifié et fictif : une jeune entreprise belge vend depuis février 2027 un thermostat connecté qui intègre un module d'IA acheté à un petit éditeur. En mai, une mise à jour provoque une surchauffe qui endommage la cuisine d'un client et efface ses photos stockées dans l'application. Le client peut agir contre la jeune entreprise sans prouver de faute, et celle-ci ne pourra pas soutenir que le défaut est apparu après la vente, puisque la mise à jour était sous son contrôle. Son recours contre l'éditeur du module suit en principe le droit commun et dépendra de leur contrat. Si l'éditeur est une micro ou petite entreprise et que la jeune entreprise a contractuellement renoncé à ce recours, elle n'en aura aucun (article 6.48, § 2).
 
-**En pratique**
+**Contrats de composants et documentation technique**
 
 Repérez les produits et logiciels mis sur le marché ou en service depuis le 9 décembre 2026, qui relèvent du nouveau régime. Revoyez les contrats avec vos fournisseurs de composants logiciels (garanties, recours, assurance), puisque les clauses exonératoires envers les victimes seront nulles. Une place de marché doit pouvoir identifier un opérateur responsable dans le mois. Conservez enfin une documentation technique que le juge pourra vous ordonner de produire.
-
-**Ce qu'il faut retenir**
-
-Les logiciels et systèmes d'IA mis sur le marché à partir du 9 décembre 2026 relèvent de la responsabilité sans faute du fait des produits. La loi belge n'était pas encore publiée au 10 décembre 2026, mais ses règles de fond remonteront à cette date.
 
 Une entreprise qui développe, intègre ou distribue des produits numériques peut nous contacter pour mesurer son exposition au nouveau régime.
 

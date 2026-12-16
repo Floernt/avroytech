@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "La proposition de directive sur la responsabilité en matière d'IA a été retirée en 2025. Les recours d'une victime d'un dommage causé par une IA en droit belge."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.fr.png"
 ---
+La directive (UE) 2024/2853 sur les produits défectueux s'applique aux produits mis sur le marché à partir du 9 décembre 2026, mais seulement aux personnes physiques et pour certains dommages. Hors de ce régime, la victime agit pour faute (article 6.5 du Code civil), sur le contrat ou sur le RGPD.
+
 Le 6 octobre 2025, la Commission européenne a publié au Journal officiel (C/2025/5423) le retrait de la proposition de directive sur la responsabilité en matière d'intelligence artificielle (COM(2022) 496), annoncé dès son programme de travail du 11 février 2025 faute d'accord prévisible. Ce texte devait alléger la charge de la preuve des victimes d'une IA, par une présomption de causalité et un accès facilité aux preuves des fournisseurs de systèmes à haut risque.
 
 Au 10 décembre 2026, aucune nouvelle proposition n'avait été présentée : il n'existe pas de régime européen propre aux dommages causés par l'IA. Une [victime en Belgique dispose de plusieurs voies](/fr/it-disputes/).
 
-**La responsabilité du fait des produits défectueux**
+**La directive 2024/2853, réservée aux personnes physiques**
 
 La **directive (UE) 2024/2853** du 23 octobre 2024 range les logiciels, y compris les systèmes d'IA, parmi les produits. Elle s'applique aux produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 2, paragraphe 1, tel que rectifié au JO L 2026/90364 du 7 mai 2026 : « après le 8 décembre 2026 »). La victime n'a pas à prouver une faute, mais le défaut, le dommage et le lien causal, aidée par {{< lien "/blog/judicial-code-877-1-evidence-disclosure-trade-secrets" >}}la divulgation des preuves{{< /lien >}} (article 9) et par des présomptions (article 10).
 
@@ -17,17 +19,17 @@ Ce régime est réservé aux personnes physiques (article 5) et ne couvre que la
 
 En Belgique, au 10 décembre 2026, le projet de loi de transposition (DOC 56 1784) avait été adopté par la commission de la Justice et attendait le vote en séance plénière. Le texte adopté en commission fait produire ses règles de fond au 9 décembre 2026 et insère un article 877/1 dans le Code judiciaire pour la divulgation des preuves (voir [l'article consacré à ce régime](/fr/blog/product-liability-software-ai-belgium/)) ; la loi publiée fera foi.
 
-**La responsabilité pour faute**
+**Faute et garde de la chose corporelle**
 
 Le livre 6 du Code civil, en vigueur depuis le 1er janvier 2025, pose le principe : « Toute personne est responsable du dommage qu'elle cause à autrui par sa faute » (article 6.5). La faute est un manquement à une règle légale imposant ou interdisant un comportement déterminé, ou à la norme générale de prudence (article 6.6, § 1er). Il s'en déduit que le non-respect d'une obligation précise de l'AI Act, comme celle du fournisseur de concevoir un système qui interagit avec des personnes de façon qu'elles sachent avoir affaire à une IA (article 50, paragraphe 1), pourra être invoqué comme une faute. Cette voie est ouverte à tous, entreprises comprises, et pour tous les dommages, mais la faute et son lien avec le dommage doivent être prouvés.
 
 Le gardien d'une « chose corporelle » affectée d'un vice répond aussi sans faute du dommage qu'elle cause (article 6.16). Un robot ou un appareil connecté peut être concerné ; un logiciel seul, a priori, non. Au 10 décembre 2026, l'application de ce régime à un objet dont le vice tient à son logiciel restait à préciser par les juridictions.
 
-**Le contrat et le RGPD**
+**Recours contractuel et réparation selon le RGPD**
 
 Le client du fournisseur agit sur le contrat, sous réserve de ses clauses limitatives. Un traitement de données contraire au RGPD ouvre un droit à réparation contre le responsable du traitement ou le sous-traitant (article 82).
 
-**La preuve**
+**Charge de la preuve et collaboration des parties**
 
 Le livre 8 du Code civil impose aux parties de collaborer à la preuve et permet au juge, exceptionnellement et par un jugement spécialement motivé, de répartir autrement sa charge (article 8.4). Quand une preuve certaine est impossible ou déraisonnable, la vraisemblance peut suffire (article 8.6). Le juge peut ordonner la production d'un document s'il existe des indices sérieux et précis de sa détention (article 877 du Code judiciaire).
 
@@ -35,13 +37,9 @@ L'AI Act ne crée pas de droit à réparation ; il permet une réclamation aupr�
 
 > Exemple fictif et simplifié : en mars 2027, après une mise à jour, un outil d'IA de gestion documentaire mis sur le marché en janvier 2027 efface les fichiers d'une architecte indépendante et ses photos de famille. Pour les photos, elle peut agir contre le fabricant sans prouver de faute. Pour les fichiers professionnels, ce régime est exclu : elle devra agir sur le contrat ou prouver une faute, comme l'absence de test de la mise à jour.
 
-**En pratique**
+**Documentation, contrats et conservation des traces**
 
 Documenter les tests, les mises à jour et le contrôle humain sert à la fois la conformité et la défense en justice. Les contrats répartissent les responsabilités entre fournisseur, intégrateur et utilisateur, sachant que la responsabilité du fait des produits ne peut être ni exclue ni limitée à l'égard de la victime (article 15 de la directive). La victime a intérêt à conserver dès l'incident les traces disponibles.
-
-**Ce qu'il faut retenir**
-
-La directive (UE) 2024/2853 sur les produits défectueux s'applique aux produits mis sur le marché à partir du 9 décembre 2026, mais seulement aux personnes physiques et pour certains dommages. Hors de ce régime, la victime agit pour faute (article 6.5 du Code civil), sur le contrat ou sur le RGPD.
 
 Une personne ou une entreprise qui a subi un dommage causé par un outil d'IA peut nous contacter pour choisir le fondement de son action.
 

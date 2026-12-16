@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "The Munich Regional Court holds that an AI model able to output a song reproduces that song. What this means under Belgian and European Union copyright law."
 image: "/assets/img/blog/ai-model-memorisation-copyright-reproduction-cover.png"
 ---
+For the Munich Regional Court I, a model that outputs a work recognisably contains it, and making it available is an act of communication to the public. As at 10 December 2026, the judgment of 31 July 2026 was under appeal.
+
 On 31 July 2026, the 42nd civil chamber of the Munich Regional Court I handed down a judgment running to several hundred paragraphs on generative AI and copyright (No 42 O 763/25). A German collective management organisation for music rights had sued a US provider of AI music generation. In response to prompts containing the original lyrics, the title and a musical style, with no further instructions on melody or arrangement, the system output recognisable versions of five songs from the organisation's repertoire and the chorus of a sixth.
 
 The court granted most of the claims and held that, where a model has "memorised" works to the point that it can output them recognisably in response to a simple prompt, those works are reproduced in the model itself. The German law applied rests on concepts harmonised by EU law, which Belgian courts apply too.
 
-**Background**
+**The Munich precedent of 11 November 2025**
 
 On 11 November 2025, the same chamber had already held that the publisher of a conversational assistant reproduced song lyrics memorised by its model (No 42 O 14139/24). According to the official Bavarian case-law database, an appeal against the July 2026 judgment was registered as at 10 December 2026 before the Higher Regional Court (Oberlandesgericht) of Munich: the decision is not final at that date.
 
-**What the court held**
+**Reproduction in the model, communication to the public**
 
 1. **Memorisation** is reproduction. It makes no difference that the work is fixed in the form of parameters and probability values: Article 2 of Directive 2001/29/EC covers "direct or indirect, temporary or permanent reproduction by any means and in any form".
 2. The **text and data mining** exception (Article 4 of Directive (EU) 2019/790) covers {{< lien "/blog/ai-training-destructive-book-scanning" >}}reproductions made to prepare the training corpus{{< /lien >}}, not the incorporation of the works into the model's parameters, which does not serve to analyse data.
@@ -24,7 +26,7 @@ On 11 November 2025, the same chamber had already held that the publisher of a c
 
 The court also held that it had jurisdiction over the training carried out in the United States and rejected the US fair use defence for it.
 
-**Why memorisation matters so much**
+**Consequences for distributing the model**
 
 If the work is reproduced in the model, it is reproduced in every copy of the model, and making the system available gives access to the work. The mining exception, limited to data analysis, becomes hard to rely on for what sits in the parameters. The debate then turns on whether the work is present and accessible in the model.
 
@@ -32,17 +34,13 @@ In {{< lien "/blog/chatbots-press-publishers-right-cjeu" >}}Case C-250/25, the f
 
 > Fictitious, simplified example: a Belgian company fine-tunes an open model on technical manuals bought from a publisher, without a licence for that use, then makes it available to its clients. If the model outputs entire chapters on simple request, the Munich reasoning would lead to a finding of reproduction and communication to the public, with no mining exception for what is memorised.
 
-**Under Belgian law**
+**The broad definition in Article XI.165**
 
 Article XI.165(1) of the Code of Economic Law sets out the broad definition of the reproduction right ("in any manner and in any form, whether direct or indirect, temporary or permanent") and the right of communication to the public. Article XI.190, 20°, transposes the mining exception for works that are "lawfully accessible", unless the author has reserved them, by machine-readable means for online content. Article XI.189(3) covers temporary reproductions with no independent economic significance, and Article XI.291 penalises the circumvention of effective technological measures. As at 10 December 2026, no published Belgian decision on memorisation had been identified.
 
-**In practice**
+**Output testing and supplier warranty**
 
 A business that develops, fine-tunes or distributes a model has good reason to test its ability to output protected content present in its training data, to document the measures taken to prevent it and to trace the origin of that data. A business that integrates a third party's model can provide for a contractual warranty against rightholders' claims.
-
-**Key takeaways**
-
-For the Munich court, a model that outputs a work recognisably contains it, and making it available is an act of communication to the public. As at 10 December 2026, the judgment of 31 July 2026 was under appeal.
 
 If you develop or integrate a generative AI model, write to us.
 

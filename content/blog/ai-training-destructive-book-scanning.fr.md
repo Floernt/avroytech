@@ -5,6 +5,8 @@ author: "Avroy Tech"
 description: "Achat massif de livres d'occasion, numérisation pour entraîner une IA, destruction des exemplaires : ce que permettent le droit d'auteur belge et européen."
 image: "/assets/img/blog/ai-training-destructive-book-scanning-cover.fr.png"
 ---
+Acheter et revendre des livres d'occasion en masse est licite. Les scanner pour entraîner un modèle n'est permis que dans les limites de l'exception de fouille, et l'exportation de livres anciens de valeur reste soumise à autorisation.
+
 Le 27 juin 2026, la télévision publique suisse (RTS) rapportait que des libraires d'occasion allemands, espagnols, bulgares et britanniques recevaient depuis début mai des commandes automatisées en grand nombre d'une société canadienne de recyclage de livres, qui expédiait les ouvrages en Amérique du Nord. Selon plusieurs médias, ils serviraient à entraîner des modèles d'IA avant d'être jetés ; la société conteste les numériser ou les détruire.
 
 La pratique est documentée aux États-Unis. Dans une ordonnance du 23 juin 2025 (n° C 24-05417 WHA), le tribunal fédéral du district nord de Californie relève qu'un développeur d'IA a acheté des millions de livres imprimés, en a fait découper les pages pour les scanner, puis a jeté les exemplaires papier.
@@ -15,7 +17,7 @@ Le tribunal a jugé que le développeur pouvait disposer des exemplaires acquis 
 
 Le 25 juin 2025, un autre juge du même tribunal (n° 23-cv-03417-VC) a donné raison à un autre développeur faute de preuve du préjudice, tout en estimant que, dans la plupart des cas, entraîner un modèle sur des œuvres protégées sans autorisation est vraisemblablement illicite. Le 29 septembre 2026, une cour fédérale d'appel a refusé le *fair use* pour une IA non générative ([voir l'article consacré à cette décision](/fr/blog/ai-training-competitor-content-us-appeals-court/)).
 
-**En Belgique, trois questions distinctes**
+**Achat, numérisation et destruction en droit belge**
 
 L'achat d'abord. Selon l'article XI.165, § 1er, du Code de droit économique, la première vente d'un exemplaire dans l'Union par l'auteur ou avec son consentement épuise le droit de distribution de cet exemplaire dans l'Union. La revente de livres d'occasion, même massive, ne requiert donc pas l'accord des titulaires de droits.
 
@@ -25,25 +27,21 @@ L'exception a d'autres limites. Le tribunal régional de Munich a jugé, le 31 j
 
 La destruction enfin. Le propriétaire d'un exemplaire peut en disposer. Le droit moral (article XI.165, § 2) permet à l'auteur de s'opposer à toute modification de son œuvre et à toute atteinte préjudiciable à son honneur ou à sa réputation. Il porte sur l'œuvre, qui, pour un livre édité en nombre, subsiste dans les autres exemplaires : le texte offre peu de prise contre la destruction d'exemplaires du commerce.
 
-**Les règles sur le patrimoine**
+**Exportation de livres de plus de cent ans**
 
 Le règlement (CE) n° 116/2009 du 18 décembre 2008 soumet à autorisation l'exportation hors de l'Union des livres de plus de cent ans, isolés ou en collection, d'une valeur égale ou supérieure à 50 000 euros (article 2 et annexe I). La protection des biens culturels relève par ailleurs des Communautés ; en Communauté française, le décret du 17 mars 2022 portant protection du patrimoine culturel mobilier permet de classer certains biens comme trésors.
 
 > Exemple simplifié et fictif : un bouquiniste liégeois reçoit une offre de rachat de tout son stock, à expédier au Canada. La vente est licite. Mais si le lot comprend une collection d'ouvrages du XIXe siècle estimée à plus de 50 000 euros, il lui faudra une autorisation d'exportation.
 
-**Ce que cela change pour les entreprises belges**
+**Exception de fouille et obligations de l'AI Act**
 
 Un développeur d'IA qui scanne des livres en Belgique ne peut pas s'appuyer sur la règle américaine : chaque reproduction doit relever de l'exception de fouille. S'il fournit un modèle d'IA à usage général, le règlement (UE) 2024/1689 lui impose aussi une politique de respect du droit d'auteur, notamment des réserves de droits, et la publication d'un résumé suffisamment détaillé des contenus d'entraînement (article 53, § 1er, c et d).
 
-**En pratique**
+**Éditeurs, développeurs, libraires : mesures par métier**
 
 - Éditeurs : exprimer la réserve de fouille par des procédés lisibles par machine en ligne et par une mention expresse dans les ouvrages imprimés.
 - Développeurs : documenter l'origine des livres, la vérification des réserves et la suppression des copies après la fouille.
 - Libraires : repérer les ouvrages anciens de valeur avant une vente en lot destinée à l'exportation.
-
-**Ce qu'il faut retenir**
-
-Acheter et revendre des livres d'occasion en masse est licite. Les scanner pour entraîner un modèle n'est permis que dans les limites de l'exception de fouille, et l'exportation de livres anciens de valeur reste soumise à autorisation.
 
 Un éditeur qui veut exprimer sa réserve de fouille, un libraire qui prépare une vente de stock à l'export ou un développeur d'IA qui scanne des livres peut nous contacter.
 

@@ -6,17 +6,19 @@ author: "Avroy Tech"
 description: "Register, scope, human approval, logs, shutdown: how to govern AI agents under the AI Act, the GDPR and the IMDA, NIST and OWASP reference frameworks."
 image: "/assets/img/blog/ai-agents-governance-company-cover.png"
 ---
+The AI Act requires human oversight and logging only for high-risk systems, from 2 December 2027 for those in Annex III; an AI agent that is not classified as high-risk is not concerned. A company can already govern its agents with a register, a written scope, measured human approval and records, on the basis of public reference frameworks.
+
 Singapore's Infocomm Media Development Authority (IMDA) launched a *Model AI Governance Framework for Agentic AI* on 22 January 2026 at Davos; version 1.5 appeared on 20 May 2026 (updated on 5 June 2026). The document describes how an organisation can deploy AI agents, that is, systems that act (updating a customer database, making a payment) rather than merely producing text. It has no binding force in Europe. It does, however, offer a vocabulary and a method to companies wondering how to govern these tools, beyond what the law already requires.
 
 This article sets out the overall framework. It separates what European and Belgian law requires of a company that deploys AI agents, what public reference frameworks propose without imposing it, and the internal measures that follow. Four other articles in the series go deeper on one point each: the {{< lien "/blog/singapore-agentic-ai-governance-framework" >}}Singapore framework{{< /lien >}}, {{< lien "/blog/ai-agent-identity-authorisation-nist" >}}identity and authorisation of agents{{< /lien >}}, the {{< lien "/blog/owasp-top-10-agentic-ai-risks" >}}ten risks listed by OWASP{{< /lien >}} and the question whether {{< lien "/blog/ai-agent-acts-binding-company-belgian-law" >}}the company is bound by its agent's acts{{< /lien >}}.
 
-**What an agent is, and what the law says about it**
+**The agent, an undefined kind of AI system**
 
 The IMDA describes an agent as a system that, unlike a generative AI that only answers, can take actions, adapt to new information and interact with other agents and systems to complete a task on behalf of a person. Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)) contains no definition of an "AI agent". An agent is classified by reference to the definition of an AI system in Article 3(1), summarised here: a machine-based system designed to operate with varying levels of autonomy, possibly adaptive after deployment, that infers from the input it receives, for explicit or implicit objectives, how to generate outputs (predictions, content, recommendations, decisions) that can influence physical or virtual environments. Whoever uses it under its own authority in a professional context is a deployer (Article 3(4)); whoever develops it, or has it developed, in order to place it on the market or put it into service under its own name is a provider (Article 3(3)).
 
 The classification determines the obligations, and it can change along the way: a deployer that makes a substantial modification to a high-risk system, or changes the intended purpose of a system so that it becomes high-risk, is treated as a provider and takes on its obligations (Article 25(1)).
 
-**What already applies under the AI Act**
+**AI Act, GDPR, NIS2: current and postponed duties**
 
 For a deployer of agents, the AI literacy obligation of Article 4, rewritten by Regulation (EU) 2026/1744 of 8 July 2026 (the "digital omnibus on AI"), has applied since 27 July 2026: the deployer takes measures to support the AI literacy of its staff, without guaranteeing a specific level for each individual (see the article {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}devoted to this point{{< /lien >}}). The prohibitions of Article 5 also apply, as do the [transparency obligations of Article 50](/blog/ai-act-article-50-transparency-obligations/): the provider of a system intended to interact directly with people must design it so that they are informed that they are interacting with an AI system (Article 50(1)).
 
@@ -32,7 +34,7 @@ An agent that sorts e-mails, prepares orders or answers customers on a sales web
 
 The AI Act is a regulation and is directly applicable. As at 10 December 2026, however, Belgium had designated no authority to enforce it (see [the article on this point](/blog/ai-act-belgium-no-supervisory-authority/)). The absence of administrative supervision does not remove the obligations, and breach of a rule can be relied on in civil proceedings, to an extent not yet tested before the Belgian courts.
 
-**What the reference frameworks propose**
+**IMDA, NIST and OWASP: three optional frameworks**
 
 Three public reference frameworks serve as benchmarks. No two have the same status.
 
@@ -56,7 +58,7 @@ Two older, general-purpose frameworks may be added: NIST's *AI Risk Management F
 
 > Example (fictional and simplified): a Belgian services company puts into service, for a six-month project, an agent that sorts the legal department's e-mails. The project ends; the agent keeps its access to the mailbox. No owner is designated for it and no register lists it. An employee discovers it on seeing automatic replies going out to clients. The company knows neither who authorised the agent to reply, nor what data it has had access to, nor how to stop it quickly. A register, a named owner, a revocation date set when the agent was put into service and records of its actions would have prevented the situation or allowed its effects to be measured.
 
-**In practice: an internal foundation**
+**Register, scope, records and training**
 
 A company that deploys AI agents can put in place, in proportion to its uses, general measures that fall into four groups.
 
@@ -69,10 +71,6 @@ What is kept: records of the agent's actions, the tools it called and the approv
 The people: training for users on the range of the agent's actions, its common failure modes and its limits, integrated into the {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}AI literacy programme{{< /lien >}} or into the [AI use policy](/blog/ai-use-policy-company-belgium/), and a continuity plan that allows the company to operate without the agent. Where the agent is used in a work context, the Belgian employment-law rules on informing the works council and on monitoring also apply.
 
 The remedies open to the victim of harm caused by an AI, following the withdrawal of the AI liability directive, are the subject of a separate article: {{< lien "/blog/ai-liability-directive-withdrawn-victim-remedies" >}}the withdrawn directive and the remedies that remain{{< /lien >}}.
-
-**Key takeaway**
-
-The human oversight and logging requirements of Articles 12, 14 and 26 of the AI Act will apply to Annex III high-risk systems only from 2 December 2027, and do not concern an agent that is not classified as such. A register, a written scope, measured human approval, records and the ability to operate without the agent can be put in place now, on the basis of the reference frameworks.
 
 A company that deploys or plans to deploy AI agents and wants to govern their use can [contact us](/ai-act-compliance/#contact).
 

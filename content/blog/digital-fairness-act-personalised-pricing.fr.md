@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Prix personnalisés, publicité ciblée, recommandations : ce que le Digital Fairness Act proposé interdirait envers les mineurs et les personnes vulnérables."
 image: "/assets/img/blog/digital-fairness-act-personalised-pricing-cover.fr.png"
 ---
+Dans la proposition de Digital Fairness Act, la personnalisation resterait permise à l'égard d'un adulte qui n'est pas en situation de vulnérabilité, sous réserve de l'information déjà exigée sur le prix personnalisé. Seraient interdits à tous les professionnels les prix personnalisés préjudiciables aux mineurs et aux consommateurs vulnérables, ainsi que la publicité ciblée sur les mineurs ou fondée sur des données sensibles.
+
 La proposition de **Digital Fairness Act** présentée par la Commission européenne le 11 novembre 2026 (COM(2026) 1100, procédure 2026/0356(COD)) consacre deux articles à ce qu'elle appelle la personnalisation déloyale : l'article 12 pour la publicité ciblée, l'article 13 pour les prix.
 
 Au 10 décembre 2026, la procédure en était au stade préparatoire au Parlement européen, sans rapporteur désigné, et ni le Parlement ni le Conseil n'avaient arrêté de position. Les autres volets du texte sont présentés dans [cet article](/fr/blog/digital-fairness-act-dark-patterns-addictive-design/) et dans [celui-ci](/fr/blog/digital-fairness-act-influencer-marketing/).
 
-**Ce qui s'applique déjà**
+**L'information déjà due sur le prix personnalisé**
 
 Le prix personnalisé n'est pas interdit aujourd'hui. Depuis la directive (UE) 2019/2161, le professionnel doit seulement informer le consommateur, avant la conclusion d'un contrat à distance, que le prix a été personnalisé sur la base d'une prise de décision automatisée. En droit belge, cette information figure à l'article VI.45, § 1er, 21°, du Code de droit économique, et à l'article VI.64 pour les contrats hors établissement.
 
@@ -39,13 +41,9 @@ Le règlement s'appliquerait douze mois après son entrée en vigueur (article 4
 
 > Exemple simplifié et fictif : un éditeur belge de jeux mobiles vend des packs de contenus. Son algorithme repère qu'un joueur se connecte surtout après l'école et indique 14 ans dans son profil ; il lui présente un pack plus cher que celui proposé aux autres joueurs, accompagné d'une publicité ciblée sur ses habitudes de jeu. Selon la proposition, la publicité serait interdite, de même que le prix majoré s'il est susceptible de lui nuire. Une remise réservée aux étudiants, accordée sur la base d'un justificatif, resterait permise.
 
-**En pratique**
+**Inventaire des données et facteurs de prix**
 
 Recensez ce qui est personnalisé dans vos parcours : prix, remises, classements, recommandations, publicités, et les données qui alimentent ces mécanismes. Vérifiez que l'information sur le prix personnalisé est déjà donnée là où elle est due. Repérez les signaux d'âge ou de vulnérabilité dont vous disposez déjà, puisque c'est la connaissance « avec une certitude raisonnable » qui déclencherait les interdictions. Documentez les facteurs objectifs qui justifient une différenciation tarifaire et revoyez les contrats conclus avec vos prestataires publicitaires.
-
-**Ce qu'il faut retenir**
-
-La personnalisation resterait permise à l'égard d'un adulte qui n'est pas en situation de vulnérabilité, sous réserve de l'information déjà exigée sur le prix personnalisé. Seraient interdits à tous les professionnels les prix personnalisés préjudiciables aux mineurs et aux consommateurs vulnérables, ainsi que la publicité ciblée sur les mineurs ou fondée sur des données sensibles.
 
 Une entreprise qui utilise des prix ou des offres personnalisés peut nous contacter pour mesurer l'effet de ces règles.
 

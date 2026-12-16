@@ -8,9 +8,11 @@ legacy: true
 ---
 *Text updated on 14 December 2026. The slide deck further down dates from February 2024 and does not reflect the amendments made since.*
 
+The AI Act's prohibitions and AI literacy obligation have applied since 2 February 2025, transparency since 2 August 2026; high-risk rules follow on 2 December 2027 (Annex III) and 2 August 2028 (Annex I).
+
 Regulation (EU) 2024/1689 of 13 June 2024 on artificial intelligence (the [AI Act](/ai-act-compliance/)) did not start to apply all at once. Its Article 113 staggers the obligations over several years, and Regulation (EU) 2026/1744 of 8 July 2026, known as the "digital omnibus on AI", moved several of those deadlines. The timeline below includes these amendments.
 
-**The dates**
+**AI Act deadlines, date by date**
 
 | Date | What applies |
 |---|---|
@@ -26,19 +28,15 @@ Regulation (EU) 2024/1689 of 13 June 2024 on artificial intelligence (the [AI Ac
 | 2 August 2028 | High-risk AI systems under Annex I (AI built into products covered by EU harmonisation legislation: toys, lifts, medical devices, etc.) |
 | 2 August 2030 | Compliance deadline for high-risk systems intended for public authorities and already on the market (Article 111(2)) |
 
-**What the omnibus changed**
+**Deadlines moved by the 2026 omnibus**
 
 As adopted in 2024, Article 113 provided for the high-risk rules to apply on 2 August 2026 for Annex III and on 2 August 2027 for Annex I. The omnibus postponed them to 2 December 2027 and 2 August 2028. The other deadlines did not move: the prohibitions, AI literacy, the rules on general-purpose models and the transparency obligations of Article 50 apply on their original dates. The 2024 slide deck therefore still shows the abandoned high-risk dates.
 
-**Reading the timeline**
+**Several deadlines for one business**
 
 A single business may fall under several rows at once. Example (fictitious and simplified): a Belgian company offers a chatbot to its customers and uses an AI tool to sort applications to its job offers. Since 2 February 2025, it must take AI literacy measures for its staff. Since 2 August 2026, the chatbot must tell users that they are interacting with an AI (Article 50(1)). The sorting tool falls under Annex III: the obligations of a deployer of a high-risk system will apply from 2 December 2027.
 
 The high-risk postponement only covers Chapter III. A high-risk system may therefore already be caught by the prohibitions or the transparency rules.
-
-**Key takeaway**
-
-The prohibitions and AI literacy have applied since 2 February 2025, transparency since 2 August 2026; high-risk rules follow on 2 December 2027 (Annex III) and 2 August 2028 (Annex I).
 
 A business that wants to place its AI systems on this timeline can contact us.
 

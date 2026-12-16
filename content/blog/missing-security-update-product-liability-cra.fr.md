@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Le fabricant qui peut mettre à jour son produit répond du défaut dû à l'absence de correctif de sécurité. Ce que prévoient la directive 2024/2853 et le CRA."
 image: "/assets/img/blog/missing-security-update-product-liability-cra-cover.fr.png"
 ---
+Pour un produit mis sur le marché à partir du 9 décembre 2026, le fabricant qui garde la capacité de le mettre à jour ne peut pas se retrancher derrière la date de la vente lorsqu'un correctif de sécurité fait défaut.
+
 Pour un produit mis sur le marché ou mis en service à partir du 9 décembre 2026, [le fabricant ne peut plus échapper à sa responsabilité](/fr/it-disputes/) en démontrant que le défaut est apparu après la vente lorsque ce défaut tient à l'absence d'une mise à jour logicielle nécessaire au maintien de la sécurité. La règle vient de la **directive (UE) 2024/2853** du 23 octobre 2024 (articles 2, paragraphe 1, et 11, paragraphe 2, c)). Elle rejoint l'obligation de corriger les vulnérabilités que le règlement (UE) 2024/2847 sur la cyberrésilience, le *Cyber Resilience Act* (CRA), imposera à partir du 11 décembre 2027.
 
 En Belgique, le texte adopté en commission (DOC 56 1784/006) reprend la règle à l'article 6.49, § 2, 3°, du Code civil, avec effet au 9 décembre 2026 ; au 10 décembre 2026, la loi n'était pas publiée au Moniteur belge, et le texte publié fera foi. Le régime d'ensemble est présenté dans [l'article sur la responsabilité du fait des logiciels et de l'IA](/fr/blog/product-liability-software-ai-belgium/).
 
-**Le contrôle du fabricant prolonge sa responsabilité**
+**Le contrôle du fabricant après la vente**
 
 Le fabricant reste exonéré s'il prouve qu'il est probable que le défaut n'existait pas lors de la mise sur le marché (article 11, paragraphe 1, c)). Cette défense tombe lorsque le défaut est dû à un service connexe, à un logiciel ou à une mise à jour, à l'absence de mises à jour ou de mises à niveau nécessaires au maintien de la sécurité, ou à une modification substantielle, si l'élément en cause relève du **contrôle du fabricant** (article 11, paragraphe 2).
 
@@ -17,13 +19,13 @@ Ce contrôle existe notamment lorsque le fabricant a la capacité de fournir, lu
 
 Le défaut s'apprécie au regard de la sécurité légitimement attendue ou requise par le droit de l'Union ou le droit national, compte tenu notamment du moment où le produit a quitté le contrôle du fabricant et des exigences de cybersécurité pertinentes pour la sécurité (article 7 ; article 6.43 en projet).
 
-**Ce que le CRA ajoute**
+**Correctifs imposés par le CRA dès 2027**
 
 À partir du 11 décembre 2027 (article 71, paragraphe 2), le fabricant d'un produit comportant des éléments numériques devra gérer efficacement les vulnérabilités pendant une **période d'assistance** d'au moins cinq ans, ou égale à la durée d'utilisation prévue si elle est plus courte (article 13, paragraphe 8). Les mises à jour de sécurité devront être diffusées sans retard et, en principe, gratuitement (annexe I, partie II, point 8).
 
 Comme l'article 7 de la directive tient pour défectueux le produit qui n'offre pas la sécurité requise par le droit de l'Union, un manquement à cette obligation pourra peser dans l'appréciation du défaut des produits mis sur le marché à partir du 11 décembre 2027.
 
-**Les questions ouvertes**
+**Période intermédiaire et fin du support**
 
 Les produits mis sur le marché à partir du 9 décembre 2026 et avant le 11 décembre 2027 relèvent de la directive. Ils restent soumis au signalement prévu par l'article 14 du CRA depuis le 11 septembre 2026 (article 69, paragraphe 3 ; voir l'[article consacré au CRA](/fr/blog/cyber-resilience-act-reporting-obligations/)), mais ses autres exigences, dont la gestion des vulnérabilités, ne les viseront qu'en cas de modification substantielle à partir du 11 décembre 2027 (article 69, paragraphe 2). Pour eux, deux lectures du texte paraissent possibles. La première s'en tient à la sécurité légitimement attendue : l'acheteur d'un produit connecté peut s'attendre à recevoir des correctifs de sécurité. La seconde rappelle que la directive n'impose aucune obligation de mise à jour et qu'en l'absence d'exigence légale, l'absence de correctif ne suffit pas à rendre le produit défectueux.
 
@@ -31,7 +33,7 @@ Les textes ne fixent pas non plus de terme au contrôle. Le fabricant qui cesse 
 
 > Exemple simplifié et fictif : une société belge vend depuis mars 2027 un radiateur connecté. En septembre, faute de correctif rapide après la publication d'une faille de son micrologiciel, un tiers prend le contrôle à distance d'un appareil, qui surchauffe et endommage le salon d'un client. La société ne peut pas soutenir que le défaut est apparu après la vente : elle avait la capacité de mettre l'appareil à jour. Il reste à établir que l'appareil était défectueux, ce qui, pour un produit vendu avant le 11 décembre 2027, renvoie aux deux lectures exposées plus haut. Un client ayant refusé d'installer un correctif publié serait dans une autre situation.
 
-**En pratique**
+**Période d'assistance, veille et preuve des correctifs**
 
 Quelques mesures réduisent l'exposition :
 
@@ -39,10 +41,6 @@ Quelques mesures réduisent l'exposition :
 - organiser la veille des vulnérabilités, y compris dans les composants tiers, et un processus de correctif rapide ;
 - conserver la preuve de la mise à disposition des mises à jour et de l'information des utilisateurs ;
 - prévoir la fourniture de correctifs dans les contrats avec les fournisseurs de composants logiciels, les clauses limitant la responsabilité envers la victime étant nulles (article 6.51 en projet).
-
-**Ce qu'il faut retenir**
-
-Pour un produit mis sur le marché à partir du 9 décembre 2026, le fabricant qui garde la capacité de le mettre à jour ne peut pas se retrancher derrière la date de la vente lorsqu'un correctif de sécurité fait défaut.
 
 Un fabricant ou un éditeur de produits numériques peut nous contacter pour mesurer son exposition.
 

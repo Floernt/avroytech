@@ -6,15 +6,17 @@ author: "Avroy Tech"
 description: "In October 2026 NIST published ten proposed design tenets for AI agent identity. What they say, what they are not, and how they relate to the AI Act."
 image: "/assets/img/blog/ai-agent-identity-authorisation-nist-cover.png"
 ---
+The ten principles published by NIST for the identity of AI agents are an initial proposal, not a standard. Their central idea, a distinct identity and powers that only decrease along the delegation chain, can already be applied to an agent deployed in Belgium.
+
 On 27 October 2026, the US National Institute of Standards and Technology (NIST) published on its cybersecurity blog a text entitled "Design Tenets for Agent Identity Management Systems". Its four authors come from several NIST units, including the National Cybersecurity Center of Excellence (NCCoE), the centre that tests security solutions with industry partners, and from the MITRE organisation. The text proposes ten design principles for managing the identity and authorisations of AI agents. For a Belgian business starting to deploy agents, it offers a precise vocabulary that can be compared with the obligations of the [AI Act](/ai-act-compliance/) without being confused with them.
 
-**What NIST published, and its status**
+**An initial proposal, not a standard**
 
 The starting point is an NCCoE concept paper of February 2026, "Accelerating the Adoption of Software and AI Agent Identity and Authorization", which drew more than 600 responses. The ten tenets build on those responses. Their authors describe them as an initial, proposed set, a starting point to be applied according to risk, and acknowledge that current standards and technology do not yet meet all of them. They will serve as guideposts for the NCCoE's planned demonstrations on agent identity.
 
 This is therefore not a standard, a rule of law or a European text. According to the summary of comments published by the NCCoE, it plans next to release a draft project description for comment before moving on to demonstrations. A blog post binds no one; its interest lies in the sharpness of its distinctions.
 
-**The tenets, grouped**
+**Ten tenets in three groups**
 
 *Identity and delegation.* Each agent receives a verifiable identity, distinct from that of people and service accounts, and stays linked to the person or organisation that started its task. When an agent hands part of its mission to a sub-agent, the authority can only narrow, never grow.
 
@@ -22,19 +24,15 @@ This is therefore not a standard, a rule of law or a European text. According to
 
 *Architecture and evidence.* The system that decides what the agent attempts must be separate from the one that decides what it is allowed to do, and access decisions rest primarily on deterministic mechanisms: a probabilistic signal may inform them but does not settle them. Continuous monitoring detects drift, and an append-only, tamper-evident record, kept independently of the agent, preserves its identity, the delegated intent and its actions.
 
-**The link with the law**
+**Parallels with the AI Act and the GDPR**
 
 These principles do not map article by article onto the AI Act, and several of its relevant provisions concern only high-risk systems, whose requirements will apply, for Annex III, from 2 December 2027 (Regulation (EU) 2026/1744). Article 12 of Regulation (EU) 2024/1689 requires such systems to allow automatic recording of events; Article 14 provides for human oversight, including awareness of automation bias (paragraph 4, point (b)); Article 26(6) requires the deployer to keep the logs under its control for at least six months, unless otherwise provided in Union or national law. For other agents, the duty to secure the processing of personal data (Article 32 GDPR) and the obligation to take measures to promote AI literacy (Article 4 of the AI Act, as amended by Regulation 2026/1744) remain the anchor points, and neither requires a separate identity for each agent. NIST's concern about approvals given out of habit echoes the [Singapore framework for agentic AI](/blog/singapore-agentic-ai-governance-framework/), which also stresses effective oversight.
 
 > Example (fictional and simplified): a Belgian company entrusts a purchasing agent with renewing supplies from its usual suppliers. The agent uses a buyer's account, with all of that buyer's rights, and delegates price comparison to a sub-agent that inherits the same access. It places an order outside the budget. The log names "the buyer" as the author, without distinguishing what the buyer did from what the agent did. Under the NIST tenets, the agent would have had its own identity, access limited to the catalogue and an order ceiling, narrower access for the sub-agent, and escalation to a human above the ceiling. Whether the company is bound towards the supplier is a separate analysis, addressed {{< lien "/blog/ai-agent-acts-binding-company-belgian-law" >}}in a separate article{{< /lien >}}.
 
-**In practice**
+**Own accounts, limited access, protected logs**
 
 For each agent deployed, check whether it acts under its own account or under a person's; list what it may do and withdraw the rest; limit the duration of its access and know how to revoke it; set the actions that require human validation, with the context needed to judge them; keep logs the agent cannot alter. The general governance framework is set out in the [article on governing AI agents in a company](/blog/ai-agents-governance-company/).
-
-**What to remember**
-
-The ten principles published by NIST on 27 October 2026 are an initial proposal, not a standard; their central idea, a distinct identity and powers that only decrease along the delegation chain, can already be applied to an agent deployed in Belgium.
 
 A company that deploys AI agents and wants to frame their access can [contact us](/ai-act-compliance/#contact).
 

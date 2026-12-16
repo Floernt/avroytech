@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "Le logiciel libre fourni hors activité commerciale échappe à la responsabilité du fait des produits. Portée de l'exclusion, et qui répond en cas d'intégration."
 image: "/assets/img/blog/open-source-software-product-liability-exclusion-cover.fr.png"
 ---
+Lorsqu'un logiciel libre est intégré dans un produit vendu, c'est le fabricant de ce produit qui répond de ses défauts envers la victime. L'exclusion des logiciels libres ne protège que le développeur qui agit hors de toute activité commerciale.
+
 Depuis le 9 décembre 2026, un logiciel est un produit au sens de la responsabilité du fait des produits défectueux. La **directive (UE) 2024/2853** du 23 octobre 2024 le dit expressément (article 4, point 1) et s'applique aux produits mis sur le marché ou mis en service après cette date. Une catégorie de logiciels échappe pourtant au régime : les logiciels libres et ouverts « développés ou fournis en dehors du cadre d'une activité commerciale » (article 2, paragraphe 2). Sa frontière est moins nette qu'il n'y paraît, et elle ne protège pas l'entreprise qui intègre ces logiciels.
 
-**Le texte européen et sa version belge**
+**« Activité commerciale » ou « activité économique »**
 
 En Belgique, le projet de loi de transposition (DOC 56 1784) réécrit les articles 6.41 et suivants du Code civil. Le nouvel article 6.42, § 2, 4°, range parmi les produits « les logiciels s'ils ne sont pas des logiciels libres et ouverts développés ou fournis en dehors d'une activité économique ». Le texte a été adopté en commission de la Justice le 2 décembre 2026 (DOC 56 1784/006) et ses règles de fond produisent leurs effets au 9 décembre 2026 (article 20). Au 10 décembre 2026, il n'était pas encore publié au Moniteur belge : la loi publiée fera foi. Le régime d'ensemble est présenté dans [l'article consacré à la responsabilité du fait des logiciels et de l'IA](/fr/blog/product-liability-software-ai-belgium/).
 
 Le texte belge dit « activité économique » là où la directive dit « activité commerciale ». La directive étant d'harmonisation maximale (article 3), le juge belge devra lire la notion conformément au texte européen.
 
-**Où passe la frontière**
+**Prix, données personnelles et version payante**
 
 Selon le considérant 14, développer un logiciel libre, y contribuer ou le publier dans un dépôt ouvert (*repository*) n'est pas le mettre à disposition sur le marché, sauf dans le cadre d'une activité commerciale. La fourniture par une organisation à but non lucratif est en principe hors du contexte commercial.
 
@@ -31,15 +33,11 @@ Le **règlement (UE) 2024/2847** sur la cyberrésilience (*Cyber Resilience Act*
 
 > Exemple simplifié et fictif : une jeune entreprise liégeoise vend depuis avril 2027 un boîtier d'arrosage connecté. Son logiciel embarqué repose sur une bibliothèque libre maintenue par des bénévoles et publiée gratuitement. Un défaut de cette bibliothèque bloque une vanne en position ouverte et inonde la cave d'un client. Le client peut agir contre la jeune entreprise, fabricant du boîtier, sans prouver de faute. Les bénévoles, qui n'ont rien mis sur le marché, ne répondent pas sur ce fondement.
 
-**En pratique**
+**Nomenclature logicielle et collecte de données**
 
 Pour le fabricant qui intègre des composants libres, la mesure de base est l'inventaire des composants, de leurs versions et de leurs mises à jour (une nomenclature logicielle, ou *software bill of materials*), complété par des tests, une politique de correctifs et, le cas échéant, une assurance adaptée.
 
 L'éditeur qui publie lui-même du logiciel libre a intérêt à distinguer ce qu'il fournit gratuitement de ce qu'il vend, et à vérifier si sa version gratuite collecte des données personnelles au-delà de ce qu'exigent sa sécurité, sa compatibilité ou son interopérabilité : ce seul critère peut faire entrer une diffusion gratuite dans le régime.
-
-**Ce qu'il faut retenir**
-
-Lorsqu'un logiciel libre est intégré dans un produit vendu, c'est le fabricant de ce produit qui répond de ses défauts envers la victime. L'exclusion ne protège que le développeur qui agit hors de toute activité commerciale.
 
 Une entreprise qui intègre un logiciel libre dans son produit, ou qui publie elle-même du logiciel libre, peut nous contacter.
 

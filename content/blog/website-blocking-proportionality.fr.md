@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "Trois décisions parisiennes de l'été 2026 rappellent que le blocage d'un site entier reste l'exception. Le droit européen et belge suit la même logique."
 image: "/assets/img/blog/website-blocking-proportionality-cover.fr.png"
 ---
+Il se dégage de trois décisions du tribunal judiciaire de Paris que le blocage d'un site entier est réservé au site entièrement illicite dont aucun éditeur ni hébergeur n'est joignable. Pour des contenus ponctuels, la mesure proportionnée est le retrait ciblé, à demander en premier.
+
 Un homme politique étranger s'estime diffamé par un site Internet. Il demande au tribunal judiciaire de Paris d'ordonner aux quatre principaux fournisseurs d'accès à Internet français de bloquer ce site depuis la France. Par une décision du 9 septembre 2026 (n° 26/53134), le tribunal se reconnaît compétent mais refuse le blocage : le site n'est pas diffamatoire dans son entièreté. La demande fondée sur le droit à l'image est également rejetée.
 
-**Trois décisions, une même ligne**
+**Trois décisions du tribunal judiciaire de Paris**
 
 Deux autres décisions du même tribunal éclairent ce refus. Le 7 septembre 2026 (n° 26/54431), le [juge des référés](/fr/it-disputes/) a ordonné aux fournisseurs d'accès de bloquer un forum entièrement consacré à des échanges entre pédocriminels : en l'absence d'éditeur ou d'hébergeur identifiable contre qui agir, le blocage était le seul moyen adéquat, nécessaire et proportionné de mettre fin au dommage. Le 31 août 2026 (n° 26/53322), le tribunal a ordonné la suppression de contenus harcelants publiés sur un compte de réseau social, mais a refusé de supprimer le compte entier : les imputations diffamatoires n'étaient pas manifestement illicites tant que leur auteur n'avait pas pu se défendre. Il a aussi écarté un filtrage par mots-clés, susceptible de bloquer des contenus licites.
 
 Ces décisions appliquent la loi française, mais leur principe, la proportionnalité, se retrouve dans le droit européen et belge.
 
-**Pourquoi le blocage d'un site entier est une mesure lourde**
+**Liberté d'expression et effets sur les contenus licites**
 
 Bloquer l'accès à un site, c'est empêcher tous les internautes d'un territoire d'accéder à l'ensemble de son contenu, licite comme illicite. La mesure touche à la **liberté d'expression et d'information**, garantie par l'article 10 de la Convention européenne des droits de l'homme et par l'article 11 de la Charte des droits fondamentaux de l'Union européenne.
 
@@ -21,7 +23,7 @@ La Cour européenne des droits de l'homme a jugé contraire à l'article 10 une 
 
 Le **règlement (UE) 2022/2065 sur les services numériques** (DSA) exige que les injonctions d'agir contre des contenus illicites (article 9) permettent d'identifier et de localiser le contenu visé, par exemple par une ou plusieurs adresses URL exactes, et leur portée territoriale est limitée à ce qui est strictement nécessaire pour atteindre leur objectif.
 
-**Une gradation des mesures**
+**Du retrait ciblé au blocage complet**
 
 Il se dégage de ces trois décisions, rendues en matière de contenus diffamatoires ou harcelants, une gradation que les exigences du droit européen rendent pertinente au-delà de la France.
 
@@ -29,7 +31,7 @@ Il se dégage de ces trois décisions, rendues en matière de contenus diffamato
 2. Lorsque l'auteur des contenus n'a pas encore pu se défendre, seul ce qui est manifestement illicite est retiré.
 3. Le blocage par les fournisseurs d'accès intervient en dernier recours, lorsque le site est entièrement ou essentiellement illicite et qu'aucun autre interlocuteur n'est identifiable.
 
-**Et en Belgique ?**
+**Responsabilité civile et Constitution belge**
 
 En droit belge, une personne qui s'estime diffamée sur Internet peut agir sur le terrain de la responsabilité extracontractuelle : l'article 6.5 du Code civil pour les faits survenus depuis l'entrée en vigueur du livre 6, le 1er janvier 2025, l'article 1382 de l'ancien Code civil pour les faits antérieurs. Elle peut aussi, en cas d'urgence, demander le retrait en référé.
 
@@ -37,13 +39,9 @@ La Constitution protège la liberté d'expression (article 19) et interdit la ce
 
 > Exemple (fictif et simplifié) : une entreprise belge découvre qu'un blog critique publie, au milieu de nombreux articles d'opinion, deux billets qui lui imputent faussement des fraudes. Un blocage du blog entier serait difficilement justifiable. En revanche, elle peut demander le retrait des deux billets à l'hébergeur, en désignant précisément les contenus visés, puis, si nécessaire, saisir le juge.
 
-**En pratique**
+**Preuve, notification et choix de la mesure**
 
 Identifier précisément les contenus en cause : adresses URL, captures d'écran datées. S'adresser d'abord à l'auteur, puis à l'hébergeur, en utilisant le mécanisme de notification que l'article 16 du DSA impose aux fournisseurs de services d'hébergement, en indiquant l'emplacement exact des contenus et pourquoi ils sont illicites. Réserver la demande de blocage au cas où le site est illicite dans son ensemble et où aucun interlocuteur n'est joignable : une demande de blocage global ou de filtrage par mots-clés expose à un rejet.
-
-**Ce qu'il faut retenir**
-
-Le blocage d'un site entier est réservé au site entièrement illicite dont aucun éditeur ni hébergeur n'est joignable. Pour des contenus ponctuels, la mesure proportionnée est le retrait ciblé, à demander en premier.
 
 Une entreprise visée par des contenus diffamatoires en ligne peut nous contacter pour préparer sa demande de retrait.
 

@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "An Antwerp judge notes that the human share of code written with AI will have to be proved. The legal framework, useful evidence and traceability tools."
 image: "/assets/img/blog/ai-written-software-proving-human-authorship-cover.png"
 ---
+A party relying on copyright in software must be able to show the human contribution to the code and how it acquired the rights, as the president of the Antwerp Enterprise Court remarked in passing on 4 November 2026. Version control and assignment agreements supply the evidence.
+
 On 4 November 2026, the president of the Antwerp Enterprise Court, hearing an action for a cessation order, dismissed a claim by a Belgian software publisher against a French laboratory that it accused of using, without a valid licence, a laboratory management software module licensed in 2019. According to the report published on the ICT Rechtswijzer website, the claim was dismissed because the claimant had not produced the source code, which made it impossible to assess the program's originality. The president added, in passing, that as developers commonly rely on libraries and AI assistance, the party relying on copyright will have to show that the code was written by a human being who was able to assign their rights to it. Yet nothing indicated, according to that report, that the module in dispute had been written with AI.
 
 As at 10 December 2026, the decision, given in proceedings akin to summary proceedings, remained isolated. The remark nonetheless serves as a reminder that proving the software existed on a given date is not enough: you must show which part of the code results from the creative choices of an identifiable person, and that this person's rights were transferred to whoever is relying on them.
 
-**The legal framework**
+**The author of software, a natural person**
 
 Computer programs are protected by Articles XI.294 et seq. of the Belgian **Code of Economic Law**, which transpose Directive 2009/24/EC. Article XI.295 protects a program "if it is original, in the sense that it is its author's own intellectual creation". According to the Court of Justice, a work is original when it reflects its author's personality, expressed through free and creative choices (CJEU, 16 July 2009, Infopaq, C-5/08; CJEU, 1 December 2011, Painer, C-145/10).
 
@@ -25,23 +27,19 @@ An AI is not a natural person. It follows that code it generates without human c
 
 > Simplified, fictitious example: a Belgian start-up has its platform built by an independent developer, then takes the project over with two employees who use a coding assistant. Three years later, a competitor copies part of the code. To sue for infringement, the start-up will have to show who wrote which files, that the independent developer's contract provided for an assignment, and that the parts claimed are neither open source libraries nor AI suggestions accepted as they were. If the code history begins with a single import, the demonstration becomes very difficult.
 
-**The tools of proof already exist**
+**Git, code reviews and specifications**
 
 Version control (Git or equivalent) identifies the author and date of each change. Code reviews, specifications and architecture notes document the design. Conversation histories with the assistant show what the AI was asked and what the developer did with its suggestions. They cut both ways: they can prove that the developer directed and rewrote the work, or that they simply accepted whatever the AI produced.
 
-**Traceability required by other legislation**
+**CRA bill of materials, AI Act documentation**
 
 **Regulation (EU) 2024/2847** (the Cyber Resilience Act) requires manufacturers of products with digital elements to draw up a software bill of materials covering at the very least the top-level dependencies (Annex I, Part II, point 1). That list also separates third-party code from your own. It is required from 11 December 2027, whereas [the reporting obligation](/blog/cyber-resilience-act-reporting-obligations/) has applied since 11 September 2026 (Article 71).
 
 The **AI Act** requires technical documentation (Article 11) and automatic recording of events (Article 12) for high-risk AI systems. How software written with an assistant should be classified remained debated as at 10 December 2026 ([see this article](/blog/vibe-coding-ai-system-definition/)); a company that already documents its development for these texts holds part of the proof of its rights.
 
-**In practice**
+**Attributed commits and written assignments**
 
 Adopt a policy on the use of coding assistants. Keep the conversation histories of important projects alongside the code. Prefer granular commits, attributed to their real author, to bulk imports. Keep the list of libraries and their licences up to date. Provide a written assignment of rights for each contractor and a clause on the use of AI in development agreements.
-
-**Key takeaways**
-
-A party relying on copyright in software must be able to show the human contribution to the code and how it acquired the rights, as the president of the Antwerp Enterprise Court remarked in passing on 4 November 2026. Version control and assignment agreements supply the evidence.
 
 A business that develops its software with AI can contact us to check that its chain of title is documented.
 

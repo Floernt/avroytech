@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Platform Work Directive: transposition was due on 2 December 2026 and not done by 10 December. What it requires and what Belgian law already provides."
 image: "/assets/img/blog/platform-work-directive-belgium-transposition-cover.png"
 ---
+Directive (EU) 2024/2831 on platform work was due to be transposed by 2 December 2026 and had not been at 10 December 2026. Pending the Belgian law, the presumption in Article 337/3 of the Programme Law of 27 December 2006 has applied since 2023, the GDPR continues to apply, and the courts may read Belgian law in the light of the directive.
+
 2 December 2026 was the transposition deadline for Directive (EU) 2024/2831 of 23 October 2024 on platform work (Article 29). At 10 December 2026, Belgium had not transposed it. Questioned in the Chamber of Representatives on 18 November 2026, the Minister of Employment stated that the preliminary draft law was still under discussion between the competent ministers, that it would shortly be submitted to the government and then, after approval by the Council of Ministers, to the advisory bodies, including the National Labour Council.
 
 Platforms operating in Belgium are therefore caught between a directive whose deadline has passed and a Belgian law that, at 10 December 2026, did not yet exist.
 
-**What the directive provides**
+**Presumption of employment and algorithmic management**
 
 The directive covers **digital labour platforms**: a service provided at least in part at a distance by electronic means, at the request of a recipient, which organises work performed by individuals for remuneration and uses automated monitoring or decision-making systems (Article 2).
 
@@ -17,7 +19,7 @@ On employment status, Article 5 requires a **legal presumption of an employment 
 
 The directive also regulates **algorithmic management**, including with regard to self-employed persons working through a platform. Article 7 prohibits certain processing of personal data, for example on emotional state or private conversations. Article 9 requires written information on the automated systems used and the main parameters of their decisions. Article 10 requires human oversight, and its paragraph 5 provides that any decision to restrict, suspend or terminate the account or the contractual relationship is taken by a human being. Article 11 grants a right to an explanation, to a written statement of reasons for the most serious decisions and to a review, with a reasoned reply within two weeks.
 
-**What already exists in Belgian law**
+**Article 337/3 of the 2006 Programme Law**
 
 Since 1 January 2023, Article 337/3 of the Programme Law (I) of 27 December 2006, inserted by the Law of 3 October 2022 containing various provisions on labour, has provided a specific presumption for "digital platforms issuing orders". It rests on eight criteria (exclusivity, geolocation, limits on earnings, rankings, etc.). The worker is presumed to be an employee if three of the eight criteria, or two of the last five, are met. The presumption can be rebutted on the basis of the general criteria of the employment relationship.
 
@@ -25,7 +27,7 @@ The labour courts already reclassify relationships with platforms on the basis o
 
 At 10 December 2026, algorithmic management had no equally detailed counterpart in Belgian employment law. The GDPR covers part of it, in particular Article 22 on automated individual decisions and Article 35 on impact assessments, which the directive makes mandatory for this processing (Article 8).
 
-**What is an untransposed directive worth?**
+**Effects of an untransposed directive**
 
 Since the *Faccini Dori* judgment (C-91/92, 14 July 1994), the Court of Justice has held that, in the absence of transposition, an individual cannot rely on a directive against another individual. As long as the directive has not been transposed, a worker therefore cannot invoke Article 10 or Article 11 against a private platform as if they were Belgian rules.
 
@@ -33,7 +35,7 @@ The directive nonetheless has effects. Belgian courts must interpret national la
 
 > Example (fictitious and simplified): a delivery platform operating in Brussels automatically deactivates the account of a self-employed courier whose average rating falls below a threshold. At 10 December 2026, no Belgian law required a person to take that decision. The courier can, however, challenge their status on the basis of Article 337/3 and invoke Article 22 GDPR against a fully automated decision that significantly affects them. Once the directive is transposed, the deactivation will have to be decided by a human being and reasoned in writing.
 
-**In practice**
+**Eight criteria and automated decisions**
 
 A platform operating in Belgium can already:
 
@@ -41,10 +43,6 @@ A platform operating in Belgium can already:
 - map the decisions taken or supported by its automated systems;
 - provide for human involvement in account suspensions and deactivations, with written reasons;
 - carry out or update the data protection impact assessment for these systems.
-
-**Key takeaways**
-
-Directive 2024/2831 was due to be transposed by 2 December 2026 and had not been at 10 December 2026. Pending the Belgian law, the presumption in Article 337/3 has applied since 2023, the GDPR continues to apply, and the courts may read Belgian law in the light of the directive.
 
 A platform, or a business that uses one to organise work, can contact us.
 

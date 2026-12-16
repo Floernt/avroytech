@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "A French court denies cover to a software publisher hit by ransomware. Under Belgian law, the wording of the backup clause changes what has to be proved."
 image: "/assets/img/blog/cyber-insurance-backup-obligation-exclusion-cover.png"
 ---
+Cyber insurance covers only within the limits of the security obligations it imposes. Under Belgian law, the way those obligations are worded (exclusion, forfeiture or gross fault) changes what the insurer has to prove.
+
 An IT service provider falls victim to a cyberattack. Its insurer refuses to pay. In a judgment of 20 August 2026 (No 22/10048), the Lyon Judicial Court (tribunal judiciaire) rejected the insured's claim. The insurer relied on its general conditions, which excluded computer fraud by third parties, and on the insured's failure to comply with its backup obligation.
 
 The decision rests on French law. The question nonetheless also arises for a Belgian business insured against IT risks: the security obligations that the contract places on the insured, and the way they are worded, determine whether the indemnity will be paid on the day the attack occurs.
 
-**What the court decided**
+**Two readings of the Lyon judgment**
 
 The published reports of the decision differ on the role of the backup obligation. According to the first, the exclusion of computer fraud by third parties applied in the event of a breach of that obligation. According to the second, a press article, the insured developed and hosted software for its customers, ransomware caused their data to be lost for lack of a backup copy, and the fraud exclusion clause was sufficient: the court did not have to rule on backups. Both agree on the outcome: the claim was rejected on the basis of an exclusion.
 
-**Two mechanisms under Belgian law**
+**Exclusion, forfeiture and gross fault**
 
 In Belgium, insurance contracts are governed by the **Law of 4 April 2014 on insurance**. It leads to a distinction between two mechanisms that produce the same apparent result (the insurer does not pay) but follow different rules.
 
@@ -27,21 +29,17 @@ A third provision comes into play. The insurer is liable for losses caused by th
 
 > A simplified, fictitious example: a Brussels SME falls victim to ransomware. Its servers are encrypted. It had backups, but they were stored on the same network and were encrypted at the same time. Its policy required "regular backups kept offline". If that requirement is worded as an exclusion, the insurer will be able to argue that the loss is not covered. If it is worded as a condition of forfeiture, forfeiture will require a causal link between the lack of isolated backups and the occurrence of the loss, which is open to debate where the attack would have happened anyway.
 
-**The link with statutory cybersecurity obligations**
+**Backups required by NIS2 and the GDPR**
 
 The **Law of 26 April 2024** establishing a framework for the cybersecurity of network and information systems of general interest for public security, which transposes the NIS2 Directive, requires essential and important entities to take risk-management measures covering, among other things, "business continuity, such as backup management and disaster recovery" (Article 30(3), point 3). For a business within the scope of that Law, the lack of a usable backup may therefore amount both to a contractual breach towards the insurer and to a statutory breach.
 
 For any business processing personal data, Article 32(1)(c) of the GDPR also requires the ability to restore the availability of data in the event of an incident.
 
-**In practice**
+**Reading the policy and testing restoration**
 
 The first step, before any incident, is to identify in the policy each security obligation placed on the insured (backups, multi-factor authentication, updates, staff training) and checking whether it is worded as an exclusion, as a condition of forfeiture or as a case of gross fault. An exclusion that appears to penalise conduct is worth discussing with the broker when the policy is taken out or renewed.
 
 It is then useful to document what is actually done (backup frequency, storage location, restoration tests), so as to show on the day of the loss that the contract was complied with.
-
-**Key takeaways**
-
-Cyber insurance covers only within the limits of the security obligations it imposes. Under Belgian law, the way those obligations are worded (exclusion, forfeiture or gross fault) changes what the insurer has to prove.
 
 To have the security obligations in your cyber policy analysed, send us the policy.
 

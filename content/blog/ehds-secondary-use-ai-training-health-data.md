@@ -5,6 +5,8 @@ author: "Avroy Tech"
 description: "From 2029, the EHDS will allow algorithms to be trained on health data under a data permit. Permitted purposes, prohibited uses and practical constraints."
 image: "/assets/img/blog/ehds-secondary-use-ai-training-health-data-cover.png"
 ---
+From 2029 (2031 for certain categories of data), an AI developer will be able to apply for access to health data to train an algorithm, in a secure processing environment, with the results published in anonymised form and without the uses that Article 54 of the EHDS Regulation prohibits. Before those dates, the applicable framework remains the one described in [the article on the Regulation's timetable](/blog/european-health-data-space-26-march-2027/).
+
 Regulation (EU) 2025/327 on the European Health Data Space (EHDS) has applied since 26 March 2027, but its Chapter IV, which governs the secondary use of electronic health data, only applies, for the most part, from 26 March 2029, and only from 26 March 2031 for certain categories of data, including genetic and genomic data and clinical trial data (Article 105, referring to Article 51(1)). That chapter is of direct interest to AI developers: it lists the training of algorithms among the purposes for which access to data may be granted.
 
 **A recognised purpose, subject to conditions**
@@ -13,7 +15,7 @@ Article 53(1)(e) covers scientific research related to the health or care sector
 
 A private company may submit a health data access application (Article 67(1)): only the purposes in points (a) to (c) are reserved for the public sector (Article 53(2)). The project must nevertheless serve a health purpose.
 
-**What remains prohibited**
+**Uses excluded by Article 54**
 
 Article 54 prohibits, among other things, using the data obtained to take decisions detrimental to a person, to exclude a person from an insurance or credit contract or modify its terms, for advertising or marketing activities or to develop harmful products. An insurance pricing tool trained on these data is therefore excluded.
 
@@ -29,7 +31,7 @@ Three rules bear directly on a training project:
 
 In addition, there are fees proportionate to the cost of making the data available (Article 62) and every person's right to opt out, without giving reasons, of the secondary use of their data (Article 71), which may affect the representativeness of datasets.
 
-**What this changes for an AI developer**
+**Model export and publication of results**
 
 Training takes place within the body's environment. The Regulation does not say expressly whether the parameters of a trained model may leave it as non-personal data: the answer will probably depend on the technical requirements the Commission was to lay down by implementing acts by 26 March 2027 (Article 73(5)) and on the risk that the model reproduces training data.
 
@@ -39,15 +41,11 @@ In Belgium, as at 10 December 2026, the Health Data Agency presented itself as t
 
 > Simplified, fictitious example: a Ghent start-up develops software that detects signs of retinopathy in fundus images. From 2029, it obtains access to pseudonymised images, explaining why anonymised data would not suffice, trains its model in the secure environment and publishes its anonymised results within 18 months. If it later wanted to sell insurers a risk score derived from the same model, it would probably run up against Article 54.
 
-**In practice**
+**Choosing the purpose and the data**
 
 - Link each project to a purpose in Article 53(1), and check that no planned commercial use falls under Article 54.
 - Document now why pseudonymised data, rather than anonymised data, would be needed.
 - Prepare the policy for publishing results and identify what is a trade secret.
-
-**Key takeaways**
-
-From 2029 (2031 for certain categories of data), an AI developer will be able to apply for access to health data to train an algorithm, in a secure processing environment, with the results published in anonymised form and without the uses that Article 54 prohibits. Before those dates, the applicable framework remains the one described in [the article on the Regulation's timetable](/blog/european-health-data-space-26-march-2027/).
 
 An AI developer planning to train a model on health data can write to us to prepare its access application.
 

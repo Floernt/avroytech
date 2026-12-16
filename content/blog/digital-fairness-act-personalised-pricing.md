@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Personalised prices, targeted advertising, recommendations: what the proposed Digital Fairness Act would prohibit towards minors and vulnerable consumers."
 image: "/assets/img/blog/digital-fairness-act-personalised-pricing-cover.png"
 ---
+Under the proposed Digital Fairness Act, personalisation would remain permitted for an adult who is not in a vulnerable situation, subject to the information requirement that already applies to personalised prices. Personalised prices that harm minors and vulnerable consumers would be prohibited for all traders, as would targeted advertising aimed at minors or based on sensitive data.
+
 The proposal for a **Digital Fairness Act** presented by the European Commission on 11 November 2026 (COM(2026) 1100, procedure 2026/0356(COD)) devotes two articles to what it calls unfair personalisation: Article 12 for targeted advertising and Article 13 for prices.
 
 As at 10 December 2026, the procedure was at the preparatory stage in the European Parliament, with no rapporteur appointed, and neither the Parliament nor the Council had adopted a position. The other parts of the text are discussed in [this article](/blog/digital-fairness-act-dark-patterns-addictive-design/) and [this one](/blog/digital-fairness-act-influencer-marketing/).
 
-**What already applies**
+**The existing duty to disclose personalised prices**
 
 Personalised pricing is not prohibited today. Since Directive (EU) 2019/2161, the trader only has to inform the consumer, before a distance contract is concluded, that the price was personalised on the basis of automated decision-making. Under Belgian law, this information requirement appears in Article VI.45(1), 21°, of the Code of Economic Law, and in Article VI.64 for off-premises contracts.
 
@@ -39,13 +41,9 @@ The regulation would apply twelve months after its entry into force (Article 40)
 
 > Simplified, fictitious example: a Belgian mobile game publisher sells content packs. Its algorithm detects that a player mostly logs in after school and gives 14 as their age in their profile; it shows that player a more expensive pack than the one offered to other players, together with an advertisement targeted on their gaming habits. Under the proposal, the advertisement would be prohibited, as would the higher price if it is likely to harm the player. A discount reserved for students, granted on the basis of proof, would remain permitted.
 
-**In practice**
+**Inventory of data and pricing factors**
 
 Map what is personalised in your customer journeys (prices, discounts, rankings, recommendations, advertisements) and the data feeding these mechanisms. Check that information on personalised prices is already given where it is due. Identify the age or vulnerability signals you already hold, since it is knowledge "with reasonable certainty" that would trigger the prohibitions. Document the objective factors that justify price differentiation and review your contracts with advertising service providers.
-
-**Key takeaways**
-
-Personalisation would remain permitted for an adult who is not in a vulnerable situation, subject to the information requirement that already applies to personalised prices. Personalised prices that harm minors and vulnerable consumers would be prohibited for all traders, as would targeted advertising aimed at minors or based on sensitive data.
 
 A business that uses personalised prices or offers can contact us to assess the impact of these rules.
 

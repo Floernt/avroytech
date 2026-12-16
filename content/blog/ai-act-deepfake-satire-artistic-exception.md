@@ -5,9 +5,11 @@ author: "Avroy Tech"
 description: "Satire, fiction, creative works: the AI Act eases deep fake disclosure without removing it. What the Commission requires to benefit, with worked examples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.png"
 ---
+Disclosure of a deep fake remains due even for a satirical or fictional work, in a form adapted to the work. The lighter regime requires that nature to be manifest to the intended audience, which the Commission reads strictly.
+
 Since 2 August 2026, a business that publishes an AI-produced **deep fake** must disclose that it has been artificially generated or manipulated. That is the obligation in the first subparagraph of Article 50(4) of Regulation (EU) 2024/1689 (the [AI Act](/ai-act-compliance/)). The same provision lays down a lighter regime for deep fakes that form part of an "evidently" artistic, creative, satirical or fictional work or programme. The Commission's guidelines on Article 50, published in the Official Journal on 12 November 2026 (C/2026/6005), set out its contours, which are narrow.
 
-**What a deep fake is**
+**Deep fakes and deployers: AI Act definitions**
 
 Article 3(60) of the AI Act covers AI-generated or manipulated image, audio or video content that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful. The Commission draws four cumulative criteria from it (point 113). The subject must exist or plausibly be able to exist: a sphinx flying over the Eiffel Tower is not a deep fake. The capacity to mislead is assessed objectively, with no intention to deceive required, taking account of the reasonably foreseeable audience, including children or the elderly (points 114 and 115).
 
@@ -19,7 +21,7 @@ For deep fakes that form part of an evidently artistic, creative, satirical, fic
 
 Each category is defined (point 120). A satirical work criticises society, politics, business or public figures through humorous techniques: irony, sarcasm, mockery, pastiche. A fictional work features persons or events in an imaginary but plausible setting.
 
-**The word that makes the difference: "evidently"**
+**"Evidently": a strict interpretation**
 
 The satirical or artistic nature must be evident to the persons exposed to the content, and the Commission infers from this a **strict interpretation** (point 122). Three factors guide the assessment: the conventions of the genre (exaggeration, irony, a recognisable style), the context of distribution (a platform, programme or section associated with satire or fiction) and audience expectations. Content whose nature is ambiguous to its audience falls outside the lighter regime, as does content that is exclusively informative or commercial and recognisable as such. Where informative and creative dimensions are mixed, the former prevails and standard disclosure applies.
 
@@ -29,17 +31,13 @@ The lighter regime leaves third-party rights intact: the data protection of the 
 
 > Fictitious, simplified example: a Belgian communications agency produces for a comedy festival a video in which a minister, imitated by an AI, sings the praises of a reform he championed, against a deliberately over-the-top musical set. Broadcast on the festival's channel, between two sketches, the video may fall under the lighter regime: a notice suited to the work, at the start of the video, may suffice. If a fifteen-second clip, without the set, circulates on the agency's news account, its satirical nature is no longer evident and standard disclosure is required for that version.
 
-**Who supervises in Belgium?**
+**A Belgian authority still to be designated**
 
 Supervision of Article 50 lies, as a rule, with national market surveillance authorities (point 151). As at 10 December 2026, the list kept by the Commission, updated on 25 November 2026, showed {{< lien "/blog/ai-act-belgium-no-supervisory-authority" >}}no designated authority for Belgium{{< /lien >}}. The obligation applies nonetheless. Fines under Article 99 reach EUR 15 million or 3% of total worldwide annual turnover, whichever is higher, and whichever is lower for SMEs (point 152). The guidelines are not binding: only the Court of Justice can give an authoritative interpretation (point 5).
 
-**In practice**
+**Documentation for each deep fake**
 
 A business that produces humorous or creative content with AI can document, for each deep fake, the category relied on and what makes it evident (format, channel, audience). Each version deserves separate review: a clip cut for social media does not automatically benefit from the assessment made for the full work. Contracts with agencies and creators can specify who discloses, and in what form.
-
-**Key takeaways**
-
-Disclosure of a deep fake remains due even for a satirical or fictional work, in a form adapted to the work. The lighter regime requires that nature to be manifest to the intended audience, which the Commission reads strictly.
 
 A business that produces or distributes AI-generated content with a humorous or creative purpose can contact us.
 

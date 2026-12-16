@@ -5,9 +5,11 @@ author: "Avroy Tech"
 description: "Un objet connecté mis sur le marché après le 12 septembre 2026 doit être conçu pour rendre ses données accessibles à l'utilisateur. Portée et exemptions."
 image: "/assets/img/blog/data-act-connected-products-access-by-design-cover.fr.png"
 ---
+Un objet connecté mis sur le marché après le 12 septembre 2026 doit être conçu pour que l'utilisateur accède à ses données par défaut, sans frais et dans un format lisible par machine. Selon la Commission, la date s'apprécie exemplaire par exemplaire.
+
 Le règlement (UE) 2023/2854 du 13 décembre 2023, dit [Data Act](/fr/tech-contracts/), s'applique depuis le 12 septembre 2025. Une de ses obligations a toutefois été différée d'un an : selon l'article 50, troisième alinéa, l'obligation de conception prévue à l'article 3, paragraphe 1, vise les produits connectés et les services connexes **mis sur le marché après le 12 septembre 2026**.
 
-**Ce que prévoit l'article 3**
+**L'accès par défaut de l'article 3**
 
 Un **produit connecté** est un objet qui obtient, génère ou recueille des données sur son utilisation ou son environnement, qui peut les communiquer (par un réseau, une connexion physique ou un dispositif d'accès intégré) et dont la fonction première n'est pas de stocker, de traiter ou de transmettre des données pour le compte d'une autre personne que l'utilisateur (article 2, point 5). Un **service connexe** est un service numérique, logiciel compris, sans lequel le produit ne pourrait pas remplir une ou plusieurs de ses fonctions, ou qui y est connecté ensuite pour en ajouter ou en adapter (article 2, point 6).
 
@@ -21,11 +23,11 @@ Dans sa foire aux questions sur le Data Act (version 1.4 du 22 janvier 2026, que
 
 Les secrets d'affaires sont protégés par des mesures de confidentialité et peuvent, exceptionnellement, justifier un refus au cas par cas (article 4, paragraphes 6 à 8) ; l'accès peut aussi être restreint par contrat lorsqu'il menacerait gravement la sécurité des personnes (article 4, paragraphe 2).
 
-**Chaque exemplaire compte**
+**Une date appréciée exemplaire par exemplaire**
 
 Selon la même foire aux questions (question 8), la mise sur le marché vise chaque exemplaire, et non un modèle : pour la Commission, un modèle lancé en 2025 dont de nouveaux exemplaires sont mis sur le marché après le 12 septembre 2026 est donc concerné pour ces exemplaires. À l'inverse, les exemplaires mis sur le marché avant cette date échappent à l'obligation de conception, mais pas aux droits d'accès des articles 4 et 5, applicables depuis le 12 septembre 2025.
 
-**Les entreprises exemptées**
+**L'exemption des micro et petites entreprises**
 
 L'article 7, paragraphe 1, écarte les obligations du chapitre II, dont l'article 3, pour les données générées par des produits fabriqués ou conçus, ou des services fournis, par une microentreprise ou une petite entreprise, à condition qu'elle n'ait pas d'entreprise partenaire ou liée plus grande et qu'elle ne travaille pas en sous-traitance pour la fabrication ou la conception du produit. Le second alinéa étend l'exemption, pour un an, à l'entreprise devenue moyenne depuis moins d'un an et aux produits pendant l'année qui suit leur mise sur le marché par une entreprise moyenne.
 
@@ -33,13 +35,9 @@ La proposition d'omnibus numérique (COM(2025) 837), qui modifie notamment le Da
 
 > Exemple (fictif et simplifié) : une société liégeoise de trois cents personnes, qui n'est pas une PME au sens de la recommandation 2003/361/CE, fabrique des pompes à chaleur pilotées par une application. Son modèle phare est sorti en 2025. Selon la lecture de la Commission, les appareils livrés à ses distributeurs depuis octobre 2026 doivent rendre accessibles à l'utilisateur, par défaut et sans frais, les données de fonctionnement dans un format lisible par machine. Elle peut prévoir un export depuis l'application ou un portail de demande. Les appareils vendus en 2025 n'ont pas à être repensés, mais leurs utilisateurs peuvent déjà demander leurs données au titre de l'article 4.
 
-**En pratique**
+**Inventaire des produits et information précontractuelle**
 
 Recenser les produits et services concernés, en distinguant les exemplaires mis sur le marché avant et après le 12 septembre 2026. Décider, pour chaque produit, entre accès direct, accès sur demande ou combinaison des deux, et documenter les raisons techniques et économiques de ce choix. Identifier dès la conception les données qui relèvent du secret d'affaires. Mettre à jour l'information précontractuelle exigée par l'article 3, paragraphes 2 et 3, et vérifier si l'exemption de l'article 7 peut s'appliquer.
-
-**Ce qu'il faut retenir**
-
-Un objet connecté mis sur le marché après le 12 septembre 2026 doit être conçu pour que l'utilisateur accède à ses données par défaut, sans frais et dans un format lisible par machine. Selon la Commission, la date s'apprécie exemplaire par exemplaire.
 
 Un fabricant d'objets connectés peut nous contacter pour vérifier la conformité de ses produits au Data Act.
 

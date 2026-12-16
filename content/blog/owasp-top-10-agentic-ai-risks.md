@@ -6,9 +6,11 @@ author: "Avroy Tech"
 description: "The OWASP Top 10 for agentic applications, mapped to the GDPR (art. 32), NIS2, the Cyber Resilience Act and the AI Act: where the obligations apply in practice."
 image: "/assets/img/blog/owasp-top-10-agentic-ai-risks-cover.png"
 ---
-On 9 December 2025, the OWASP GenAI Security Project published the *Top 10 for Agentic Applications*, a list of ten risks specific to applications that plan and act on their own. OWASP is an application-security community: its list has no legal value. It does, however, provide a shared vocabulary for what legal texts require in general terms, such as "appropriate" security measures. A deployer of AI agents, already bound to reckon with the [AI Act](/ai-act-compliance/) and the GDPR, can use it to locate its obligations.
+The OWASP Top 10 for AI agents is not a legal standard. It describes risks that several texts require companies to manage, depending on the data processed and the company's status: the GDPR, NIS2, the Cyber Resilience Act and, for Annex III high-risk systems, the AI Act from 2 December 2027.
 
-**The ten risks**
+On 9 December 2025, the OWASP GenAI Security Project published the *Top 10 for Agentic Applications*, a list of ten risks specific to applications that plan and act on their own. OWASP is an application-security community. Its list provides a shared vocabulary for what legal texts require in general terms, such as "appropriate" security measures. A deployer of AI agents, already bound to reckon with the [AI Act](/ai-act-compliance/) and the GDPR, can use it to locate its obligations.
+
+**Ten titles, from ASI01 to ASI10**
 
 The English titles are those on the list's page on the OWASP website; the plain-language glosses are Avroy Tech's.
 
@@ -35,7 +37,7 @@ Regulation (EU) 2024/2847, the Cyber Resilience Act (CRA), is aimed at the manuf
 
 Finally, the AI Act contains security and oversight requirements, but most cover only high-risk systems, which Regulation (EU) 2026/1744 postponed to {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}2 December 2027 (Annex III) and 2 August 2028 (Annex I){{< /lien >}}. Article 15(5) requires those systems to be resilient against attempts by unauthorised third parties to alter their use by exploiting vulnerabilities, including data poisoning. Article 14(4)(b) requires that the people assigned to human oversight remain aware of the tendency to rely automatically on the output ("automation bias"); point (e) provides for the ability to interrupt the system. These are design requirements, compliance with which rests on the provider; the deployer has its own obligations under Article 26. The {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}AI literacy measures of Article 4{{< /lien >}} already concern every deployer.
 
-**Where each risk meets an obligation**
+**Mapping risks to obligations**
 
 This mapping, simplified by nature, gives the most direct points of contact.
 
@@ -50,13 +52,9 @@ An OWASP risk does not automatically trigger an obligation: everything depends o
 
 > Example (fictional and simplified): a Belgian food-production company, an important entity under NIS2 (Annex II), entrusts an agent with reading supplier emails and preparing payments. A booby-trapped email contains hidden instructions (ASI01): the agent, whose rights are broad (ASI03), prepares a transfer to a fraudulent account and forwards client invoices. The company must assess a personal data breach (GDPR, Articles 32 and 33) and a possibly significant incident (early warning within 24 hours). Limited rights, human approval of payments and logging of actions would have reduced the damage and eased the notifications. The system is not high-risk: here the AI Act imposes only Article 4.
 
-**In practice**
+**The agent's perimeter and the company's status**
 
-For each agent, set the ten risks against its perimeter: accessible personal data, connected tools, write permissions, third-party components. Reduce its rights to what its mission requires, have a person approve external or irreversible actions, keep records of its actions and plan how to interrupt it. Check whether the company is a NIS2 entity and whether it makes a product within the meaning of the CRA. Make the people who oversee the agent aware of the risk of approving by reflex.
-
-**Key takeaway**
-
-The OWASP Top 10 is not a legal standard: it describes risks that the GDPR (Article 32), NIS2 (Law of 26 April 2024), the CRA (reporting since 11 September 2026) and, for high-risk systems, the AI Act (from 2 December 2027) already or soon require companies to manage. The overall framework is set out in {{< lien "/blog/ai-agents-governance-company" >}}the article on governing AI agents{{< /lien >}}.
+For each agent, set the ten risks against its perimeter: accessible personal data, connected tools, write permissions, third-party components. Reduce its rights to what its mission requires, have a person approve external or irreversible actions, keep records of its actions and plan how to interrupt it. Check whether the company is a NIS2 entity and whether it makes a product within the meaning of the CRA. Make the people who oversee the agent aware of the risk of approving by reflex. The overall framework is set out in {{< lien "/blog/ai-agents-governance-company" >}}the article on governing AI agents{{< /lien >}}.
 
 A company that deploys AI agents with access to data or tools can [contact us](/ai-act-compliance/#contact) to map these risks.
 

@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Article 11 of the proposed Digital Fairness Act regulates influencer marketing: an 'advertisement' label, protection of minors and liability for brands."
 image: "/assets/img/blog/digital-fairness-act-influencer-marketing-cover.png"
 ---
+The proposed Digital Fairness Act would require any commercial collaboration to be flagged from the outset with the term "advertisement" or "commercial collaboration", and would make the brand or agency responsible for the creator's compliance with these rules. It has not been adopted: its final version will depend on the negotiations.
+
 On 11 November 2026, the European Commission presented its proposal for a **Digital Fairness Act** (COM(2026) 1100, procedure 2026/0356(COD)), a regulation that would repeal Directive 2005/29/EC on unfair commercial practices. Its Article 11 is devoted entirely to influencer marketing.
 
 As at 10 December 2026, the proposal was at the preparatory stage in the European Parliament, with no rapporteur appointed, and neither the Parliament nor the Council had adopted a position. The rules described below may therefore still change. Dark patterns and addictive design, which the same text addresses, are discussed in [this article](/blog/digital-fairness-act-dark-patterns-addictive-design/).
 
-**What already applies**
+**Disguised advertising, already prohibited in Belgium**
 
 Disguised advertising is already prohibited in Belgium. Book VI of the Code of Economic Law treats as a misleading omission the failure to identify the commercial intent of a practice where it is not apparent from the context (Article VI.99(2)), and deems misleading in all circumstances falsely giving the impression of not acting for professional purposes or falsely presenting oneself as a consumer (Article VI.100, 22°). The Digital Services Act (DSA) also requires online platforms to give their users a functionality to declare that content is a commercial communication (Article 26(2)).
 
@@ -35,13 +37,9 @@ The regulation would apply twelve months after its entry into force (Article 40)
 
 > Simplified, fictitious example: a Belgian food supplement brand sends products, without a contract, to a creator whose audience is largely made up of minors. The resulting video shows the products without any label and ends with "ask your parents". Under the proposal, the creator should have explicitly disclosed the commercial collaboration from the start of the video, and the closing exhortation would be prohibited. The brand, for its part, should have informed the creator of the rules, checked the disclosure and asked for the content to be corrected.
 
-**In practice**
+**Creator contracts and checks on posts**
 
 Without waiting for the text to be adopted, the duty to identify commercial intent already applies. Contracts with creators and agencies can already set out the label to be used, its placement and duration, the list of excluded products, a right of review and an obligation to correct or remove content. For free products, an information note to the creator and a check of the posts leave a record. Campaigns that reach a young audience deserve a separate review.
-
-**Key takeaways**
-
-The proposal would require any commercial collaboration to be flagged from the outset with the term "advertisement" or "commercial collaboration", and would make the brand or agency responsible for the creator's compliance with these rules. It has not been adopted: its final version will depend on the negotiations.
 
 To review your contracts and campaigns with content creators, contact us.
 

@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "A manufacturer that can update its product is liable for a defect caused by a missing security fix. What Directive (EU) 2024/2853 and the CRA provide."
 image: "/assets/img/blog/missing-security-update-product-liability-cra-cover.png"
 ---
+For a product placed on the market on or after 9 December 2026, a manufacturer that retains the ability to update it cannot rely on the date of sale when a security fix is missing.
+
 For a product placed on the market or put into service on or after 9 December 2026, [the manufacturer can no longer escape liability](/it-disputes/) by showing that the defect arose after the sale where that defect is due to the lack of a software update necessary to maintain safety. The rule comes from **Directive (EU) 2024/2853** of 23 October 2024 (Articles 2(1) and 11(2)(c)). It meets the obligation to remedy vulnerabilities that Regulation (EU) 2024/2847 on cyber resilience, the Cyber Resilience Act (CRA), will impose from 11 December 2027.
 
 In Belgium, the text adopted in committee (DOC 56 1784/006) takes up the rule in Article 6.49(2), 3°, of the Civil Code, with effect from 9 December 2026; as at 10 December 2026, the law had not been published in the Belgian Official Gazette, and the published text will be authoritative. The overall regime is described in [the article on liability for software and AI](/blog/product-liability-software-ai-belgium/).
 
-**The manufacturer's control extends its liability**
+**The manufacturer's control after the sale**
 
 The manufacturer is still exempt if it proves that it is probable that the defect did not exist when the product was placed on the market (Article 11(1)(c)). That defence falls away where the defect is due to a related service, to software or a software update, to the lack of software updates or upgrades necessary to maintain safety, or to a substantial modification, if the element concerned is within the **manufacturer's control** (Article 11(2)).
 
@@ -17,13 +19,13 @@ That control exists in particular where the manufacturer has the ability to supp
 
 Defectiveness is assessed against the safety legitimately expected or required under Union or national law, taking into account in particular the moment the product left the manufacturer's control and safety-relevant cybersecurity requirements (Article 7; draft Article 6.43).
 
-**What the CRA adds**
+**Fixes required by the CRA from 2027**
 
 From 11 December 2027 (Article 71(2)), the manufacturer of a product with digital elements will have to handle vulnerabilities effectively during a **support period** of at least five years, or equal to the expected period of use if that is shorter (Article 13(8)). Security updates will have to be disseminated without delay and, as a rule, free of charge (Annex I, Part II, point 8).
 
 Since Article 7 of the directive treats as defective a product that does not provide the safety required under Union law, a breach of that obligation may weigh in the assessment of defectiveness for products placed on the market from 11 December 2027.
 
-**Open questions**
+**Interim period and end of support**
 
 Products placed on the market on or after 9 December 2026 and before 11 December 2027 fall under the directive. They remain subject to the reporting obligation in Article 14 of the CRA, applicable since 11 September 2026 (Article 69(3); see the [article on the CRA](/blog/cyber-resilience-act-reporting-obligations/)), but its other requirements, including vulnerability handling, will only apply to them in the event of a substantial modification from 11 December 2027 (Article 69(2)). For those products, two readings of the text appear possible. The first relies on the safety a person is entitled to expect: the buyer of a connected product may expect to receive security fixes. The second recalls that the directive imposes no obligation to update and that, in the absence of a legal requirement, a missing fix is not enough on its own to make the product defective.
 
@@ -31,7 +33,7 @@ Nor do the texts set an end to control. A manufacturer that ends support for a p
 
 > Simplified, fictitious example: a Belgian company has been selling a connected radiator since March 2027. In September, in the absence of a prompt fix after a flaw in its firmware is made public, a third party takes remote control of a device, which overheats and damages a customer's living room. The company cannot argue that the defect arose after the sale: it had the ability to update the device. It remains to be shown that the device was defective, which, for a product sold before 11 December 2027, brings back the two readings set out above. A customer who had refused to install a published fix would be in a different position.
 
-**In practice**
+**Support period, monitoring and proof of fixes**
 
 A few measures reduce exposure:
 
@@ -39,10 +41,6 @@ A few measures reduce exposure:
 - organise vulnerability monitoring, including in third-party components, and a fast patching process;
 - keep evidence that updates were made available and users informed;
 - provide for the supply of fixes in contracts with software component suppliers, bearing in mind that clauses limiting liability towards the injured person are void (draft Article 6.51).
-
-**Key takeaways**
-
-For a product placed on the market on or after 9 December 2026, a manufacturer that retains the ability to update it cannot rely on the date of sale when a security fix is missing.
 
 A manufacturer or publisher of digital products can contact us to assess its exposure.
 

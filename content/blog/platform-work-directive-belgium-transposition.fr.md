@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Directive sur le travail via plateforme : transposition due le 2 décembre 2026, pas faite au 10 décembre. Ce qu'elle impose et ce que prévoit le droit belge."
 image: "/assets/img/blog/platform-work-directive-belgium-transposition-cover.fr.png"
 ---
+La directive (UE) 2024/2831 sur le travail via une plateforme devait être transposée au 2 décembre 2026 et ne l'était pas au 10 décembre 2026. En attendant la loi belge, la présomption de l'article 337/3 de la loi-programme du 27 décembre 2006 s'applique depuis 2023, le RGPD continue de s'appliquer, et le juge peut lire le droit belge à la lumière de la directive.
+
 Le 2 décembre 2026 était la date limite de transposition de la directive (UE) 2024/2831 du 23 octobre 2024 sur le travail via une plateforme (article 29). Au 10 décembre 2026, la Belgique ne l'avait pas transposée. Interrogé à la Chambre le 18 novembre 2026, le ministre de l'Emploi indiquait que l'avant-projet de loi faisait encore l'objet de discussions entre les ministres compétents, qu'il serait prochainement soumis au gouvernement puis, après approbation en Conseil des ministres, aux organes d'avis, dont le Conseil national du travail.
 
 Les plateformes actives en Belgique se trouvent donc entre une directive dont l'échéance est passée et une loi belge qui, au 10 décembre 2026, n'existait pas encore.
 
-**Ce que prévoit la directive**
+**Présomption de relation de travail et gestion algorithmique**
 
 La directive vise les **plateformes de travail numériques** : un service fourni au moins en partie à distance par voie électronique, à la demande d'un destinataire, qui organise le travail d'individus contre rémunération et recourt à des systèmes automatisés de surveillance ou de décision (article 2).
 
@@ -17,7 +19,7 @@ Sur le statut, l'article 5 impose une **présomption légale de relation de trav
 
 La directive encadre aussi la **gestion algorithmique**, y compris à l'égard des indépendants qui travaillent via une plateforme. L'article 7 interdit certains traitements de données, par exemple sur l'état émotionnel ou les conversations privées. L'article 9 impose une information écrite sur les systèmes automatisés utilisés et les principaux paramètres de leurs décisions. L'article 10 exige un contrôle humain, et son paragraphe 5 prévoit que toute décision de limiter, suspendre ou résilier le compte ou la relation contractuelle est prise par un être humain. L'article 11 donne droit à une explication, à une motivation écrite des décisions les plus lourdes et à un réexamen, avec une réponse motivée dans les deux semaines.
 
-**Ce qui existe déjà en droit belge**
+**L'article 337/3 de la loi-programme de 2006**
 
 Depuis le 1er janvier 2023, l'article 337/3 de la loi-programme (I) du 27 décembre 2006, inséré par la loi du 3 octobre 2022 portant des dispositions diverses relatives au travail, prévoit une présomption propre aux « plateformes numériques donneuses d'ordres ». Elle repose sur huit critères (exclusivité, géolocalisation, limitation des revenus, classements, etc.). Le travailleur est présumé salarié si trois critères sur huit, ou deux des cinq derniers, sont remplis. La présomption peut être renversée sur la base des critères généraux de la relation de travail.
 
@@ -25,7 +27,7 @@ Les juridictions du travail requalifient déjà des relations avec des plateform
 
 Au 10 décembre 2026, la gestion algorithmique n'avait pas d'équivalent aussi détaillé en droit belge du travail. Le RGPD en couvre une partie, notamment l'article 22 sur les décisions individuelles automatisées et l'article 35 sur l'analyse d'impact, que la directive rend obligatoire pour ces traitements (article 8).
 
-**Que vaut une directive non transposée ?**
+**Effets d'une directive non transposée**
 
 Depuis l'arrêt *Faccini Dori* (C-91/92, 14 juillet 1994), la Cour de justice juge qu'en l'absence de transposition, un particulier ne peut pas invoquer une directive contre un autre particulier. Tant que la directive n'est pas transposée, un travailleur ne peut donc pas opposer l'article 10 ou l'article 11 à une plateforme privée comme s'ils étaient des règles belges.
 
@@ -33,7 +35,7 @@ La directive produit pourtant des effets. Le juge belge doit interpréter le dro
 
 > Exemple (fictif et simplifié) : une plateforme de livraison active à Bruxelles désactive automatiquement le compte d'un coursier indépendant dont la note moyenne passe sous un seuil. Au 10 décembre 2026, aucune loi belge n'imposait qu'une personne prenne cette décision. Le coursier peut toutefois contester son statut sur la base de l'article 337/3 et invoquer l'article 22 du RGPD contre une décision entièrement automatisée qui l'affecte de manière significative. Une fois la directive transposée, la désactivation devra être décidée par un être humain et motivée par écrit.
 
-**En pratique**
+**Huit critères et décisions automatisées**
 
 Une plateforme active en Belgique peut dès maintenant :
 
@@ -41,10 +43,6 @@ Une plateforme active en Belgique peut dès maintenant :
 - recenser les décisions prises ou appuyées par ses systèmes automatisés ;
 - prévoir une intervention humaine pour les suspensions et désactivations de comptes, avec une motivation écrite ;
 - réaliser ou mettre à jour l'analyse d'impact relative à la protection des données de ces systèmes.
-
-**Ce qu'il faut retenir**
-
-La directive 2024/2831 devait être transposée au 2 décembre 2026 et ne l'était pas au 10 décembre 2026. En attendant la loi belge, la présomption de l'article 337/3 s'applique depuis 2023, le RGPD continue de s'appliquer, et le juge peut lire le droit belge à la lumière de la directive.
 
 Une plateforme, ou une entreprise qui y recourt pour organiser du travail, peut nous contacter.
 
