@@ -6,9 +6,11 @@ author: "Avroy Tech"
 description: "Le Top 10 de l'OWASP pour les applications agentiques, rattaché au RGPD (art. 32), à NIS2, au Cyber Resilience Act et à l'AI Act : où sont les obligations."
 image: "/assets/img/blog/owasp-top-10-agentic-ai-risks-cover.fr.png"
 ---
-Le 9 décembre 2025, l'OWASP GenAI Security Project a publié le *Top 10 for Agentic Applications*, une liste de dix risques propres aux applications qui planifient et agissent par elles-mêmes. L'OWASP est une communauté de sécurité applicative : sa liste n'a aucune valeur juridique. Elle donne en revanche un vocabulaire commun pour décrire ce que des textes exigent en termes généraux, comme des mesures de sécurité « appropriées ». Un déployeur d'agents d'IA, déjà tenu de composer avec l'[AI Act](/fr/ai-act-compliance/) et le RGPD, peut s'en servir pour situer ses obligations.
+Le Top 10 de l'OWASP pour les agents d'IA n'est pas une norme juridique. Il décrit des risques que plusieurs textes obligent à maîtriser, selon les données traitées et le statut de l'entreprise : le RGPD, NIS2, le Cyber Resilience Act et, pour les systèmes à haut risque de l'annexe III, l'AI Act à partir du 2 décembre 2027.
 
-**Les dix risques**
+Le 9 décembre 2025, l'OWASP GenAI Security Project a publié le *Top 10 for Agentic Applications*, une liste de dix risques propres aux applications qui planifient et agissent par elles-mêmes. L'OWASP est une communauté de sécurité applicative. Sa liste donne un vocabulaire commun pour décrire ce que des textes exigent en termes généraux, comme des mesures de sécurité « appropriées ». Un déployeur d'agents d'IA, déjà tenu de composer avec l'[AI Act](/fr/ai-act-compliance/) et le RGPD, peut s'en servir pour situer ses obligations.
+
+**Dix intitulés, de ASI01 à ASI10**
 
 Les intitulés anglais sont ceux de la page de la liste sur le site de l'OWASP ; les précisions en français sont d'Avroy Tech.
 
@@ -35,7 +37,7 @@ Le règlement (UE) 2024/2847, dit Cyber Resilience Act (CRA), vise le fabricant 
 
 L'AI Act contient enfin des exigences de sécurité et de contrôle, mais la plupart ne visent que les systèmes à haut risque, reportés au {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}2 décembre 2027 (annexe III) et au 2 août 2028 (annexe I){{< /lien >}} par le règlement (UE) 2026/1744. L'article 15, paragraphe 5, demande à ces systèmes de résister aux tentatives de tiers non autorisés d'altérer leur utilisation en exploitant leurs vulnérabilités, y compris par l'empoisonnement de données. L'article 14, paragraphe 4, point b), veut que les personnes chargées du contrôle humain restent conscientes de la tendance à se fier automatiquement aux résultats (« biais d'automatisation ») ; le point e) prévoit la possibilité d'interrompre le système. Ce sont des exigences de conception, dont le respect incombe au fournisseur ; le déployeur a ses propres obligations à l'article 26. Les mesures de {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}maîtrise de l'IA de l'article 4{{< /lien >}} concernent déjà tout déployeur.
 
-**Où chaque risque rencontre une obligation**
+**Correspondance entre risques et obligations**
 
 Cette correspondance, par nature simplifiée, donne les points de contact les plus directs.
 
@@ -50,13 +52,9 @@ Un risque OWASP ne déclenche pas automatiquement une obligation : tout dépend 
 
 > Exemple (fictif et simplifié) : une entreprise belge de production alimentaire, entité importante au sens de NIS2 (annexe II), confie à un agent la lecture des courriels fournisseurs et la préparation des paiements. Un courriel piégé contient des instructions cachées (ASI01) : l'agent, dont les droits sont étendus (ASI03), prépare un virement vers un compte frauduleux et transmet des factures de clients. L'entreprise doit apprécier une violation de données (RGPD, articles 32 et 33) et un incident possiblement significatif (alerte précoce dans les 24 heures). Des droits limités, une validation humaine des paiements et la journalisation des actions auraient réduit le dommage et facilité les notifications. Le système n'est pas à haut risque : l'AI Act n'impose ici que l'article 4.
 
-**En pratique**
+**Périmètre de l'agent et statut de l'entreprise**
 
-Pour chaque agent, croiser les dix risques avec son périmètre : données personnelles accessibles, outils connectés, droits d'écriture, composants tiers. Réduire ses droits à ce que sa mission exige, faire valider par un humain les actions externes ou irréversibles, conserver les traces de ses actions et prévoir comment l'interrompre. Vérifier si l'entreprise est une entité NIS2 et si elle fabrique un produit au sens du CRA. Sensibiliser les personnes qui contrôlent l'agent au risque de valider par réflexe.
-
-**Ce qu'il faut retenir**
-
-Le Top 10 de l'OWASP n'est pas une norme juridique : il décrit des risques que le RGPD (article 32), NIS2 (loi du 26 avril 2024), le CRA (notification depuis le 11 septembre 2026) et, pour le haut risque, l'AI Act (à partir du 2 décembre 2027) obligent déjà ou bientôt à maîtriser. Le cadre d'ensemble figure dans {{< lien "/blog/ai-agents-governance-company" >}}l'article consacré à la gouvernance des agents d'IA{{< /lien >}}.
+Pour chaque agent, croiser les dix risques avec son périmètre : données personnelles accessibles, outils connectés, droits d'écriture, composants tiers. Réduire ses droits à ce que sa mission exige, faire valider par un humain les actions externes ou irréversibles, conserver les traces de ses actions et prévoir comment l'interrompre. Vérifier si l'entreprise est une entité NIS2 et si elle fabrique un produit au sens du CRA. Sensibiliser les personnes qui contrôlent l'agent au risque de valider par réflexe. Le cadre d'ensemble figure dans {{< lien "/blog/ai-agents-governance-company" >}}l'article consacré à la gouvernance des agents d'IA{{< /lien >}}.
 
 Une entreprise qui déploie des agents d'IA ayant accès à des données ou à des outils peut nous [contacter](/fr/ai-act-compliance/#contact) pour cartographier ces risques.
 

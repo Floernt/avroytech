@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "Un juge parisien a ordonné à une plateforme vidéo de révéler qui exploitait la voix clonée d'un comédien. Quelles voies pour identifier l'auteur en Belgique ?"
 image: "/assets/img/blog/ai-voice-clone-identify-channel-operator-cover.fr.png"
 ---
+Un juge peut ordonner à une plateforme de révéler l'identité de celui qui exploite une voix clonée, si l'action envisagée n'est pas manifestement vouée à l'échec et si la mesure est proportionnée. En Belgique, la demande passe par le Code judiciaire (articles 584 et 877) et s'inscrit dans l'article 10 du règlement sur les services numériques (DSA).
+
 Le 2 juillet 2026, le juge des référés du tribunal judiciaire de Paris a ordonné à l'exploitant d'une grande plateforme de partage de vidéos de communiquer les données d'identification du titulaire d'une chaîne anonyme (RG n° 26/53258). La chaîne diffusait des lectures de textes de philosophie dites par une voix de synthèse. Un comédien y reconnaissait la sienne ; une expertise privée concluait que la voix lui correspondait et qu'elle avait été produite par un générateur vocal. Il ne pouvait pourtant agir contre personne : ni la chaîne ni ses vidéos n'indiquaient qui les publiait.
 
 La décision est française, mais la difficulté qu'elle règle se pose dans les mêmes termes en Belgique.
 
-**Ce que le juge parisien a ordonné**
+**L'ordonnance parisienne du 2 juillet 2026**
 
 Le comédien agissait sur la base de l'article 145 du code de procédure civile français, qui permet d'obtenir avant tout procès une [mesure d'instruction](/fr/it-disputes/) lorsqu'il existe un « motif légitime ». Le juge a retenu ce motif : l'action envisagée, fondée sur les droits de l'artiste-interprète, n'était pas manifestement vouée à l'échec, et l'anonymat de la chaîne empêchait le comédien de l'intenter.
 
@@ -17,13 +19,13 @@ Sur le fond, l'ordonnance reste prudente. Elle constate qu'aucune loi et aucune 
 
 Les mesures ordonnées sont graduées. La plateforme doit communiquer les nom, prénom, adresse, adresses électroniques et numéros de téléphone renseignés par le titulaire du compte. Les adresses IP et les données de connexion ne sont dues qu'à défaut, au nom de la proportionnalité. Le juge a aussi différé, pour un an au plus, l'information du titulaire prévue par l'article 10, paragraphe 5, du règlement (UE) 2022/2065 sur les services numériques (DSA), pour éviter qu'il ne renforce son anonymat. Les frais sont restés à charge du demandeur, la mesure ne servant que ses intérêts probatoires.
 
-**Obtenir l'identité en droit belge**
+**Référé et production de documents en Belgique**
 
 Le DSA s'applique en Belgique comme en France. Son article 10 ne crée pas le pouvoir d'ordonner la communication de données : il encadre les injonctions de fournir des informations sur un utilisateur déterminé, émises par une autorité judiciaire ou administrative sur la base du droit de l'Union ou du droit national. La plateforme doit informer l'autorité de la suite donnée et, en principe, l'utilisateur concerné.
 
 Le fondement national se trouve dans le Code judiciaire. En cas d'urgence, le président du tribunal statuant en référé peut ordonner des mesures provisoires (article 584). Une fois une procédure engagée, le juge peut ordonner à un tiers de produire un document lorsqu'il existe des présomptions graves, précises et concordantes qu'il détient la preuve d'un fait pertinent (articles 877 et suivants). Comme à Paris, la demande gagne à être limitée aux données strictement nécessaires : le règlement général sur la protection des données (RGPD) ne fait pas obstacle à une communication ordonnée par un juge, mais il impose la minimisation.
 
-**Ce que la victime pourra ensuite invoquer**
+**Droit voisin, personnalité et obligation de signalement**
 
 Le livre XI du Code de droit économique réserve à l'artiste-interprète le droit exclusif d'autoriser la reproduction de sa prestation (article XI.205). La question que le juge parisien a laissée ouverte se pose donc aussi en droit belge : générer une voix à partir d'enregistrements est-il une reproduction ? Au 10 décembre 2026, aucune décision belge publiée ne la tranchait.
 
@@ -33,13 +35,9 @@ Enfin, depuis le 2 août 2026, l'article 50, paragraphe 4, du règlement (UE) 20
 
 > Exemple (fictif et simplifié) : une comédienne de doublage bruxelloise découvre qu'une chaîne de podcasts publie des « contes du soir » dits avec sa voix clonée, sans aucune mention d'IA. Elle fait dresser un constat par un huissier de justice, notifie les contenus à la plateforme, puis demande en justice la communication de l'identité du titulaire du compte. Une fois l'exploitant connu, elle peut agir contre lui sur le terrain de la vie privée et du RGPD, et soutenir que ses prestations enregistrées ont été reproduites sans autorisation, en sachant que ce dernier point reste discuté.
 
-**En pratique**
+**Constat, notification et données à demander**
 
 Conserver la preuve avant tout : captures, liens, dates, et idéalement un constat d'huissier de justice. Signaler le contenu par le mécanisme de notification de l'article 16 du DSA. Si l'auteur reste inconnu, cibler la demande d'identification sur les données utiles (identité déclarée, adresse électronique, téléphone) avant les adresses IP, et anticiper que les frais de cette étape préalable peuvent rester à charge du demandeur.
-
-**Ce qu'il faut retenir**
-
-Un juge peut ordonner à une plateforme de révéler l'identité de celui qui exploite une voix clonée, si l'action envisagée n'est pas manifestement vouée à l'échec et si la mesure est proportionnée. En Belgique, la demande passe par le Code judiciaire (articles 584 et 877) et s'inscrit dans l'article 10 du DSA.
 
 Une personne dont la voix ou l'image circule sans autorisation dans des contenus générés par IA peut nous écrire pour préparer la demande d'identification.
 

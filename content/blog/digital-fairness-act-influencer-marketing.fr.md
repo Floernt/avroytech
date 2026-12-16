@@ -5,11 +5,13 @@ author: "Avroy Tech"
 description: "L'article 11 de la proposition de Digital Fairness Act encadre le marketing d'influence : mention de la collaboration commerciale, mineurs, rôle des marques."
 image: "/assets/img/blog/digital-fairness-act-influencer-marketing-cover.fr.png"
 ---
+La proposition de Digital Fairness Act imposerait de signaler dès le début toute collaboration commerciale par la mention « publicité » ou « collaboration commerciale », et rendrait la marque ou l'agence responsable du respect de ces règles par le créateur. Elle n'est pas adoptée : sa version finale dépendra des négociations.
+
 Le 11 novembre 2026, la Commission européenne a présenté sa proposition de **Digital Fairness Act** (COM(2026) 1100, procédure 2026/0356(COD)), un règlement qui abrogerait la directive 2005/29/CE sur les pratiques commerciales déloyales. Son article 11 est entièrement consacré au marketing d'influence.
 
 Au 10 décembre 2026, la proposition en était au stade préparatoire au Parlement européen, sans rapporteur désigné, et ni le Parlement ni le Conseil n'avaient arrêté de position. Les règles décrites ci-dessous peuvent donc encore changer. Les interfaces trompeuses et la conception addictive, visées par le même texte, sont présentées dans [cet article](/fr/blog/digital-fairness-act-dark-patterns-addictive-design/).
 
-**Ce qui s'applique déjà**
+**La publicité déguisée, déjà interdite en Belgique**
 
 La publicité déguisée est déjà interdite en Belgique. Le livre VI du Code de droit économique qualifie d'omission trompeuse le fait de ne pas indiquer son intention commerciale lorsqu'elle ne ressort pas du contexte (article VI.99, § 2) et répute trompeur en toutes circonstances le fait de donner l'impression de ne pas agir à des fins professionnelles ou de se présenter faussement comme consommateur (article VI.100, 22°). Le règlement sur les services numériques (DSA) impose aussi aux plateformes en ligne d'offrir à leurs utilisateurs une fonctionnalité pour déclarer qu'un contenu constitue une communication commerciale (article 26, § 2).
 
@@ -35,13 +37,9 @@ Le règlement s'appliquerait douze mois après son entrée en vigueur (article 4
 
 > Exemple simplifié et fictif : une marque belge de compléments alimentaires envoie, sans contrat, des produits à une créatrice dont le public est en grande partie mineur. La vidéo qui suit montre les produits sans mention et se termine par « demandez à vos parents ». Selon la proposition, la créatrice aurait dû signaler explicitement la collaboration commerciale dès le début de la vidéo et l'exhortation finale serait interdite. La marque, de son côté, aurait dû l'informer des règles, vérifier la mention et demander la correction du contenu.
 
-**En pratique**
+**Contrats avec les créateurs et vérification des publications**
 
 Sans attendre l'adoption du texte, l'obligation d'indiquer l'intention commerciale vaut déjà. Les contrats avec les créateurs et les agences peuvent prévoir dès maintenant la mention à utiliser, son emplacement et sa durée, la liste des produits exclus, un droit de contrôle et une obligation de correction ou de retrait. Pour les envois gratuits, une note d'information au créateur et une vérification des publications laissent une trace. Les campagnes qui touchent un public jeune méritent un examen à part.
-
-**Ce qu'il faut retenir**
-
-La proposition imposerait de signaler dès le début toute collaboration commerciale par la mention « publicité » ou « collaboration commerciale », et rendrait la marque ou l'agence responsable du respect de ces règles par le créateur. Elle n'est pas adoptée : sa version finale dépendra des négociations.
 
 Pour revoir vos contrats et vos campagnes avec des créateurs de contenu, contactez-nous.
 

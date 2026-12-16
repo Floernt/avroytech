@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "An AI agent places an order over budget: is the company bound? Representation, apparent authority, mistake: the readings under Belgian law and the 2027 Book 7."
 image: "/assets/img/blog/ai-agent-acts-binding-company-belgian-law-cover.png"
 ---
+No Belgian text says whether a company is bound by the acts of its AI agent. Three readings rest on the general rules of the Civil Code (the agent as a tool, representation by analogy, apparent authority), and they do not always lead to the same result.
+
 On 23 September 2026, the Belgian Official Gazette published the Act of 22 July 2026 inserting Book 7, "Special contracts", into the Civil Code. From 1 September 2027, that Act repeals articles 1984 to 2010 of the former Civil Code and replaces them, for mandate, with articles 7.4.2 and 7.4.34 to 7.4.46. For a company that deploys AI agents (a "deployer" within the meaning of the [AI Act](/ai-act-compliance/)), these texts frame the following question: when an agent places an order or accepts an offer, who is bound?
 
-No Belgian text settles it for AI agents. The readings in play rest on general rules; they are set out here without choosing between them, as the law stands on 13 December 2026.
+The three readings are set out here without choosing between them, as the law stands on 13 December 2026.
 
-**Starting point: an agent is not a person**
+**The agent's lack of legal personality**
 
 An AI agent has no legal personality. According to the guide to enactment of the UNCITRAL Model Law on Automated Contracting (2024, recommended to States by General Assembly resolution 79/119), automated systems are tools with no independent will or legal personality, whose output is attributed to persons (paragraph 61).
 
-**Three readings**
+**Tool, representation or apparent authority**
 
 *First reading: the agent is a tool, and its statement is the company's.* The Civil Code (Book 5, in force since 1 January 2023) forms a contract by acceptance of an offer (article 5.18), that is "any statement or other conduct of the offeree that expresses agreement with the offer" (article 5.20; unofficial translation). There is then no representation: the order issued by the agent is the offer of the company that uses it. The UNCITRAL Model Law points the same way: an action carried out by an automated system is attributed to the person who uses the system for that purpose, even if the outcome was unexpected (article 7, paragraphs 2 and 3), without settling the legal consequences of that attribution (paragraph 4), which are left to national law. What remains is consent: a contract formed without one party's consent is voidable (article 5.31); mistake only annuls if it is excusable and decisive, and the other party knew or ought to have known that it was decisive (article 5.34).
 
@@ -25,7 +27,7 @@ An AI agent has no legal personality. According to the guide to enactment of the
 
 On the first reading, the order is the company's offer and the contract is formed; the company would have to establish a defect of consent, yet article 5.34 excludes mistake that concerns only the price, unless it stems from a mistake about a decisive characteristic of the subject matter. On the second, the EUR 5,000 ceiling limits authority: the order does not bind the company unless ratified or unless there is apparent authority. Paying the invoice without reservation may amount to tacit ratification.
 
-**What Book 7 changes from 1 September 2027**
+**Book 7 from 1 September 2027**
 
 Mandate becomes a service contract whose main object is the performance of a legal act on behalf of the client (article 7.4.2). For a mandatary exceeding its authority, article 7.4.46 refers to article 1.8, §§ 4 and 5. The Act also supplements article 1.8, § 4: the third party may require the principal, within a reasonable period that it sets, to take a position, failing which the principal loses the right to ratify. Book 7 applies to legal acts and legal facts occurring after its entry into force; the earlier rules continue to govern the future effects of earlier acts and later acts relating to an obligation arising from an earlier act, unless the parties agree otherwise (article 49 of the Act). Until 31 August 2027, article 1.8 applies in its current wording; articles 5.18 to 5.34 have applied since 1 January 2023.
 
@@ -33,13 +35,9 @@ Mandate becomes a service contract whose main object is the performance of a leg
 
 Under Book XII of the Code of Economic Law, the provider of an information society service must give the recipient technical means to correct input errors before the order is placed (article XII.8) and acknowledge receipt of the order (article XII.9); between non-consumers, the parties may derogate by agreement, and these obligations do not apply to contracts concluded exclusively by exchange of e-mails (article XII.10). Are correction means designed for human input suitable for an agent? An open question (for now). For damage caused to third parties, article 6.14 (Book 6, in force since 1 January 2025) makes the person who exercises authority and supervision over another (the "commettant") liable without fault for that other person, the "préposé"; whether it extends to an AI system is not settled.
 
-**In practice**
+**Written scope and response to unexpected orders**
 
 Set the agent's scope in writing (amounts, suppliers, types of contract) and translate it into technical limits; require human validation above a threshold; keep logs of its actions. Provide for the handling of orders placed by an agent in framework agreements. React in writing and without delay to an unexpected order, before any payment or performance amounting to ratification. These points belong to the [governance of AI agents in companies](/blog/ai-agents-governance-company/), of which [identity and authorisation management](/blog/ai-agent-identity-authorisation-nist/) is one part.
-
-**Key takeaway**
-
-Articles 1.8 and 5.18 to 5.34 of the Civil Code have applied since 1 January 2023; Book 7 on mandate applies from 1 September 2027. Attribution to the company of its AI agent's acts is not settled.
 
 A company that entrusts purchasing or contractual commitments to an AI agent can [contact us](/ai-act-compliance/#contact).
 

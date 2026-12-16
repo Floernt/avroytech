@@ -5,9 +5,11 @@ author: "Avroy Tech"
 description: "The Data Act has applied since September 2025. BIPT is set to become its supervisor, the DPA keeps personal data. Where the file stands and what remedies exist."
 image: "/assets/img/blog/data-act-belgium-competent-authority-cover.png"
 ---
+At 10 December 2026, no Belgian law designates the Data Act supervisory authority; the preliminary draft law gives that role to the Belgian Institute for Postal Services and Telecommunications (BIPT), with the Data Protection Authority (DPA) keeping personal data. The Regulation's obligations already apply, and the courts remain the open route to enforce access rights.
+
 On 20 May 2026, the Belgian Data Protection Authority (DPA) delivered its opinion No 103/2026 on the Belgian preliminary draft law implementing Regulation (EU) 2023/2854, known as the [Data Act](/tech-contracts/). That text is meant to designate the authority responsible for supervising in Belgium a regulation that has applied since 12 September 2025. At 10 December 2026, no law making that designation had been published in the Belgian Official Gazette.
 
-**What the Regulation expects of Member States**
+**Competent authorities and the data coordinator**
 
 Article 37(1) requires each Member State to designate one or more **competent authorities** responsible for the application and enforcement of the Regulation. Where several authorities are designated, one of them is the **data coordinator**, the single point of contact for all matters relating to the Regulation (paragraphs 2 and 6). The names of these authorities must be communicated to the Commission, which keeps a public register of them (paragraph 7).
 
@@ -15,7 +17,7 @@ These authorities handle complaints, which any natural or legal person may lodge
 
 Two competences exist without any national designation. First, data protection supervisory authorities monitor the application of the Regulation insofar as the protection of personal data is concerned (Article 37(3)) and may, for infringements of Chapters II, III and V, impose fines under Article 83 of the GDPR (Article 40(4)). Second, the competence of sectoral authorities is respected for sector-specific data access questions (Article 37(4)(a)).
 
-**The Belgian choice in preparation**
+**BIPT and the DPA in the draft**
 
 In his general policy note on BIPT of 26 January 2026 (DOC 56 1282/007), Minister Jean-Luc Crucke stated that **BIPT** (the Belgian Institute for Postal Services and Telecommunications), together with the FPS Economy, had prepared the amendments to the law on its status needed for it to be designated as the Data Act competent authority. The federal government then approved a preliminary draft law, submitted for opinion to the DPA and the Council of State.
 
@@ -23,7 +25,7 @@ According to the DPA's opinion, the preliminary draft amends the Law of 17 Janua
 
 The DPA asked, in particular, for clearer wording of its competence and for confirmation that legal persons may lodge complaints with it under the Data Act. The final text may therefore depart from the preliminary draft.
 
-**What the absence of a law changes, and what it does not**
+**Court action and pending notifications**
 
 The Data Act is a regulation: its obligations apply directly, whether or not a Belgian authority has been designated. As long as the law is not in force, ordinary administrative supervision is missing: there is no Belgian authority with which to lodge a complaint under Article 38 outside personal data matters, and no Belgian penalty regime for the rest of the Regulation. The personal data strand, by contrast, rests on the Regulation itself and falls to the DPA.
 
@@ -35,13 +37,9 @@ The design obligations applying to connected products since 12 September 2026 ar
 
 > Example (fictional and simplified): a farming business near Namur uses connected tractors and asks the manufacturer for the operating data of its machines. The manufacturer refuses, citing its trade secrets. With no Belgian law in force, the business cannot lodge a complaint with BIPT under the Data Act; it can, however, go to court, which will assess whether the refusal meets the conditions of Article 4(8).
 
-**In practice**
+**Reasoned refusals and dispute resolution clauses**
 
 Record in writing any refusal or suspension of sharing and the reasons for it, so that it can be notified as soon as an authority is designated. Include a suitable dispute resolution clause in data sharing contracts. For any processing of personal data, keep the DPA as the point of contact. Follow the adoption of the Belgian law and the publication of the Commission's register.
-
-**Key takeaways**
-
-At 10 December 2026, no Belgian law designates the Data Act supervisory authority; the preliminary draft gives that role to BIPT, with the DPA keeping personal data. The Regulation's obligations already apply, and the courts remain the open route to enforce access rights.
 
 A business that holds or uses data from connected products can contact us to take stock of its access rights and obligations.
 

@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "Since 27 July 2026, Article 4 of the AI Act no longer requires a sufficient level of AI literacy, only measures to support it. What changes and what remains."
 image: "/assets/img/blog/ai-act-article-4-ai-literacy-omnibus-cover.png"
 ---
+Since 27 July 2026, Article 4 of the AI Act requires measures to promote AI literacy, without guaranteeing an individual level. For Annex III high-risk systems, the competence requirements tied to human oversight will apply from 2 December 2027.
+
 On 24 July 2026, Regulation (EU) 2026/1744 of 8 July 2026, known as the "Digital Omnibus on AI", was published in the Official Journal. It entered into force three days later, on 27 July 2026. One of its amendments to Regulation (EU) 2024/1689 on artificial intelligence (the [AI Act](/ai-act-compliance/)) concerns every business that uses an AI tool: Article 4, on AI literacy, has been replaced in its entirety.
 
-**The old text: ensuring a sufficient level**
+**The 2025 wording: a sufficient level ensured**
 
 In its original version, applicable since 2 February 2025, Article 4 required providers and deployers of AI systems to take measures to **ensure, to their best extent, a sufficient level of AI literacy** of their staff and of other persons dealing with those systems on their behalf. A deployer is anyone using an AI system under its own authority in a professional context: a business that gives its teams a conversational assistant is one.
 
 AI literacy is defined in Article 3, point 56, as the skills, knowledge and understanding that allow AI systems to be deployed in an informed manner and that create awareness of their opportunities, their risks and the harm they can cause.
 
-**The new text: taking measures to support**
+**The 2026 wording: measures to support literacy**
 
 Since 27 July 2026, Article 4(1) provides that providers and deployers "shall take measures to support the development of AI literacy" of their staff and other persons concerned. The criteria to be taken into account remain the same: the technical knowledge, experience, education and training of the persons concerned, the context in which the systems are used, and the persons on whom they are used. The text adds a new sentence: the obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.
 
@@ -21,13 +23,13 @@ Two paragraphs shift part of the effort to public authorities. The Commission an
 
 Recital 8 of Regulation 2026/1744 justifies the choice by the burden the old obligation imposed, in particular on small businesses.
 
-**A lighter obligation: yes, on one specific point**
+**Relief limited to the expected outcome**
 
 The change concerns the expected result. Under the old text, a business could be criticised because a member of its staff lacked a "sufficient" level of AI literacy. The new text expressly rules out any guarantee of a given level per individual. The obligation becomes one of taking measures suited to the context, with no commitment as to what each person has actually learned.
 
 The obligation has not been removed, however: the verb is still "shall take". A business that does nothing does not comply with Article 4. The measures remain proportionate to the context: occasional use of a machine translation tool does not call for the same measures as the use of a tool that helps screen job applications. The exact content of the obligation will be clarified by the Commission's examples and the Board's recommendations; it has not yet been tested before an authority or a court.
 
-**What has not changed**
+**High risk and penalties: unchanged rules**
 
 Other provisions require skills and have not been amended. Article 26(2) requires deployers of high-risk AI systems to assign human oversight to natural persons who have the necessary competence, training and authority. Article 14(4) requires that those persons be able to understand the system's capacities and limitations, detect anomalies and remain aware of the tendency to over-rely on its output. For the high-risk systems listed in Annex III, these obligations will apply from 2 December 2027, the date set by the same Regulation 2026/1744 (Article 113, point (c), as amended).
 
@@ -35,13 +37,9 @@ As for penalties, Article 99(4), which sets the ceiling of EUR 15 million or 3% 
 
 > Example (fictitious and simplified): a thirty-person consultancy in Namur gives its consultants an AI-based drafting assistant. It holds a one-hour session on the tool's limitations (plausible errors, confidentiality of the data entered), circulates a usage note and appoints a contact person. Under the new text, these measures, suited to the use and documented, appear to match what Article 4 asks for.
 
-**In practice**
+**Tool inventory and proportionate training**
 
 List the AI tools in use and the people who use them. For each use, plan proportionate measures: basic information, a usage note, more in-depth training for sensitive uses. Keep a dated record of these measures. For high-risk systems, start preparing now the training of the persons in charge of human oversight, which falls under separate and more demanding obligations.
-
-**Key takeaways**
-
-Since 27 July 2026, Article 4 of the AI Act requires measures to promote AI literacy, without guaranteeing an individual level. For Annex III high-risk systems, the competence requirements tied to human oversight will apply from 2 December 2027.
 
 To organise your teams' training in the use of AI, contact us.
 

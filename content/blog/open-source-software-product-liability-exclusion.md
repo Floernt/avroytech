@@ -5,15 +5,17 @@ author: "Avroy Tech"
 description: "Open-source software supplied outside a commercial activity escapes product liability. What the exclusion covers, and who is liable once it is integrated."
 image: "/assets/img/blog/open-source-software-product-liability-exclusion-cover.png"
 ---
+Where open-source software is integrated into a product that is sold, the manufacturer of that product is liable to the injured person for its defects. The exclusion for open-source software only protects the developer acting outside any commercial activity.
+
 Since 9 December 2026, software has been a product for the purposes of liability for defective products. **Directive (EU) 2024/2853** of 23 October 2024 says so expressly (Article 4(1)) and applies to products placed on the market or put into service after that date. One category of software nevertheless escapes the regime: free and open-source software "developed or supplied outside the course of a commercial activity" (Article 2(2)). Its boundary is less clear than it looks, and it does not protect the business that integrates such software.
 
-**The EU text and its Belgian version**
+**"Commercial activity" or "economic activity"**
 
 In Belgium, the transposition bill (DOC 56 1784) rewrites Articles 6.41 et seq. of the Civil Code. New Article 6.42(2)(4°) lists among products "software, unless it is free and open-source software developed or supplied outside an economic activity". The text was adopted by the Justice Committee on 2 December 2026 (DOC 56 1784/006) and its substantive rules take effect on 9 December 2026 (Article 20). As at 10 December 2026, it had not yet been published in the Belgian Official Gazette: the published law will be authoritative. The overall regime is covered in [the article on liability for software and AI](/blog/product-liability-software-ai-belgium/).
 
 The Belgian text says "economic activity" where the French version of the directive says "commercial activity". Since the directive is a maximum harmonisation measure (Article 3), a Belgian court will have to read the concept in line with the EU text.
 
-**Where the boundary lies**
+**Price, personal data and paid versions**
 
 According to recital 14, developing, contributing to or publishing free and open-source software in an open repository is not making it available on the market, unless this happens in the course of a commercial activity. Supply by a non-profit organisation is in principle outside a commercial context.
 
@@ -31,15 +33,11 @@ The Belgian bill follows this logic: the manufacturer's liability covers damage 
 
 > Simplified, fictitious example: a Liège start-up has been selling a connected irrigation unit since April 2027. Its embedded software relies on an open-source library maintained by volunteers and published free of charge. A defect in that library jams a valve open and floods a customer's cellar. The customer can sue the start-up, as manufacturer of the unit, without proving fault. The volunteers, who placed nothing on the market, are not liable on that basis.
 
-**In practice**
+**Software bill of materials and data collection**
 
 For a manufacturer that integrates open-source components, the basic step is an inventory of the components, their versions and their updates (a software bill of materials), supplemented by testing, a patching policy and, where appropriate, suitable insurance.
 
 A publisher that itself releases open-source software should distinguish what it supplies free of charge from what it sells, and check whether its free edition collects personal data beyond what its security, compatibility or interoperability requires: that criterion alone can bring a free release within the regime.
-
-**Key takeaways**
-
-Where open-source software is integrated into a product that is sold, the manufacturer of that product is liable to the injured person for its defects. The exclusion only protects the developer acting outside any commercial activity.
 
 A business that integrates open-source software into its product, or publishes open-source software itself, can contact us.
 

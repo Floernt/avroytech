@@ -5,16 +5,18 @@ author: "Avroy Tech"
 description: "L'omnibus IA reporte le haut risque au 2 décembre 2027 (annexe III) et au 2 août 2028 (annexe I). Ce qui est reporté, ce qui ne l'est pas, ce qui se prépare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.fr.png"
 ---
+Les exigences de l'AI Act pour les systèmes à haut risque s'appliqueront le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Un système déjà sur le marché n'y est soumis que s'il subit d'importantes modifications de sa conception.
+
 Le 27 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », est entré en vigueur. Il a reporté l'échéance la plus lourde du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) : les exigences applicables aux **systèmes d'IA à haut risque**, attendues pour le 2 août 2026 (annexe III) et le 2 août 2027 (annexe I), s'appliqueront respectivement le 2 décembre 2027 et le 2 août 2028.
 
-**Ce qui est reporté**
+**Deux dates : annexe III et annexe I**
 
 Le nouvel article 113, troisième alinéa, point c), vise les sections 1 à 3 du chapitre III : classification (article 6, sauf son paragraphe 5), exigences (articles 8 à 15) et obligations des opérateurs (articles 16 à 27). Elles s'appliquent :
 
 - le **2 décembre 2027** aux systèmes classés à haut risque en vertu de l'article 6, paragraphe 2, et de l'annexe III (recrutement, solvabilité, éducation, prestations publiques, etc.) ;
 - le **2 août 2028** aux systèmes classés à haut risque en vertu de l'article 6, paragraphe 1, et de l'annexe I, c'est-à-dire les produits, ou composants de sécurité de produits, couverts par une législation d'harmonisation de l'Union et soumis à une évaluation par un tiers (jouets, ascenseurs, dispositifs médicaux, etc.).
 
-**Ce qui n'est pas reporté**
+**Interdictions, maîtrise de l'IA et transparence maintenues**
 
 Les pratiques interdites de l'article 5 s'appliquent depuis le 2 février 2025 (le 2 décembre 2026 pour celles ajoutées par l'omnibus), tout comme l'obligation de {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}maîtrise de l'IA de l'article 4{{< /lien >}}, réécrite depuis le 27 juillet 2026. {{< lien "/blog/ai-act-article-50-transparency-obligations" >}}La transparence de l'article 50{{< /lien >}} s'applique depuis le 2 août 2026. Un système à haut risque peut donc déjà relever d'autres obligations du règlement.
 
@@ -24,7 +26,7 @@ L'omnibus a aussi réécrit l'article 111, paragraphe 2. Le règlement ne s'appl
 
 Ce mécanisme ne dispense pas durablement un système appelé à évoluer : toute modification importante de sa conception après l'échéance le soumet à l'ensemble des exigences, y compris l'évaluation de la conformité.
 
-**Ce que le délai permet de préparer**
+**Classification, documentation et contrôle humain**
 
 La première étape est la classification. Un système qui relève d'un domaine de l'annexe III peut échapper au haut risque s'il ne présente pas de risque important ; il reste toujours à haut risque s'il effectue un profilage de personnes physiques (article 6, paragraphe 3). Le fournisseur qui retient cette exception doit documenter son évaluation avant la mise sur le marché et enregistrer le système (article 6, paragraphe 4). La Commission a publié le 19 mai 2026, pour consultation, un projet de lignes directrices sur la classification (article 6, paragraphe 5), assorti d'exemples ; au 10 décembre 2026, la version définitive n'avait pas encore été adoptée.
 
@@ -34,13 +36,9 @@ Le déployeur devra notamment confier le contrôle humain à des personnes comp�
 
 > Exemple (fictif et simplifié) : un éditeur belge de logiciels RH commercialise un module d'IA qui trie les candidatures (annexe III, point 4, a), qu'un groupe de distribution utilise pour ses recrutements. L'éditeur, fournisseur, profite du délai pour constituer sa documentation technique et tester ses jeux de données ; le groupe, déployeur, désigne les recruteurs chargés du contrôle humain et prépare l'information du conseil d'entreprise. Une refonte importante du module en 2028 le soumettrait aux exigences complètes, même si une version antérieure était sur le marché avant le 2 décembre 2027.
 
-**En pratique**
+**Répartition des tâches entre fournisseur et déployeur**
 
 Recenser les systèmes d'IA développés ou utilisés et rattacher chacun à une catégorie (annexe III, annexe I ou hors haut risque), avec la justification. Pour chaque système à haut risque, répartir les tâches entre fournisseur et déployeur. Le fournisseur précise en outre, par accord écrit avec les tiers qui lui fournissent des composants, outils ou modèles intégrés au système, les informations, l'accès technique et l'assistance nécessaires (article 25, paragraphe 4). Noter la date de première mise sur le marché et toute modification de conception envisagée.
-
-**Ce qu'il faut retenir**
-
-Les exigences du haut risque s'appliqueront le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Un système déjà sur le marché n'y est soumis que s'il subit d'importantes modifications de sa conception.
 
 Un fournisseur ou un déployeur dont le système d'IA relève peut-être de l'annexe III peut nous contacter pour le classer avant le 2 décembre 2027.
 

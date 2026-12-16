@@ -5,19 +5,21 @@ author: "Avroy Tech"
 description: "For the Dutch authority, software written with an AI assistant may be an AI system. What the AI Act and the Commission's guidelines say about that view."
 image: "/assets/img/blog/vibe-coding-ai-system-definition-cover.png"
 ---
+According to the Dutch data protection authority (AP), software written with a coding assistant can be an AI system; as at 10 December 2026, neither a court nor the Commission had settled the question. The risk is clearer where the software calls a model while running or where the developer lets the model choose the rules.
+
 On 12 November 2026, at the "AI & Overheid" conference held by the Dutch publication iBestuur, the head of AI market surveillance at the Autoriteit Persoonsgegevens (AP), the Dutch data protection authority, argued, according to the report published by iBestuur on 25 November 2026, that software written largely with coding assistants such as Claude Code can itself be an AI system, "even if it is simply a web form". As at 10 December 2026, this position was known only from that report.
 
-**What the Dutch authority said**
+**The Dutch authority's position**
 
 According to the report, a decision tree trained on historical data is an AI system, as is "in principle" linear or logistic regression; only rules written entirely by humans would fall outside the definition. The AP adds that not every form is therefore high-risk, and stresses applications that have a real impact on people.
 
-**What the text says**
+**Inference in the AI Act definition**
 
 Article 3(1) of **Regulation (EU) 2024/1689** (the [AI Act](/ai-act-compliance/)) defines an AI system as a machine-based system that, for explicit or implicit objectives, "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions". Regulation (EU) 2026/1744 of 8 July 2026 (the "digital omnibus on AI") did not amend it.
 
 Recital 12 excludes "systems that are based on the rules defined solely by natural persons to automatically execute operations" and links the capability to infer to techniques used "while building an AI system", such as machine learning. The Commission's proposal of April 2021 (COM(2021) 206), by contrast, referred to an Annex I listing techniques, including logic-based and statistical approaches; the Center for Data Innovation pointed out in December 2021 that a simple Excel macro checking the address of an applicant to a school would then be a high-risk AI system. The annex was dropped from the adopted text.
 
-**What the Commission's guidelines say**
+**Life cycle and exclusions: the Commission's reading**
 
 The Commission's guidelines (C(2025) 5053 of 29 July 2025), which are not binding (point 7), adopt a lifecycle-based reading, from building to use (point 10), and understand inference in a sense that encompasses the building phase (point 31). This reading supports the view that a decision tree whose thresholds were learned from data falls within the definition, even once frozen.
 
@@ -33,13 +35,9 @@ As at 10 December 2026, neither a court nor the Commission had settled the quest
 
 > Simplified, fictitious example: an HR department asks a coding assistant to "build a tool that scores employee performance", without setting the criteria. The model chooses them. If the tool were classified as an AI system, it would fall under point 4(b) of Annex III, which covers performance evaluation at work. Evaluating a person's performance at work is profiling (Article 4(4) GDPR, to which Article 3(52) of the AI Act refers), and an Annex III system that performs profiling is always high-risk (Article 6(3), last subparagraph). The corresponding obligations apply from 2 December 2027.
 
-**In practice**
+**Examining the software and review records**
 
 The analysis looks at the software itself: does it infer anything while running, was its logic learned from data, were its rules defined and approved by a person? Keeping the specifications, the requests sent to the assistant and a record of human review documents that last point.
-
-**Key takeaways**
-
-According to the AP, software written with a coding assistant can be an AI system; as at 10 December 2026, neither a court nor the Commission had settled the question. The risk is clearer where the software calls a model while running or where the developer lets the model choose the rules.
 
 A team that develops its tools with a coding assistant can contact us to determine whether any of them is an AI system.
 

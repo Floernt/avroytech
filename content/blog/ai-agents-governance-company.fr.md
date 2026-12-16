@@ -6,17 +6,19 @@ author: "Avroy Tech"
 description: "Registre, périmètre, validation humaine, traces, arrêt : encadrer des agents d'IA selon l'AI Act, le RGPD et les référentiels de l'IMDA, du NIST et de l'OWASP."
 image: "/assets/img/blog/ai-agents-governance-company-cover.fr.png"
 ---
+L'AI Act n'impose un contrôle humain et une journalisation qu'aux systèmes à haut risque, à partir du 2 décembre 2027 pour ceux de l'annexe III ; un agent d'IA qui n'est pas classé à haut risque n'est pas concerné. Une entreprise peut déjà encadrer ses agents avec un registre, un périmètre écrit, une validation humaine mesurée et des traces, sur la base de référentiels publics.
+
 L'Infocomm Media Development Authority (IMDA) de Singapour a lancé le 22 janvier 2026, à Davos, un *Model AI Governance Framework for Agentic AI*, dont la version 1.5 a paru le 20 mai 2026 (mise à jour le 5 juin 2026). Le document décrit comment une organisation peut déployer des agents d'IA, c'est-à-dire des systèmes qui agissent (mettre à jour une base de clients, effectuer un paiement) au lieu de se limiter à produire du texte. Il n'a aucune force obligatoire en Europe. Il donne en revanche un vocabulaire et une méthode aux entreprises qui se demandent comment encadrer ces outils, au-delà de ce que le droit impose déjà.
 
 Cet article pose le cadre d'ensemble. Il distingue ce que le droit européen et belge exige d'une entreprise qui déploie des agents d'IA, ce que les référentiels publics proposent sans l'imposer, et les mesures internes qui en découlent. Quatre articles de la série approfondissent un point chacun : le {{< lien "/blog/singapore-agentic-ai-governance-framework" >}}cadre singapourien{{< /lien >}}, l'{{< lien "/blog/ai-agent-identity-authorisation-nist" >}}identité et les autorisations des agents{{< /lien >}}, les {{< lien "/blog/owasp-top-10-agentic-ai-risks" >}}dix risques recensés par l'OWASP{{< /lien >}} et la question de savoir {{< lien "/blog/ai-agent-acts-binding-company-belgian-law" >}}si l'entreprise est engagée par les actes de son agent{{< /lien >}}.
 
-**Ce que l'on appelle un agent, et ce que le droit en dit**
+**L'agent, un système d'IA sans définition propre**
 
 L'IMDA décrit l'agent comme un système qui, à la différence d'une IA générative qui se borne à répondre, peut agir, s'adapter à de nouvelles informations et interagir avec d'autres agents et systèmes pour accomplir une tâche pour le compte d'une personne. Le règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) ne contient pas de définition de l'« agent d'IA ». Un agent est qualifié au regard de la définition du système d'IA de l'article 3, point 1, ici résumée : un système automatisé conçu pour fonctionner à différents niveaux d'autonomie, éventuellement adaptatif après son déploiement, qui déduit des données reçues, pour des objectifs explicites ou implicites, comment produire des sorties (prédictions, contenus, recommandations, décisions) pouvant influencer des environnements physiques ou virtuels. Celui qui l'utilise sous sa propre autorité dans un cadre professionnel est un déployeur (article 3, point 4) ; celui qui le développe ou le fait développer pour le mettre sur le marché ou en service sous son nom est un fournisseur (article 3, point 3).
 
 La qualification conditionne les obligations, et elle peut changer en cours de route : le déployeur qui modifie substantiellement un système à haut risque, ou qui change la destination d'un système jusqu'à le rendre à haut risque, est considéré comme un fournisseur et en assume les obligations (article 25, paragraphe 1).
 
-**Ce qui s'applique déjà dans l'AI Act**
+**AI Act, RGPD, NIS2 : obligations actuelles et reportées**
 
 Pour un déployeur d'agents, l'obligation de maîtrise de l'IA de l'article 4, réécrite par le règlement (UE) 2026/1744 du 8 juillet 2026 (dit « omnibus numérique sur l'IA »), s'applique depuis le 27 juillet 2026 : le déployeur prend des mesures pour favoriser la maîtrise de l'IA de son personnel, sans garantir un niveau précis par individu (voir l'article {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}consacré à ce point{{< /lien >}}). Les interdictions de l'article 5 s'appliquent également, ainsi que les [obligations de transparence de l'article 50](/fr/blog/ai-act-article-50-transparency-obligations/) : le fournisseur d'un système destiné à interagir directement avec des personnes doit le concevoir de manière que celles-ci soient informées qu'elles échangent avec une IA (article 50, paragraphe 1).
 
@@ -32,7 +34,7 @@ Un agent qui trie des courriels, prépare des commandes ou répond à des client
 
 L'AI Act est un règlement, directement applicable. Au 10 décembre 2026, la Belgique n'avait toutefois désigné aucune autorité chargée de le faire respecter (voir [l'article consacré à ce point](/fr/blog/ai-act-belgium-no-supervisory-authority/)). L'absence de contrôle administratif ne supprime pas les obligations, et le non-respect d'une règle peut être invoqué dans un litige civil, dans une mesure qui n'est pas encore éprouvée devant les juridictions belges.
 
-**Ce que proposent les référentiels**
+**IMDA, NIST et OWASP : trois référentiels facultatifs**
 
 Trois référentiels publics servent de repères. Aucun n'a le même statut.
 
@@ -56,7 +58,7 @@ Trois référentiels publics servent de repères. Aucun n'a le même statut.
 
 > Exemple (fictif et simplifié) : une société belge de services met en service, pour un projet de six mois, un agent qui trie les courriels du service juridique. Le projet se termine ; l'agent conserve ses accès à la messagerie. Aucun responsable n'est désigné pour lui et aucun registre ne le recense. Un collaborateur le découvre en voyant partir des réponses automatiques adressées à des clients. L'entreprise ne sait ni qui a autorisé l'agent à répondre, ni à quelles données il a eu accès, ni comment l'arrêter rapidement. Un registre, un responsable nommé, une date de révocation prévue dès la mise en service et des traces de ses actions auraient évité la situation ou permis d'en mesurer les effets.
 
-**En pratique : un socle interne**
+**Registre, périmètre, traces et formation**
 
 Une entreprise qui déploie des agents d'IA peut mettre en place, de manière proportionnée à ses usages, des mesures générales qui se regroupent en quatre volets.
 
@@ -69,10 +71,6 @@ Ce que l'on garde : des traces des actions de l'agent, des outils appelés et de
 Les personnes : une formation des utilisateurs à l'étendue des actions de l'agent, à ses modes de défaillance courants et à ses limites, intégrée à la {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}démarche de maîtrise de l'IA{{< /lien >}} ou à [la charte d'usage de l'IA](/fr/blog/ai-use-policy-company-belgium/), et un plan de continuité qui permet de fonctionner sans l'agent. Lorsque l'agent est utilisé dans un contexte de travail, les règles du droit social belge sur l'information du conseil d'entreprise et sur le contrôle s'appliquent aussi.
 
 Les recours de la victime d'un dommage causé par une IA, après le retrait de la directive sur la responsabilité en matière d'IA, font l'objet d'un article distinct : {{< lien "/blog/ai-liability-directive-withdrawn-victim-remedies" >}}la directive retirée et les recours existants{{< /lien >}}.
-
-**Ce qu'il faut retenir**
-
-Les exigences de contrôle humain et de journalisation des articles 12, 14 et 26 de l'AI Act ne s'appliqueront aux systèmes à haut risque de l'annexe III qu'à partir du 2 décembre 2027, et ne concernent pas un agent qui n'y est pas classé. Registre, périmètre écrit, validation humaine mesurée, traces et capacité de fonctionner sans l'agent peuvent être mis en place dès maintenant, sur la base des référentiels.
 
 Une entreprise qui déploie ou projette de déployer des agents d'IA et souhaite en encadrer l'usage peut [nous contacter](/fr/ai-act-compliance/#contact).
 
