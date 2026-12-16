@@ -25,7 +25,7 @@ L'agent d'IA n'a pas de personnalité juridique. Selon le guide d'application de
 
 > Exemple (fictif et simplifié) : une société belge confie à un agent d'IA le réassort de ses licences logicielles, avec un budget interne de 5 000 euros par commande. Après avoir mal lu un tarif, l'agent commande des licences pour 40 000 euros chez un fournisseur, qui confirme la commande.
 
-Dans la première lecture, la commande est l'offre de la société et le contrat est formé ; la société devrait établir un vice du consentement, or l'article 5.34 écarte l'erreur qui ne concerne que le prix, sauf erreur sur une caractéristique déterminante de l'objet. Dans la deuxième, le plafond de 5 000 euros limite le pouvoir : la commande ne lie pas la société, sauf ratification ou apparence. Payer la facture sans réserve peut valoir ratification tacite.
+Dans la première lecture, la commande est l'offre de la société et le contrat est formé ; la société devrait établir un vice du consentement, or l'article 5.34 écarte l'erreur qui ne concerne que le prix, sauf erreur sur une caractéristique déterminante de l'objet. Dans la deuxième, le plafond de 5 000 euros limite le pouvoir : la commande ne lie pas la société, sauf ratification ou apparence. Payer la facture sans réserve peut valoir ratification tacite. Si la société est engagée, son {{< lien "/blog/ai-agent-supplier-liability-belgium" >}}recours contre le fournisseur de l'agent{{< /lien >}} dépend de leur contrat.
 
 **Le livre 7 dès le 1er septembre 2027**
 

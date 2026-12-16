@@ -25,7 +25,7 @@ An AI agent has no legal personality. According to the guide to enactment of the
 
 > Example (fictional and simplified): a Belgian company entrusts an AI agent with restocking its software licences, with an internal budget of EUR 5,000 per order. Having misread a price list, the agent orders licences worth EUR 40,000 from a supplier, which confirms the order.
 
-On the first reading, the order is the company's offer and the contract is formed; the company would have to establish a defect of consent, yet article 5.34 excludes mistake that concerns only the price, unless it stems from a mistake about a decisive characteristic of the subject matter. On the second, the EUR 5,000 ceiling limits authority: the order does not bind the company unless ratified or unless there is apparent authority. Paying the invoice without reservation may amount to tacit ratification.
+On the first reading, the order is the company's offer and the contract is formed; the company would have to establish a defect of consent, yet article 5.34 excludes mistake that concerns only the price, unless it stems from a mistake about a decisive characteristic of the subject matter. On the second, the EUR 5,000 ceiling limits authority: the order does not bind the company unless ratified or unless there is apparent authority. Paying the invoice without reservation may amount to tacit ratification. If the company is bound, its {{< lien "/blog/ai-agent-supplier-liability-belgium" >}}recourse against the agent's supplier{{< /lien >}} depends on their contract.
 
 **Book 7 from 1 September 2027**
 
