@@ -10,6 +10,9 @@
   {{- if .Params.legacy }}
   <p class="legacy-banner" role="note">{{ i18n "legacy" (dict "Year" .Date.Year) }}</p>
   {{- end }}
+  {{- with .Params.notice }}
+  <p class="notice" role="note">{{ . | markdownify }}</p>
+  {{- end }}
   <div class="post-body">
 {{ .Content }}
   </div>
