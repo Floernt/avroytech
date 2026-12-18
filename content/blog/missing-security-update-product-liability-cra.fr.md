@@ -3,13 +3,14 @@ title: "Mise à jour de sécurité manquante : la responsabilité du fabricant a
 date: 2027-04-22T00:00:00+02:00
 author: "Avroy Tech"
 description: "Le fabricant qui peut mettre à jour son produit répond du défaut dû à l'absence de correctif de sécurité. Ce que prévoient la directive 2024/2853 et le CRA."
+notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/missing-security-update-product-liability-cra-cover.fr.png"
 ---
 Pour un produit mis sur le marché à partir du 9 décembre 2026, le fabricant qui garde la capacité de le mettre à jour ne peut pas se retrancher derrière la date de la vente lorsqu'un correctif de sécurité fait défaut.
 
 Pour un produit mis sur le marché ou mis en service à partir du 9 décembre 2026, [le fabricant ne peut plus échapper à sa responsabilité](/fr/it-disputes/) en démontrant que le défaut est apparu après la vente lorsque ce défaut tient à l'absence d'une mise à jour logicielle nécessaire au maintien de la sécurité. La règle vient de la **directive (UE) 2024/2853** du 23 octobre 2024 (articles 2, paragraphe 1, et 11, paragraphe 2, c)). Elle rejoint l'obligation de corriger les vulnérabilités que le règlement (UE) 2024/2847 sur la cyberrésilience, le *Cyber Resilience Act* (CRA), imposera à partir du 11 décembre 2027.
 
-En Belgique, le texte adopté en commission (DOC 56 1784/006) reprend la règle à l'article 6.49, § 2, 3°, du Code civil, avec effet au 9 décembre 2026 ; au 10 décembre 2026, la loi n'était pas publiée au Moniteur belge, et le texte publié fera foi. Le régime d'ensemble est présenté dans [l'article sur la responsabilité du fait des logiciels et de l'IA](/fr/blog/product-liability-software-ai-belgium/).
+En Belgique, le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007) reprend la règle au futur article 6.49, § 2, 3°, du Code civil, avec effet au 9 décembre 2026 ; au 18 décembre 2026, la loi n'était pas encore publiée au Moniteur belge, et le texte publié fera foi. Le régime d'ensemble est présenté dans [l'article sur la responsabilité du fait des logiciels et de l'IA](/fr/blog/product-liability-software-ai-belgium/).
 
 **Le contrôle du fabricant après la vente**
 
@@ -44,4 +45,4 @@ Quelques mesures réduisent l'exposition :
 
 Un fabricant ou un éditeur de produits numériques peut nous contacter pour mesurer son exposition.
 
-*Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, articles 2, 4, 7, 11 et 17 et considérant 51, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; règlement (UE) 2024/2847 du 23 octobre 2024, articles 13, 69 et 71 et annexe I ; Chambre des représentants, DOC 56 1784/006 (texte adopté en commission).*
+*Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, articles 2, 4, 7, 11 et 17 et considérant 51, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; règlement (UE) 2024/2847 du 23 octobre 2024, articles 13, 69 et 71 et annexe I ; Chambre des représentants, DOC 56 1784/006 (texte adopté en commission) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026).*

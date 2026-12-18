@@ -3,13 +3,14 @@ title: "Article 877/1 of the Judicial Code: compelled disclosure of evidence and
 date: 2027-04-15T00:00:00+02:00
 author: "Avroy Tech"
 description: "Defective products: draft Article 877/1 of the Belgian Judicial Code will let courts order the disclosure of technical evidence, protecting trade secrets."
+notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/judicial-code-877-1-evidence-disclosure-trade-secrets-cover.png"
 ---
 Once the law is published, Article 877/1 of the Judicial Code will allow the court to order disclosure of technical evidence in disputes over defective products placed on the market since 9 December 2026, and a refusal to disclose will lead to a presumption of defect.
 
-The bill transposing Directive (EU) 2024/2853 on liability for defective products was adopted at second reading by the Justice Committee of the Belgian Chamber of Representatives; the adopted text was published on 2 December 2026 (DOC 56 1784/006). Alongside the rewriting of Articles 6.41 et seq. of the Civil Code, the text inserts into the Judicial Code an **Article 877/1** on the [disclosure of evidence](/it-disputes/). It may require a manufacturer of software, connected devices or AI systems to open its technical documentation to the injured person suing it.
+The bill transposing Directive (EU) 2024/2853 on liability for defective products was adopted at second reading by the Justice Committee of the Belgian Chamber of Representatives on 25 November 2026 (DOC 56 1784/006), then passed by the Chamber in plenary on 15 December 2026 (DOC 56 1784/007). Alongside the rewriting of Articles 6.41 et seq. of the Civil Code, the text inserts into the Judicial Code an **Article 877/1** on the [disclosure of evidence](/it-disputes/). It may require a manufacturer of software, connected devices or AI systems to open its technical documentation to the injured person suing it.
 
-As at 10 December 2026, the text adopted in committee was awaiting its vote in plenary session. Article 877/1 enters into force on the day the law is published in the Belgian Official Gazette (Moniteur belge); the published version will be authoritative.
+As at 18 December 2026, the law had not yet been published in the Belgian Official Gazette (Moniteur belge). Article 877/1 will enter into force on the day of that publication; the published version will be authoritative.
 
 **The limits of Articles 877 to 882**
 
@@ -47,4 +48,4 @@ See also [the new product liability regime](/blog/product-liability-software-ai-
 
 A manufacturer preparing its technical documentation for a disclosure request can contact us.
 
-*Source: Belgian Chamber of Representatives, DOC 56 1784/001 (bill and explanatory memorandum, 16 October 2026), 1784/004 (amendments) and 1784/006 (text adopted at second reading by the Justice Committee, 2 December 2026); Directive (EU) 2024/2853 of 23 October 2024, Article 9 and recitals 42 and 43.*
+*Source: Belgian Chamber of Representatives, DOC 56 1784/001 (bill and explanatory memorandum, 16 October 2026), 1784/004 (amendments), 1784/006 (text adopted at second reading by the Justice Committee, 2 December 2026) and 1784/007 (text adopted in plenary, 15 December 2026); Directive (EU) 2024/2853 of 23 October 2024, Article 9 and recitals 42 and 43.*

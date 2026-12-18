@@ -3,6 +3,7 @@ title: "Without an AI liability directive: what remedies for the victim?"
 date: 2027-03-11T00:00:00+01:00
 author: "Avroy Tech"
 description: "The proposed AI liability directive was withdrawn in 2025. The remedies available under Belgian law to a person harmed by an AI system, and their limits."
+notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.png"
 ---
 Directive (EU) 2024/2853 on defective products applies to products placed on the market from 9 December 2026, but only to natural persons and for certain types of damage. Outside that regime, the victim brings a fault-based claim (Article 6.5 of the Civil Code), or relies on the contract or the GDPR.
@@ -17,7 +18,7 @@ As at 10 December 2026, no new proposal had been presented: there is no European
 
 This regime is limited to natural persons (Article 5) and covers only death and personal injury, including medically recognised psychological harm; damage to property, except in particular the product itself and property used exclusively for professional purposes; and the destruction or corruption of non-professional data (Article 6).
 
-In Belgium, as at 10 December 2026, the transposing bill (DOC 56 1784) had been adopted by the Justice Committee and was awaiting a plenary vote. The text adopted in committee gives its substantive rules effect from 9 December 2026 and inserts an Article 877/1 into the Judicial Code on the disclosure of evidence (see [the article on this regime](/blog/product-liability-software-ai-belgium/)); the law as published will be authoritative.
+In Belgium, the transposing bill was passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007); as at 18 December 2026, it had not yet been published in the Belgian Official Gazette. The text as passed gives its substantive rules effect from 9 December 2026 and inserts an Article 877/1 into the Judicial Code on the disclosure of evidence (see [the article on this regime](/blog/product-liability-software-ai-belgium/)); the law as published will be authoritative.
 
 **Fault and custody of tangible objects**
 
@@ -43,4 +44,4 @@ Documenting testing, updates and human oversight serves both compliance and the 
 
 A person or business that has suffered damage caused by an AI tool can contact us to choose the basis for its action.
 
-*Sources: OJ C/2025/5423 of 6 October 2025; COM(2022) 496; COM(2025) 45, Annex IV; Directive (EU) 2024/2853, Articles 2, 5, 6, 9, 10 and 15, and corrigendum, OJ L 2026/90364 of 7 May 2026; Belgian Chamber, DOC 56 1784/004 and 1784/006; Belgian Civil Code, Articles 6.5, 6.6, 6.16, 8.4 and 8.6; Belgian Judicial Code, Article 877; GDPR, Article 82; Regulation (EU) 2024/1689, Articles 50, 85, 86 and 113; Regulation (EU) 2026/1744.*
+*Sources: OJ C/2025/5423 of 6 October 2025; COM(2022) 496; COM(2025) 45, Annex IV; Directive (EU) 2024/2853, Articles 2, 5, 6, 9, 10 and 15, and corrigendum, OJ L 2026/90364 of 7 May 2026; Belgian Chamber, DOC 56 1784/004, 1784/006 and 1784/007; Belgian Civil Code, Articles 6.5, 6.6, 6.16, 8.4 and 8.6; Belgian Judicial Code, Article 877; GDPR, Article 82; Regulation (EU) 2024/1689, Articles 50, 85, 86 and 113; Regulation (EU) 2026/1744.*

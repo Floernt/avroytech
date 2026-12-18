@@ -3,13 +3,14 @@ title: "A missing security update: the manufacturer's liability after the sale"
 date: 2027-04-22T00:00:00+02:00
 author: "Avroy Tech"
 description: "A manufacturer that can update its product is liable for a defect caused by a missing security fix. What Directive (EU) 2024/2853 and the CRA provide."
+notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/missing-security-update-product-liability-cra-cover.png"
 ---
 For a product placed on the market on or after 9 December 2026, a manufacturer that retains the ability to update it cannot rely on the date of sale when a security fix is missing.
 
 For a product placed on the market or put into service on or after 9 December 2026, [the manufacturer can no longer escape liability](/it-disputes/) by showing that the defect arose after the sale where that defect is due to the lack of a software update necessary to maintain safety. The rule comes from **Directive (EU) 2024/2853** of 23 October 2024 (Articles 2(1) and 11(2)(c)). It meets the obligation to remedy vulnerabilities that Regulation (EU) 2024/2847 on cyber resilience, the Cyber Resilience Act (CRA), will impose from 11 December 2027.
 
-In Belgium, the text adopted in committee (DOC 56 1784/006) takes up the rule in Article 6.49(2), 3°, of the Civil Code, with effect from 9 December 2026; as at 10 December 2026, the law had not been published in the Belgian Official Gazette, and the published text will be authoritative. The overall regime is described in [the article on liability for software and AI](/blog/product-liability-software-ai-belgium/).
+In Belgium, the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007) takes up the rule in future Article 6.49(2), 3°, of the Civil Code, with effect from 9 December 2026; as at 18 December 2026, the law had not yet been published in the Belgian Official Gazette, and the published text will be authoritative. The overall regime is described in [the article on liability for software and AI](/blog/product-liability-software-ai-belgium/).
 
 **The manufacturer's control after the sale**
 
@@ -44,4 +45,4 @@ A few measures reduce exposure:
 
 A manufacturer or publisher of digital products can contact us to assess its exposure.
 
-*Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Articles 2, 4, 7, 11 and 17 and recital 51, and corrigendum, OJ L 2026/90364 of 7 May 2026; Regulation (EU) 2024/2847 of 23 October 2024, Articles 13, 69 and 71 and Annex I; Belgian Chamber of Representatives, DOC 56 1784/006 (text adopted in committee).*
+*Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Articles 2, 4, 7, 11 and 17 and recital 51, and corrigendum, OJ L 2026/90364 of 7 May 2026; Regulation (EU) 2024/2847 of 23 October 2024, Articles 13, 69 and 71 and Annex I; Belgian Chamber of Representatives, DOC 56 1784/006 (text adopted in committee) and 1784/007 (text adopted in plenary, 15 December 2026).*

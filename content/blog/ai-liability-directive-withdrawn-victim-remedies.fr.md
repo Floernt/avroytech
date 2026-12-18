@@ -3,6 +3,7 @@ title: "Sans directive sur la responsabilité en matière d'IA : quelles voies p
 date: 2027-03-11T00:00:00+01:00
 author: "Avroy Tech"
 description: "La proposition de directive sur la responsabilité en matière d'IA a été retirée en 2025. Les recours d'une victime d'un dommage causé par une IA en droit belge."
+notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.fr.png"
 ---
 La directive (UE) 2024/2853 sur les produits défectueux s'applique aux produits mis sur le marché à partir du 9 décembre 2026, mais seulement aux personnes physiques et pour certains dommages. Hors de ce régime, la victime agit pour faute (article 6.5 du Code civil), sur le contrat ou sur le RGPD.
@@ -17,7 +18,7 @@ La **directive (UE) 2024/2853** du 23 octobre 2024 range les logiciels, y compri
 
 Ce régime est réservé aux personnes physiques (article 5) et ne couvre que la mort et les lésions corporelles, y compris psychologiques médicalement reconnues, les dommages aux biens, à l'exception notamment du produit lui-même et des biens à usage exclusivement professionnel, et la destruction ou la corruption de données non professionnelles (article 6).
 
-En Belgique, au 10 décembre 2026, le projet de loi de transposition (DOC 56 1784) avait été adopté par la commission de la Justice et attendait le vote en séance plénière. Le texte adopté en commission fait produire ses règles de fond au 9 décembre 2026 et insère un article 877/1 dans le Code judiciaire pour la divulgation des preuves (voir [l'article consacré à ce régime](/fr/blog/product-liability-software-ai-belgium/)) ; la loi publiée fera foi.
+En Belgique, le projet de loi de transposition a été adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007) ; au 18 décembre 2026, il n'était pas encore publié au Moniteur belge. Le texte voté fait produire ses règles de fond au 9 décembre 2026 et insère un article 877/1 dans le Code judiciaire pour la divulgation des preuves (voir [l'article consacré à ce régime](/fr/blog/product-liability-software-ai-belgium/)) ; la loi publiée fera foi.
 
 **Faute et garde de la chose corporelle**
 
@@ -43,4 +44,4 @@ Documenter les tests, les mises à jour et le contrôle humain sert à la fois l
 
 Une personne ou une entreprise qui a subi un dommage causé par un outil d'IA peut nous contacter pour choisir le fondement de son action.
 
-*Sources : JO C/2025/5423 du 6 octobre 2025 ; COM(2022) 496 ; COM(2025) 45, annexe IV ; directive (UE) 2024/2853, articles 2, 5, 6, 9, 10 et 15, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; Chambre, DOC 56 1784/004 et 1784/006 ; Code civil, articles 6.5, 6.6, 6.16, 8.4 et 8.6 ; Code judiciaire, article 877 ; RGPD, article 82 ; règlement (UE) 2024/1689, articles 50, 85, 86 et 113 ; règlement (UE) 2026/1744.*
+*Sources : JO C/2025/5423 du 6 octobre 2025 ; COM(2022) 496 ; COM(2025) 45, annexe IV ; directive (UE) 2024/2853, articles 2, 5, 6, 9, 10 et 15, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; Chambre, DOC 56 1784/004, 1784/006 et 1784/007 ; Code civil, articles 6.5, 6.6, 6.16, 8.4 et 8.6 ; Code judiciaire, article 877 ; RGPD, article 82 ; règlement (UE) 2024/1689, articles 50, 85, 86 et 113 ; règlement (UE) 2026/1744.*

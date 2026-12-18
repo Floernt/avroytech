@@ -3,6 +3,7 @@ title: "Logiciel libre et responsabilité du fait des produits : l'exclusion et 
 date: 2027-03-30T00:00:00+02:00
 author: "Avroy Tech"
 description: "Le logiciel libre fourni hors activité commerciale échappe à la responsabilité du fait des produits. Portée de l'exclusion, et qui répond en cas d'intégration."
+notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/open-source-software-product-liability-exclusion-cover.fr.png"
 ---
 Lorsqu'un logiciel libre est intégré dans un produit vendu, c'est le fabricant de ce produit qui répond de ses défauts envers la victime. L'exclusion des logiciels libres ne protège que le développeur qui agit hors de toute activité commerciale.
@@ -11,7 +12,7 @@ Depuis le 9 décembre 2026, un logiciel est un produit au sens de la responsabil
 
 **« Activité commerciale » ou « activité économique »**
 
-En Belgique, le projet de loi de transposition (DOC 56 1784) réécrit les articles 6.41 et suivants du Code civil. Le nouvel article 6.42, § 2, 4°, range parmi les produits « les logiciels s'ils ne sont pas des logiciels libres et ouverts développés ou fournis en dehors d'une activité économique ». Le texte a été adopté en commission de la Justice le 2 décembre 2026 (DOC 56 1784/006) et ses règles de fond produisent leurs effets au 9 décembre 2026 (article 20). Au 10 décembre 2026, il n'était pas encore publié au Moniteur belge : la loi publiée fera foi. Le régime d'ensemble est présenté dans [l'article consacré à la responsabilité du fait des logiciels et de l'IA](/fr/blog/product-liability-software-ai-belgium/).
+En Belgique, le projet de loi de transposition (DOC 56 1784) réécrit les articles 6.41 et suivants du Code civil. Le futur article 6.42, § 2, 4°, range parmi les produits « les logiciels s'ils ne sont pas des logiciels libres et ouverts développés ou fournis en dehors d'une activité économique ». Le texte a été adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007) et ses règles de fond produiront leurs effets au 9 décembre 2026 (article 20). Au 18 décembre 2026, il n'était pas encore publié au Moniteur belge : la loi publiée fera foi. Le régime d'ensemble est présenté dans [l'article consacré à la responsabilité du fait des logiciels et de l'IA](/fr/blog/product-liability-software-ai-belgium/).
 
 Le texte belge dit « activité économique » là où la directive dit « activité commerciale ». La directive étant d'harmonisation maximale (article 3), le juge belge devra lire la notion conformément au texte européen.
 
@@ -41,4 +42,4 @@ L'éditeur qui publie lui-même du logiciel libre a intérêt à distinguer ce q
 
 Une entreprise qui intègre un logiciel libre dans son produit, ou qui publie elle-même du logiciel libre, peut nous contacter.
 
-*Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, articles 2, 3 et 4 et considérants 14 et 15 ; Chambre des représentants, DOC 56 1784/001 (projet de loi) et 1784/006 (texte adopté en commission, 2 décembre 2026) ; règlement (UE) 2024/2847 du 23 octobre 2024, articles 3, 13, 24 et 71.*
+*Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, articles 2, 3 et 4 et considérants 14 et 15 ; Chambre des représentants, DOC 56 1784/001 (projet de loi), 1784/006 (texte adopté en commission, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026) ; règlement (UE) 2024/2847 du 23 octobre 2024, articles 3, 13, 24 et 71.*
