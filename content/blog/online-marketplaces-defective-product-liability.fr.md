@@ -3,11 +3,12 @@ title: "Places de marché en ligne : quand la plateforme répond du produit déf
 date: 2027-04-06T00:00:00+02:00
 author: "Avroy Tech"
 description: "Une place de marché peut répondre d'un produit défectueux vendu par un tiers. Les trois conditions du nouveau régime, et le délai d'un mois pour y échapper."
+notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/online-marketplaces-defective-product-liability-cover.fr.png"
 ---
 Depuis le 9 décembre 2026, une place de marché en ligne peut répondre d'un produit défectueux vendu par un tiers lorsqu'elle laisse croire qu'elle le fournit elle-même et ne désigne pas un responsable dans le mois de la demande de la victime.
 
-Pour les produits mis sur le marché depuis le 9 décembre 2026, la **directive (UE) 2024/2853** du 23 octobre 2024 sur {{< lien "/blog/product-liability-software-ai-belgium" >}}la responsabilité du fait des produits défectueux{{< /lien >}} ajoute un nouveau responsable possible : la plateforme en ligne qui permet aux consommateurs d'acheter auprès de professionnels (article 8, paragraphe 4). En Belgique, le projet de loi de transposition adopté en commission de la Justice le 2 décembre 2026 (DOC 56 1784/006) reprend la règle au nouvel article 6.47, § 3, 2°, du Code civil, avec effet au 9 décembre 2026 (article 20). Au 10 décembre 2026, le texte n'était pas encore publié au Moniteur belge : la loi publiée fera foi.
+Pour les produits mis sur le marché depuis le 9 décembre 2026, la **directive (UE) 2024/2853** du 23 octobre 2024 sur {{< lien "/blog/product-liability-software-ai-belgium" >}}la responsabilité du fait des produits défectueux{{< /lien >}} ajoute un nouveau responsable possible : la plateforme en ligne qui permet aux consommateurs d'acheter auprès de professionnels (article 8, paragraphe 4). En Belgique, le projet de loi de transposition adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007) reprend la règle au futur article 6.47, § 3, 2°, du Code civil, avec effet au 9 décembre 2026 (article 20). Au 18 décembre 2026, le texte n'était pas encore publié au Moniteur belge : la loi publiée fera foi.
 
 **La plateforme, opérateur économique par exception**
 
@@ -39,4 +40,4 @@ Une place de marché a intérêt à vérifier comment ses pages présentent le v
 
 Pour revoir la présentation des vendeurs tiers sur vos pages et le traitement des demandes d'identification, contactez-nous.
 
-*Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, article 8 et considérant 38 ; Chambre des représentants, DOC 56 1784/001 (projet de loi) et 1784/006 (texte adopté en commission, 2 décembre 2026) ; règlement (UE) 2022/2065 du 19 octobre 2022 (DSA), articles 6, 29 et 30.*
+*Source : directive (UE) 2024/2853 du 23 octobre 2024, JO L du 18 novembre 2024, article 8 et considérant 38 ; Chambre des représentants, DOC 56 1784/001 (projet de loi), 1784/006 (texte adopté en commission, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026) ; règlement (UE) 2022/2065 du 19 octobre 2022 (DSA), articles 6, 29 et 30.*

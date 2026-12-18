@@ -3,13 +3,14 @@ title: "Article 877/1 du Code judiciaire : la production forcée de preuves face
 date: 2027-04-15T00:00:00+02:00
 author: "Avroy Tech"
 description: "Produits défectueux : l'article 877/1 en projet du Code judiciaire permettra au juge d'ordonner la production de preuves, en protégeant le secret d'affaires."
+notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/judicial-code-877-1-evidence-disclosure-trade-secrets-cover.fr.png"
 ---
 Dès la publication de la loi, l'article 877/1 du Code judiciaire permettra au juge d'ordonner la production de preuves techniques dans les litiges relatifs aux produits défectueux mis sur le marché depuis le 9 décembre 2026, et un refus de produire fera présumer le défaut.
 
-Le projet de loi qui transpose la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux a été adopté en deuxième lecture par la commission de la Justice de la Chambre ; le texte adopté a été publié le 2 décembre 2026 (DOC 56 1784/006). Outre la réécriture des articles 6.41 et suivants du Code civil, il insère dans le Code judiciaire un **article 877/1**, consacré à la [production d'éléments de preuve](/fr/it-disputes/). Cette disposition peut obliger un fabricant de logiciels, d'objets connectés ou de systèmes d'IA à ouvrir sa documentation technique à la victime qui l'attaque.
+Le projet de loi qui transpose la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux a été adopté en deuxième lecture par la commission de la Justice de la Chambre le 25 novembre 2026 (DOC 56 1784/006), puis par la Chambre en séance plénière le 15 décembre 2026 (DOC 56 1784/007). Outre la réécriture des articles 6.41 et suivants du Code civil, il insère dans le Code judiciaire un **article 877/1**, consacré à la [production d'éléments de preuve](/fr/it-disputes/). Cette disposition peut obliger un fabricant de logiciels, d'objets connectés ou de systèmes d'IA à ouvrir sa documentation technique à la victime qui l'attaque.
 
-Au 10 décembre 2026, le texte adopté en commission attendait son vote en séance plénière. L'article 877/1 entre en vigueur le jour de la publication de la loi au Moniteur belge ; la version publiée fera foi.
+Au 18 décembre 2026, la loi n'était pas encore publiée au Moniteur belge. L'article 877/1 entrera en vigueur le jour de cette publication ; la version publiée fera foi.
 
 **Les limites des articles 877 à 882**
 
@@ -47,4 +48,4 @@ Voir aussi [le nouveau régime de responsabilité du fait des produits](/fr/blog
 
 Un fabricant qui prépare sa documentation technique à une demande de production peut nous contacter.
 
-*Source : Chambre des représentants, DOC 56 1784/001 (projet de loi et exposé des motifs, 16 octobre 2026), 1784/004 (amendements) et 1784/006 (texte adopté en deuxième lecture par la commission de la Justice, 2 décembre 2026) ; directive (UE) 2024/2853 du 23 octobre 2024, article 9 et considérants 42 et 43.*
+*Source : Chambre des représentants, DOC 56 1784/001 (projet de loi et exposé des motifs, 16 octobre 2026), 1784/004 (amendements), 1784/006 (texte adopté en deuxième lecture par la commission de la Justice, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026) ; directive (UE) 2024/2853 du 23 octobre 2024, article 9 et considérants 42 et 43.*

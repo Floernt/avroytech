@@ -3,6 +3,7 @@ title: "Open-source software and product liability: the exclusion and its limits
 date: 2027-03-30T00:00:00+02:00
 author: "Avroy Tech"
 description: "Open-source software supplied outside a commercial activity escapes product liability. What the exclusion covers, and who is liable once it is integrated."
+notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/open-source-software-product-liability-exclusion-cover.png"
 ---
 Where open-source software is integrated into a product that is sold, the manufacturer of that product is liable to the injured person for its defects. The exclusion for open-source software only protects the developer acting outside any commercial activity.
@@ -11,7 +12,7 @@ Since 9 December 2026, software has been a product for the purposes of liability
 
 **"Commercial activity" or "economic activity"**
 
-In Belgium, the transposition bill (DOC 56 1784) rewrites Articles 6.41 et seq. of the Civil Code. New Article 6.42(2)(4°) lists among products "software, unless it is free and open-source software developed or supplied outside an economic activity". The text was adopted by the Justice Committee on 2 December 2026 (DOC 56 1784/006) and its substantive rules take effect on 9 December 2026 (Article 20). As at 10 December 2026, it had not yet been published in the Belgian Official Gazette: the published law will be authoritative. The overall regime is covered in [the article on liability for software and AI](/blog/product-liability-software-ai-belgium/).
+In Belgium, the transposition bill (DOC 56 1784) rewrites Articles 6.41 et seq. of the Civil Code. Future Article 6.42(2)(4°) lists among products "software, unless it is free and open-source software developed or supplied outside an economic activity". The text was passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007) and its substantive rules will take effect on 9 December 2026 (Article 20). As at 18 December 2026, it had not yet been published in the Belgian Official Gazette: the published law will be authoritative. The overall regime is covered in [the article on liability for software and AI](/blog/product-liability-software-ai-belgium/).
 
 The Belgian text says "economic activity" where the French version of the directive says "commercial activity". Since the directive is a maximum harmonisation measure (Article 3), a Belgian court will have to read the concept in line with the EU text.
 
@@ -41,4 +42,4 @@ A publisher that itself releases open-source software should distinguish what it
 
 A business that integrates open-source software into its product, or publishes open-source software itself, can contact us.
 
-*Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Articles 2, 3 and 4 and recitals 14 and 15; Belgian Chamber of Representatives, DOC 56 1784/001 (bill) and 1784/006 (text adopted in committee, 2 December 2026); Regulation (EU) 2024/2847 of 23 October 2024, Articles 3, 13, 24 and 71.*
+*Source: Directive (EU) 2024/2853 of 23 October 2024, OJ L of 18 November 2024, Articles 2, 3 and 4 and recitals 14 and 15; Belgian Chamber of Representatives, DOC 56 1784/001 (bill), 1784/006 (text adopted in committee, 2 December 2026) and 1784/007 (text adopted in plenary, 15 December 2026); Regulation (EU) 2024/2847 of 23 October 2024, Articles 3, 13, 24 and 71.*

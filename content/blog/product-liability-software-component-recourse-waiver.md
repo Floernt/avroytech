@@ -3,13 +3,14 @@ title: "Defective software component: the clause waiving recourse between manufa
 date: 2027-03-18T00:00:00+01:00
 author: "Avroy Tech"
 description: "Waiving recourse against the publisher of defective software: the law gives effect to the clause if the publisher is a small enterprise. Conditions and limits."
+notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/product-liability-software-component-recourse-waiver-cover.png"
 ---
 The waiver of recourse has a certain legal effect only if the publisher of the software component was a micro or small enterprise when the component was placed on the market and if the waiver was agreed by contract. Towards the injured person, the manufacturer of the product is liable for everything.
 
 Directive (EU) 2024/2853 on liability for defective products covers products, software included, placed on the market or put into service from 9 December 2026. Under its Article 12(2), a manufacturer that integrates a software component made by a micro or small enterprise may waive its right of recourse against that enterprise.
 
-The Belgian transposing bill takes over this rule in the new Article 6.48(2) of the Civil Code. As at 10 December 2026, the text had been adopted by the Justice Committee (DOC 56 1784/006) but not published in the Belgian Official Gazette (Moniteur belge); its substantive rules take effect on 9 December 2026. The references below are to that text; the law as published will prevail.
+The Belgian transposing bill takes over this rule in future Article 6.48(2) of the Civil Code. The text was passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007); as at 18 December 2026, it had not yet been published in the Belgian Official Gazette (Moniteur belge). Its substantive rules will take effect on 9 December 2026. The references below are to that text; the law as published will prevail.
 
 **Two persons liable for the same damage**
 
@@ -46,4 +47,4 @@ For the manufacturer, the clause means bearing the software risk towards injured
 
 A manufacturer that integrates software into its product, or a publisher that supplies a software component, can contact us.
 
-*Source: Directive (EU) 2024/2853 of 23 October 2024, Articles 12, 14 and 15 and recital 54; Commission Recommendation 2003/361/EC of 6 May 2003, Annex, Article 2; Belgian Chamber of Representatives, DOC 56 1784/001 (bill, 16 October 2026) and 1784/006 (text adopted in committee, 2 December 2026), Article 11 (Article 6.48 of the Civil Code); Civil Code, Article 5.89; Code of Economic Law, Articles VI.91/3 and VI.91/5.*
+*Source: Directive (EU) 2024/2853 of 23 October 2024, Articles 12, 14 and 15 and recital 54; Commission Recommendation 2003/361/EC of 6 May 2003, Annex, Article 2; Belgian Chamber of Representatives, DOC 56 1784/001 (bill, 16 October 2026), 1784/006 (text adopted in committee, 2 December 2026) and 1784/007 (text adopted in plenary, 15 December 2026), Article 11 (Article 6.48 of the Civil Code); Civil Code, Article 5.89; Code of Economic Law, Articles VI.91/3 and VI.91/5.*
