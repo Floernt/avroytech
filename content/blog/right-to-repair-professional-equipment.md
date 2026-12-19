@@ -2,7 +2,6 @@
 title: "Right to repair for professional equipment: the buyer's remedies against the manufacturer"
 date: 2027-01-06T00:00:00+01:00
 author: "Avroy Tech"
-draft: true
 seoTitle: "Right to repair for professional equipment in the EU"
 description: "Right to repair professional equipment: outside Directive 2024/1799, the buyer relies on its contract, software copyright exceptions and the Data Act."
 image: "/assets/img/blog/right-to-repair-professional-equipment-cover.png"

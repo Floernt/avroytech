@@ -2,7 +2,6 @@
 title: "Droit à la réparation des équipements professionnels : les recours de l'acheteur face au fabricant"
 date: 2027-01-06T00:00:00+01:00
 author: "Avroy Tech"
-draft: true
 seoTitle: "Droit à la réparation des équipements professionnels"
 description: "Droit à la réparation d'un équipement professionnel : hors directive 2024/1799, l'acheteur s'appuie sur son contrat, le droit du logiciel et le Data Act."
 image: "/assets/img/blog/right-to-repair-professional-equipment-cover.fr.png"
