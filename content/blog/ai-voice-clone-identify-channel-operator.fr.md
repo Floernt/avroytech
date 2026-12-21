@@ -37,8 +37,8 @@ Enfin, depuis le 2 août 2026, l'article 50, paragraphe 4, du règlement (UE) 20
 
 **Constat, notification et données à demander**
 
-Conserver la preuve avant tout : captures, liens, dates, et idéalement un constat d'huissier de justice. Signaler le contenu par le mécanisme de notification de l'article 16 du DSA. Si l'auteur reste inconnu, cibler la demande d'identification sur les données utiles (identité déclarée, adresse électronique, téléphone) avant les adresses IP, et anticiper que les frais de cette étape préalable peuvent rester à charge du demandeur.
+Conserver la preuve avant tout : captures, liens, dates, et idéalement un constat d'huissier de justice. Signaler le contenu par le mécanisme de notification de l'article 16 du DSA. Si la plateforme refuse de le retirer, ce refus peut être contesté par sa procédure interne de réclamation (article 20) ou devant un {{< lien "/blog/dsa-out-of-court-dispute-settlement-belgium" >}}organe de règlement extrajudiciaire certifié{{< /lien >}} (article 21), gratuitement ou pour une somme symbolique. Si l'auteur reste inconnu, cibler la demande d'identification sur les données utiles (identité déclarée, adresse électronique, téléphone) avant les adresses IP, et anticiper que les frais de cette étape préalable peuvent rester à charge du demandeur.
 
 Une personne dont la voix ou l'image circule sans autorisation dans des contenus générés par IA peut nous écrire pour préparer la demande d'identification.
 
-*Source : tribunal judiciaire de Paris, ordonnance de référé du 2 juillet 2026, RG n° 26/53258 ; règlement (UE) 2022/2065, articles 10 et 16 ; règlement (UE) 2024/1689, article 50, paragraphe 4 ; Code judiciaire, articles 584 et 877 ; Code de droit économique, articles XI.174 et XI.205.*
+*Source : tribunal judiciaire de Paris, ordonnance de référé du 2 juillet 2026, RG n° 26/53258 ; règlement (UE) 2022/2065, articles 10, 16, 20 et 21 ; règlement (UE) 2024/1689, article 50, paragraphe 4 ; Code judiciaire, articles 584 et 877 ; Code de droit économique, articles XI.174 et XI.205.*
