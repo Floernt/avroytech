@@ -37,8 +37,8 @@ Finally, since 2 August 2026, Article 50(4) of Regulation (EU) 2024/1689 (the AI
 
 **Evidence, notice and data to request**
 
-Preserve the evidence first: screenshots, links, dates and, ideally, a bailiff's report. Report the content through the notice mechanism of Article 16 of the DSA. If the author remains unknown, target the identification request at the useful data (declared identity, email address, telephone) before IP addresses, and expect that the costs of this preliminary step may stay with the applicant.
+Preserve the evidence first: screenshots, links, dates and, ideally, a bailiff's report. Report the content through the notice mechanism of Article 16 of the DSA. If the platform refuses to remove it, that refusal can be challenged through its internal complaint-handling system (Article 20) or before a {{< lien "/blog/dsa-out-of-court-dispute-settlement-belgium" >}}certified out-of-court dispute settlement body{{< /lien >}} (Article 21), free of charge or for a nominal fee. If the author remains unknown, target the identification request at the useful data (declared identity, email address, telephone) before IP addresses, and expect that the costs of this preliminary step may stay with the applicant.
 
 A person whose voice or image circulates without permission in AI-generated content can write to us to prepare the identification request.
 
-*Source: Paris Judicial Court, interim order of 2 July 2026, RG No 26/53258; Regulation (EU) 2022/2065, Articles 10 and 16; Regulation (EU) 2024/1689, Article 50(4); Judicial Code, Articles 584 and 877; Code of Economic Law, Articles XI.174 and XI.205.*
+*Source: Paris Judicial Court, interim order of 2 July 2026, RG No 26/53258; Regulation (EU) 2022/2065, Articles 10, 16, 20 and 21; Regulation (EU) 2024/1689, Article 50(4); Judicial Code, Articles 584 and 877; Code of Economic Law, Articles XI.174 and XI.205.*
