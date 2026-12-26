@@ -1,0 +1,89 @@
+{{ define "main" }}
+{{- $lang := site.Language.Lang }}
+{{- $d := site.Data.lettres }}
+{{- $t := index $d $lang }}
+{{- $ui := $t.ui }}
+<section class="section white no-print">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    <noscript><p class="notice">{{ $ui.sans_js }}</p></noscript>
+  </div>
+</section>
+
+<section class="section light lettres-section">
+  <div class="wrap lettres" id="lettres" hidden>
+    <div class="lettres-saisie contact-form no-print">
+      <label>{{ $ui.type }}<select id="l-type">
+        {{- range $d.types }}<option value="{{ . }}">{{ (index $t.lettres .).label }}</option>{{ end -}}
+      </select></label>
+      <label>{{ $ui.organisation }}<select id="l-organisation">
+        {{- range $d.organisations }}<option value="{{ .id }}">{{ index .nom $lang }}</option>{{ end -}}
+        <option value="autre">{{ $ui.autre }}</option>
+      </select></label>
+      <div id="l-autre" class="lettres-groupe" hidden>
+        <label>{{ $ui.autre_nom }}<input type="text" id="l-autre-nom"></label>
+        <label>{{ $ui.autre_courriel }}<input type="email" id="l-autre-courriel"></label>
+      </div>
+      <label>{{ $ui.prenom }}<input type="text" id="l-prenom" autocomplete="given-name"></label>
+      <label>{{ $ui.nom }}<input type="text" id="l-nom" autocomplete="family-name"></label>
+      <label>{{ $ui.adresse }}<textarea id="l-adresse" rows="3" autocomplete="street-address"></textarea></label>
+      <label>{{ $ui.courriel }}<input type="email" id="l-courriel" autocomplete="email"></label>
+      <label>{{ $ui.telephone }}<input type="tel" id="l-telephone" autocomplete="tel"></label>
+      <label>{{ $ui.date_connaissance }}<input type="date" id="l-date_connaissance"></label>
+      <fieldset class="lettres-donnees">
+        <legend>{{ $ui.donnees }}</legend>
+        {{- range $d.donnees }}
+        <label><input type="checkbox" name="l-donnees" value="{{ index . $lang }}" data-fr="{{ .fr }}"> {{ index . $lang }}</label>
+        {{- end }}
+      </fieldset>
+      <label>{{ $ui.description }}<textarea id="l-description" rows="4"></textarea></label>
+      <div id="l-indemnisation" class="lettres-groupe" hidden>
+        <label>{{ $ui.dommage }}<textarea id="l-dommage" rows="4" aria-describedby="l-dommage-aide"></textarea></label>
+        <p class="lettres-aide" id="l-dommage-aide">{{ $ui.dommage_aide }}</p>
+        <label>{{ $ui.montant }}<input type="text" id="l-montant" inputmode="decimal" autocomplete="off" aria-describedby="l-montant-aide"></label>
+        <p class="lettres-aide" id="l-montant-aide">{{ $ui.montant_aide }}</p>
+      </div>
+    </div>
+
+    <div class="lettres-sortie">
+      <div class="notice no-print" id="l-canal" hidden>
+        <p><strong>{{ $ui.canal }}</strong></p>
+        <p id="l-canal-note"></p>
+        <p><a id="l-canal-lien" rel="noopener">{{ $ui.lien_officiel }}</a></p>
+        <p>{{ $ui.signature }}</p>
+      </div>
+      <p class="notice no-print" id="l-avertissement" hidden></p>
+      <h2 class="no-print">{{ $ui.apercu }}</h2>
+      <p class="lettres-objet no-print" id="l-objet"></p>
+      <pre class="lettres-apercu" id="l-apercu" tabindex="0"></pre>
+      <div class="lettres-actions no-print">
+        <button type="button" class="button" id="l-copier">{{ $ui.copier }}</button>
+        <button type="button" class="button" id="l-messagerie">{{ $ui.messagerie }}</button>
+        <button type="button" class="button" id="l-telecharger">{{ $ui.telecharger }}</button>
+        <button type="button" class="button" id="l-imprimer">{{ $ui.imprimer }}</button>
+      </div>
+      <p class="lettres-statut no-print" id="l-statut" role="status"></p>
+      <details class="no-print" id="l-traduction" hidden>
+        <summary>{{ with $ui.traduction }}{{ . }}{{ end }}</summary>
+        <pre class="lettres-apercu" id="l-traduction-texte"></pre>
+      </details>
+      <div class="notice lettres-long no-print" id="l-long" hidden>
+        <p>{{ $ui.trop_long }}</p>
+        <p><button type="button" class="button" id="l-copier-long">{{ $ui.copier }}</button> <a id="l-mailto-objet" href="mailto:">{{ $ui.objet_seul }}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section white no-print" id="contact">
+  <div class="wrap narrow">
+    <h2>{{ $ui.contact_titre }}</h2>
+    <p>{{ $ui.contact_texte }}</p>
+    {{ partial "form.html" (dict "id" "form-lettres" "subject" $ui.contact_objet "phone" true) }}
+  </div>
+</section>
+
+<script type="application/json" id="lettres-data">{{ dict "lang" site.Language.LanguageCode "organisations" $d.organisations "apd" $d.apd "gabarit" $t.gabarit "lettres" $t.lettres "ui" $ui "code" $lang "fr" (dict "lang" "fr-BE" "gabarit" $d.fr.gabarit "a_completer" $d.fr.ui.a_completer "adresse_a_completer" $d.fr.ui.adresse_a_completer) | jsonify | safeJS }}</script>
+<script src="/assets/js/lettres.js" defer></script>
+{{ end }}

@@ -1,0 +1,388 @@
+# Lettres et coordonnées vérifiées au 26 décembre 2026 sur les pages des organisations
+# et de l'APD (superpowers/veille-fuites-2026-12-faits.md et -droit.md).
+# La procédure de plainte devant l'APD change le 1er janvier 2027 : à revérifier.
+#
+# Variables des modèles (objet, corps, gabarit) :
+#   {prenom} {nom} {adresse} {courriel} {telephone} {date} {date_connaissance}
+#   {organisation} {organisation_adresse} {organisation_courriel}
+#   {donnees} (une ligne « - … » par case cochée) {description} {dommage} {montant}
+#   gabarit seulement : {destinataire} {objet} {corps}
+# Variable vide : « [à compléter] ». Exception : toute ligne contenant {telephone}
+# ou {description} vide est supprimée.
+
+types: [acces, effacement, plainte, indemnisation]
+
+organisations:
+  - id: spf-finances
+    nom: { fr: "SPF Finances", en: "FPS Finance (Belgium)" }
+    courriel: "dataprotection@minfin.fed.be"
+    adresse: "Services du Président, Service de sécurité de l'information et de protection de la vie privée\nNorth Galaxy, Boulevard du Roi Albert II 33, boîte 10\n1030 Bruxelles"
+    note:
+      fr: "Le SPF Finances accepte une demande libre ou son formulaire, datés et signés, par courriel (si possible avec signature électronique) ou par lettre. Il annonce des limitations légales à certains droits, dont l'accès."
+      en: "FPS Finance accepts a free-form request or its own form, dated and signed, by email (with an electronic signature if possible) or by letter. It announces legal limitations to certain rights, including access."
+    lien: "https://fin.belgium.be/fr/propos-du-spf-finances/qui-sommes-nous/vie-privee/declaration-vie-privee"
+  - id: bpost
+    nom: { fr: "bpost", en: "bpost" }
+    courriel: ""
+    adresse: "Bpost SA, à l'attention du Data Protection Office\nBoulevard Anspach 1 boîte 1\n1000 Bruxelles"
+    note:
+      fr: "bpost ne publie pas d'adresse électronique pour ces demandes : utilisez son formulaire en ligne ou le courrier. Joignez vos coordonnées complètes et un moyen de vérifier votre identité, par exemple une copie du recto de la carte d'identité, photo et numéros rendus illisibles."
+      en: "bpost publishes no email address for these requests: use its online form or post. Attach your full contact details and a means of verifying your identity, for example a copy of the front of your identity card with the photograph and numbers made unreadable."
+    lien: "https://www.bpost.be/fr/formulaires/donnees_personnelles/step1"
+  - id: mr
+    nom: { fr: "Mouvement Réformateur (MR)", en: "Mouvement Réformateur (MR)" }
+    courriel: "dpo@mr.be"
+    adresse: "Gestion et Action Libérale ASBL, à l'attention du DPO\nAvenue de la Toison d'Or 84-86\n1060 Bruxelles"
+    note:
+      fr: "La politique de protection des données du MR indique une réponse dans le mois, délai qui peut être prolongé de deux mois pour une demande complexe."
+      en: "The MR data protection policy states a reply within one month, which may be extended by two months for a complex request."
+    lien: "https://www.mr.be/politique-de-protection-des-donnees"
+
+apd:
+  nom: { fr: "Autorité de protection des données", en: "Belgian Data Protection Authority" }
+  courriel: ""
+  adresse: "Rue de la Presse 35\n1000 Bruxelles"
+  note:
+    fr: "La plainte s'introduit avec le formulaire de l'APD, daté et signé, déposé sur son portail ou envoyé par courrier. Reportez-y le texte de la lettre et joignez vos échanges avec l'organisation (courriels au format EML ou MSG, preuve du recommandé, captures d'écran). La plainte doit être rédigée en français, néerlandais ou allemand. La procédure change le 1er janvier 2027 : suivez la page officielle en vigueur. À partir de cette date, si l'APD vous informe qu'elle tient la plainte pour sans objet parce que la violation a cessé, vous avez quatre semaines pour vous y opposer."
+    en: "A complaint is made on the Authority's form, dated and signed, uploaded to its portal or sent by post. Copy the text shown here into it and attach your exchanges with the organisation (emails in EML or MSG format, proof of registered post, screenshots). The procedure changes on 1 January 2027: follow the official page then in force. The complaint must be in French, Dutch or German. From 1 January 2027, if the Authority informs you that it treats the complaint as devoid of purpose because the infringement has ended, you have four weeks to object."
+  lien: "https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-plainte"
+
+donnees:
+  - { fr: "Nom et prénom", en: "First and last name" }
+  - { fr: "Adresse postale", en: "Postal address" }
+  - { fr: "Adresse électronique", en: "Email address" }
+  - { fr: "Numéro de téléphone", en: "Telephone number" }
+  - { fr: "Date de naissance", en: "Date of birth" }
+  - { fr: "Numéro de registre national", en: "National register number" }
+  - { fr: "Données de la carte d'identité", en: "Identity card data" }
+  - { fr: "Données bancaires", en: "Bank details" }
+  - { fr: "Données fiscales", en: "Tax data" }
+  - { fr: "Identifiants ou mots de passe", en: "Usernames or passwords" }
+  - { fr: "Opinions ou affiliation politiques", en: "Political opinions or affiliation" }
+  - { fr: "Autres données", en: "Other data" }
+
+fr:
+  ui:
+    type: "Type de lettre"
+    organisation: "Organisation concernée"
+    autre: "Autre organisation"
+    autre_nom: "Nom de l'organisation"
+    autre_courriel: "Courriel de l'organisation"
+    prenom: "Prénom"
+    nom: "Nom"
+    adresse: "Adresse postale"
+    courriel: "Courriel"
+    telephone: "Téléphone (facultatif)"
+    date_connaissance: "Date à laquelle vous avez appris la fuite"
+    donnees: "Données concernées"
+    description: "Précisions (facultatif)"
+    dommage: "Dommage concret que vous avez subi (obligatoire)"
+    dommage_aide: "Décrivez des faits : frais, usurpation, tentative de fraude, temps perdu, conséquences sur votre vie. La fuite seule ne suffit pas à décrire un dommage."
+    dommage_obligatoire: "Décrivez d'abord le dommage concret que vous avez subi."
+    montant: "Montant demandé"
+    montant_aide: "C'est à vous de le fixer. Aucun montant n'est proposé."
+    apercu: "Aperçu de la lettre"
+    objet: "Objet :"
+    copier: "Copier"
+    messagerie: "Ouvrir la messagerie"
+    telecharger: "Télécharger (.txt)"
+    imprimer: "Imprimer"
+    copie: "Lettre copiée."
+    copie_echec: "La copie a échoué : sélectionnez le texte de la lettre et copiez-le."
+    trop_long: "La lettre est trop longue pour être insérée automatiquement dans un courriel. Copiez-la, ouvrez un message avec l'objet seul, puis collez le texte."
+    objet_seul: "Ouvrir un message avec l'objet seul"
+    a_completer: "à compléter"
+    adresse_a_completer: "adresse à compléter"
+    fichier: "lettre"
+    sans_js: "Le générateur a besoin de JavaScript. Activez-le pour préparer votre lettre."
+    contact_titre: "Besoin d'un accompagnement ?"
+    contact_texte: "Si votre situation appelle un examen, écrivez-nous en quelques lignes. Ce formulaire est distinct du générateur : la lettre n'y est pas jointe."
+    contact_objet: "avroy.tech - Fuite de données"
+    canal: "Comment envoyer votre demande"
+    lien_officiel: "Page officielle"
+    signature: "Datez et signez la lettre avant de l'envoyer."
+  gabarit: |
+    {prenom} {nom}
+    {adresse}
+    Courriel : {courriel}
+    Téléphone : {telephone}
+
+    À l'attention de :
+    {destinataire}
+
+    Le {date}
+
+    Objet : {objet}
+
+    {corps}
+
+    {prenom} {nom}
+  lettres:
+    acces:
+      label: "Demande d'accès : savoir ce qui a fuité"
+      destinataire: organisation
+      objet: "Demande d'accès à mes données à la suite d'une fuite (article 15 du RGPD)"
+      corps: |
+        Madame, Monsieur,
+
+        J'ai appris le {date_connaissance} qu'une fuite de données pouvait me toucher (organisation concernée : {organisation}). Les données suivantes me paraissent concernées :
+        {donnees}
+
+        {description}
+
+        Sur la base de l'article 15 du règlement (UE) 2016/679 (RGPD), je vous demande de me confirmer si vous traitez des données me concernant et, dans l'affirmative, de m'en fournir une copie ainsi que les informations suivantes : les finalités du traitement ; les catégories de données ; les destinataires auxquels elles ont été ou seront communiquées, avec leur identité ; la durée de conservation ou les critères qui la déterminent ; l'existence des droits de rectification, d'effacement, de limitation et d'opposition ; le droit d'introduire une réclamation auprès d'une autorité de contrôle ; la source des données que vous n'avez pas collectées auprès de moi ; l'existence d'une prise de décision automatisée.
+
+        Je vous demande également de m'indiquer lesquelles de mes données ont été touchées par la fuite, à quelle date et quelles mesures vous avez prises.
+
+        L'article 12, paragraphe 3, du RGPD prévoit une réponse dans un délai d'un mois à compter de la réception de la présente, prolongeable de deux mois dans les conditions qu'il fixe.
+
+        Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+    effacement:
+      label: "Demande d'effacement"
+      avertissement: "Faites d'abord la demande d'accès. Un effacement immédiat peut faire disparaître des éléments utiles à la preuve de votre dommage ou mettre fin à un service ou à une affiliation."
+      destinataire: organisation
+      objet: "Demande d'effacement de mes données (article 17 du RGPD)"
+      corps: |
+        Madame, Monsieur,
+
+        J'ai appris le {date_connaissance} qu'une fuite de données pouvait me toucher (organisation concernée : {organisation}). Les données suivantes me paraissent concernées :
+        {donnees}
+
+        {description}
+
+        Sur la base de l'article 17 du règlement (UE) 2016/679 (RGPD), je vous demande d'effacer les données me concernant pour lesquelles l'un des motifs de son paragraphe 1er s'applique, notamment celles qui ne sont plus nécessaires aux finalités pour lesquelles elles ont été collectées ou qui ont fait l'objet d'un traitement illicite.
+
+        Cette demande ne vise pas les éléments relatifs à la fuite, dont je demande la conservation.
+
+        Si vous estimez devoir conserver certaines données, je vous demande de préciser lesquelles et sur quel fondement. Je vous demande aussi de notifier l'effacement aux destinataires de ces données, comme le prévoit l'article 19 du RGPD, et de m'indiquer qui ils sont.
+
+        L'article 12, paragraphe 3, du RGPD prévoit une réponse dans un délai d'un mois à compter de la réception de la présente, prolongeable de deux mois dans les conditions qu'il fixe.
+
+        Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+    plainte:
+      label: "Plainte à l'Autorité de protection des données (texte à reporter dans le formulaire)"
+      destinataire: apd
+      objet: "Plainte à la suite d'une fuite de données (article 77 du RGPD) : {organisation}"
+      corps: |
+        Madame, Monsieur,
+
+        Je souhaite introduire une plainte, sur la base de l'article 77 du règlement (UE) 2016/679 (RGPD), contre le responsable du traitement suivant :
+        {organisation}
+        {organisation_adresse}
+
+        J'ai appris le {date_connaissance} qu'une fuite de données auprès de cette organisation pouvait me toucher. Les données suivantes me paraissent concernées :
+        {donnees}
+
+        {description}
+
+        Ce que je reproche à l'organisation : [à compléter]
+
+        Démarches préalables auprès de l'organisation (date de ma demande et réponse reçue, ou raison pour laquelle je n'ai pas pu en faire) : [à compléter]
+
+        Autres procédures en cours pour les mêmes faits : [à compléter, ou « aucune »]
+
+        Pièces jointes : [à compléter]
+
+        Je vous demande d'examiner les faits et de m'informer de l'état d'avancement et de l'issue de ma plainte.
+
+        Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+    indemnisation:
+      label: "Mise en demeure : demande d'indemnisation"
+      avertissement: "Envoyez cette mise en demeure par recommandé et conservez la preuve de l'envoi. Faites-la relire si l'enjeu est important."
+      destinataire: organisation
+      objet: "Mise en demeure à la suite d'une fuite de données (article 82 du RGPD)"
+      corps: |
+        Madame, Monsieur,
+
+        J'ai appris le {date_connaissance} qu'une fuite de données me touchait (organisation concernée : {organisation}). Les données suivantes me paraissent concernées :
+        {donnees}
+
+        {description}
+
+        Le manquement au RGPD que je vous reproche est le suivant : [à compléter]
+
+        J'ai subi le dommage suivant, en raison de ce manquement :
+        {dommage}
+
+        Sur la base de l'article 82 du règlement (UE) 2016/679 (RGPD), je vous mets en demeure de réparer ce dommage à concurrence de {montant}, à titre provisionnel et sous réserve d'augmentation. Je vous invite à me faire part de votre position par écrit dans un délai d'un mois.
+
+        La présente est envoyée sans aucune reconnaissance préjudiciable et sous réserve de tous mes droits.
+
+        Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+en:
+  ui:
+    type: "Type of letter"
+    organisation: "Organisation concerned"
+    autre: "Another organisation"
+    autre_nom: "Name of the organisation"
+    autre_courriel: "Email address of the organisation"
+    prenom: "First name"
+    nom: "Last name"
+    adresse: "Postal address"
+    courriel: "Email"
+    telephone: "Telephone (optional)"
+    date_connaissance: "Date on which you learned of the breach"
+    donnees: "Data concerned"
+    description: "Further details (optional)"
+    dommage: "Actual damage you have suffered (required)"
+    dommage_aide: "Describe facts: costs, identity theft, attempted fraud, time lost, effects on your life. The breach alone does not describe a damage."
+    dommage_obligatoire: "First describe the actual damage you have suffered."
+    montant: "Amount claimed"
+    montant_aide: "You decide the amount. No figure is suggested."
+    apercu: "Letter preview"
+    objet: "Subject:"
+    copier: "Copy"
+    messagerie: "Open email app"
+    telecharger: "Download (.txt)"
+    imprimer: "Print"
+    copie: "Letter copied."
+    copie_echec: "Copying failed: select the text of the letter and copy it."
+    trop_long: "The letter is too long to be inserted automatically into an email. Copy it, open a message with the subject only, then paste the text."
+    objet_seul: "Open a message with the subject only"
+    a_completer: "to be completed"
+    adresse_a_completer: "address to be completed"
+    fichier: "letter"
+    sans_js: "The generator needs JavaScript. Please enable it to prepare your letter."
+    contact_titre: "Need assistance?"
+    contact_texte: "If your situation calls for a closer look, write to us in a few lines. This form is separate from the generator: your letter is not attached to it."
+    contact_objet: "avroy.tech - Data breach"
+    canal: "How to send your request"
+    lien_officiel: "Official page (in French)"
+    signature: "Date and sign the letter before sending it."
+    traduction: "Indicative English translation (not to be filed)"
+  gabarit: |
+    {prenom} {nom}
+    {adresse}
+    Email: {courriel}
+    Telephone: {telephone}
+
+    To:
+    {destinataire}
+
+    {date}
+
+    Subject: {objet}
+
+    {corps}
+
+    {prenom} {nom}
+  lettres:
+    acces:
+      label: "Access request: find out what was leaked"
+      destinataire: organisation
+      objet: "Request for access to my data following a breach (Article 15 GDPR)"
+      corps: |
+        Dear Sir or Madam,
+
+        On {date_connaissance} I learned that a data breach concerning {organisation} may affect me. The following data appear to be concerned:
+        {donnees}
+
+        {description}
+
+        Under Article 15 of Regulation (EU) 2016/679 (GDPR), please confirm whether you process personal data concerning me and, if so, provide me with a copy together with the following information: the purposes of the processing; the categories of data; the recipients to whom they have been or will be disclosed, with their identity; the storage period or the criteria used to determine it; the existence of the rights to rectification, erasure, restriction and objection; the right to lodge a complaint with a supervisory authority; the source of any data you did not collect from me; the existence of automated decision-making.
+
+        Please also tell me which of my data were affected by the breach, on what date and what measures you have taken.
+
+        Article 12(3) GDPR provides for a reply within one month of receipt of this request, extendable by two further months on the conditions it lays down.
+
+        Yours faithfully,
+    effacement:
+      label: "Erasure request"
+      avertissement: "Make the access request first. Immediate erasure may remove material useful to prove your damage, or end a service or a membership."
+      destinataire: organisation
+      objet: "Request for erasure of my data (Article 17 GDPR)"
+      corps: |
+        Dear Sir or Madam,
+
+        On {date_connaissance} I learned that a data breach concerning {organisation} may affect me. The following data appear to be concerned:
+        {donnees}
+
+        {description}
+
+        Under Article 17 of Regulation (EU) 2016/679 (GDPR), please erase the data concerning me to which one of the grounds in paragraph 1 applies, in particular data that are no longer necessary for the purposes for which they were collected or that have been unlawfully processed.
+
+        This request does not cover the records relating to the breach, which I ask you to preserve.
+
+        If you consider that you must keep some data, please state which ones and on what basis. Please also communicate the erasure to the recipients of those data, as provided for in Article 19 GDPR, and tell me who they are.
+
+        Article 12(3) GDPR provides for a reply within one month of receipt of this request, extendable by two further months on the conditions it lays down.
+
+        Yours faithfully,
+    plainte:
+      label: "Complaint to the Data Protection Authority (letter in French)"
+      destinataire: apd
+      langue: fr
+      avertissement: "The Authority only accepts complaints in French, Dutch or German, so this letter is drafted in French. Write your own details in one of those languages. An indicative English translation appears below the letter: do not file it."
+      objet: "Plainte à la suite d'une fuite de données (article 77 du RGPD) : {organisation}"
+      corps: |
+        Madame, Monsieur,
+
+        Je souhaite introduire une plainte, sur la base de l'article 77 du règlement (UE) 2016/679 (RGPD), contre le responsable du traitement suivant :
+        {organisation}
+        {organisation_adresse}
+
+        J'ai appris le {date_connaissance} qu'une fuite de données auprès de cette organisation pouvait me toucher. Les données suivantes me paraissent concernées :
+        {donnees}
+
+        {description}
+
+        Ce que je reproche à l'organisation : [à compléter]
+
+        Démarches préalables auprès de l'organisation (date de ma demande et réponse reçue, ou raison pour laquelle je n'ai pas pu en faire) : [à compléter]
+
+        Autres procédures en cours pour les mêmes faits : [à compléter, ou « aucune »]
+
+        Pièces jointes : [à compléter]
+
+        Je vous demande d'examiner les faits et de m'informer de l'état d'avancement et de l'issue de ma plainte.
+
+        Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+      traduction: |
+        Subject: Complaint against {organisation} following a data breach (Article 77 GDPR)
+
+        Dear Sir or Madam,
+
+        I wish to lodge a complaint under Article 77 of Regulation (EU) 2016/679 (GDPR) against the following controller:
+        {organisation}
+        {organisation_adresse}
+
+        On {date_connaissance} I learned that a data breach at this organisation may affect me. The following data appear to be concerned:
+        {donnees}
+
+        {description}
+
+        What I complain of: [to be completed]
+
+        Steps already taken with the organisation (date of my request and reply received, or why I could not make one): [to be completed]
+
+        Other proceedings pending on the same facts: [to be completed, or "none"]
+
+        Enclosures: [to be completed]
+
+        Please examine the facts and inform me of the progress and outcome of my complaint.
+
+        Yours faithfully,
+    indemnisation:
+      label: "Formal notice: compensation claim"
+      avertissement: "Send this formal notice by registered post and keep the proof of posting. Have it checked if the stakes are significant."
+      destinataire: organisation
+      objet: "Formal notice following a data breach (Article 82 GDPR)"
+      corps: |
+        Dear Sir or Madam,
+
+        On {date_connaissance} I learned that a data breach concerning {organisation} affected me. The following data appear to be concerned:
+        {donnees}
+
+        {description}
+
+        The infringement of the GDPR that I allege against you is the following: [to be completed]
+
+        As a result of that infringement, I have suffered the following damage:
+        {dommage}
+
+        Under Article 82 of Regulation (EU) 2016/679 (GDPR), I formally require you to compensate this damage in the amount of {montant}, as a provisional sum which I reserve the right to increase. Please set out your position in writing within one month.
+
+        This letter is sent without prejudice and with full reservation of my rights.
+
+        Yours faithfully,

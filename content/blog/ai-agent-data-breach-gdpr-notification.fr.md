@@ -38,6 +38,8 @@ L'AEPD recommande de réviser l'analyse de risques, les délais de réponse et l
 
 L'AEPD a publié le 18 février 2026 des orientations sur l'IA agentique du point de vue de la protection des données, qui détaillent des mesures possibles pour les responsables et les sous-traitants.
 
+Les droits des personnes touchées sont présentés dans le dossier {{< lien "/data-breach" >}}fuite de données{{< /lien >}}.
+
 Pour vérifier une procédure de gestion des violations de données ou encadrer l'usage d'agents d'IA, contactez-nous.
 
 *Source : AEPD, billet de blog du 14 septembre 2026, « Primera notificación de una brecha de datos personales causada por un ataque ejecutado mediante un agente de IA » ; règlement (UE) 2016/679, articles 4, 32 à 35 ; directive (UE) 2022/2555, article 23 ; loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique.*
