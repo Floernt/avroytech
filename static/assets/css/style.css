@@ -189,6 +189,9 @@ a:hover { color: var(--accent-dark); }
 
 .post { padding-top: clamp(2.5rem, 6vw, 5rem); padding-bottom: 4rem; }
 .post-header { margin-bottom: 2.5rem; text-align: center; }
+/* Articles justifiés ; les paragraphes centrés, tableaux et cartes gardent leur alignement. */
+.post .notice, .post-body :is(p, li):not(.center, .button-row, .meta) { text-align: justify; hyphens: auto; hyphenate-limit-chars: 8 4 4; }
+.post-body :is(table, .gestes, .pistes, .cases) :is(p, li):not(.center) { text-align: left; hyphens: manual; }
 .post-body h2 { margin-top: 1.8em; }
 .post-body h3, .post-body h4 { margin-top: 1.5em; }
 .post-body img { margin: 2rem auto; border-radius: var(--radius); }
