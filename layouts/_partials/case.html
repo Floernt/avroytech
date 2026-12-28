@@ -1,0 +1,10 @@
+{{- /*
+  Case de service. Contexte : icone, titre, url, lien (libellé), texte (HTML), principal, ancre, position.
+  Le lien du bas couvre toute la case (CSS) ; les autres liens du texte restent cliquables.
+*/ -}}
+<li class="case{{ if .principal }} case-principale{{ end }}"{{ with .ancre }} id="{{ . }}"{{ end }}>
+  {{ partial "icone.html" (dict "nom" .icone "position" .position) }}
+  <h3 class="case-titre">{{ .titre }}</h3>
+  <div class="case-texte">{{ .texte | safeHTML }}</div>
+  <p class="case-lien"><a href="{{ .url }}">{{ .lien }}</a></p>
+</li>

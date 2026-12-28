@@ -1,9 +1,9 @@
-{{- /* Cartes de services de l'accueil, définies dans le front matter (services). */ -}}
-<ul class="cards">
-  {{- range .Page.Params.services }}
-  <li class="card">
-    <h4>{{ .title }}</h4>
-    <p>{{ with .html }}{{ . | safeHTML }}{{ else }}{{ .text }}{{ end }}</p>
-  </li>
+{{- /* Cases de services de l'accueil, définies dans le front matter (services) : les principales d'abord, puis les autres. */ -}}
+{{- $position := .Position }}
+{{- range $principal := slice true false }}
+<ul class="cases {{ cond $principal "cases-2" "cases-3" }}">
+  {{- range where $.Page.Params.services "principal" (cond $principal "eq" "ne") true }}
+  {{ partial "case.html" (dict "icone" .icone "titre" .title "url" .url "lien" .lien "principal" $principal "texte" (printf "<p>%s</p>" .text) "position" $position) }}
   {{- end }}
 </ul>
+{{- end }}
