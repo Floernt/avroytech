@@ -1,0 +1,2 @@
+{{- /* Case de service, à placer dans un <ul class="cases">. Paramètres : icone, titre, url, lien, ancre, principal="true". Contenu : HTML. */ -}}
+{{- partial "case.html" (dict "icone" (.Get "icone") "titre" (.Get "titre") "url" (.Get "url") "lien" (.Get "lien") "ancre" (.Get "ancre") "principal" (eq (.Get "principal") "true") "texte" .Inner "position" .Position) -}}
