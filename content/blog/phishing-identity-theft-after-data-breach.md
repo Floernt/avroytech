@@ -9,8 +9,6 @@ notice: "**Payment rules due to change (position at 26 December 2026).** The rig
 ---
 After a data breach, the most immediate danger is often a message or call that uses accurate information to obtain a code, a payment or further data. Where a payment transaction is carried out without the customer's consent, the bank must in principle refund it by the end of the following business day at the latest, unless a suspicion of fraud is reported in writing to FPS Economy. The loss may later be left with the customer, in particular in case of fraud or gross negligence on the customer's part.
 
-Stolen data can be enough to make such a call credible.
-
 **Messages fed with accurate data**
 
 A fraudster who knows a name, an address or an account number can pose as a bank employee, a public body or a supplier. [Safeonweb](https://safeonweb.be/fr/actualite/vos-donnees-figurent-dans-une-fuite-de-donnees-que-faire) points out that with artificial intelligence, a familiar voice or number is not enough to authenticate a request either. Hanging up and calling back on a number already known remains a simple defence.
@@ -35,7 +33,9 @@ The customer informs the bank without delay after noticing the transaction, and 
 
 Where a payment instrument has been lost, stolen or misappropriated, the payer may bear up to 50 euros of the losses incurred before notification, subject to exceptions. The payer bears all losses if they acted fraudulently or failed to meet their obligations intentionally or through gross negligence (Article VII.44, § 1). Where the provider does not require strong customer authentication (at least two proofs of identity, such as a card and a code), the payer bears nothing unless they acted fraudulently (§ 2).
 
-The burden of proving fraud or gross negligence lies with the bank (Article VII.44, § 4). The recorded use of the card and code is not enough to presume negligence, and the court takes all the circumstances into account. These rules concern unauthorised transactions. A transfer that victims order themselves after being manipulated raises a different question, which this article does not address.
+The burden of proving fraud or gross negligence lies with the bank (Article VII.44, § 4). The recorded use of the card and code is not enough to presume negligence, and the court takes all the circumstances into account. These rules concern unauthorised transactions. A transfer that victims order themselves after being manipulated raises a different question.
+
+The European Payment Services Regulation (PSR), which does not yet apply, covers some of these cases: where a fraudster poses as a consumer's bank by using that bank's communication channels, the bank will have to refund the transaction, subject to conditions. Those conditions are set out in the article on {{< lien "/blog/psd3-psr-platforms-hosting-technical-providers" >}}PSD3 and the PSR{{< /lien >}}.
 
 **Loans and accounts opened in one's name**
 
@@ -47,7 +47,7 @@ A suspicious email can be forwarded to suspect@safeonweb.be and a fraud reported
 
 The [complaint](https://safeonweb.be/fr/porter-plainte-la-police) can also be filed online at my.police.be. Statements showing the payee, date and amount, screenshots, the messages received and any device on which software may have been installed are useful. A copy of the complaint can then be given to the bank.
 
-Routes against the organisation where the breach originated are different: they are set out in the article on {{< lien "/blog/data-breach-complaint-remedies-belgium" >}}complaints and remedies in Belgium{{< /lien >}}. The steps specific to each kind of stolen data are gathered in the {{< lien "/blog/data-breach-victim-first-steps" >}}first steps after a breach{{< /lien >}}, and the whole subject in the [data breach](/data-breach/) file.
+Routes against the organisation where the breach originated are different: they are set out in the article on {{< lien "/blog/data-breach-complaint-remedies-belgium" >}}complaints and remedies in Belgium{{< /lien >}}. The steps specific to each kind of stolen data are gathered in the {{< lien "/blog/data-breach-victim-first-steps" >}}first steps after a breach{{< /lien >}}, and the whole subject in the [data breach](/data-breach/) guide.
 
 Where a refund of an unauthorised payment is refused, the firm can be contacted.
 

@@ -9,8 +9,6 @@ notice: "**Règles sur les paiements appelées à changer (situation au 26 déce
 ---
 Après une fuite de données, le danger le plus immédiat est souvent un message ou un appel qui exploite des informations exactes pour obtenir un code, un paiement ou d'autres données. Lorsqu'une opération de paiement est exécutée sans le consentement du client, la banque doit en principe la rembourser au plus tard le jour ouvrable suivant, sauf soupçon de fraude signalé par écrit au SPF Economie. La perte peut ensuite rester à charge du client, notamment en cas de fraude ou de négligence grave de celui-ci.
 
-Des données volées peuvent suffire à rendre ce type d'appel crédible.
-
 **Des messages nourris de données exactes**
 
 Un fraudeur qui connaît un nom, une adresse ou un numéro de compte peut se faire passer pour un employé de banque, une administration ou un fournisseur. [Safeonweb](https://safeonweb.be/fr/actualite/vos-donnees-figurent-dans-une-fuite-de-donnees-que-faire) rappelle qu'avec l'intelligence artificielle, une voix ou un numéro connus ne suffisent pas non plus à authentifier une demande. Raccrocher et rappeler sur un numéro déjà connu reste une parade simple.
@@ -35,7 +33,9 @@ Le client informe sa banque sans délai après avoir constaté l'opération, et 
 
 En cas d'instrument de paiement perdu, volé ou détourné, le payeur peut supporter jusqu'à 50 euros des pertes antérieures à la notification, sauf exceptions. Il supporte toutes les pertes s'il a agi frauduleusement ou manqué à ses obligations intentionnellement ou par négligence grave (article VII.44, § 1er). Sans authentification forte (au moins deux preuves d'identité, par exemple une carte et un code) exigée par son prestataire, il ne supporte rien, sauf fraude de sa part (§ 2).
 
-La charge de la preuve de la fraude ou de la négligence grave pèse sur la banque (article VII.44, § 4). L'utilisation enregistrée de la carte et du code ne suffit pas à présumer la négligence, et le juge tient compte de toutes les circonstances. Ces règles visent l'opération non autorisée. Le virement que la victime ordonne elle-même après une manipulation soulève une autre question, que cet article ne traite pas.
+La charge de la preuve de la fraude ou de la négligence grave pèse sur la banque (article VII.44, § 4). L'utilisation enregistrée de la carte et du code ne suffit pas à présumer la négligence, et le juge tient compte de toutes les circonstances. Ces règles visent l'opération non autorisée. Le virement que la victime ordonne elle-même après une manipulation soulève une autre question.
+
+Le règlement européen sur les services de paiement (PSR), qui n'est pas encore applicable, vise une partie de ces cas : lorsqu'un fraudeur se fait passer pour la banque d'un consommateur en utilisant les canaux de communication de celle-ci, la banque devra, sous conditions, rembourser l'opération. Ces conditions sont présentées dans l'article sur {{< lien "/blog/psd3-psr-platforms-hosting-technical-providers" >}}la PSD3 et le PSR{{< /lien >}}.
 
 **Crédits et comptes ouverts à son nom**
 
