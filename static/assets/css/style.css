@@ -203,12 +203,22 @@ a:hover { color: var(--accent-dark); }
 .piste-repere::after { content: " ↓"; }
 .piste:hover, .piste:focus-visible { border-color: var(--accent); color: inherit; }
 .pistes-aussi { font-size: .9rem; margin-top: 1.25rem; }
-.cible { scroll-margin-top: 100px; }
+.cible, .pistes { scroll-margin-top: calc(var(--entete, 84px) + 76px); }
+.pistes-barre { position: fixed; top: var(--entete, 84px); left: 0; right: 0; z-index: 4; background: var(--white); border-bottom: 1px solid #eee; box-shadow: 0 6px 16px rgba(0, 0, 0, .06); visibility: hidden; opacity: 0; transform: translateY(-.5rem); }
+.pistes-barre.visible { visibility: visible; opacity: 1; transform: none; }
+.pistes-barre ul { list-style: none; position: relative; display: flex; gap: .4rem; max-width: var(--wrap); margin: 0 auto; padding: .5rem 1.5rem; overflow-x: auto; scrollbar-width: none; }
+.pistes-barre li { flex: 1 0 auto; }
+.pistes-barre a { display: flex; align-items: center; justify-content: center; gap: .4rem; padding: .45rem .75rem; border: 2px solid transparent; border-radius: 999px; background: var(--light-bg); font-size: .82rem; font-weight: 400; white-space: nowrap; text-decoration: none; color: inherit; }
+.pistes-barre .geste-icone { width: 18px; height: 18px; margin: 0; flex: none; }
+.pistes-barre a:hover, .pistes-barre a:focus-visible { border-color: var(--accent); color: inherit; }
+.pistes-barre a[aria-current] { border-color: var(--accent-dark); background: var(--white); font-weight: 500; }
+@media print { .pistes-barre { display: none; } }
 .cible:target { box-shadow: -.75rem 0 0 -.45rem var(--accent); }
 .retour { font-size: .9rem; margin-top: 1.5rem; }
 @media (prefers-reduced-motion: no-preference) {
   html:has(.pistes) { scroll-behavior: smooth; }
   .piste { transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+  .pistes-barre { transition: opacity .2s ease, transform .2s ease, visibility .2s; }
   .piste:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, .08); }
 }
 
