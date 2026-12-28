@@ -8,90 +8,127 @@
   var d = JSON.parse(source.textContent);
   var ui = d.ui, code = d.code;
   var LIMITE_MAILTO = 1800;
-  // Variables dont la ligne disparaît quand elles sont vides (au lieu de « [à compléter] »).
+  // Variables dont la ligne disparaît quand elles sont vides.
   var FACULTATIVES = ["telephone", "description"];
+  var LIBRES = ["prenom", "nom", "adresse", "courriel", "telephone", "description",
+    "relation", "reproche", "demarches", "procedures", "resultat", "pieces",
+    "manquement", "dommage", "causalite", "montant"];
 
   function el(id) { return document.getElementById("l-" + id); }
   function val(id) { return el(id).value.trim(); }
   function dateLongue(date, locale) {
-    return date.toLocaleDateString(locale || d.lang, { day: "numeric", month: "long", year: "numeric" });
+    var l = locale || d.lang;
+    var texte = date.toLocaleDateString(l, { day: "numeric", month: "long", year: "numeric" });
+    return l.indexOf("fr") === 0 ? texte.replace(/^1 /, "1er ") : texte;
   }
 
-  function organisation() {
-    var id = el("organisation").value;
-    if (id === "autre") return { nom: val("autre-nom"), courriel: val("autre-courriel"), adresse: "" };
-    var o = d.organisations.filter(function (x) { return x.id === id; })[0];
-    return { nom: o.nom[code], courriel: o.courriel || "", adresse: o.adresse || "",
-      note: o.note ? o.note[code] : "", lien: o.lien || "" };
+  // Trois listes plutôt qu'un champ « date » : l'ordre jour/mois de ce dernier
+  // dépend de la langue du navigateur, pas de celle de la page.
+  function remplirListes() {
+    for (var m = 0; m < 12; m++) {
+      el("mois").add(new Option(new Date(2000, m, 1).toLocaleDateString(d.lang, { month: "long" }), m + 1));
+    }
+    for (var a = new Date().getFullYear(); a >= 2018; a--) el("annee").add(new Option(a, a));
   }
 
-  // Remplacement en une seule passe : une saisie contenant {x} n'est pas réinterprétée.
-  function remplir(modele, v, vide) {
-    return modele.split("\n").filter(function (ligne) {
+  // null : date incomplète ; false : date inexistante ou future.
+  function dateSaisie() {
+    var j = +el("jour").value, m = +el("mois").value, a = +el("annee").value;
+    if (!j || !m || !a) return null;
+    var date = new Date(a, m - 1, j);
+    return date.getDate() === j && date <= new Date() ? date : false;
+  }
+
+  function cochees(nom, francais) {
+    return Array.prototype.map.call(
+      racine.querySelectorAll("input[name=l-" + nom + "]:checked"),
+      function (c) { return "- " + (francais ? c.getAttribute("data-fr") : c.value); }).join("\n");
+  }
+
+  // Rend des segments [texte, nature] : null = modèle, "saisi", "vide" = à compléter.
+  // Une seule passe : une saisie contenant {x} n'est pas réinterprétée.
+  function remplir(modele, v, guides) {
+    var texte = modele.split("\n").filter(function (ligne) {
       return !FACULTATIVES.some(function (n) { return !v[n] && ligne.indexOf("{" + n + "}") !== -1; });
-    }).join("\n").replace(/\{(\w+)\}/g, function (tout, n) {
-      return v[n] ? v[n] : "[" + (vide || ui.a_completer) + "]";
-    }).replace(/\n{3,}/g, "\n\n").trim();
+    }).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+    var segments = [];
+    texte.split(/(\{\w+\})/).forEach(function (morceau) {
+      var n = /^\{(\w+)\}$/.exec(morceau);
+      if (!n) { if (morceau) segments.push([morceau, null]); return; }
+      var x = v[n[1]];
+      if (Array.isArray(x)) segments.push.apply(segments, x);
+      else if (x) segments.push([x, "saisi"]);
+      else segments.push([guides[n[1]] || "", "vide"]);
+    });
+    return segments;
+  }
+
+  function enTexte(segments) { return segments.map(function (s) { return s[0]; }).join(""); }
+
+  function afficher(noeud, segments) {
+    noeud.textContent = "";
+    segments.forEach(function (s) {
+      var n = s[1] ? document.createElement(s[1] === "vide" ? "mark" : "span") : document.createTextNode("");
+      if (s[1]) n.className = "l-" + s[1];
+      n.textContent = s[0];
+      noeud.appendChild(n);
+    });
+  }
+
+  // Valeurs communes à la lettre et à sa traduction indicative.
+  function valeurs(francais) {
+    var locale = francais ? d.fr.lang : d.lang;
+    var date = dateSaisie();
+    var v = {};
+    LIBRES.forEach(function (n) { v[n] = val(n); });
+    // Un montant saisi en chiffres seuls reçoit son unité.
+    if (/^\d[\d\s.,]*$/.test(v.montant)) v.montant += francais || code === "fr" ? " euros" : " EUR";
+    v.organisation = val("organisation");
+    v.organisation_courriel = val("organisation_courriel");
+    v.organisation_adresse = val("organisation_adresse");
+    v.date_connaissance = date ? dateLongue(date, locale) : "";
+    v.donnees = cochees("donnees", francais);
+    v.motifs = cochees("motifs", francais);
+    v.date = [[dateLongue(new Date(), locale), null]];
+    return v;
   }
 
   function composer() {
     var type = el("type").value;
     var lettre = d.lettres[type];
-    var org = organisation();
-    // Certaines lettres (plainte à l'APD) sont rédigées en français quelle que soit la langue de la page.
+    // La plainte à l'APD est rédigée en français quelle que soit la langue de la page.
     var enFrancais = lettre.langue === "fr" && code !== "fr";
     var langue = enFrancais ? "fr" : code;
-    var locale = enFrancais ? d.fr.lang : d.lang;
-    var vide = enFrancais ? d.fr.a_completer : ui.a_completer;
-    var id = el("organisation").value;
-    if (enFrancais && id !== "autre") {
-      org.nom = d.organisations.filter(function (x) { return x.id === id; })[0].nom.fr;
+    var guides = enFrancais ? d.fr.guides : d.guides;
+    var v = valeurs(enFrancais);
+    var apd = lettre.destinataire === "apd";
+    var lignes;
+    if (apd) {
+      lignes = [[d.apd.nom[langue], null], [d.apd.adresse, null]];
+    } else {
+      lignes = [v.organisation ? [v.organisation, "saisi"] : [guides.organisation, "vide"]];
+      if (v.organisation_adresse) lignes.push([v.organisation_adresse, "saisi"]);
+      else if (!v.organisation_courriel) lignes.push([guides.organisation_adresse, "vide"]);
+      if (v.organisation_courriel) lignes.push([v.organisation_courriel, "saisi"]);
     }
-    var dest = lettre.destinataire === "apd"
-      ? { nom: d.apd.nom[langue], courriel: d.apd.courriel || "", adresse: d.apd.adresse || "",
-          note: d.apd.note[code], lien: d.apd.lien }
-      : org;
-
-    var date = val("date_connaissance").split("-");
-    var v = {
-      prenom: val("prenom"),
-      nom: val("nom"),
-      adresse: val("adresse"),
-      courriel: val("courriel"),
-      telephone: val("telephone"),
-      organisation: org.nom,
-      organisation_courriel: org.courriel,
-      organisation_adresse: org.adresse,
-      date_connaissance: date.length === 3 ? dateLongue(new Date(+date[0], +date[1] - 1, +date[2]), locale) : "",
-      donnees: Array.prototype.map.call(
-        racine.querySelectorAll("input[name=l-donnees]:checked"),
-        function (c) { return "- " + (enFrancais ? c.getAttribute("data-fr") : c.value); }).join("\n"),
-      description: val("description"),
-      dommage: val("dommage"),
-      montant: val("montant"),
-      date: dateLongue(new Date(), locale)
-    };
-    var adresseVide = enFrancais ? d.fr.adresse_a_completer : ui.adresse_a_completer;
-    v.destinataire = [dest.nom || "[" + vide + "]", dest.adresse || "[" + adresseVide + "]", dest.courriel]
-      .filter(Boolean).join("\n");
-    v.objet = remplir(lettre.objet, v, vide);
-    v.corps = remplir(lettre.corps, v, vide);
-    // Pas de bouton « messagerie » quand le destinataire connu n'a pas d'adresse électronique.
-    var sansCourriel = !dest.courriel && !!dest.lien;
-    return { type: type, a: dest.courriel, objet: v.objet, texte: remplir(enFrancais ? d.fr.gabarit : d.gabarit, v, vide),
+    v.destinataire = [];
+    lignes.forEach(function (l, i) {
+      if (i) v.destinataire.push(["\n", null]);
+      v.destinataire.push(l);
+    });
+    v.objet = remplir(lettre.objet, v, guides);
+    v.corps = remplir(lettre.corps, v, guides);
+    var segments = remplir(enFrancais ? d.fr.gabarit : d.gabarit, v, guides);
+    return {
+      type: type,
+      a: apd ? "" : v.organisation_courriel,
+      apd: apd,
+      objet: enTexte(v.objet),
+      segments: segments,
+      texte: enTexte(segments),
       avertissement: lettre.avertissement || "",
-      traduction: lettre.traduction ? remplir(lettre.traduction, anglais(v, date)) : "",
-      note: dest.note || "", lien: dest.lien || "", sansCourriel: sansCourriel };
-  }
-
-  // Traduction indicative : date et données dans la langue de la page.
-  function anglais(v, date) {
-    var copie = Object.assign({}, v);
-    if (date.length === 3) copie.date_connaissance = dateLongue(new Date(+date[0], +date[1] - 1, +date[2]));
-    copie.donnees = Array.prototype.map.call(
-      racine.querySelectorAll("input[name=l-donnees]:checked"),
-      function (c) { return "- " + c.value; }).join("\n");
-    return copie;
+      traduction: lettre.traduction ? remplir(lettre.traduction, valeurs(false), d.guides) : null
+    };
   }
 
   function mailto(a, objet, corps) {
@@ -102,22 +139,31 @@
   }
 
   function rafraichir() {
-    el("autre").hidden = el("organisation").value !== "autre";
+    var type = el("type").value;
+    el("plainte").hidden = type !== "plainte";
+    el("effacement").hidden = type !== "effacement";
+    el("pieces-groupe").hidden = type !== "plainte" && type !== "indemnisation";
+    el("date-erreur").hidden = dateSaisie() !== false;
     var indemnisation = el("type").value === "indemnisation";
     el("indemnisation").hidden = !indemnisation;
     el("dommage").required = indemnisation;
     if (val("dommage")) el("dommage").removeAttribute("aria-invalid");
     var l = composer();
-    el("apercu").textContent = l.texte;
-    el("canal").hidden = !l.note;
-    el("canal-note").textContent = l.note;
-    if (l.lien) el("canal-lien").href = l.lien;
-    el("messagerie").hidden = l.sansCourriel;
+    afficher(el("apercu"), l.segments);
+    // Un même élément peut revenir plusieurs fois : on le compte une seule fois.
+    var vides = {};
+    l.segments.forEach(function (x) { if (x[1] === "vide") vides[x[0]] = true; });
+    var n = Object.keys(vides).length;
+    el("reste").textContent = n === 0 ? ui.reste_zero : n === 1 ? ui.reste_un : ui.reste_plusieurs.replace("{n}", n);
+    el("canal-note").textContent = l.apd ? d.apd.note[code] : ui.canal_organisation;
+    el("canal-lien").parentNode.hidden = !l.apd;
+    if (l.apd) el("canal-lien").href = d.apd.lien;
+    el("messagerie").hidden = l.apd;
     el("objet").textContent = ui.objet + " " + l.objet;
     el("avertissement").hidden = !l.avertissement;
     el("avertissement").textContent = l.avertissement;
     el("traduction").hidden = !l.traduction;
-    el("traduction-texte").textContent = l.traduction;
+    if (l.traduction) afficher(el("traduction-texte"), l.traduction);
     el("long").hidden = true;
     el("statut").textContent = "";
   }
@@ -185,6 +231,7 @@
   el("telecharger").addEventListener("click", telecharger);
   el("imprimer").addEventListener("click", function () { if (pret()) window.print(); });
 
+  remplirListes();
   racine.hidden = false;
   rafraichir();
 })();

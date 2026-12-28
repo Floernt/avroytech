@@ -17,20 +17,28 @@
       <label>{{ $ui.type }}<select id="l-type">
         {{- range $d.types }}<option value="{{ . }}">{{ (index $t.lettres .).label }}</option>{{ end -}}
       </select></label>
-      <label>{{ $ui.organisation }}<select id="l-organisation">
-        {{- range $d.organisations }}<option value="{{ .id }}">{{ index .nom $lang }}</option>{{ end -}}
-        <option value="autre">{{ $ui.autre }}</option>
-      </select></label>
-      <div id="l-autre" class="lettres-groupe" hidden>
-        <label>{{ $ui.autre_nom }}<input type="text" id="l-autre-nom"></label>
-        <label>{{ $ui.autre_courriel }}<input type="email" id="l-autre-courriel"></label>
-      </div>
+      <fieldset class="lettres-bloc" aria-describedby="l-organisation-aide">
+        <legend>{{ $ui.organisation_titre }}</legend>
+        <label>{{ $ui.organisation_nom }}<input type="text" id="l-organisation" autocomplete="off"></label>
+        <label>{{ $ui.organisation_courriel }}<input type="email" id="l-organisation_courriel" autocomplete="off"></label>
+        <label>{{ $ui.organisation_adresse }}<textarea id="l-organisation_adresse" rows="3" autocomplete="off"></textarea></label>
+        <p class="lettres-aide" id="l-organisation-aide">{{ $ui.organisation_aide }}</p>
+      </fieldset>
+      <label>{{ $ui.relation }}<textarea id="l-relation" rows="2"></textarea></label>
       <label>{{ $ui.prenom }}<input type="text" id="l-prenom" autocomplete="given-name"></label>
       <label>{{ $ui.nom }}<input type="text" id="l-nom" autocomplete="family-name"></label>
       <label>{{ $ui.adresse }}<textarea id="l-adresse" rows="3" autocomplete="street-address"></textarea></label>
       <label>{{ $ui.courriel }}<input type="email" id="l-courriel" autocomplete="email"></label>
       <label>{{ $ui.telephone }}<input type="tel" id="l-telephone" autocomplete="tel"></label>
-      <label>{{ $ui.date_connaissance }}<input type="date" id="l-date_connaissance"></label>
+      <fieldset class="lettres-bloc">
+        <legend>{{ $ui.date_connaissance }}</legend>
+        <div class="lettres-date">
+          <label>{{ $ui.jour }}<select id="l-jour"><option value="">–</option>{{ range seq 31 }}<option value="{{ . }}">{{ . }}</option>{{ end }}</select></label>
+          <label>{{ $ui.mois }}<select id="l-mois"><option value="">–</option></select></label>
+          <label>{{ $ui.annee }}<select id="l-annee"><option value="">–</option></select></label>
+        </div>
+        <p class="lettres-erreur" id="l-date-erreur" role="alert" hidden>{{ $ui.date_invalide }}</p>
+      </fieldset>
       <fieldset class="lettres-donnees">
         <legend>{{ $ui.donnees }}</legend>
         {{- range $d.donnees }}
@@ -38,23 +46,34 @@
         {{- end }}
       </fieldset>
       <label>{{ $ui.description }}<textarea id="l-description" rows="4"></textarea></label>
+      <fieldset id="l-effacement" class="lettres-bloc" hidden>
+        <legend>{{ $ui.motifs }}</legend>
+        {{- range $d.motifs }}
+        <label class="lettres-case"><input type="checkbox" name="l-motifs" value="{{ index . $lang }}" data-fr="{{ .fr }}"> {{ index . $lang }}</label>
+        {{- end }}
+      </fieldset>
+      <div id="l-plainte" class="lettres-groupe" hidden>
+        <label>{{ $ui.reproche }}<textarea id="l-reproche" rows="4"></textarea></label>
+        <label>{{ $ui.demarches }}<textarea id="l-demarches" rows="3"></textarea></label>
+        <label>{{ $ui.procedures }}<textarea id="l-procedures" rows="2"></textarea></label>
+        <label>{{ $ui.resultat }}<textarea id="l-resultat" rows="2"></textarea></label>
+      </div>
+      <label id="l-pieces-groupe" hidden>{{ $ui.pieces }}<textarea id="l-pieces" rows="3"></textarea></label>
       <div id="l-indemnisation" class="lettres-groupe" hidden>
+        <label>{{ $ui.manquement }}<textarea id="l-manquement" rows="4"></textarea></label>
         <label>{{ $ui.dommage }}<textarea id="l-dommage" rows="4" aria-describedby="l-dommage-aide"></textarea></label>
         <p class="lettres-aide" id="l-dommage-aide">{{ $ui.dommage_aide }}</p>
+        <label>{{ $ui.causalite }}<textarea id="l-causalite" rows="3"></textarea></label>
         <label>{{ $ui.montant }}<input type="text" id="l-montant" inputmode="decimal" autocomplete="off" aria-describedby="l-montant-aide"></label>
         <p class="lettres-aide" id="l-montant-aide">{{ $ui.montant_aide }}</p>
       </div>
     </div>
 
     <div class="lettres-sortie">
-      <div class="notice no-print" id="l-canal" hidden>
-        <p><strong>{{ $ui.canal }}</strong></p>
-        <p id="l-canal-note"></p>
-        <p><a id="l-canal-lien" rel="noopener">{{ $ui.lien_officiel }}</a></p>
-        <p>{{ $ui.signature }}</p>
-      </div>
       <p class="notice no-print" id="l-avertissement" hidden></p>
       <h2 class="no-print">{{ $ui.apercu }}</h2>
+      <p class="lettres-legende no-print"><mark class="l-vide">{{ $ui.legende_vide }}</mark> <span class="l-saisi">{{ $ui.legende_saisi }}</span> <span>{{ $ui.legende_modele }}</span></p>
+      <p class="lettres-reste no-print" id="l-reste" aria-live="polite"></p>
       <p class="lettres-objet no-print" id="l-objet"></p>
       <pre class="lettres-apercu" id="l-apercu" tabindex="0"></pre>
       <div class="lettres-actions no-print">
@@ -64,6 +83,12 @@
         <button type="button" class="button" id="l-imprimer">{{ $ui.imprimer }}</button>
       </div>
       <p class="lettres-statut no-print" id="l-statut" role="status"></p>
+      <div class="notice no-print" id="l-canal">
+        <p><strong>{{ $ui.canal }}</strong></p>
+        <p id="l-canal-note"></p>
+        <p><a id="l-canal-lien" rel="noopener">{{ $ui.lien_officiel }}</a></p>
+        <p>{{ $ui.signature }}</p>
+      </div>
       <details class="no-print" id="l-traduction" hidden>
         <summary>{{ with $ui.traduction }}{{ . }}{{ end }}</summary>
         <pre class="lettres-apercu" id="l-traduction-texte"></pre>
@@ -84,6 +109,6 @@
   </div>
 </section>
 
-<script type="application/json" id="lettres-data">{{ dict "lang" site.Language.LanguageCode "organisations" $d.organisations "apd" $d.apd "gabarit" $t.gabarit "lettres" $t.lettres "ui" $ui "code" $lang "fr" (dict "lang" "fr-BE" "gabarit" $d.fr.gabarit "a_completer" $d.fr.ui.a_completer "adresse_a_completer" $d.fr.ui.adresse_a_completer) | jsonify | safeJS }}</script>
+<script type="application/json" id="lettres-data">{{ dict "lang" site.Language.LanguageCode "apd" $d.apd "gabarit" $t.gabarit "lettres" $t.lettres "ui" $ui "guides" $t.guides "code" $lang "fr" (dict "lang" "fr-BE" "gabarit" $d.fr.gabarit "guides" $d.fr.guides) | jsonify | safeJS }}</script>
 <script src="/assets/js/lettres.js" defer></script>
 {{ end }}

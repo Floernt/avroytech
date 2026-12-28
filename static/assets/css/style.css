@@ -197,12 +197,21 @@ a:hover { color: var(--accent-dark); }
 .contact-form fieldset.lettres-donnees { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: .4rem 1rem; }
 .contact-form .lettres-donnees label { display: flex; align-items: baseline; gap: .5rem; }
 .contact-form .lettres-donnees input { width: auto; flex: none; }
+.contact-form .lettres-case { display: flex; align-items: baseline; gap: .5rem; }
+.contact-form .lettres-case input { width: auto; flex: none; }
 .lettres-aide { font-size: .85rem; color: var(--muted); margin: -.6rem 0 0; }
 .lettres-sortie h2 { font-size: 1.3rem; }
 .lettres-objet { font-weight: 500; overflow-wrap: anywhere; }
 .lettres-apercu { font: inherit; font-size: .95rem; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--white); border: 1px solid #ddd; border-radius: var(--radius); padding: 1.25rem; margin: 0 0 1rem; }
 .lettres-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; }
 .lettres-long { background: var(--white); }
+.contact-form fieldset.lettres-bloc { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
+.lettres-date { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr) minmax(0, 1.3fr); gap: .6rem; }
+.lettres-erreur { color: #a40000; font-size: .9rem; margin: 0; }
+.lettres mark.l-vide { background: #ffe9a8; color: #4a3600; font-style: italic; border-bottom: 2px dashed #9a6b00; padding: 0 .1em; }
+.lettres .l-saisi { background: #d9f7e8; border-bottom: 1px solid #1d8a5b; }
+.lettres-legende { display: flex; flex-wrap: wrap; gap: .4rem .9rem; font-size: .85rem; color: var(--muted); }
+.lettres-reste { font-weight: 500; font-size: .95rem; }
 
 /* Impression : la lettre seule */
 @media print {
@@ -210,5 +219,7 @@ a:hover { color: var(--accent-dark); }
   body.lettres-page .lettres-section { padding: 0; background: none; }
   body.lettres-page .lettres { display: block; }
   body.lettres-page .wrap { max-width: none; padding: 0; }
+  body.lettres-page .lettres mark.l-vide { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body.lettres-page .lettres .l-saisi { background: none; border: 0; }
   body.lettres-page .lettres-apercu { border: 0; border-radius: 0; padding: 0; margin: 0; font-size: 11pt; line-height: 1.5; color: #000; }
 }
