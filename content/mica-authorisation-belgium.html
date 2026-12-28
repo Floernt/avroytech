@@ -9,12 +9,23 @@ description: "Do you need MiCA authorisation as a CASP in Belgium? Scope, the FS
     <p>Since 1 July 2026, a business that provides crypto-asset services to clients in the EU must be authorised as a crypto-asset service provider (CASP) under Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA). The transitional period of Article 143 has ended, and Belgium did not extend it.</p>
     <p>We support businesses preparing for authorisation, from qualifying their activity to the authority's decision, and through the compliance work that follows.</p>
     <p><a class="button" href="#contact">Tell us about your project</a></p>
+    <nav class="pistes" id="pistes" aria-labelledby="pistes-titre">
+      <h2 id="pistes-titre">On this page</h2>
+      <ul class="pistes-grille">
+          {{< piste cible="authorisation" icone="surveillance" titre="Do I need authorisation?" texte="Which services does MiCA reserve?" repere="Article 59" >}}
+          {{< piste cible="authority" icone="banque" titre="Belgium or passport" texte="Who grants authorisation, and where to apply." repere="FSMA and National Bank" >}}
+          {{< piste cible="time-limits" icone="mise-a-jour" titre="Time limits" texte="Acknowledgement, completeness, decision." repere="40 working days once complete" >}}
+          {{< piste cible="application" icone="plainte" titre="The application" texte="Programme of operations, governance, own funds." repere="Article 62" >}}
+          {{< piste cible="how-we-work" icone="gestionnaire" titre="How we help" texte="From qualification to compliance." repere="Four steps" >}}
+          {{< piste cible="contact" icone="courriel" titre="Write to us" texte="Set out your situation in a few lines." repere="First exchange" >}}
+      </ul>
+    </nav>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Does your activity require authorisation?</h2>
+    <h2 class="cible" id="authorisation">Does your activity require authorisation?</h2>
     <p>Article 59 of MiCA reserves the provision of crypto-asset services to two categories:</p>
     <ul>
       <li><p>businesses <strong>authorised as CASPs</strong> under Article 63;</p></li>
@@ -27,7 +38,7 @@ description: "Do you need MiCA authorisation as a CASP in Belgium? Scope, the FS
 
 <section class="section white">
   <div class="wrap">
-    <h2>Who grants authorisation in Belgium?</h2>
+    <h2 class="cible" id="authority">Who grants authorisation in Belgium?</h2>
     <p>The Law of 11 December 2025 implements MiCA in Belgium and divides authorisation and supervision between the FSMA and the National Bank of Belgium. As of 10 December 2026, the FSMA's list of authorised Belgian CASPs was empty, and the register of the European Securities and Markets Authority (ESMA) showed no CASP authorised in Belgium. The Belgian market was served mainly by {{< lien "/blog/mica-passport-no-fsma-authorised-casp" >}}providers authorised in other Member States{{< /lien >}}.</p>
 
     <h2>Belgian authorisation or EU passport?</h2>
@@ -38,7 +49,7 @@ description: "Do you need MiCA authorisation as a CASP in Belgium? Scope, the FS
 
 <section class="section light">
   <div class="wrap">
-    <h2>How long does it take to get a MiCA licence?</h2>
+    <h2 class="cible" id="time-limits">How long does it take to get a MiCA licence?</h2>
     <p>Article 63 of MiCA sets three time limits:</p>
     <ul>
       <li><p><strong>5 working days</strong> to acknowledge receipt of the application;</p></li>
@@ -47,7 +58,7 @@ description: "Do you need MiCA authorisation as a CASP in Belgium? Scope, the FS
     </ul>
     <p>These time limits run from a complete application. In practice, every request for further information extends the process: the quality of the file submitted weighs most on the overall timeline.</p>
 
-    <h2>What goes into the application?</h2>
+    <h2 class="cible" id="application">What goes into the application?</h2>
     <p>Article 62 lists the information to be provided. In substance:</p>
     <ul>
       <li><p>a programme of operations describing the services, target clients and marketing channels;</p></li>
@@ -61,7 +72,7 @@ description: "Do you need MiCA authorisation as a CASP in Belgium? Scope, the FS
 
 <section class="section white">
   <div class="wrap">
-    <h2>How we work</h2>
+    <h2 class="cible" id="how-we-work">How we work</h2>
     <div class="grid-2">
       <div>
         <h4>1. Qualify the activity</h4>
@@ -92,3 +103,4 @@ description: "Do you need MiCA authorisation as a CASP in Belgium? Scope, the FS
     <p><small>Information as of 10 December 2026. Sources: Regulation (EU) 2023/1114 of 31 May 2023, Articles 59 to 63, 65, 67 and 143; Law of 11 December 2025 implementing Regulation (EU) 2023/1114; FSMA, list of authorised Belgian CASPs (checked on 4 December 2026); ESMA, interim MiCA register (updated on 3 December 2026). This page provides general information and is not legal advice.</small></p>
   </div>
 </section>
+<script src="/assets/js/pistes.js" defer></script>

@@ -203,7 +203,10 @@ a:hover { color: var(--accent-dark); }
 .piste-repere::after { content: " ↓"; }
 .piste:hover, .piste:focus-visible { border-color: var(--accent); color: inherit; }
 .pistes-aussi { font-size: .9rem; margin-top: 1.25rem; }
-.cible, .pistes { scroll-margin-top: calc(var(--entete, 84px) + 76px); }
+.cible, .pistes, html:has(.pistes) #contact { scroll-margin-top: calc(var(--entete, 84px) + 76px); }
+.pistes ul.pistes-grille { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.pistes-grille li { display: flex; }
+.pistes-grille .piste { width: 100%; }
 .pistes-barre { position: fixed; top: var(--entete, 84px); left: 0; right: 0; z-index: 4; background: var(--white); border-bottom: 1px solid #eee; box-shadow: 0 6px 16px rgba(0, 0, 0, .06); visibility: hidden; opacity: 0; transform: translateY(-.5rem); }
 .pistes-barre.visible { visibility: visible; opacity: 1; transform: none; }
 .pistes-barre ul { list-style: none; position: relative; display: flex; gap: .4rem; max-width: var(--wrap); margin: 0 auto; padding: .5rem 1.5rem; overflow-x: auto; scrollbar-width: none; }

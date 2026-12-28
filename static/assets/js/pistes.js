@@ -25,6 +25,7 @@
   document.body.appendChild(barre);
   // Fin de la dernière partie atteinte depuis les cartes.
   var fin = liens[liens.length - 1].cible.closest("section").nextElementSibling;
+  if (fin && fin.tagName !== "SECTION") fin = null;
   var courant = null, prevu = false;
 
   function actualiser() {
@@ -44,8 +45,12 @@
     courant = actif;
     if (!courant) return;
     courant.setAttribute("aria-current", "true");
-    // Sur mobile la barre défile : la pastille active reste visible.
-    liste.scrollLeft = courant.parentNode.offsetLeft - (liste.clientWidth - courant.offsetWidth) / 2;
+    centrer();
+  }
+
+  // Sur mobile la barre défile : la pastille active reste visible.
+  function centrer() {
+    if (courant) liste.scrollLeft = courant.parentNode.offsetLeft - (liste.clientWidth - courant.offsetWidth) / 2;
   }
 
   function planifier() {
@@ -54,4 +59,6 @@
   window.addEventListener("scroll", planifier, { passive: true });
   window.addEventListener("resize", planifier);
   actualiser();
+  // La police chargée après coup élargit les pastilles.
+  if (document.fonts) document.fonts.ready.then(centrer);
 })();

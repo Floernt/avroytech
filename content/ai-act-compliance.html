@@ -9,12 +9,23 @@ description: "Provider or deployer? What the AI Act already requires of business
     <p>Regulation (EU) 2024/1689 on artificial intelligence, the AI Act, applies in stages. Several obligations are already in force and concern any business that develops an AI tool or uses one in its operations, not only model developers.</p>
     <p>We help businesses determine what the regulation expects from them, then put it in place in proportion to how they use AI.</p>
     <p><a class="button" href="#contact">Review your AI use</a></p>
+    <nav class="pistes" id="pistes" aria-labelledby="pistes-titre">
+      <h2 id="pistes-titre">On this page</h2>
+      <ul class="pistes-grille">
+          {{< piste cible="role" icone="carte-identite" titre="My role" texte="Provider or deployer? AI system or not?" repere="Article 3" >}}
+          {{< piste cible="already-applies" icone="double-authentification" titre="What already applies" texte="Prohibitions, AI literacy, transparency, models." repere="Since February 2025" >}}
+          {{< piste cible="deadlines" icone="mise-a-jour" titre="2027 and 2028" texte="High-risk AI systems." repere="2 December 2027" >}}
+          {{< piste cible="enforcement" icone="justice" titre="Who enforces?" texte="The authority in Belgium and the penalties." repere="Up to EUR 35 million or 7%" >}}
+          {{< piste cible="how-we-work" icone="gestionnaire" titre="How we help" texte="Inventory, policy, contracts, high risk." repere="Four strands" >}}
+          {{< piste cible="contact" icone="courriel" titre="Write to us" texte="Set out your situation in a few lines." repere="First exchange" >}}
+      </ul>
+    </nav>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Are you a provider or a deployer?</h2>
+    <h2 class="cible" id="role">Are you a provider or a deployer?</h2>
     <p>The regulation distinguishes two main roles. A <strong>provider</strong> develops an AI system, or has it developed, and places it on the market or puts it into service under its own name (Article 3(3)). A <strong>deployer</strong> uses an AI system under its own authority in a professional context (Article 3(4)): a business that gives its teams a chatbot assistant is one.</p>
     <p>The same business can hold both roles. A software publisher that integrates a third-party model into its product and uses other AI tools internally is an example.</p>
 
@@ -25,7 +36,7 @@ description: "Provider or deployer? What the AI Act already requires of business
 
 <section class="section white">
   <div class="wrap">
-    <h2>What already applies</h2>
+    <h2 class="cible" id="already-applies">What already applies</h2>
     <ul>
       <li><p><strong>Prohibited practices</strong> under Article 5, since 2 February 2025, with {{< lien "/blog/ai-act-nudification-ban-liability" >}}new prohibitions{{< /lien >}} added since 2 December 2026.</p></li>
       <li><p><strong>{{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}AI literacy{{< /lien >}}</strong> (Article 4). Since 27 July 2026, providers and deployers must "take measures to foster" AI literacy among their staff. The text no longer requires a specific level per individual, but a business that does nothing does not comply.</p></li>
@@ -33,21 +44,21 @@ description: "Provider or deployer? What the AI Act already requires of business
       <li><p><strong>General-purpose AI models</strong>: their providers have specific obligations, which {{< lien "/blog/ai-act-gpai-commission-fines-article-101" >}}the Commission can enforce with fines{{< /lien >}} since 2 August 2026.</p></li>
     </ul>
 
-    <h2>What comes in 2027 and 2028</h2>
+    <h2 class="cible" id="deadlines">What comes in 2027 and 2028</h2>
     <p>The requirements for <strong>high-risk AI systems</strong> were {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}postponed by Regulation (EU) 2026/1744{{< /lien >}}, the "digital omnibus on AI". They will apply on <strong>2 December 2027</strong> to Annex III systems (recruitment, creditworthiness, education and access to public benefits, among others) and on <strong>2 August 2028</strong> to Annex I products (toys, lifts and medical devices, among others). The delay is the time to classify systems, build technical documentation and allocate tasks between provider and deployer.</p>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Who enforces the AI Act in Belgium?</h2>
+    <h2 class="cible" id="enforcement">Who enforces the AI Act in Belgium?</h2>
     <p>As of 10 December 2026, Belgium had {{< lien "/blog/ai-act-belgium-no-supervisory-authority" >}}not yet designated its market surveillance authority{{< /lien >}}. The regulation applies nonetheless, and Article 99 sets the maximum fines: up to EUR 35 million or 7% of worldwide annual turnover for a prohibited practice, and up to EUR 15 million or 3% for most other obligations, including transparency. The absence of an authority does not protect against court actions, nor against your clients' contractual requirements.</p>
   </div>
 </section>
 
 <section class="section white">
   <div class="wrap">
-    <h2>How we work</h2>
+    <h2 class="cible" id="how-we-work">How we work</h2>
     <div class="grid-2">
       <div>
         <h4>Inventory and classification</h4>
@@ -77,3 +88,4 @@ description: "Provider or deployer? What the AI Act already requires of business
     <p><small>Information as of 10 December 2026. Sources: Regulation (EU) 2024/1689 of 13 June 2024, in particular Articles 3, 4, 5, 50, 99 and 113 and Annexes I and III, as amended by Regulation (EU) 2026/1744 of 8 July 2026; European Commission, list of market surveillance authorities (updated on 25 November 2026). This page provides general information and is not legal advice.</small></p>
   </div>
 </section>
+<script src="/assets/js/pistes.js" defer></script>

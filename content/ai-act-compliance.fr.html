@@ -9,12 +9,23 @@ description: "Fournisseur ou déployeur ? Ce que l'AI Act impose déjà aux entr
     <p>Le règlement (UE) 2024/1689 sur l'intelligence artificielle, l'AI Act, s'applique par étapes. Plusieurs obligations sont déjà en vigueur et visent toute entreprise qui développe un outil d'IA ou en utilise un dans son activité, pas seulement les éditeurs de modèles.</p>
     <p>Nous aidons les entreprises à déterminer ce que le règlement attend d'elles, puis à le mettre en place à la mesure de leurs usages.</p>
     <p><a class="button" href="#contact">Faire le point sur vos usages</a></p>
+    <nav class="pistes" id="pistes" aria-labelledby="pistes-titre">
+      <h2 id="pistes-titre">Sur cette page</h2>
+      <ul class="pistes-grille">
+          {{< piste cible="role" icone="carte-identite" titre="Mon rôle" texte="Fournisseur ou déployeur ? Système d'IA ou non ?" repere="Article 3" >}}
+          {{< piste cible="deja-applicable" icone="double-authentification" titre="Ce qui s'applique déjà" texte="Interdictions, maîtrise de l'IA, transparence, modèles." repere="Depuis février 2025" >}}
+          {{< piste cible="echeances" icone="mise-a-jour" titre="2027 et 2028" texte="Les systèmes d'IA à haut risque." repere="2 décembre 2027" >}}
+          {{< piste cible="controle" icone="justice" titre="Qui contrôle ?" texte="L'autorité en Belgique et les sanctions." repere="Jusqu'à 35 millions d'euros ou 7 %" >}}
+          {{< piste cible="intervention" icone="gestionnaire" titre="Notre intervention" texte="Inventaire, charte, contrats, haut risque." repere="Quatre volets" >}}
+          {{< piste cible="contact" icone="courriel" titre="Nous écrire" texte="Exposez votre situation en quelques lignes." repere="Premier échange" >}}
+      </ul>
+    </nav>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Êtes-vous fournisseur ou déployeur ?</h2>
+    <h2 class="cible" id="role">Êtes-vous fournisseur ou déployeur ?</h2>
     <p>Le règlement distingue deux rôles principaux. Le <strong>fournisseur</strong> développe un système d'IA, ou le fait développer, et le met sur le marché ou en service sous son propre nom (article 3, point 3). Le <strong>déployeur</strong> utilise un système d'IA sous sa propre autorité dans un cadre professionnel (article 3, point 4) : une entreprise qui équipe ses équipes d'un assistant conversationnel en est un.</p>
     <p>Une même entreprise peut tenir les deux rôles. C'est le cas d'un éditeur de logiciels qui intègre un modèle tiers dans son produit et utilise d'autres outils d'IA en interne.</p>
 
@@ -25,7 +36,7 @@ description: "Fournisseur ou déployeur ? Ce que l'AI Act impose déjà aux entr
 
 <section class="section white">
   <div class="wrap">
-    <h2>Ce qui s'applique déjà</h2>
+    <h2 class="cible" id="deja-applicable">Ce qui s'applique déjà</h2>
     <ul>
       <li><p><strong>Les pratiques interdites</strong> de l'article 5, depuis le 2 février 2025, complétées par {{< lien "/blog/ai-act-nudification-ban-liability" >}}de nouvelles interdictions{{< /lien >}} depuis le 2 décembre 2026.</p></li>
       <li><p><strong>{{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}La maîtrise de l'IA{{< /lien >}}</strong> (article 4). Depuis le 27 juillet 2026, fournisseurs et déployeurs doivent « prendre des mesures pour favoriser » la maîtrise de l'IA par leur personnel. Le texte n'exige plus un niveau déterminé par individu, mais une entreprise qui ne fait rien ne le respecte pas.</p></li>
@@ -33,21 +44,21 @@ description: "Fournisseur ou déployeur ? Ce que l'AI Act impose déjà aux entr
       <li><p><strong>Les modèles d'IA à usage général</strong> : leurs fournisseurs sont soumis à des obligations propres, que {{< lien "/blog/ai-act-gpai-commission-fines-article-101" >}}la Commission peut sanctionner{{< /lien >}} depuis le 2 août 2026.</p></li>
     </ul>
 
-    <h2>Ce qui arrive en 2027 et 2028</h2>
+    <h2 class="cible" id="echeances">Ce qui arrive en 2027 et 2028</h2>
     <p>Les exigences applicables aux <strong>systèmes d'IA à haut risque</strong> ont été {{< lien "/blog/ai-act-high-risk-delay-december-2027" >}}reportées par le règlement (UE) 2026/1744{{< /lien >}}, dit « omnibus numérique sur l'IA ». Elles s'appliqueront le <strong>2 décembre 2027</strong> aux systèmes de l'annexe III (recrutement, solvabilité, éducation, accès aux prestations publiques, notamment) et le <strong>2 août 2028</strong> aux produits de l'annexe I (jouets, ascenseurs, dispositifs médicaux, notamment). Le délai sert à classer les systèmes, à constituer la documentation technique et à répartir les tâches entre fournisseur et déployeur.</p>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Qui contrôle en Belgique ?</h2>
+    <h2 class="cible" id="controle">Qui contrôle en Belgique ?</h2>
     <p>Au 10 décembre 2026, la Belgique n'avait {{< lien "/blog/ai-act-belgium-no-supervisory-authority" >}}pas encore désigné son autorité de surveillance du marché{{< /lien >}}. Le règlement s'applique pourtant, et ses plafonds de sanctions sont fixés à l'article 99 : jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial pour une pratique interdite, jusqu'à 15 millions d'euros ou 3 % pour la plupart des autres obligations, dont la transparence. L'absence d'autorité ne protège pas des actions en justice, ni des exigences contractuelles de vos clients.</p>
   </div>
 </section>
 
 <section class="section white">
   <div class="wrap">
-    <h2>Comment nous intervenons</h2>
+    <h2 class="cible" id="intervention">Comment nous intervenons</h2>
     <div class="grid-2">
       <div>
         <h4>Inventaire et classification</h4>
@@ -77,3 +88,4 @@ description: "Fournisseur ou déployeur ? Ce que l'AI Act impose déjà aux entr
     <p><small>Informations à jour au 10 décembre 2026. Sources : règlement (UE) 2024/1689 du 13 juin 2024, notamment articles 3, 4, 5, 50, 99 et 113 et annexes I et III, tel que modifié par le règlement (UE) 2026/1744 du 8 juillet 2026 ; Commission européenne, liste des autorités de surveillance du marché (mise à jour du 25 novembre 2026). Cette page donne une information générale et ne constitue pas un avis juridique.</small></p>
   </div>
 </section>
+<script src="/assets/js/pistes.js" defer></script>

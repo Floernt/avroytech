@@ -9,12 +9,23 @@ description: "Votre activité crypto exige-t-elle un agrément MiCA ? Qualificat
     <p>Depuis le 1er juillet 2026, une entreprise qui fournit des services sur crypto-actifs à des clients dans l'Union doit être agréée comme prestataire de services sur crypto-actifs (PSCA, ou <em>CASP</em> en anglais) au titre du règlement (UE) 2023/1114 sur les marchés de crypto-actifs (MiCA). La période transitoire de l'article 143 est close, et la Belgique ne l'a pas prolongée.</p>
     <p>Nous accompagnons les entreprises qui préparent cet agrément, de la qualification de leur activité jusqu'à la décision de l'autorité, puis dans la conformité qui suit.</p>
     <p><a class="button" href="#contact">Parlons de votre projet</a></p>
+    <nav class="pistes" id="pistes" aria-labelledby="pistes-titre">
+      <h2 id="pistes-titre">Sur cette page</h2>
+      <ul class="pistes-grille">
+          {{< piste cible="agrement" icone="surveillance" titre="Faut-il un agrément ?" texte="Quels services MiCA réserve-t-il ?" repere="Article 59" >}}
+          {{< piste cible="autorite" icone="banque" titre="Belgique ou passeport" texte="Qui délivre l'agrément, et où le demander." repere="FSMA et Banque nationale" >}}
+          {{< piste cible="delais" icone="mise-a-jour" titre="Les délais" texte="Accusé de réception, complétude, décision." repere="40 jours ouvrables une fois le dossier complet" >}}
+          {{< piste cible="dossier" icone="plainte" titre="Le dossier" texte="Programme d'activités, gouvernance, fonds propres." repere="Article 62" >}}
+          {{< piste cible="intervention" icone="gestionnaire" titre="Notre intervention" texte="De la qualification à la conformité." repere="Quatre étapes" >}}
+          {{< piste cible="contact" icone="courriel" titre="Nous écrire" texte="Exposez votre situation en quelques lignes." repere="Premier échange" >}}
+      </ul>
+    </nav>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Votre activité exige-t-elle un agrément ?</h2>
+    <h2 class="cible" id="agrement">Votre activité exige-t-elle un agrément ?</h2>
     <p>L'article 59 de MiCA réserve la fourniture de services sur crypto-actifs à deux catégories :</p>
     <ul>
       <li><p>les entreprises <strong>agréées comme PSCA</strong> conformément à l'article 63 ;</p></li>
@@ -27,7 +38,7 @@ description: "Votre activité crypto exige-t-elle un agrément MiCA ? Qualificat
 
 <section class="section white">
   <div class="wrap">
-    <h2>Qui délivre l'agrément en Belgique ?</h2>
+    <h2 class="cible" id="autorite">Qui délivre l'agrément en Belgique ?</h2>
     <p>La loi du 11 décembre 2025 met en œuvre MiCA en Belgique et répartit l'agrément et le contrôle entre la FSMA et la Banque nationale de Belgique. Au 10 décembre 2026, la liste des PSCA belges agréés publiée par la FSMA était vide, et le registre de l'Autorité européenne des marchés financiers (AEMF) ne mentionnait aucun PSCA agréé en Belgique. Le marché belge était servi, pour l'essentiel, par des {{< lien "/blog/mica-passport-no-fsma-authorised-casp" >}}prestataires agréés dans d'autres États membres{{< /lien >}}.</p>
 
     <h2>Agrément belge ou passeport européen ?</h2>
@@ -38,7 +49,7 @@ description: "Votre activité crypto exige-t-elle un agrément MiCA ? Qualificat
 
 <section class="section light">
   <div class="wrap">
-    <h2>Combien de temps prend l'instruction ?</h2>
+    <h2 class="cible" id="delais">Combien de temps prend l'instruction ?</h2>
     <p>L'article 63 de MiCA fixe trois délais :</p>
     <ul>
       <li><p><strong>5 jours ouvrables</strong> pour accuser réception de la demande ;</p></li>
@@ -47,7 +58,7 @@ description: "Votre activité crypto exige-t-elle un agrément MiCA ? Qualificat
     </ul>
     <p>Ces délais courent à partir d'un dossier complet. En pratique, chaque demande de complément de l'autorité allonge l'instruction : la qualité du dossier déposé est ce qui pèse le plus sur la durée totale.</p>
 
-    <h2>Que contient le dossier ?</h2>
+    <h2 class="cible" id="dossier">Que contient le dossier ?</h2>
     <p>L'article 62 énumère les informations à fournir. En substance :</p>
     <ul>
       <li><p>un programme d'activités qui décrit les services, les clients visés et les moyens de commercialisation ;</p></li>
@@ -61,7 +72,7 @@ description: "Votre activité crypto exige-t-elle un agrément MiCA ? Qualificat
 
 <section class="section white">
   <div class="wrap">
-    <h2>Comment nous intervenons</h2>
+    <h2 class="cible" id="intervention">Comment nous intervenons</h2>
     <div class="grid-2">
       <div>
         <h4>1. Qualifier l'activité</h4>
@@ -92,3 +103,4 @@ description: "Votre activité crypto exige-t-elle un agrément MiCA ? Qualificat
     <p><small>Informations à jour au 10 décembre 2026. Sources : règlement (UE) 2023/1114 du 31 mai 2023, articles 59 à 63, 65, 67 et 143 ; loi du 11 décembre 2025 mettant en œuvre le règlement (UE) 2023/1114 ; FSMA, liste des PSCA belges agréés (vérifiée le 4 décembre 2026) ; AEMF, registre intermédiaire MiCA (mise à jour du 3 décembre 2026). Cette page donne une information générale et ne constitue pas un avis juridique.</small></p>
   </div>
 </section>
+<script src="/assets/js/pistes.js" defer></script>
