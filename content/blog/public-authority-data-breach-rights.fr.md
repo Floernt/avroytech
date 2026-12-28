@@ -33,7 +33,7 @@ Le titulaire d'une carte d'identité peut savoir quelles autorités, quels organ
 
 **Deux recours distincts : APD et Médiateur fédéral**
 
-La plainte à l'APD porte sur le respect du RGPD. Lorsqu'elle concerne l'exercice d'un droit, ce droit doit d'abord avoir été exercé auprès de l'administration : la [page de l'Autorité](https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-plainte) demande d'attendre un mois, sauf cas motivé. À partir du 1er janvier 2027, la preuve de ce contact préalable devient une condition de recevabilité.
+La plainte à l'APD porte sur le respect du RGPD. Lorsqu'elle concerne l'exercice d'un droit, ce droit doit d'abord avoir été exercé auprès de l'administration : la [page de l'Autorité](https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-plainte) demande d'attendre un mois, sauf cas motivé. L'APD annonce, dans son [actualité du 18 décembre 2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi), l'entrée en vigueur de nouvelles règles le 1er janvier 2027. Sous réserve de la sanction royale et de la publication de la loi, la preuve de ce contact préalable devient à cette date une condition de recevabilité.
 
 Les médiateurs fédéraux examinent les réclamations sur le fonctionnement des autorités administratives fédérales, par exemple un service qui ne répond pas. L'administration doit avoir été contactée au préalable, et ils peuvent refuser de traiter des faits vieux de plus d'un an (loi du 22 mars 1995, articles 1er, 8 et 9). Leur intervention ne remplace ni la plainte à l'APD ni l'action en justice.
 

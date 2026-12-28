@@ -33,7 +33,7 @@ The holder of an identity card may find out which authorities, bodies and person
 
 **Two separate avenues: the Data Protection Authority and the Federal Ombudsman**
 
-A complaint to the Data Protection Authority concerns compliance with the GDPR. Where it relates to the exercise of a right, that right must first have been exercised with the public authority: the [Authority's page](https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-plainte) asks complainants to wait one month, save in justified cases. From 1 January 2027, evidence of that prior contact becomes a condition of admissibility.
+A complaint to the Data Protection Authority concerns compliance with the GDPR. Where it relates to the exercise of a right, that right must first have been exercised with the public authority: the [Authority's page](https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-plainte) asks complainants to wait one month, save in justified cases. The Authority announced in its [news item of 18 December 2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi) (in French) that new rules take effect on 1 January 2027. Subject to royal assent and publication of the Act, evidence of that prior contact becomes a condition of admissibility on that date.
 
 The Federal Ombudsmen examine complaints about the functioning of federal administrative authorities, for instance a department that does not reply. The authority must have been contacted first, and they may decline to deal with facts more than a year old (Act of 22 March 1995, Articles 1, 8 and 9). Their involvement replaces neither a complaint to the Data Protection Authority nor court proceedings.
 
