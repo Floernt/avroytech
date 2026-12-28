@@ -1,11 +1,10 @@
 ---
 title: "Data breach at a public authority: what rights do victims have"
-date: "2026-12-30T00:00:00+01:00"
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Public authority data breach in Belgium: no fine, but victims keep their access rights, the complaint to the authority and compensation."
 image: "/assets/img/blog/public-authority-data-breach-rights-cover.png"
 notice: "**Position as at 28 December 2026.** The complaints procedure before the Data Protection Authority changes on 1 January 2027."
-draft: true
 ---
 Where a data breach affects a public authority, the victim keeps the rights given by the GDPR: asking for access to their data, complaining to the Belgian Data Protection Authority and claiming damages in court. The main difference from a company lies in the sanction: public authorities are in principle not subject to administrative fines.
 

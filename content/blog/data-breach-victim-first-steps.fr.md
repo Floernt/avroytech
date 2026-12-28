@@ -1,7 +1,6 @@
 ---
 title: "Fuite de données : les premières mesures selon la donnée volée"
-date: "2026-12-30T00:00:00+01:00"
-draft: true
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Victime d'une fuite de données : les mesures possibles selon le courriel, le mot de passe, le compte bancaire, la carte d'identité ou le numéro national volé."
 image: "/assets/img/blog/data-breach-victim-first-steps-cover.fr.png"

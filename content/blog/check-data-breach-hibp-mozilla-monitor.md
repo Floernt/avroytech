@@ -1,7 +1,6 @@
 ---
 title: "Data breach check: Have I Been Pwned and Mozilla Monitor"
-date: "2026-12-30T00:00:00+01:00"
-draft: true
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Data breach check with Have I Been Pwned and Mozilla Monitor: how they work, alerts, limits of an empty result and the data you hand over."
 image: "/assets/img/blog/check-data-breach-hibp-mozilla-monitor-cover.png"

@@ -1,7 +1,6 @@
 ---
 title: "Data breach: claiming compensation under Article 82 GDPR"
-date: "2026-12-30T00:00:00+01:00"
-draft: true
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Data breach compensation requires a GDPR infringement, proven damage and causation. Fear of misuse can be enough, and there is no tariff for the amount."
 image: "/assets/img/blog/gdpr-data-breach-compensation-cover.png"

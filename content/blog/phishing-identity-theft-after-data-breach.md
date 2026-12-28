@@ -1,7 +1,6 @@
 ---
 title: "Phishing and identity theft after a data breach"
-date: "2026-12-30T00:00:00+01:00"
-draft: true
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Phishing after a data breach: identity theft, bank refunds for unauthorised payments, reporting and police complaints in Belgium."
 image: "/assets/img/blog/phishing-identity-theft-after-data-breach-cover.png"

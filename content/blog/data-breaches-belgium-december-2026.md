@@ -1,7 +1,6 @@
 ---
 title: "Data breaches at FPS Finance and bpost"
-date: "2026-12-30T00:00:00+01:00"
-draft: true
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Data breaches at FPS Finance and bpost in December 2026: what has been announced, the risk of targeted fraud and the rights of those affected."
 image: "/assets/img/blog/data-breaches-belgium-december-2026-cover.png"

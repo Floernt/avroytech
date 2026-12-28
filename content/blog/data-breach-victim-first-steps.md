@@ -1,7 +1,6 @@
 ---
 title: "Data breach: first steps depending on the data stolen"
-date: "2026-12-30T00:00:00+01:00"
-draft: true
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Data breach victim in Belgium: possible steps if your email, password, bank account, identity card or national register number has been stolen."
 image: "/assets/img/blog/data-breach-victim-first-steps-cover.png"

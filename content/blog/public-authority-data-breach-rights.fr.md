@@ -1,11 +1,10 @@
 ---
 title: "Fuite dans une administration : vos droits"
-date: "2026-12-30T00:00:00+01:00"
+date: "2026-12-28T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Fuite de données dans une administration : pas d'amende, mais plainte à l'APD, réparation et droits d'accès pour les victimes en Belgique."
 image: "/assets/img/blog/public-authority-data-breach-rights-cover.fr.png"
 notice: "**Situation au 28 décembre 2026.** La procédure de plainte devant l'Autorité de protection des données change le 1er janvier 2027."
-draft: true
 ---
 Lorsqu'une fuite de données touche une administration, la victime conserve les droits que lui donne le RGPD : demander l'accès à ses données, saisir l'Autorité de protection des données (APD) et réclamer en justice la réparation d'un dommage. La principale différence avec une entreprise tient à la sanction : les autorités publiques échappent en principe aux amendes administratives.
 
