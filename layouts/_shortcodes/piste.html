@@ -1,0 +1,2 @@
+{{- /* Carte de navigation d'une page pilier. Paramètres : cible (ancre), icone, titre, texte, repere. */ -}}
+<li><a class="piste" href="#{{ .Get "cible" }}">{{ partial "icone.html" (dict "nom" (.Get "icone") "position" .Position) }}<span class="piste-titre">{{ .Get "titre" }}</span><span class="piste-texte">{{ .Get "texte" }}</span><span class="piste-repere">{{ .Get "repere" }}</span></a></li>

@@ -188,6 +188,30 @@ a:hover { color: var(--accent-dark); }
 .geste-titre { font-weight: 500; line-height: 1.35; margin-bottom: .5rem; }
 .geste > :last-child { margin-bottom: 0; }
 
+/* Cartes de navigation d'une page pilier (shortcode piste) */
+.pistes { margin-top: 2.5rem; }
+.pistes h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+.pistes-groupes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem; align-items: start; }
+.pistes-temps { font-size: .8rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; padding-bottom: .4rem; border-bottom: 2px solid var(--accent); }
+.pistes ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+.pistes li { min-width: 0; }
+.piste { display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: .85rem; row-gap: .25rem; align-content: start; padding: 1rem; background: var(--light-bg); border: 2px solid transparent; border-radius: var(--radius); text-decoration: none; color: inherit; }
+.piste .geste-icone { width: 32px; height: 32px; margin: 0; grid-row: 1 / span 3; }
+.piste-titre { font-weight: 500; line-height: 1.3; }
+.piste-texte { font-size: .9rem; line-height: 1.45; }
+.piste-repere { font-size: .8rem; font-weight: 500; color: var(--accent-dark); }
+.piste-repere::after { content: " ↓"; }
+.piste:hover, .piste:focus-visible { border-color: var(--accent); color: inherit; }
+.pistes-aussi { font-size: .9rem; margin-top: 1.25rem; }
+.cible { scroll-margin-top: 100px; }
+.cible:target { box-shadow: -.75rem 0 0 -.45rem var(--accent); }
+.retour { font-size: .9rem; margin-top: 1.5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.pistes) { scroll-behavior: smooth; }
+  .piste { transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+  .piste:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, .08); }
+}
+
 /* Générateur de lettres */
 .lettres { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
 .lettres[hidden], .lettres [hidden] { display: none; }
