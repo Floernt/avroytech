@@ -9,7 +9,7 @@ notice: "**Règles sur les paiements appelées à changer (situation au 26 déce
 ---
 Après une fuite de données, le danger le plus immédiat est souvent un message ou un appel qui exploite des informations exactes pour obtenir un code, un paiement ou d'autres données. Lorsqu'une opération de paiement est exécutée sans le consentement du client, la banque doit en principe la rembourser au plus tard le jour ouvrable suivant, sauf soupçon de fraude signalé par écrit au SPF Economie. La perte peut ensuite rester à charge du client, notamment en cas de fraude ou de négligence grave de celui-ci.
 
-Des données volées peuvent suffire à rendre ce type d'appel crédible : le SPF Finances le signale dans son [communiqué mis à jour le 23 décembre 2026](https://fin.belgium.be/fr/news/mise-jour-23122026-le-spf-finances-victime-dune-cyberattaque).
+Des données volées peuvent suffire à rendre ce type d'appel crédible.
 
 **Des messages nourris de données exactes**
 
@@ -29,7 +29,7 @@ Sur le plan pénal, l'escroquerie (article 479) et la fraude informatique (artic
 
 Une opération à laquelle le payeur n'a pas consenti est réputée non autorisée (article VII.32, § 2, du Code de droit économique). Le prestataire de services de paiement la rembourse immédiatement, au plus tard à la fin du premier jour ouvrable suivant, sauf s'il a de bonnes raisons de soupçonner une fraude et les communique par écrit au SPF Economie (article VII.43).
 
-Le client informe sa banque sans délai après avoir constaté l'opération, et au plus tard dans les treize mois suivant le débit, sauf si le prestataire n'a pas fourni les informations relatives à l'opération (article VII.41). Il conserve la trace de cet avertissement. En cas de carte compromise, Card Stop répond au 078 170 170 (+32 78 170 170 depuis l'étranger).
+Le client informe sa banque sans délai après avoir constaté l'opération, et au plus tard dans les treize mois suivant le débit, sauf si le prestataire n'a pas fourni les informations relatives à l'opération (article VII.41). Il conserve la preuve de cet avertissement. En cas de carte compromise, Card Stop répond au 078 170 170 (+32 78 170 170 depuis l'étranger).
 
 **Franchise, négligence grave et preuve**
 
@@ -47,8 +47,8 @@ Un courriel suspect peut être transféré à suspect@safeonweb.be et une fraude
 
 La [plainte](https://safeonweb.be/fr/porter-plainte-la-police) peut aussi être déposée en ligne sur my.police.be. Les extraits avec bénéficiaire, date et montant, les captures d'écran, les messages reçus et l'appareil sur lequel un logiciel aurait été installé sont utiles. Une copie de la plainte peut ensuite être remise à la banque.
 
-Contre l'organisation à l'origine de la fuite, les voies diffèrent : elles sont exposées dans l'article sur la {{< lien "/blog/data-breach-complaint-remedies-belgium" >}}plainte et les recours en Belgique{{< /lien >}}. Les réflexes propres à chaque donnée volée sont réunis dans les {{< lien "/blog/data-breach-victim-first-steps" >}}premiers gestes après une fuite{{< /lien >}}, et l'ensemble dans le dossier [fuite de données](/fr/fuite-de-donnees/).
+Contre l'organisation à l'origine de la fuite, les voies diffèrent : elles sont exposées dans l'article sur la {{< lien "/blog/data-breach-complaint-remedies-belgium" >}}plainte et les recours en Belgique{{< /lien >}}. Les mesures propres à chaque donnée volée sont réunies dans les {{< lien "/blog/data-breach-victim-first-steps" >}}premières mesures après une fuite{{< /lien >}}, et l'ensemble dans le dossier [fuite de données](/fr/fuite-de-donnees/).
 
 En cas de refus de remboursement d'un paiement non autorisé, le cabinet peut être contacté.
 
-*Source : Code de droit économique, articles VII.32, VII.41, VII.43 et VII.44 ; CJUE, 20 juin 2024, C-182/22 et C-189/22 ; Code pénal, articles 479 et 488 ; SPF Finances, communiqué mis à jour le 23 décembre 2026 ; SPF Economie, Safeonweb et Banque nationale de Belgique, pages consultées le 26 décembre 2026.*
+*Source : Code de droit économique, articles VII.32, VII.41, VII.43 et VII.44 ; CJUE, 20 juin 2024, C-182/22 et C-189/22 ; Code pénal, articles 479 et 488 ; SPF Economie, Safeonweb et Banque nationale de Belgique, pages consultées le 26 décembre 2026.*

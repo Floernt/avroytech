@@ -9,7 +9,7 @@ notice: "**Payment rules due to change (position at 26 December 2026).** The rig
 ---
 After a data breach, the most immediate danger is often a message or call that uses accurate information to obtain a code, a payment or further data. Where a payment transaction is carried out without the customer's consent, the bank must in principle refund it by the end of the following business day at the latest, unless a suspicion of fraud is reported in writing to FPS Economy. The loss may later be left with the customer, in particular in case of fraud or gross negligence on the customer's part.
 
-Stolen data can be enough to make such a call credible, as FPS Finance points out in its [statement updated on 23 December 2026](https://fin.belgium.be/fr/news/mise-jour-23122026-le-spf-finances-victime-dune-cyberattaque) (in French).
+Stolen data can be enough to make such a call credible.
 
 **Messages fed with accurate data**
 
@@ -51,4 +51,4 @@ Routes against the organisation where the breach originated are different: they 
 
 Where a refund of an unauthorised payment is refused, the firm can be contacted.
 
-*Source: Belgian Code of Economic Law, Articles VII.32, VII.41, VII.43 and VII.44; CJEU, 20 June 2024, C-182/22 and C-189/22; Criminal Code, Articles 479 and 488; FPS Finance, statement updated on 23 December 2026; FPS Economy, Safeonweb and National Bank of Belgium, pages consulted on 26 December 2026.*
+*Source: Belgian Code of Economic Law, Articles VII.32, VII.41, VII.43 and VII.44; CJEU, 20 June 2024, C-182/22 and C-189/22; Criminal Code, Articles 479 and 488; FPS Economy, Safeonweb and National Bank of Belgium, pages consulted on 26 December 2026.*

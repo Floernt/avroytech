@@ -4,14 +4,10 @@ date: "2026-12-30T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Public authority data breach in Belgium: no fine, but victims keep their access rights, the complaint to the authority and compensation."
 image: "/assets/img/blog/public-authority-data-breach-rights-cover.png"
-notice: "**Position as at 26 December 2026.** The investigation into the cyberattack on FPS Finance is ongoing and official information may change. The complaints procedure before the Data Protection Authority changes on 1 January 2027."
+notice: "**Position as at 26 December 2026.** The complaints procedure before the Data Protection Authority changes on 1 January 2027."
 draft: true
 ---
-The victim of a data breach at a public authority keeps the rights given by the GDPR: asking for access to their data, complaining to the Belgian Data Protection Authority and claiming in court for proven damage. The main difference lies in the sanction, since public authorities are in principle not subject to administrative fines. On 18 December 2026 the Belgian Federal Public Service (FPS) Finance announced a theft of data following a cyberattack.
-
-**The data stolen from FPS Finance**
-
-According to the [statement updated on 23 December](https://fin.belgium.be/fr/news/mise-jour-23122026-le-spf-finances-victime-dune-cyberattaque), the attackers already had the national register number or the name of the people concerned. The data stolen from FPS Finance included the corresponding name and postcode and, for a more limited number of files predating mid-2020, an address and a bank account number. The people affected were informed by post or eBox. Staff cannot confirm by telephone or email whether a person is concerned.
+The victim of a data breach at a public authority keeps the rights given by the GDPR: asking for access to their data, complaining to the Belgian Data Protection Authority and claiming in court for proven damage. The main difference lies in the sanction, since public authorities are in principle not subject to administrative fines.
 
 **No fine, but binding orders**
 
@@ -23,7 +19,9 @@ Compensation requires an infringement of the GDPR, damage and a causal link. A h
 
 **Access rights that may be restricted**
 
-The law may allow a public authority to restrict certain rights. The [privacy statement of FPS Finance](https://fin.belgium.be/fr/propos-du-spf-finances/qui-sommes-nous/vie-privee/declaration-vie-privee) announces limitations to the rights of information, access, rectification and restriction. An access request can still be made, by email to the data protection officer (dataprotection@minfin.fed.be) or by letter, dated and signed. FPS Finance states that it handles it within one month, with a two-month extension for complex or numerous requests. The {{< lien "/data-breach-letters" >}}letter generator{{< /lien >}} prepares the text.
+Union or national law may, by way of a legislative measure, restrict the scope of certain rights, notably on grounds of public security or important public interest, provided the essence of fundamental rights and freedoms is respected (Article 23 GDPR). The privacy statement of the authority concerned sets out the restrictions it applies and the channel to use.
+
+An access request can still be made to the data protection officer, whom every public authority must designate (Article 37 GDPR). The reply is due within one month, with a two-month extension for complex or numerous requests (Article 12(3)). The {{< lien "/data-breach-letters" >}}letter generator{{< /lien >}} prepares the text.
 
 **Consultations of the National Register**
 
@@ -31,7 +29,7 @@ The holder of an identity card may find out which authorities, bodies and person
 
 **The Federal Ombudsman and the Data Protection Authority**
 
-The Federal Ombudsmen examine complaints about the functioning of federal administrative authorities. You must first have contacted the authority, and they may decline to deal with facts more than a year old (Act of 22 March 1995, Articles 1, 8 and 9). They can therefore help where a federal department does not reply or replies badly. They replace neither the Data Protection Authority, which supervises data protection, nor the court that awards compensation. They do not handle complaints against bpost.
+The Federal Ombudsmen examine complaints about the functioning of federal administrative authorities. You must first have contacted the authority, and they may decline to deal with facts more than a year old (Act of 22 March 1995, Articles 1, 8 and 9). They can therefore help where a federal department does not reply or replies badly. They replace neither the Data Protection Authority, which supervises data protection, nor the court that awards compensation.
 
 > Fictitious, simplified example: a taxpayer learns through eBox that her address and account number are among the stolen data. She asks the data protection officer for access to her data, checks My File and keeps the suspicious messages she receives afterwards. With no reply after a month, she may complain to the Data Protection Authority; to obtain compensation, she would still have to prove damage and go to court.
 
@@ -41,4 +39,4 @@ All the steps are brought together in the [data breach](/data-breach/) guide.
 
 A person who has been told that their data were stolen from a public authority, and who is suffering the consequences, can contact us.
 
-*Source: Regulation (EU) 2016/679, Articles 15, 77, 82 and 83; Belgian Act of 30 July 2018, Articles 5 and 221; Act of 3 December 2017, Article 100; Act of 19 July 1991, Article 6(3); Act of 22 March 1995, Articles 1, 8 and 9; Constitutional Court, judgment no. 3/2021; CJEU, 14 December 2023, C-340/21; FPS Finance, statement of 18 and 23 December 2026.*
+*Source: Regulation (EU) 2016/679, Articles 12, 15, 23, 37, 77, 82 and 83; Belgian Act of 30 July 2018, Articles 5 and 221; Act of 3 December 2017, Article 100; Act of 19 July 1991, Article 6(3); Act of 22 March 1995, Articles 1, 8 and 9; Constitutional Court, judgment no. 3/2021; CJEU, 14 December 2023, C-340/21.*

@@ -56,7 +56,7 @@ Take a fictitious and simplified example. A gym informs Nadia that her name, ema
 
 Nadia can ignore the link, forward the message to suspect@safeonweb.be, change the password on every site where she used it and call her bank on the number shown on her usual documents. She can then monitor her statements and ask the gym for a copy of her data.
 
-For the FPS Finance incident, the data concerned are set out in the article on {{< lien "/blog/public-authority-data-breach-rights" >}}rights against a public authority{{< /lien >}}.
+Where the breach affects a public authority, these steps remain useful, but some rules differ, notably on fines and on the scope of individuals' rights. They are set out in the article on {{< lien "/blog/public-authority-data-breach-rights" >}}rights against a public authority{{< /lien >}}.
 
 **Evidence worth keeping**
 
@@ -70,4 +70,4 @@ Published data can generally no longer be withdrawn from circulation. Vigilance 
 
 A person whose data have been exposed and who notices misuse, or receives no answer from the organisation, may contact us.
 
-*Source: Regulation (EU) 2016/679, Articles 9, 12, 15 and 34; Safeonweb (Centre for Cybersecurity Belgium), pages on data leaks and police complaints; FPS Interior, My File; FPS Finance, statement updated on 23 December 2026; DocStop (checkdoc.be); Wikifin (FSMA), pages consulted on 26 December 2026.*
+*Source: Regulation (EU) 2016/679, Articles 9, 12, 15 and 34; Safeonweb (Centre for Cybersecurity Belgium), pages on data leaks and police complaints; FPS Interior, My File; DocStop (checkdoc.be); Wikifin (FSMA), pages consulted on 26 December 2026.*

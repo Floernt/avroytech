@@ -3,13 +3,11 @@ title: "Data breach check: Have I Been Pwned and Mozilla Monitor"
 date: "2026-12-30T00:00:00+01:00"
 draft: true
 author: "Avroy Tech"
-description: "Data breach check with Have I Been Pwned and Mozilla Monitor: how they work, alerts, limits and breaches missing as at 26 December 2026."
+description: "Data breach check with Have I Been Pwned and Mozilla Monitor: how they work, alerts, limits of an empty result and the data you hand over."
 image: "/assets/img/blog/check-data-breach-hibp-mozilla-monitor-cover.png"
-notice: "**Databases keep changing (position at 26 December 2026).** The breach lists and the terms of both services change. The absence of a breach described here may no longer be accurate."
+notice: "**Databases keep changing (position at 26 December 2026).** The breach lists and the terms of both services change."
 ---
 Have I Been Pwned and Mozilla Monitor allow anyone to check free of charge whether an email address appears in data breaches they have recorded. A positive result gives a starting point. A search with no result does not show that the address or other data have remained safe.
-
-The question arose in Belgium in late December 2026: on 26 December, the breaches at FPS Finance and bpost did not appear in the public lists of either service. Safeonweb, the public-facing service of the Centre for Cybersecurity Belgium, nevertheless [mentions tools of this kind](https://safeonweb.be/fr/mes-donnees-ont-ete-volees) (in French) as a way of checking.
 
 **The email address as search key**
 
@@ -37,10 +35,6 @@ So-called sensitive breaches, where the mere fact of belonging to a site can har
 
 Other categories of data are barely covered, if at all. HIBP loads telephone numbers only in limited cases, without linking them to addresses, and does not keep names. To find out whether a bank account number or a national register number has been exposed, the organisation affected remains the point of contact, if necessary through an access request under Article 15 GDPR.
 
-**The Belgian incidents of December 2026**
-
-FPS Finance wrote to the persons concerned by post or through eBox. In its [statement updated on 23 December 2026](https://fin.belgium.be/fr/news/mise-jour-23122026-le-spf-finances-victime-dune-cyberattaque) (in French), it states that its staff cannot confirm by telephone or email that a person is affected. A call claiming otherwise can therefore be disregarded and reported at fraud.safeonweb.be.
-
 Take a fictitious and simplified example. Karim enters his address on both services, which report no breach. He first concludes that he is not affected, then finds in his eBox a letter from a public body announcing the opposite. The letter prevails: the services did not know of that incident. Karim can then take the {{< lien "/blog/data-breach-victim-first-steps" >}}steps suited to each kind of stolen data{{< /lien >}}.
 
 **Data entrusted to the two services**
@@ -51,4 +45,4 @@ Where a breach comes from a government department or another public body, specif
 
 To find out what an organisation holds after its breach exposed an address, the person concerned may contact us.
 
-*Source: Have I Been Pwned (FAQ, privacy policy, public breach list); Mozilla (Mozilla Monitor FAQ, help page on the end of Monitor Plus, breach list); Safeonweb; Data Protection Authority, news item of 7 April 2021; FPS Finance, statement updated on 23 December 2026; Regulation (EU) 2016/679, Article 15. Pages consulted on 26 December 2026.*
+*Source: Have I Been Pwned (FAQ, privacy policy, public breach list); Mozilla (Mozilla Monitor FAQ, help page on the end of Monitor Plus, breach list); Data Protection Authority, news item of 7 April 2021; Regulation (EU) 2016/679, Article 15. Pages consulted on 26 December 2026.*

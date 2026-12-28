@@ -3,13 +3,11 @@ title: "Fuite de données : vérifier avec Have I Been Pwned et Mozilla Monitor"
 date: "2026-12-30T00:00:00+01:00"
 draft: true
 author: "Avroy Tech"
-description: "Vérifier une fuite de données avec Have I Been Pwned et Mozilla Monitor : fonctionnement, alertes, limites et fuites absentes au 26 décembre 2026."
+description: "Vérifier une fuite de données avec Have I Been Pwned et Mozilla Monitor : fonctionnement, alertes, limites d'une recherche sans résultat et données transmises."
 image: "/assets/img/blog/check-data-breach-hibp-mozilla-monitor-cover.fr.png"
-notice: "**Bases en évolution (situation au 26 décembre 2026).** Les listes de fuites et les conditions des deux services changent. L'absence d'une fuite décrite ici peut ne plus être exacte."
+notice: "**Bases en évolution (situation au 26 décembre 2026).** Les listes de fuites et les conditions des deux services changent."
 ---
 Have I Been Pwned et Mozilla Monitor permettent de vérifier gratuitement si une adresse électronique apparaît dans des fuites de données qu'ils ont recensées. Un résultat positif donne un point de départ. Une recherche sans résultat ne prouve pas que l'adresse ou les autres données sont restées à l'abri.
-
-La question s'est posée en Belgique en cette fin décembre 2026 : au 26 décembre, les fuites du SPF Finances et de bpost ne figuraient dans les listes publiques d'aucun des deux services. Safeonweb, le service du Centre pour la Cybersécurité Belgique destiné au public, [cite néanmoins ce type d'outils](https://safeonweb.be/fr/mes-donnees-ont-ete-volees) parmi les moyens de vérification.
 
 **L'adresse électronique comme clé de recherche**
 
@@ -37,11 +35,7 @@ Les fuites dites sensibles, celles dont la seule appartenance à un site peut nu
 
 Les autres catégories de données sont peu ou pas couvertes. HIBP ne charge des numéros de téléphone que dans des cas limités, sans les relier aux adresses, et ne conserve pas les noms. Pour savoir si un numéro de compte ou un numéro de registre national a été exposé, l'organisation touchée reste l'interlocuteur, au besoin par une demande d'accès fondée sur l'article 15 du RGPD.
 
-**Les incidents belges de décembre 2026**
-
-Le SPF Finances a écrit aux personnes concernées par courrier ou par eBox. Dans son [communiqué mis à jour le 23 décembre 2026](https://fin.belgium.be/fr/news/mise-jour-23122026-le-spf-finances-victime-dune-cyberattaque), il indique que ses agents ne peuvent pas confirmer par téléphone ou par courriel qu'une personne est concernée. Un appel qui prétend le contraire peut donc être écarté et signalé sur fraud.safeonweb.be.
-
-Prenons un exemple fictif et simplifié. Karim saisit son adresse sur les deux services, qui ne signalent aucune fuite. Il conclut d'abord qu'il n'est pas touché, puis trouve dans son eBox un courrier d'une administration annonçant le contraire. Le courrier l'emporte : les services ne connaissaient pas cet incident. Karim peut alors appliquer les {{< lien "/blog/data-breach-victim-first-steps" >}}gestes adaptés à chaque donnée volée{{< /lien >}}.
+Prenons un exemple fictif et simplifié. Karim saisit son adresse sur les deux services, qui ne signalent aucune fuite. Il conclut d'abord qu'il n'est pas touché, puis trouve dans son eBox un courrier d'une administration annonçant le contraire. Le courrier l'emporte : les services ne connaissaient pas cet incident. Karim peut alors appliquer les {{< lien "/blog/data-breach-victim-first-steps" >}}mesures adaptées à chaque donnée volée{{< /lien >}}.
 
 **Les données confiées aux deux services**
 
@@ -51,4 +45,4 @@ Pour une fuite venant d'une administration ou d'un autre organisme public, des r
 
 Pour savoir ce que détient une organisation dont la fuite a exposé une adresse, la personne concernée peut nous contacter.
 
-*Source : Have I Been Pwned (FAQ, politique de confidentialité, liste publique des fuites) ; Mozilla (FAQ de Mozilla Monitor, page d'aide sur la fin de Monitor Plus, liste des fuites) ; Safeonweb ; Autorité de protection des données, actualité du 7 avril 2021 ; SPF Finances, communiqué mis à jour le 23 décembre 2026 ; règlement (UE) 2016/679, article 15. Pages consultées le 26 décembre 2026.*
+*Source : Have I Been Pwned (FAQ, politique de confidentialité, liste publique des fuites) ; Mozilla (FAQ de Mozilla Monitor, page d'aide sur la fin de Monitor Plus, liste des fuites) ; Autorité de protection des données, actualité du 7 avril 2021 ; règlement (UE) 2016/679, article 15. Pages consultées le 26 décembre 2026.*

@@ -1,13 +1,13 @@
 ---
-title: "Fuite de données : les premiers gestes selon la donnée volée"
+title: "Fuite de données : les premières mesures selon la donnée volée"
 date: "2026-12-30T00:00:00+01:00"
 draft: true
 author: "Avroy Tech"
-description: "Victime d'une fuite de données : les gestes possibles selon le courriel, le mot de passe, le compte bancaire, la carte d'identité ou le numéro national volé."
+description: "Victime d'une fuite de données : les mesures possibles selon le courriel, le mot de passe, le compte bancaire, la carte d'identité ou le numéro national volé."
 image: "/assets/img/blog/data-breach-victim-first-steps-cover.fr.png"
 notice: "**Numéros et services susceptibles d'évoluer (situation au 26 décembre 2026).** Les coordonnées et les démarches citées proviennent des pages officielles consultées à cette date."
 ---
-Après une fuite de données, les premiers gestes dépendent de ce qui a été volé : un mot de passe se change, une carte d'identité perdue ou volée se bloque, une adresse postale ne se remplace pas. Il est donc utile d'identifier les données exposées, puis de traiter d'abord celles qui permettent d'accéder à un compte ou à de l'argent.
+Après une fuite de données, les premières mesures dépendent de ce qui a été volé : un mot de passe se change, une carte d'identité perdue ou volée se bloque, une adresse postale ne se remplace pas. Il est donc utile d'identifier les données exposées, puis de traiter d'abord celles qui permettent d'accéder à un compte ou à de l'argent.
 
 Le 24 décembre 2026, Safeonweb, le service du Centre pour la Cybersécurité Belgique destiné au public, a rappelé dans [une actualité sur les fuites de données](https://safeonweb.be/fr/actualite/vos-donnees-figurent-dans-une-fuite-de-donnees-que-faire) que des données volées peuvent rendre un message crédible. La présence d'informations exactes dans un courriel ou un appel « ne prouve pas que le contact est fiable ». Une personne concernée peut le vérifier par un canal qu'elle choisit elle-même, par exemple un numéro déjà enregistré.
 
@@ -19,7 +19,7 @@ Quand le courrier reçu reste vague, ou qu'aucun courrier n'est arrivé, l'artic
 
 Une recherche de l'adresse électronique sur un service spécialisé donne aussi des indices, avec des limites décrites dans l'article consacré à {{< lien "/blog/check-data-breach-hibp-mozilla-monitor" >}}Have I Been Pwned et Mozilla Monitor{{< /lien >}}.
 
-**Des gestes propres à chaque donnée**
+**Des mesures propres à chaque donnée**
 
 Les cartes ci-dessous reprennent huit catégories de données. Elles décrivent des possibilités, à combiner lorsque la fuite en touche plusieurs.
 
@@ -56,11 +56,11 @@ Prenons un exemple fictif et simplifié. Une salle de sport informe Nadia que so
 
 Nadia peut ignorer le lien, transférer le message à suspect@safeonweb.be, changer le mot de passe sur tous les sites où elle l'utilisait et appeler sa banque au numéro figurant sur ses documents habituels. Elle peut ensuite surveiller ses extraits et demander à la salle de sport la copie de ses données.
 
-Pour l'incident du SPF Finances, les données concernées sont détaillées dans l'article sur les {{< lien "/blog/public-authority-data-breach-rights" >}}droits face à une autorité publique{{< /lien >}}.
+Lorsque la fuite touche une autorité publique, ces mesures restent utiles, mais certaines règles diffèrent, notamment pour les amendes et pour l'étendue des droits des personnes. Elles sont exposées dans l'article sur les {{< lien "/blog/public-authority-data-breach-rights" >}}droits face à une autorité publique{{< /lien >}}.
 
-**Des traces à conserver**
+**Les preuves à conserver**
 
-Il est utile de conserver la lettre reçue, les courriels suspects, les captures d'écran et les informations de paiement. Ils servent à la banque, à la police et, le cas échéant, à une demande d'indemnisation. Les noter avec leur date facilite la reconstitution des faits quelques mois plus tard.
+Il est utile de conserver la lettre reçue, les courriels suspects, les captures d'écran et les informations de paiement. Ils servent à la banque, à la police et, le cas échéant, à une demande d'indemnisation. Dater chacune de ces preuves facilite la reconstitution des faits quelques mois plus tard.
 
 En cas de perte d'argent ou de chantage, Safeonweb oriente vers [la police](https://safeonweb.be/fr/porter-plainte-la-police), en ligne sur my.police.be ou au commissariat du domicile. Sans préjudice financier, d'autres voies existent contre l'organisation responsable, présentées dans l'article sur la {{< lien "/blog/data-breach-complaint-remedies-belgium" >}}plainte et les recours en Belgique{{< /lien >}}.
 
@@ -70,4 +70,4 @@ Des données publiées ne peuvent généralement plus être retirées de la circ
 
 Une personne dont les données ont été exposées et qui constate un usage abusif ou n'obtient pas de réponse de l'organisation peut nous contacter.
 
-*Source : règlement (UE) 2016/679, articles 9, 12, 15 et 34 ; Safeonweb (Centre pour la Cybersécurité Belgique), pages sur les fuites de données et le dépôt de plainte ; SPF Intérieur, Mon DOSSIER ; SPF Finances, communiqué mis à jour le 23 décembre 2026 ; DocStop (checkdoc.be) ; Wikifin (FSMA), pages consultées le 26 décembre 2026.*
+*Source : règlement (UE) 2016/679, articles 9, 12, 15 et 34 ; Safeonweb (Centre pour la Cybersécurité Belgique), pages sur les fuites de données et le dépôt de plainte ; SPF Intérieur, Mon DOSSIER ; DocStop (checkdoc.be) ; Wikifin (FSMA), pages consultées le 26 décembre 2026.*

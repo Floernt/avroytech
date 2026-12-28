@@ -4,14 +4,10 @@ date: "2026-12-30T00:00:00+01:00"
 author: "Avroy Tech"
 description: "Fuite de données dans une administration : pas d'amende, mais plainte à l'APD, réparation et droits d'accès pour les victimes en Belgique."
 image: "/assets/img/blog/public-authority-data-breach-rights-cover.fr.png"
-notice: "**Situation au 26 décembre 2026.** L'enquête sur la cyberattaque visant le SPF Finances se poursuit et les informations officielles peuvent évoluer. La procédure de plainte devant l'Autorité de protection des données change le 1er janvier 2027."
+notice: "**Situation au 26 décembre 2026.** La procédure de plainte devant l'Autorité de protection des données change le 1er janvier 2027."
 draft: true
 ---
-La victime d'une fuite de données dans une administration garde les droits que lui donne le RGPD : demander l'accès à ses données, saisir l'Autorité de protection des données (APD) et réclamer en justice la réparation d'un dommage prouvé. La différence principale tient à la sanction, puisque les autorités publiques échappent en principe aux amendes administratives. Le SPF Finances a annoncé le 18 décembre 2026 un vol de données à la suite d'une cyberattaque.
-
-**Les données dérobées au SPF Finances**
-
-Selon le [communiqué mis à jour le 23 décembre](https://fin.belgium.be/fr/news/mise-jour-23122026-le-spf-finances-victime-dune-cyberattaque), les auteurs disposaient déjà du numéro de registre national ou du nom des personnes concernées. Les données dérobées au SPF comprenaient le nom et le code postal correspondants et, pour un nombre plus limité de dossiers antérieurs à la mi-2020, une adresse et un numéro de compte bancaire. Les personnes touchées ont été informées par courrier ou eBox. Les agents ne peuvent pas confirmer par téléphone ou courriel qu'une personne est concernée.
+La victime d'une fuite de données dans une administration garde les droits que lui donne le RGPD : demander l'accès à ses données, saisir l'Autorité de protection des données (APD) et réclamer en justice la réparation d'un dommage prouvé. La différence principale tient à la sanction, puisque les autorités publiques échappent en principe aux amendes administratives.
 
 **Une amende écartée, des injonctions possibles**
 
@@ -23,7 +19,9 @@ Cette réparation suppose une violation du RGPD, un dommage et un lien causal. L
 
 **Des droits d'accès parfois limités**
 
-Une administration peut être autorisée par la loi à restreindre certains droits. La [déclaration vie privée du SPF Finances](https://fin.belgium.be/fr/propos-du-spf-finances/qui-sommes-nous/vie-privee/declaration-vie-privee) annonce des limitations aux droits à l'information, d'accès, de rectification et de limitation. Une demande d'accès reste possible, par courriel au délégué à la protection des données (dataprotection@minfin.fed.be) ou par lettre, datée et signée. Le SPF indique la traiter dans le mois, avec une prolongation de deux mois pour les demandes complexes ou nombreuses. Le {{< lien "/data-breach-letters" >}}générateur de lettres{{< /lien >}} en prépare le texte.
+Le droit de l'Union ou le droit national peut, par une mesure législative, limiter la portée de certains droits, notamment pour des motifs de sécurité publique ou d'intérêt public important, à condition de respecter l'essence des libertés et droits fondamentaux (article 23 du RGPD). La déclaration vie privée de l'administration concernée indique les limitations qu'elle applique et le canal à utiliser.
+
+Une demande d'accès reste possible auprès du délégué à la protection des données, que toute autorité publique doit désigner (article 37 du RGPD). La réponse est due dans le mois, avec une prolongation de deux mois pour les demandes complexes ou nombreuses (article 12, § 3). Le {{< lien "/data-breach-letters" >}}générateur de lettres{{< /lien >}} en prépare le texte.
 
 **Les consultations du Registre national**
 
@@ -31,7 +29,7 @@ Le titulaire d'une carte d'identité peut savoir quelles autorités, quels organ
 
 **Le Médiateur fédéral et la compétence de l'APD**
 
-Les médiateurs fédéraux examinent les réclamations sur le fonctionnement des autorités administratives fédérales. Il faut avoir d'abord contacté l'administration, et ils peuvent refuser de traiter des faits vieux de plus d'un an (loi du 22 mars 1995, articles 1er, 8 et 9). Ils peuvent donc être utiles si un service fédéral ne répond pas ou répond mal. Ils ne remplacent ni l'APD, autorité de contrôle de la protection des données, ni le juge qui accorde une indemnité. Ils ne traitent pas les plaintes contre bpost.
+Les médiateurs fédéraux examinent les réclamations sur le fonctionnement des autorités administratives fédérales. Il faut avoir d'abord contacté l'administration, et ils peuvent refuser de traiter des faits vieux de plus d'un an (loi du 22 mars 1995, articles 1er, 8 et 9). Ils peuvent donc être utiles si un service fédéral ne répond pas ou répond mal. Ils ne remplacent ni l'APD, autorité de contrôle de la protection des données, ni le juge qui accorde une indemnité.
 
 > Exemple fictif et simplifié : une contribuable apprend par eBox que son adresse et son numéro de compte font partie des données dérobées. Elle demande l'accès à ses données au délégué à la protection des données, consulte Mon DOSSIER et conserve les messages suspects reçus ensuite. Sans réponse après un mois, elle peut saisir l'APD ; pour obtenir une indemnité, elle devrait encore prouver un dommage et saisir un tribunal.
 
@@ -41,4 +39,4 @@ L'ensemble des démarches est réuni dans le dossier [fuite de données](/fr/fui
 
 Une personne informée que ses données ont été dérobées à une administration, et qui en subit les conséquences, peut nous contacter.
 
-*Source : règlement (UE) 2016/679, articles 15, 77, 82 et 83 ; loi du 30 juillet 2018, articles 5 et 221 ; loi du 3 décembre 2017, article 100 ; loi du 19 juillet 1991, article 6, § 3 ; loi du 22 mars 1995, articles 1er, 8 et 9 ; Cour constitutionnelle, arrêt n° 3/2021 ; CJUE, 14 décembre 2023, C-340/21 ; SPF Finances, communiqué des 18 et 23 décembre 2026.*
+*Source : règlement (UE) 2016/679, articles 12, 15, 23, 37, 77, 82 et 83 ; loi du 30 juillet 2018, articles 5 et 221 ; loi du 3 décembre 2017, article 100 ; loi du 19 juillet 1991, article 6, § 3 ; loi du 22 mars 1995, articles 1er, 8 et 9 ; Cour constitutionnelle, arrêt n° 3/2021 ; CJUE, 14 décembre 2023, C-340/21.*
