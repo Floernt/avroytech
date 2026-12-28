@@ -179,3 +179,84 @@ a:hover { color: var(--accent-dark); }
 .legacy-banner { margin: 0 0 2rem; padding: .7rem 1rem; border-left: 3px solid var(--accent); background: #f6f6f6; font-size: .9rem; color: var(--muted); }
 /* Encart d'avertissement en tête d'article (paramètre « notice ») */
 .notice { margin: 0 0 2rem; padding: 1rem 1.25rem; border-left: 4px solid var(--accent); background: #f6f6f6; }
+
+/* Cartes « bons gestes » (shortcode gestes) */
+.gestes, .post-body .gestes { list-style: none; padding: 0; margin: 2rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; }
+.geste { background: var(--light-bg); border-radius: var(--radius); padding: 1.25rem; min-width: 0; overflow-wrap: anywhere; }
+.section.light .geste { background: var(--white); }
+.geste-icone { display: block; color: var(--accent-dark); margin-bottom: .75rem; }
+.geste-titre { font-weight: 500; line-height: 1.35; margin-bottom: .5rem; }
+.geste > :last-child { margin-bottom: 0; }
+
+/* Cartes de navigation d'une page pilier (shortcode piste) */
+.pistes { margin-top: 2.5rem; }
+.pistes h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+.pistes-groupes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem; align-items: start; }
+.pistes-temps { font-size: .8rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; padding-bottom: .4rem; border-bottom: 2px solid var(--accent); }
+.pistes ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+.pistes li { min-width: 0; }
+.piste { display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: .85rem; row-gap: .25rem; align-content: start; padding: 1rem; background: var(--light-bg); border: 2px solid transparent; border-radius: var(--radius); text-decoration: none; color: inherit; }
+.piste .geste-icone { width: 32px; height: 32px; margin: 0; grid-row: 1 / span 3; }
+.piste-titre { font-weight: 500; line-height: 1.3; }
+.piste-texte { font-size: .9rem; line-height: 1.45; }
+.piste-repere { font-size: .8rem; font-weight: 500; color: var(--accent-dark); }
+.piste-repere::after { content: " ↓"; }
+.piste:hover, .piste:focus-visible { border-color: var(--accent); color: inherit; }
+.pistes-aussi { font-size: .9rem; margin-top: 1.25rem; }
+.cible, .pistes, html:has(.pistes) #contact { scroll-margin-top: calc(var(--entete, 84px) + 76px); }
+.pistes ul.pistes-grille { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.pistes-grille li { display: flex; }
+.pistes-grille .piste { width: 100%; }
+.pistes-barre { position: fixed; top: var(--entete, 84px); left: 0; right: 0; z-index: 4; background: var(--white); border-bottom: 1px solid #eee; box-shadow: 0 6px 16px rgba(0, 0, 0, .06); visibility: hidden; opacity: 0; transform: translateY(-.5rem); }
+.pistes-barre.visible { visibility: visible; opacity: 1; transform: none; }
+.pistes-barre ul { list-style: none; position: relative; display: flex; gap: .4rem; max-width: var(--wrap); margin: 0 auto; padding: .5rem 1.5rem; overflow-x: auto; scrollbar-width: none; }
+.pistes-barre li { flex: 1 0 auto; }
+.pistes-barre a { display: flex; align-items: center; justify-content: center; gap: .4rem; padding: .45rem .75rem; border: 2px solid transparent; border-radius: 999px; background: var(--light-bg); font-size: .82rem; font-weight: 400; white-space: nowrap; text-decoration: none; color: inherit; }
+.pistes-barre .geste-icone { width: 18px; height: 18px; margin: 0; flex: none; }
+.pistes-barre a:hover, .pistes-barre a:focus-visible { border-color: var(--accent); color: inherit; }
+.pistes-barre a[aria-current] { border-color: var(--accent-dark); background: var(--white); font-weight: 500; }
+@media print { .pistes-barre { display: none; } }
+.cible:target { box-shadow: -.75rem 0 0 -.45rem var(--accent); }
+.retour { font-size: .9rem; margin-top: 1.5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.pistes) { scroll-behavior: smooth; }
+  .piste { transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+  .pistes-barre { transition: opacity .2s ease, transform .2s ease, visibility .2s; }
+  .piste:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, .08); }
+}
+
+/* Générateur de lettres */
+.lettres { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.lettres[hidden], .lettres [hidden] { display: none; }
+@media (max-width: 860px) { .lettres { grid-template-columns: minmax(0, 1fr); } }
+.lettres-saisie select { font: inherit; padding: .75rem .9rem; border: 1px solid #ccc; border-radius: 6px; background: var(--white); width: 100%; min-width: 0; }
+.lettres-groupe { display: grid; gap: 1rem; }
+.contact-form fieldset.lettres-donnees { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: .4rem 1rem; }
+.contact-form .lettres-donnees label { display: flex; align-items: baseline; gap: .5rem; }
+.contact-form .lettres-donnees input { width: auto; flex: none; }
+.contact-form .lettres-case { display: flex; align-items: baseline; gap: .5rem; }
+.contact-form .lettres-case input { width: auto; flex: none; }
+.lettres-aide { font-size: .85rem; color: var(--muted); margin: -.6rem 0 0; }
+.lettres-sortie h2 { font-size: 1.3rem; }
+.lettres-objet { font-weight: 500; overflow-wrap: anywhere; }
+.lettres-apercu { font: inherit; font-size: .95rem; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--white); border: 1px solid #ddd; border-radius: var(--radius); padding: 1.25rem; margin: 0 0 1rem; }
+.lettres-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; }
+.lettres-long { background: var(--white); }
+.contact-form fieldset.lettres-bloc { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
+.lettres-date { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr) minmax(0, 1.3fr); gap: .6rem; }
+.lettres-erreur { color: #a40000; font-size: .9rem; margin: 0; }
+.lettres mark.l-vide { background: #ffe9a8; color: #4a3600; font-style: italic; border-bottom: 2px dashed #9a6b00; padding: 0 .1em; }
+.lettres .l-saisi { background: #d9f7e8; border-bottom: 1px solid #1d8a5b; }
+.lettres-legende { display: flex; flex-wrap: wrap; gap: .4rem .9rem; font-size: .85rem; color: var(--muted); }
+.lettres-reste { font-weight: 500; font-size: .95rem; }
+
+/* Impression : la lettre seule */
+@media print {
+  body.lettres-page .site-header, body.lettres-page .site-footer, body.lettres-page .skip-link, body.lettres-page .no-print { display: none !important; }
+  body.lettres-page .lettres-section { padding: 0; background: none; }
+  body.lettres-page .lettres { display: block; }
+  body.lettres-page .wrap { max-width: none; padding: 0; }
+  body.lettres-page .lettres mark.l-vide { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body.lettres-page .lettres .l-saisi { background: none; border: 0; }
+  body.lettres-page .lettres-apercu { border: 0; border-radius: 0; padding: 0; margin: 0; font-size: 11pt; line-height: 1.5; color: #000; }
+}

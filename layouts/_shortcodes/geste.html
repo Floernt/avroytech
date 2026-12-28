@@ -1,0 +1,2 @@
+{{- /* Une carte, à placer dans le shortcode gestes. Paramètres : icone, titre. Icônes : _partials/icone.html. */ -}}
+<li class="geste">{{ partial "icone.html" (dict "nom" (.Get "icone") "position" .Position) }}<p class="geste-titre">{{ .Get "titre" }}</p>{{ .Page.RenderString (dict "display" "block") (trim .Inner "\r\n ") }}</li>

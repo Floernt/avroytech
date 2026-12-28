@@ -38,6 +38,8 @@ The AEPD recommends reviewing risk analyses, response times and the management o
 
 On 18 February 2026, the AEPD published guidance on agentic AI from a data protection perspective, which sets out possible measures for controllers and processors.
 
+The rights of those affected are set out in the {{< lien "/data-breach" >}}data breach{{< /lien >}} guide.
+
 To review a data breach procedure or set a framework for the use of AI agents, contact us.
 
 *Source: AEPD, blog post of 14 September 2026, "Primera notificación de una brecha de datos personales causada por un ataque ejecutado mediante un agente de IA"; Regulation (EU) 2016/679, Articles 4 and 32 to 35; Directive (EU) 2022/2555, Article 23; Belgian Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security.*

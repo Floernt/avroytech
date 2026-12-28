@@ -9,12 +9,22 @@ description: "À qui appartient le code, quel niveau de service, quel plafond de
     <p>Un logiciel vendu en abonnement, un développement confié à un prestataire, des données qui circulent entre partenaires : chacune de ces relations repose sur un contrat. C'est souvent lui qui décide, le jour d'une panne, d'un litige ou d'une sortie, qui supporte quoi.</p>
     <p>Nous rédigeons, relisons et négocions les contrats des entreprises tech, côté éditeur comme côté client, en droit belge et au regard des règlements européens qui s'y ajoutent.</p>
     <p><a class="button" href="#contact">Parlons de votre contrat</a></p>
+    <nav class="pistes" id="pistes" aria-labelledby="pistes-titre">
+      <h2 id="pistes-titre">Sur cette page</h2>
+      <ul class="pistes-grille">
+          {{< piste cible="saas" icone="politique" titre="Contrat SaaS" texte="Niveaux de service, responsabilité, données." repere="Quatre clauses qui comptent" >}}
+          {{< piste cible="code" icone="mot-de-passe" titre="À qui est le code ?" texte="Salarié, indépendant, outils d'IA." repere="Indépendant : cession à prévoir" >}}
+          {{< piste cible="donnees" icone="double-authentification" titre="Les données" texte="RGPD, Data Act, NIS2." repere="12 septembre 2027" >}}
+          {{< piste cible="intervention" icone="personne" titre="Notre intervention" texte="Rédiger, négocier, auditer, défendre." repere="Quatre formes" >}}
+          {{< piste cible="contact" icone="courriel" titre="Nous écrire" texte="Exposez votre situation en quelques lignes." repere="Premier échange" >}}
+      </ul>
+    </nav>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>Contrat SaaS : les clauses qui comptent</h2>
+    <h2 class="cible" id="saas">Contrat SaaS : les clauses qui comptent</h2>
     <p>Un {{< lien "/blog/saas-agreement-belgian-law" >}}contrat SaaS{{< /lien >}} se joue rarement sur le prix. Il se joue sur quatre points :</p>
     <ul>
       <li><p><strong>Les niveaux de service</strong> : disponibilité, délais d'intervention, pénalités. Ils déterminent si l'éditeur promet un résultat ou seulement des moyens.</p></li>
@@ -27,7 +37,7 @@ description: "À qui appartient le code, quel niveau de service, quel plafond de
 
 <section class="section white">
   <div class="wrap">
-    <h2>Développement logiciel : à qui appartient le code ?</h2>
+    <h2 class="cible" id="code">Développement logiciel : à qui appartient le code ?</h2>
     <p>La question se pose au moment d'une levée de fonds, d'une cession ou d'un litige avec un ancien prestataire, rarement avant. Le droit belge distingue selon la personne qui a écrit le code :</p>
     <ul>
       <li><p><strong>un salarié</strong>, dans l'exercice de ses fonctions : l'employeur est présumé cessionnaire des droits patrimoniaux sur le programme, sauf disposition contraire (article XI.296 du Code de droit économique) ;</p></li>
@@ -40,7 +50,7 @@ description: "À qui appartient le code, quel niveau de service, quel plafond de
 
 <section class="section light">
   <div class="wrap">
-    <h2>Données : RGPD, Data Act, NIS2</h2>
+    <h2 class="cible" id="donnees">Données : RGPD, Data Act, NIS2</h2>
     <p><strong>Data Act.</strong> Le contrôle des clauses abusives relatives aux données s'applique déjà aux contrats conclus après le 12 septembre 2025. À partir du <strong>12 septembre 2027</strong>, il s'étend aux {{< lien "/blog/data-act-unfair-terms-existing-contracts-2027" >}}contrats plus anciens à durée indéterminée{{< /lien >}} ou d'une durée d'au moins dix ans à compter du 11 janvier 2024 (article 50). Les contrats-cadres et conditions générales sans terme sont les premiers à relire.</p>
     <p><strong>NIS2.</strong> Les entités soumises à la loi belge du 26 avril 2024 doivent assurer la sécurité de leur chaîne d'approvisionnement, y compris dans leurs relations avec leurs fournisseurs directs (article 30, § 3, 4°). En pratique, elles {{< lien "/blog/nis2-cyfun-ict-supplier-contracts" >}}le traduisent dans leurs contrats{{< /lien >}} : notification des incidents, droit d'audit, gestion des vulnérabilités, sous-traitance, restitution des données. Un prestataire informatique a intérêt à anticiper ces demandes plutôt qu'à les découvrir au renouvellement.</p>
   </div>
@@ -48,21 +58,25 @@ description: "À qui appartient le code, quel niveau de service, quel plafond de
 
 <section class="section white">
   <div class="wrap">
-    <h2>Comment nous intervenons</h2>
+    <h2 class="cible" id="intervention">Comment nous intervenons</h2>
     <div class="grid-2">
       <div>
+        {{< silhouette >}}
         <h4>Rédiger</h4>
         <p>Conditions générales SaaS, contrats de développement et de licence, accords de traitement des données, contrats de partage de données : rédigés pour votre modèle, pas repris d'un modèle français.</p>
       </div>
       <div>
+        {{< silhouette >}}
         <h4>Relire et négocier</h4>
         <p>Le contrat de votre fournisseur ou de votre client : nous repérons les clauses qui vous exposent et proposons des contre-propositions défendables.</p>
       </div>
       <div>
+        {{< silhouette >}}
         <h4>Auditer vos contrats en cours</h4>
         <p>Chaîne des droits sur votre code, contrats touchés par le Data Act en 2027, clauses attendues par vos clients NIS2 : un état des lieux avant une levée de fonds, une cession ou une échéance.</p>
       </div>
       <div>
+        {{< silhouette >}}
         <h4>Accompagner en cas de différend</h4>
         <p>Projet non livré, service interrompu, données retenues en fin de contrat : nous analysons vos droits et menons la discussion, puis la procédure si elle devient nécessaire.</p>
       </div>
@@ -78,3 +92,4 @@ description: "À qui appartient le code, quel niveau de service, quel plafond de
     <p><small>Informations à jour au 10 décembre 2026. Sources : Code civil, article 5.89 ; Code de droit économique, articles VI.91/3 à VI.91/5, XI.167, XI.170 et XI.296 ; règlement (UE) 2016/679 (RGPD), article 28 ; règlement (UE) 2023/2854 (Data Act), articles 13 et 50 ; loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique, article 30. Cette page donne une information générale et ne constitue pas un avis juridique.</small></p>
   </div>
 </section>
+<script src="/assets/js/pistes.js" defer></script>

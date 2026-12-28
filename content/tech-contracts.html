@@ -9,12 +9,22 @@ description: "Who owns the code, which SLA, which liability cap? SaaS and IT con
     <p>Software sold on subscription, development work outsourced to a provider, data shared between partners: each of these relationships rests on a contract. When a service goes down, a dispute arises or a partnership ends, the contract usually decides who bears what.</p>
     <p>We draft, review and negotiate contracts for tech businesses, on the vendor side as well as the customer side, under Belgian law and the EU regulations that apply on top of it.</p>
     <p><a class="button" href="#contact">Tell us about your contract</a></p>
+    <nav class="pistes" id="pistes" aria-labelledby="pistes-titre">
+      <h2 id="pistes-titre">On this page</h2>
+      <ul class="pistes-grille">
+          {{< piste cible="saas" icone="politique" titre="SaaS agreement" texte="Service levels, liability, data." repere="Four clauses that matter" >}}
+          {{< piste cible="code" icone="mot-de-passe" titre="Who owns the code?" texte="Employee, contractor, AI tools." repere="Contractor: assignment needed" >}}
+          {{< piste cible="data" icone="double-authentification" titre="Data" texte="GDPR, Data Act, NIS2." repere="12 September 2027" >}}
+          {{< piste cible="how-we-work" icone="personne" titre="How we help" texte="Draft, negotiate, audit, defend." repere="Four ways" >}}
+          {{< piste cible="contact" icone="courriel" titre="Write to us" texte="Set out your situation in a few lines." repere="First exchange" >}}
+      </ul>
+    </nav>
   </div>
 </section>
 
 <section class="section light">
   <div class="wrap">
-    <h2>SaaS agreements: the clauses that matter</h2>
+    <h2 class="cible" id="saas">SaaS agreements: the clauses that matter</h2>
     <p>A {{< lien "/blog/saas-agreement-belgian-law" >}}SaaS agreement{{< /lien >}} is rarely decided by its price. It turns on four points:</p>
     <ul>
       <li><p><strong>Service levels</strong>: availability, response times, service credits. They determine whether the vendor promises a result or only best efforts.</p></li>
@@ -27,7 +37,7 @@ description: "Who owns the code, which SLA, which liability cap? SaaS and IT con
 
 <section class="section white">
   <div class="wrap">
-    <h2>Software development: who owns the code?</h2>
+    <h2 class="cible" id="code">Software development: who owns the code?</h2>
     <p>The question comes up during a fundraising round, a sale or a dispute with a former provider, rarely before. Belgian law distinguishes according to who wrote the code:</p>
     <ul>
       <li><p><strong>an employee</strong>, in the course of their duties: the employer is presumed to hold the economic rights in the program, unless otherwise agreed (Article XI.296 of the Code of Economic Law);</p></li>
@@ -40,7 +50,7 @@ description: "Who owns the code, which SLA, which liability cap? SaaS and IT con
 
 <section class="section light">
   <div class="wrap">
-    <h2>Data: GDPR, Data Act, NIS2</h2>
+    <h2 class="cible" id="data">Data: GDPR, Data Act, NIS2</h2>
     <p><strong>Data Act.</strong> The unfairness test for data-related clauses already applies to contracts concluded after 12 September 2025. From <strong>12 September 2027</strong>, it extends to {{< lien "/blog/data-act-unfair-terms-existing-contracts-2027" >}}older contracts of indefinite duration{{< /lien >}} or due to expire at least ten years from 11 January 2024 (Article 50). Framework agreements and terms and conditions without an end date are the first to review.</p>
     <p><strong>NIS2.</strong> Entities subject to the Belgian Law of 26 April 2024 must ensure the security of their supply chain, including in their relationships with their direct suppliers (Article 30(3)(4)). In practice, they {{< lien "/blog/nis2-cyfun-ict-supplier-contracts" >}}put this into their contracts{{< /lien >}}: incident notification, audit rights, vulnerability management, subcontracting, return of data. An IT provider is better off anticipating these requests than discovering them at renewal.</p>
   </div>
@@ -48,21 +58,25 @@ description: "Who owns the code, which SLA, which liability cap? SaaS and IT con
 
 <section class="section white">
   <div class="wrap">
-    <h2>How we work</h2>
+    <h2 class="cible" id="how-we-work">How we work</h2>
     <div class="grid-2">
       <div>
+        {{< silhouette >}}
         <h4>Drafting</h4>
         <p>SaaS terms, development and licence agreements, data processing agreements, data sharing agreements: written for your business model, not copied from a template drafted under another country's law.</p>
       </div>
       <div>
+        {{< silhouette >}}
         <h4>Review and negotiation</h4>
         <p>Your supplier's or your customer's contract: we identify the clauses that expose you and suggest counter-proposals you can defend.</p>
       </div>
       <div>
+        {{< silhouette >}}
         <h4>Auditing existing contracts</h4>
         <p>Chain of title to your code, contracts affected by the Data Act in 2027, clauses expected by your NIS2 customers: a review before a fundraising round, a sale or a deadline.</p>
       </div>
       <div>
+        {{< silhouette >}}
         <h4>Support in a dispute</h4>
         <p>Project not delivered, service interrupted, data withheld at the end of the contract: we assess your rights and lead the discussion, then the proceedings if they become necessary.</p>
       </div>
@@ -78,3 +92,4 @@ description: "Who owns the code, which SLA, which liability cap? SaaS and IT con
     <p><small>Information as of 10 December 2026. Sources: Belgian Civil Code, Article 5.89; Code of Economic Law, Articles VI.91/3 to VI.91/5, XI.167, XI.170 and XI.296; Regulation (EU) 2016/679 (GDPR), Article 28; Regulation (EU) 2023/2854 (Data Act), Articles 13 and 50; Law of 26 April 2024 establishing a framework for the cybersecurity of network and information systems of general interest for public security, Article 30. This page provides general information and is not legal advice.</small></p>
   </div>
 </section>
+<script src="/assets/js/pistes.js" defer></script>
