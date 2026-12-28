@@ -1,6 +1,6 @@
 ---
 title: "Data breach complaint to the Belgian DPA and other remedies"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Data breach complaint to the Belgian DPA: new procedure from 1 January 2027, no compensation. Injunction, collective redress, criminal complaint, courts."
 image: "/assets/img/blog/data-breach-complaint-remedies-belgium-cover.png"

@@ -1,6 +1,6 @@
 ---
 title: "Fuites de données au SPF Finances et chez bpost"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Fuites de données au SPF Finances et chez bpost en décembre 2026 : faits annoncés, risque de fraude ciblée et droits des personnes touchées."
 image: "/assets/img/blog/data-breaches-belgium-december-2026-cover.fr.png"

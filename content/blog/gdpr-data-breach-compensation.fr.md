@@ -1,6 +1,6 @@
 ---
 title: "Fuite de données : l'indemnisation (art. 82 RGPD)"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Indemnisation après une fuite de données : violation du RGPD, dommage prouvé et lien causal. La crainte d'un abus peut suffire, sans barème de montant."
 image: "/assets/img/blog/gdpr-data-breach-compensation-cover.fr.png"

@@ -1,6 +1,6 @@
 ---
 title: "Fuite de données : plainte à l'APD et recours"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Plainte à l'APD après une fuite de données : procédure modifiée en 2027, sans indemnité. Cessation, action collective, plainte pénale, tribunaux."
 image: "/assets/img/blog/data-breach-complaint-remedies-belgium-cover.fr.png"

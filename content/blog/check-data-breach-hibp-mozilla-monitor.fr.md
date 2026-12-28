@@ -1,6 +1,6 @@
 ---
 title: "Fuite de données : vérifier avec Have I Been Pwned et Mozilla Monitor"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Vérifier une fuite de données avec Have I Been Pwned et Mozilla Monitor : fonctionnement, alertes, limites d'une recherche sans résultat et données transmises."
 image: "/assets/img/blog/check-data-breach-hibp-mozilla-monitor-cover.fr.png"

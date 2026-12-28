@@ -1,6 +1,6 @@
 ---
 title: "Data breach at a public authority: what rights do victims have"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Public authority data breach in Belgium: no fine, but victims keep their access rights, the complaint to the authority and compensation."
 image: "/assets/img/blog/public-authority-data-breach-rights-cover.png"

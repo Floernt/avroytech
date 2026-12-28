@@ -1,6 +1,6 @@
 ---
 title: "Hameçonnage et usurpation d'identité après une fuite de données"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Hameçonnage après une fuite de données : usurpation d'identité, remboursement d'un paiement non autorisé par la banque, signalement et plainte."
 image: "/assets/img/blog/phishing-identity-theft-after-data-breach-cover.fr.png"

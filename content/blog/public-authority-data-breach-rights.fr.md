@@ -1,6 +1,6 @@
 ---
 title: "Fuite dans une administration : vos droits"
-date: "2026-12-28T00:00:00+01:00"
+date: 2026-12-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Fuite de données dans une administration : pas d'amende, mais plainte à l'APD, réparation et droits d'accès pour les victimes en Belgique."
 image: "/assets/img/blog/public-authority-data-breach-rights-cover.fr.png"
