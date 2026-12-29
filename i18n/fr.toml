@@ -7,7 +7,9 @@ other = "Principale"
 [blogFeed]
 other = "Blog"
 [terms]
-other = "Conditions, confidentialité et cookies"
+other = "Conditions d'utilisation"
+[privacy]
+other = "Confidentialité"
 [backToBlog]
 other = "← Retour au blog"
 [dateFormat]

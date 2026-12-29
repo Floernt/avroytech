@@ -57,6 +57,7 @@
     <div class="wrap footer-inner">
       <p>Avroy Tech - {{ site.Params.tagline }}</p>
       <p><a href="{{ site.Params.termsUrl }}">{{ i18n "terms" }}</a></p>
+      <p><a href="{{ if eq site.Language.Lang "fr" }}/fr/confidentialite/{{ else }}/privacy/{{ end }}">{{ i18n "privacy" }}</a></p>
       <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
       {{ partial "social.html" . }}
     </div>
