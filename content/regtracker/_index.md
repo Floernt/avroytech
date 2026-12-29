@@ -1,7 +1,7 @@
 ---
 title: "regTracker"
 seoTitle: "regTracker: EU tech regulation, article by article"
-description: "A free tool by Avroy Tech: the AI Act, GDPR, Data Act, DSA, NIS2 and seven more EU acts, article by article, with the documents that go with each provision."
+description: "A tool by Avroy Tech: the AI Act, GDPR, Data Act, DSA, MiCA and eight more EU acts, article by article, with the documents that go with each provision."
 outputs: [html]
 cascade:
   params:
@@ -15,7 +15,7 @@ params:
 ---
 <section class="tk-tete"><div class="wrap">
 <h1><span class="marque">regTracker</span>, to navigate tech regs</h1>
-<p class="chapo">EU law on AI, data, platforms and cybersecurity, in {{< regtracker-nombre "actes" >}} acts. Each article opens with the documents linked to it. Access is free.</p>
+<p class="chapo">EU law on AI, data, platforms and cybersecurity, in {{< regtracker-nombre "actes" >}} acts. Each article opens with the documents linked to it.</p>
 <p><a class="button" href="#textes">Choose an act</a></p>
 </div></section>
 
@@ -37,9 +37,9 @@ params:
 </div>
 </div>
 <div class="recit">
-<h2>Why regTracker is free</h2>
+<h2>Why regTracker</h2>
 <div>
-<p>Avroy Tech helps companies navigate tech regs. The first obstacle is often finding the texts that apply and knowing which ones are binding. These texts are public: we did the work of connecting them, and it seems right to share it.</p>
+<p>Avroy Tech helps companies navigate tech regs. The first obstacle is often finding the texts that apply and knowing which ones are binding. These texts are public: we did the work of connecting them.</p>
 <p>You then have to decide what those rules change for your product, your contracts or your timeline. regTracker does not do that for you, because the answer depends on your situation. That is where our work begins.</p>
 <p><a class="button" href="/contact/">Talk about your situation</a></p>
 </div>
