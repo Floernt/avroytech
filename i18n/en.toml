@@ -10,6 +10,14 @@ other = "Blog"
 other = "Terms, Privacy & Cookie Policy"
 [backToBlog]
 other = "← Back to the blog"
+[tocTitle]
+other = "Contents"
+[ctaQuestion]
+other = "A question about your situation?"
+[ctaText]
+other = "Avroy Tech will reply by email."
+[ctaButton]
+other = "Contact Avroy Tech"
 [dateFormat]
 other = "Jan 2, 2006"
 [legacy]
