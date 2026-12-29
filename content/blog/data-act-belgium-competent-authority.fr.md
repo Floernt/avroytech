@@ -33,7 +33,7 @@ Le juge reste accessible. Le règlement réserve expressément le droit de l'uti
 
 Le règlement prévoit enfin plusieurs notifications à l'autorité compétente, par exemple lorsqu'un détenteur de données refuse ou suspend un partage pour protéger un secret d'affaires (article 4, paragraphes 7 et 8). Tant qu'aucune autorité n'est désignée, ces notifications n'ont pas de destinataire belge.
 
-Les obligations de conception applicables aux objets connectés depuis le 12 septembre 2026 font l'objet d'un [article distinct](/fr/blog/data-act-connected-products-access-by-design/). La situation rappelle celle de l'AI Act, pour lequel la Belgique n'avait pas non plus désigné d'autorité de surveillance au 10 décembre 2026 ([article](/fr/blog/ai-act-belgium-no-supervisory-authority/)).
+Les obligations de conception applicables aux objets connectés depuis le 12 septembre 2026 font l'objet d'un [article distinct](/fr/blog/data-act-connected-products-access-by-design/). La situation rappelle celle du règlement IA, pour lequel la Belgique n'avait pas non plus désigné d'autorité de surveillance au 10 décembre 2026 ([article](/fr/blog/ai-act-belgium-no-supervisory-authority/)).
 
 > Exemple (fictif et simplifié) : une entreprise agricole namuroise utilise des tracteurs connectés et demande au fabricant les données de fonctionnement de ses machines. Le fabricant refuse en invoquant ses secrets d'affaires. Sans loi belge en vigueur, l'entreprise ne peut pas déposer de réclamation auprès de l'IBPT au titre du Data Act ; elle peut en revanche saisir le juge, qui appréciera si le refus remplit les conditions de l'article 4, paragraphe 8.
 

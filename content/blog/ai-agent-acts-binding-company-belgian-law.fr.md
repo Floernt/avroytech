@@ -7,7 +7,7 @@ image: "/assets/img/blog/ai-agent-acts-binding-company-belgian-law-cover.fr.png"
 ---
 Aucun texte belge ne dit si une entreprise est engagée par les actes de son agent d'IA. Trois lectures s'appuient sur les règles générales du Code civil (l'agent comme outil, la représentation par analogie, l'apparence), et elles ne mènent pas toujours au même résultat.
 
-Le 23 septembre 2026, le Moniteur belge a publié la loi du 22 juillet 2026 insérant le livre 7 « Les contrats spéciaux » dans le Code civil. À partir du 1er septembre 2027, cette loi abroge les articles 1984 à 2010 de l'ancien Code civil et les remplace, pour le mandat, par les articles 7.4.2 et 7.4.34 à 7.4.46. Pour une entreprise qui déploie des agents d'IA (un « déployeur » au sens de l'[AI Act](/fr/ai-act-compliance/)), ces textes encadrent la question suivante : lorsqu'un agent commande ou accepte une offre, qui est engagé ?
+Le 23 septembre 2026, le Moniteur belge a publié la loi du 22 juillet 2026 insérant le livre 7 « Les contrats spéciaux » dans le Code civil. À partir du 1er septembre 2027, cette loi abroge les articles 1984 à 2010 de l'ancien Code civil et les remplace, pour le mandat, par les articles 7.4.2 et 7.4.34 à 7.4.46. Pour une entreprise qui déploie des agents d'IA (un « déployeur » au sens du [règlement IA](/fr/ai-act-compliance/)), ces textes encadrent la question suivante : lorsqu'un agent commande ou accepte une offre, qui est engagé ?
 
 Les trois lectures sont exposées ici sans être départagées, en l'état du droit au 13 décembre 2026.
 
