@@ -34,7 +34,7 @@ fr:
     "3": ["Lignes directrices, codes, avis", ""]
     "2": ["Actes d’exécution et délégués", ""]
     modif: ["Actes modificatifs", ""]
-  pluriel: { guidelines: "Lignes directrices", guidance: "Orientations", code: "Codes de pratique", qa: "Questions-réponses", opinion: "Avis", template: "Modèles", report: "Rapports", implementing: "Actes d’exécution", delegated: "Actes délégués", decision: "Décisions", judgment: "Arrêts", proposal: "Propositions", amending: "Actes modificatifs", recommendation: "Recommandations", recommendations: "Recommandations", resolution: "Résolutions", action: "Recours pendants", reference: "Renvois préjudiciels" }
+  pluriel: { guidelines: "Lignes directrices", guidance: "Orientations", code: "Codes de pratique", qa: "Questions-réponses", opinion: "Avis", template: "Modèles", report: "Rapports", implementing: "Actes d’exécution", delegated: "Actes délégués", decision: "Décisions", judgment: "Arrêts", proposal: "Propositions", amending: "Actes modificatifs", recommendation: "Recommandations", recommendations: "Recommandations", resolution: "Résolutions", communication: "Communications", statement: "Déclarations", position: "Positions", letter: "Lettres", action: "Recours pendants", reference: "Renvois préjudiciels" }
   mots:
     et: " et "
     art: "Art."
@@ -126,7 +126,7 @@ en:
     "3": ["Guidelines, codes, opinions", ""]
     "2": ["Implementing and delegated acts", ""]
     modif: ["Amending acts", ""]
-  pluriel: { guidelines: "Guidelines", guidance: "Guidance", code: "Codes of practice", qa: "Q&As", opinion: "Opinions", template: "Templates", report: "Reports", implementing: "Implementing acts", delegated: "Delegated acts", decision: "Decisions", judgment: "Judgments", proposal: "Proposals", amending: "Amending acts", recommendation: "Recommendations", recommendations: "Recommendations", resolution: "Resolutions", action: "Pending actions", reference: "Preliminary references" }
+  pluriel: { guidelines: "Guidelines", guidance: "Guidance", code: "Codes of practice", qa: "Q&As", opinion: "Opinions", template: "Templates", report: "Reports", implementing: "Implementing acts", delegated: "Delegated acts", decision: "Decisions", judgment: "Judgments", proposal: "Proposals", amending: "Amending acts", recommendation: "Recommendations", recommendations: "Recommendations", resolution: "Resolutions", communication: "Communications", statement: "Statements", position: "Positions", letter: "Letters", action: "Pending actions", reference: "Preliminary references" }
   mots:
     et: " and "
     art: "Art."
