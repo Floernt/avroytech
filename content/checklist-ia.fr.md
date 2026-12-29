@@ -27,6 +27,7 @@ image: "/assets/img/checklist-ia-apercu-1.png"
   <div class="wrap narrow">
     <h2 class="as-h3">Recevoir la checklist</h2>
     <p>Indiquez votre adresse e-mail : le PDF vous est envoyé par courriel.</p>
+    <p>Vous pouvez aussi <a href="https://ressources.avroy.tech/checklist/">remplir la checklist en ligne</a> : les étapes qui vous concernent passent en vert foncé, et le lien de votre version complétée vous est envoyé avec le PDF.</p>
 {{< checklist-form >}}
     <p class="checklist-note">La checklist donne une information générale, arrêtée à la date indiquée. Elle ne constitue pas un avis juridique sur votre situation.</p>
   </div>
