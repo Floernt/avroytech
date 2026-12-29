@@ -28,17 +28,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: site
+      # Données de regTracker : dépôt privé, lu avec une clé de déploiement en lecture seule (secret RULEBOOK_DEPLOY_KEY).
+      # Relues à chaque passage : la veille du vendredi paraît donc le lendemain. En cas d'échec, le site en ligne ne change pas.
+      - uses: actions/checkout@v4
+        with:
+          repository: Floernt/avroytech-rulebook
+          ssh-key: ${{ secrets.RULEBOOK_DEPLOY_KEY }}
+          persist-credentials: false
+          path: rulebook-donnees
       # Même version de Hugo que celle utilisée pour construire et vérifier le site.
       - uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: "0.148.2"
           extended: true
       - run: hugo --gc --minify
+        working-directory: site
         env:
           TZ: Europe/Brussels
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: site/dist
 
   deploy:
     needs: build

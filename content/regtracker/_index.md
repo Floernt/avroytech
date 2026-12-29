@@ -2,12 +2,16 @@
 title: "regTracker"
 seoTitle: "regTracker: EU tech regulation, article by article"
 description: "A free tool by Avroy Tech: the AI Act, GDPR, Data Act, DSA, NIS2 and seven more EU acts, article by article, with the documents that go with each provision."
-draft: true
+outputs: [html]
+cascade:
+  params:
+    image: /assets/img/pages/regtracker-cover.png
 menus:
   main:
     weight: 1
 params:
   rb: accueil
+  image: /assets/img/pages/regtracker-cover.png
 ---
 <section class="tk-tete"><div class="wrap">
 <h1><span class="marque">regTracker</span>, to navigate tech regs</h1>
@@ -36,7 +40,7 @@ params:
 <h2>Why regTracker is free</h2>
 <div>
 <p>Avroy Tech helps companies navigate tech regs. The first obstacle is often finding the texts that apply and knowing which ones are binding. These texts are public: we did the work of connecting them, and it seems right to share it.</p>
-<p>You then have to decide what those rules change for your product, your contracts or your timeline. regTracker does not do that for you, because the answer depends on your situation. That is where our work as lawyers begins.</p>
+<p>You then have to decide what those rules change for your product, your contracts or your timeline. regTracker does not do that for you, because the answer depends on your situation. That is where our work begins.</p>
 <p><a class="button" href="/contact/">Talk about your situation</a></p>
 </div>
 </div>

@@ -2,8 +2,11 @@
   Adaptateur de contenu de regTracker : crée, pour la langue en cours, une page par acte (section),
   par article, par annexe, et une page des considérants, depuis data/rulebook/actes/<slug>.<lang>.json.
   Appelé par content/regtracker/_content.gotmpl et _content.fr.gotmpl.
-  Toutes les pages sont en brouillon tant que regTracker n'est pas publié (draft: true).
+  Sans les données (rulebook-donnees/), la construction échoue : le site en ligne reste alors tel quel.
+  Pour retirer regTracker : $brouillon à true ici, et « draft: true » dans content/regtracker/*.md.
 */ -}}
+{{- $brouillon := false }}
+{{- if not .Site.Data.rulebook }}{{ errorf "regTracker : données absentes, cloner Floernt/avroytech-rulebook dans rulebook-donnees/, à côté de site/" }}{{ else }}
 {{- $lang := .Site.Language.Lang }}
 {{- $ui := index .Site.Data.rulebook.ui $lang }}
 {{- $motArticle := cond (eq $lang "fr") "article" "Article" }}
@@ -16,7 +19,7 @@
   {{- $commun := dict "rb_slug" $slug "rb_court" $court "rb_long" $long "rb_celex" .celex "rb_consolide" .celex_consolide "rb_version" .version_du }}
 
   {{- $.AddPage (dict
-      "kind" "section" "path" $slug "title" $court "draft" true
+      "kind" "section" "outputs" (slice "html") "path" $slug "title" $court "draft" $brouillon
       "description" (printf "%s. %s" $long $ui.accroche)
       "params" (merge $commun (dict "rb" "acte"))) }}
 
@@ -29,7 +32,7 @@
     {{- $desc := printf "%s, article %s (%s)%s." $court $a.num $long (cond (ne $a.intitule "") (printf " : %s" $a.intitule) "") }}
     {{- if eq $lang "en" }}{{ $desc = printf "Article %s of the %s (%s)%s." $a.num $court $long (cond (ne $a.intitule "") (printf ": %s" $a.intitule) "") }}{{ end }}
     {{- $.AddPage (dict
-        "path" (printf "%s/article-%s" $slug $a.num) "title" $titre "draft" true "weight" (add $i 1)
+        "path" (printf "%s/article-%s" $slug $a.num) "title" $titre "draft" $brouillon "weight" (add $i 1)
         "description" $desc
         "content" (dict "mediaType" "text/html" "value" $a.corps)
         "params" (merge $commun (dict "rb" "article" "rb_num" $a.num "rb_intitule" $a.intitule
@@ -44,7 +47,7 @@
     {{- if lt (add $i 1) $nbx }}{{ $suiv = (index $acte.annexes (add $i 1)).num }}{{ end }}
     {{- $.AddPage (dict
         "path" (printf "%s/annex-%s" $slug (lower $x.num)) "title" (printf "%s, %s %s" $court $motAnnexe $x.num)
-        "draft" true "weight" (add 10000 $i)
+        "draft" $brouillon "weight" (add 10000 $i)
         "description" (printf "%s, %s, %s (%s)." $x.titre $x.intitule $court $long)
         "content" (dict "mediaType" "text/html" "value" $x.corps)
         "params" (merge $commun (dict "rb" "annexe" "rb_num" $x.num "rb_intitule" $x.intitule
@@ -53,7 +56,8 @@
 
   {{- $.AddPage (dict
       "path" (printf "%s/recitals" $slug) "title" (printf "%s, %s" $court (lower $ui.considerants))
-      "draft" true "weight" 20000
+      "draft" $brouillon "weight" 20000
       "description" (printf "%s%s %d %s, %s." $ui.considerants (cond (eq $lang "fr") " :" ":") (len $acte.considerants) (lower $ui.considerants) $long)
       "params" (merge $commun (dict "rb" "considerants"))) }}
+{{- end }}
 {{- end }}

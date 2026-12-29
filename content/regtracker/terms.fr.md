@@ -1,6 +1,7 @@
 ---
 title: "terms"
-draft: true
+sitemap:
+  disable: true
 layout: terms
 outputs: [json]
 ---

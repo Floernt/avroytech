@@ -2,12 +2,16 @@
 title: "regTracker"
 seoTitle: "regTracker : la réglementation européenne de la tech, article par article"
 description: "Outil gratuit d'Avroy Tech : règlement IA, RGPD, Data Act, DSA, NIS2 et sept autres textes européens, article par article, avec les documents qui s'y rattachent."
-draft: true
+outputs: [html]
+cascade:
+  params:
+    image: /assets/img/pages/regtracker-cover.fr.png
 menus:
   main:
     weight: 1
 params:
   rb: accueil
+  image: /assets/img/pages/regtracker-cover.fr.png
 ---
 <section class="tk-tete"><div class="wrap">
 <h1><span class="marque">regTracker</span>, pour naviguer dans la réglementation tech</h1>
@@ -36,7 +40,7 @@ params:
 <h2>Pourquoi regTracker est gratuit</h2>
 <div>
 <p>Avroy Tech aide les entreprises à naviguer dans la réglementation tech. Le premier obstacle est souvent de trouver les textes qui s’appliquent et de savoir lesquels obligent. Ces textes sont publics : nous avons fait le travail de les relier, et il nous paraît normal de le partager.</p>
-<p>Il reste ensuite à décider ce que ces règles changent pour votre produit, vos contrats ou votre calendrier. regTracker ne le fait pas à votre place, parce que la réponse dépend de votre situation. C’est là que commence notre métier d’avocats.</p>
+<p>Il reste ensuite à décider ce que ces règles changent pour votre produit, vos contrats ou votre calendrier. regTracker ne le fait pas à votre place, parce que la réponse dépend de votre situation. C’est là que commence notre métier.</p>
 <p><a class="button" href="/fr/contact/">Parler de votre situation</a></p>
 </div>
 </div>
