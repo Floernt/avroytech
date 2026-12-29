@@ -205,7 +205,7 @@ a:hover { color: var(--accent-dark); }
 .back { margin-top: 3rem; }
 
 /* Articles : sommaire et appel à contact, à droite du texte ; sous 1080 px, sommaire repliable en tête et contact en fin d'article. */
-.post-grille { display: grid; grid-template-columns: minmax(0, 752px) 290px; gap: 0 3.5rem; justify-content: center; }
+.post-grille { display: grid; grid-template-columns: minmax(0, 752px) 290px; gap: 0 3.5rem; justify-content: space-between; }
 .post-colonne { min-width: 0; }
 .post-body h2 { scroll-margin-top: 110px; }
 .post-body h2.inter { font-size: 1.45rem; margin: 2.2em 0 .7em; }
@@ -224,7 +224,7 @@ a:hover { color: var(--accent-dark); }
 .rail-contact a:hover { background: var(--white); }
 .sommaire-mobile { display: none; }
 @media (max-width: 1080px) {
-  .post-grille { grid-template-columns: minmax(0, 752px); }
+  .post-grille { grid-template-columns: minmax(0, 752px); justify-content: center; }
   .rail { position: static; max-height: none; margin-top: 1.5rem; }
   .sommaire { display: none; }
   .sommaire-mobile { display: block; border: 1px solid #e3e3e3; border-radius: var(--radius); padding: .85rem 1.2rem; margin: 0 0 2rem; }
