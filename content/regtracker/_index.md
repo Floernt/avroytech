@@ -1,7 +1,7 @@
 ---
 title: "regTracker"
 seoTitle: "regTracker: EU tech regulation, article by article"
-description: "A tool by Avroy Tech: the AI Act, GDPR, Data Act, DSA, MiCA and eight more EU acts, article by article, with the documents that go with each provision."
+description: "A tool by Avroy Tech: the AI Act, GDPR, Data Act, DSA, MiCA and other EU acts, article by article, with the documents that go with each provision."
 outputs: [html]
 cascade:
   params:
