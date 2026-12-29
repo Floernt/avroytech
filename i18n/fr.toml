@@ -12,6 +12,14 @@ other = "Conditions d'utilisation"
 other = "Confidentialité"
 [backToBlog]
 other = "← Retour au blog"
+[tocTitle]
+other = "Sommaire"
+[ctaQuestion]
+other = "Une question sur votre situation ?"
+[ctaText]
+other = "Avroy Tech vous répond par courriel."
+[ctaButton]
+other = "Contacter Avroy Tech"
 [dateFormat]
 other = ":date_long"
 [legacy]

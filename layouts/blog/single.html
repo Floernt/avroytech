@@ -1,5 +1,23 @@
 {{ define "main" }}
-<article class="post wrap narrow">
+{{- /* Les intertitres rédigés en gras (paragraphe entier) deviennent des h2 avec ancre, à partir de trois par
+       article ; un gras terminé par « : » introduit une liste et n'est pas un intertitre. Le sommaire reprend les h2. */ -}}
+{{- $contenu := .Content -}}
+{{- $gras := slice -}}
+{{- range findRESubmatch `<p><strong>([^<]+)</strong></p>` .Content -}}
+  {{- if not (findRE `:\s*$` (index . 1)) }}{{ $gras = $gras | append (dict "bloc" (index . 0) "titre" (index . 1)) }}{{ end -}}
+{{- end -}}
+{{- if ge (len $gras) 3 -}}
+  {{- range $gras -}}
+    {{- $id := .titre | htmlUnescape | anchorize -}}
+    {{- $contenu = replace $contenu .bloc (printf `<h2 class="inter" id="%s">%s</h2>` $id .titre) 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- $sections := slice -}}
+{{- range findRESubmatch `(?s)<h2[^>]*\sid="?([^"\s>]+)"?[^>]*>(.*?)</h2>` $contenu -}}
+  {{- $sections = $sections | append (dict "id" (index . 1) "titre" (index . 2 | plainify)) -}}
+{{- end -}}
+{{- $sommaire := ge (len $sections) 2 -}}
+<article class="post wrap avec-rail">
   <div class="post-header">
     <p class="meta">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (i18n "dateFormat") }}</time>
@@ -7,15 +25,43 @@
     </p>
     <h1>{{ .Title }}</h1>
   </div>
-  {{- if .Params.legacy }}
-  <p class="legacy-banner" role="note">{{ i18n "legacy" (dict "Year" .Date.Year) }}</p>
-  {{- end }}
-  {{- with .Params.notice }}
-  <p class="notice" role="note">{{ . | markdownify }}</p>
-  {{- end }}
-  <div class="post-body">
-{{ .Content }}
+  <div class="post-grille">
+    <div class="post-colonne">
+      {{- if .Params.legacy }}
+      <p class="legacy-banner" role="note">{{ i18n "legacy" (dict "Year" .Date.Year) }}</p>
+      {{- end }}
+      {{- with .Params.notice }}
+      <p class="notice" role="note">{{ . | markdownify }}</p>
+      {{- end }}
+      {{- if $sommaire }}
+      <details class="sommaire-mobile">
+        <summary>{{ i18n "tocTitle" }}</summary>
+        {{ template "sommaire-liste" $sections }}
+      </details>
+      {{- end }}
+      <div class="post-body">
+{{ $contenu | safeHTML }}
+      </div>
+      <p class="back"><a href="{{ "blog/" | relLangURL }}">{{ i18n "backToBlog" }}</a></p>
+    </div>
+    <aside class="rail">
+      {{- if $sommaire }}
+      <nav class="sommaire" aria-label="{{ i18n "tocTitle" }}">
+        <p class="sommaire-titre">{{ i18n "tocTitle" }}</p>
+        {{ template "sommaire-liste" $sections }}
+      </nav>
+      {{- end }}
+      <div class="rail-contact">
+        <p class="rail-question">{{ i18n "ctaQuestion" }}</p>
+        <p>{{ i18n "ctaText" }}</p>
+        <a href="{{ "contact/" | relLangURL }}">{{ i18n "ctaButton" }}</a>
+      </div>
+    </aside>
   </div>
-  <p class="back"><a href="{{ "blog/" | relLangURL }}">{{ i18n "backToBlog" }}</a></p>
 </article>
+{{- if $sommaire }}
+<script src="/assets/js/sommaire.js" defer></script>
+{{- end }}
 {{ end }}
+
+{{ define "sommaire-liste" }}<ol>{{ range . }}<li><a href="#{{ .id }}">{{ .titre | safeHTML }}</a></li>{{ end }}</ol>{{ end }}
