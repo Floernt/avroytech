@@ -342,3 +342,10 @@ a:hover { color: var(--accent-dark); }
 .checklist-etat { min-height: 1.5em; margin: 0; font-weight: 400; }
 .checklist-note { font-size: .9rem; color: var(--muted); margin: 0; }
 @media (max-width: 760px) { .checklist-apercus { grid-template-columns: 1fr 1fr; } }
+
+/* regTracker : bloc de l'accueil, renvoi au bas d'un article du blog */
+.regtracker-bloc .two-cols { align-items: center; }
+.regtracker-bloc svg { width: 100%; height: auto; }
+.lire-regtracker { margin: 2.5rem 0 0; padding: 1.1rem 1.4rem; background: var(--light-bg); border-radius: var(--radius); }
+.lire-regtracker p { font-weight: 500; margin: 0 0 .3rem; }
+.lire-regtracker ul { margin: 0; padding-left: 1.1rem; }

@@ -1,0 +1,5 @@
+{{- /* Le graphe d'un article, en démonstration sur l'accueil de regTracker. Paramètres : acte, num. Contenu : la légende. */ -}}
+{{- with site.GetPage (printf "/regtracker/%s/article-%s" (.Get "acte") (.Get "num")) }}
+<div class="demo">{{ partial "regtracker/graphe.html" . }}</div>
+{{- end }}
+<div class="wrap"><p class="demo-legende">{{ .Inner }}</p></div>

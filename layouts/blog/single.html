@@ -42,6 +42,7 @@
       <div class="post-body">
 {{ $contenu | safeHTML }}
       </div>
+      {{- partial "regtracker/depuis-blog.html" . }}
       <p class="back"><a href="{{ "blog/" | relLangURL }}">{{ i18n "backToBlog" }}</a></p>
     </div>
     <aside class="rail">

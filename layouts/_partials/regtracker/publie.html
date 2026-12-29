@@ -1,0 +1,4 @@
+{{- /* Vrai si l'accueil de regTracker est publié. Hugo garde une section en brouillon parmi les pages, sans adresse :
+       c'est l'adresse qu'on teste, pas l'existence. */ -}}
+{{- $ok := false }}{{ with site.GetPage "/regtracker" }}{{ $ok = ne .RelPermalink "" }}{{ end }}
+{{- return $ok }}

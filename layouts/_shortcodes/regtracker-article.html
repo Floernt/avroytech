@@ -1,0 +1,3 @@
+{{- /* Lien vers un article dans regTracker. Paramètres : acte, num. */ -}}
+<a href="{{ partial "regtracker/url.html" (dict "slug" (.Get "acte") "type" "article" "num" (.Get "num")) }}">{{ .Inner }}</a>
+{{- /**/ -}}

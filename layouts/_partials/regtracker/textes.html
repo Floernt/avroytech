@@ -1,0 +1,4 @@
+{{- /* Textes officiels disponibles : nom du fichier → ressource. À appeler par partialCached, une fois. */ -}}
+{{- $s := newScratch }}{{ $s.Set "t" dict }}
+{{- range resources.Match "regtracker-textes/*.json" }}{{ $s.SetInMap "t" (path.Base .Name) . }}{{ end }}
+{{- return $s.Get "t" }}

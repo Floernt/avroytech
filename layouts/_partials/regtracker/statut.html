@@ -1,0 +1,8 @@
+{{- /* Ligne d'état d'un texte, d'un article ou d'une annexe : version, modifications, source. Contexte : la page. */ -}}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}{{ $ancre := "" }}
+{{- if eq .Params.rb "article" }}{{ $ancre = printf "art_%s" .Params.rb_num }}{{ else if eq .Params.rb "annexe" }}{{ $ancre = printf "anx_%s" .Params.rb_num }}{{ end -}}
+<p class="version">
+  {{- with .Params.rb_version }}{{ $ui.version_du }} {{ time.Format (i18n "dateFormat") . }}{{ else }}{{ $ui.texte_jo }}{{ end }}
+  {{- with .Params.rb_modifie_par }}, {{ lower $ui.modifie_par }} {{ range $i, $c := . }}{{ if $i }}, {{ end }}<a href="https://eur-lex.europa.eu/legal-content/{{ upper $lang }}/TXT/?uri=CELEX:{{ $c }}" rel="noopener" target="_blank">{{ partial "regtracker/celex-nom.html" (dict "celex" $c "lang" $lang) }}</a>{{ end }}{{ end }}.
+  <a href="{{ partial "regtracker/eurlex.html" (dict "page" . "ancre" $ancre) }}" rel="noopener" target="_blank">{{ $ui.source_eurlex }}</a>
+</p>

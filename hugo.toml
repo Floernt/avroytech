@@ -86,7 +86,7 @@ disableHugoGeneratorInject = true
   changeFreq = ""
   priority = -1
 
-# Données du rulebook : clone local du dépôt privé, monté sous data/rulebook (absent = rien à monter).
+# Données de regTracker (ex-« rulebook ») : clone local du dépôt privé, monté sous data/rulebook (absent = rien à monter).
 [module]
   [[module.mounts]]
     source = "data"
@@ -94,3 +94,10 @@ disableHugoGeneratorInject = true
   [[module.mounts]]
     source = "../rulebook-donnees/data"
     target = "data/rulebook"
+  # Textes officiels lus dans regTracker : passés par assets/, donc publiés seulement si une page regTracker y renvoie.
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "../rulebook-donnees/lecture"
+    target = "assets/regtracker-textes"

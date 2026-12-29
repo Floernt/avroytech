@@ -1,0 +1,7 @@
+{{- /* Feuille de style et script de regTracker, publiés seulement si une page de regTracker est rendue. Contexte : la page. */ -}}
+{{- $css := resources.Get "regtracker/regtracker.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $ui := index site.Data.rulebook.ui .Lang }}{{ $l := index site.Data.regtracker .Lang }}
+{{- $params := dict "langue" .Lang "types" $ui.types "sources" $ui.sources "L" (dict "mots" $l.mots "familles" $l.familles "poles" $l.poles "pluriel" $l.pluriel) }}
+{{- $js := resources.Get "regtracker/regtracker.js" | js.Build (dict "minify" true "targetPath" (printf "regtracker/regtracker.%s.js" .Lang) "params" $params) | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

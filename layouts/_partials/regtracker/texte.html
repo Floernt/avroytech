@@ -1,0 +1,3 @@
+{{- /* Adresse publiée d'un texte officiel (« <celex>.<langue>.json »). À appeler par partialCached. Contexte : le nom du fichier. */ -}}
+{{- $u := "" }}{{ with index (partialCached "regtracker/textes.html" "tous") . }}{{ $u = .RelPermalink }}{{ end }}
+{{- return $u }}

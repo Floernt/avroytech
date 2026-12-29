@@ -50,3 +50,5 @@ other = "Message"
 other = "Envoyer"
 [founder]
 other = "FONDATEUR"
+[regtrackerSchema]
+other = "Schéma : l’article 50 au centre, relié à ses documents"

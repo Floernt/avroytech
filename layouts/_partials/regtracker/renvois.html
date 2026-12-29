@@ -1,0 +1,26 @@
+{{- /* Renvois entre articles et annexes d'un texte, lus dans le texte. Contexte : dict "slug" "lang" (à appeler par partialCached).
+       Retourne : cites (article → unités citées), citants (unité → articles qui y renvoient), unites (référence → num, nom, intitulé, url). */ -}}
+{{- $slug := .slug }}{{ $acte := index site.Data.rulebook.actes (printf "%s.%s" $slug .lang) }}
+{{- $s := newScratch }}{{ $s.Set "cites" dict }}{{ $s.Set "citants" dict }}{{ $s.Set "unites" dict }}
+{{- range $acte.articles }}{{ $s.SetInMap "unites" (printf "article-%s" .num) (dict "ref" (printf "article-%s" .num) "num" .num "nom" .titre "intitule" .intitule "url" (partial "regtracker/url.html" (dict "slug" $slug "type" "article" "num" .num))) }}{{ end }}
+{{- range $acte.annexes }}{{ $r := printf "annex-%s" (lower .num) }}{{ $s.SetInMap "unites" $r (dict "ref" $r "num" .num "nom" .titre "intitule" .intitule "url" (partial "regtracker/url.html" (dict "slug" $slug "type" "annexe" "num" .num))) }}{{ end }}
+{{- $unites := $s.Get "unites" }}
+{{- range $acte.articles }}
+  {{- $moi := printf "article-%s" .num }}{{ $l := slice }}
+  {{- range findRESubmatch `data-ref="((?:article|annex)-[^"#]+)` .corps }}
+    {{- $r := index . 1 }}
+    {{- if and (ne $r $moi) (not (in $l $r)) (index $unites $r) }}{{ $l = $l | append $r }}{{ end }}
+  {{- end }}
+  {{- /* Annexes : citées en toutes lettres (« annexe III », « annexes III et IV »). On écarte celles d'un autre texte
+         (« annexe I du règlement (UE) 2019/1020 »). */}}
+  {{- range findRESubmatch `(?i:annexe?s?) ([IVX]+(?:(?:, | et | ou | and | or )[IVX]+)*)\b([^.;«]{0,80})` (.corps | plainify | htmlUnescape) }}
+    {{- if not (findRE `^[^.;]*?(?:du|de la|to|of) (?:règlement|directive|décision|Regulation|Directive|Decision) (?:\(|n|No|[0-9])` (index . 2)) }}
+      {{- range findRE `[IVX]+` (index . 1) }}{{ $r := printf "annex-%s" (lower .) }}
+        {{- if and (not (in $l $r)) (index $unites $r) }}{{ $l = $l | append $r }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+  {{- $s.SetInMap "cites" $moi $l }}
+  {{- range $l }}{{ $s.SetInMap "citants" . ((index ($s.Get "citants") .) | default slice | append $moi) }}{{ end }}
+{{- end }}
+{{- return (dict "cites" ($s.Get "cites") "citants" ($s.Get "citants") "unites" $unites) }}

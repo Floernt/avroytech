@@ -1,0 +1,186 @@
+# Libellés de regTracker propres au site (graphe, lecteur, pages). Les libellés des données (types de documents, auteurs,
+# thèmes, stades) viennent de rulebook-donnees/data/ui.yaml.
+fr:
+  accroche: "Texte en vigueur, considérants, lignes directrices, décisions et travaux préparatoires reliés à chaque article."
+  actes: "Textes couverts"
+  acte: "Texte"
+  article: "Article"
+  suivi: "Suivi législatif"
+  dictionnaire: "Dictionnaire"
+  redactions: ["rédaction", "rédactions"]
+  rediges: "dont la rédaction varie d’un texte à l’autre"
+  outils: "Outils de regTracker"
+  filtrer: "Filtrer les articles…"
+  documents_lies: "Documents liés à l’article"
+  aucun: "Aucun document n’est encore rattaché à cet article."
+  legende: "Légende des couleurs"
+  parcours: "Articles consultés"
+  lire_dans: "Lire dans regTracker, avec les documents liés"
+  familles:
+    loi: ["Texte de loi", "Le texte et les actes qui le modifient. Obligatoire."]
+    soft: ["Lignes directrices, codes, avis", "La lecture des autorités. Sans force obligatoire."]
+    exec: ["Actes d’exécution et délégués", "Règles de détail prises par la Commission. Obligatoires."]
+    dec: ["Décisions et arrêts", "L’application par les autorités et les juges."]
+    prep: ["Travaux préparatoires", "Les propositions avant l’adoption du texte."]
+    cons: ["Considérants", "Les motifs du texte. Ils éclairent, sans obliger."]
+    avroy: ["Analyse avroy tech", "Nos articles sur ce sujet."]
+  poles:
+    avroy: ["Analyse avroy tech", "Nos articles sur ce sujet"]
+    prep: ["Travaux préparatoires", "Propositions et documents d’avant l’adoption du texte"]
+    considerants: ["Considérants", "Les motifs du texte qui éclairent cet article"]
+    liens: ["Articles liés", "Les articles cités ici, ou qui renvoient ici"]
+    "4": ["Contrôle et décisions", "Décisions et mesures des autorités"]
+    cjeu: ["Cour de justice", "Arrêts et affaires pendantes"]
+    "3": ["Lignes directrices, codes, avis", ""]
+    "2": ["Actes d’exécution et délégués", ""]
+    modif: ["Actes modificatifs", ""]
+  pluriel: { guidelines: "Lignes directrices", guidance: "Orientations", code: "Codes de pratique", qa: "Questions-réponses", opinion: "Avis", template: "Modèles", report: "Rapports", implementing: "Actes d’exécution", delegated: "Actes délégués", decision: "Décisions", judgment: "Arrêts", proposal: "Propositions", amending: "Actes modificatifs", recommendation: "Recommandations", recommendations: "Recommandations", resolution: "Résolutions", action: "Recours pendants", reference: "Renvois préjudiciels" }
+  mots:
+    et: " et "
+    art: "Art."
+    annexe: "Annexe"
+    considerant: "Considérant"
+    cites: "Cités ici"
+    citants: "Renvoient ici"
+    cite: "cité ici"
+    citant: "renvoie ici"
+    projet: "projet"
+    projet_long: "Projet, pas encore adopté"
+    abroge: "Abrogé"
+    aide: "Survolez un point pour lire son titre, cliquez pour l’ouvrir. Les points se déplacent à la souris."
+    a_lire: "Texte à lire ici."
+    a_telecharger: "PDF à télécharger."
+    a_la_source: "Lien vers la source."
+    deplier: "Tout déplier"
+    replier: "Tout replier"
+    recadrer: "Recadrer"
+    reduire: "Réduire"
+    agrandir: "Agrandir"
+    liste: "Voir en liste"
+    graphe: "Voir en graphe"
+    fermer: "Fermer"
+    precedent: "Précédent"
+    suivant: "Suivant"
+    rang: "{i} sur {n}"
+    nature: "Nature"
+    auteur: "Auteur"
+    date: "Date"
+    reference: "Référence"
+    statut: "Statut"
+    prevu: "Prévu par"
+    prevu_par: "prévu par"
+    source: "Voir la source"
+    page_commission: "Voir la page de la Commission"
+    lire_sur: "Lire sur {hote}"
+    ouvrir: "Ouvrir l’article"
+    ouvrir_annexe: "Ouvrir l’annexe"
+    pdf: "Télécharger le PDF"
+    en_fr: "en français"
+    en_en: "en anglais"
+    seul_fr: "Texte disponible ici en français."
+    seul_en: "Texte disponible ici en anglais."
+    images: "Des formules ou des figures de ce texte ne sont pas reprises ici : voir la source."
+    libre: "Titre traduit par nos soins : aucun titre officiel en français n’a été trouvé à la source."
+    chargement: "Chargement du texte…"
+    erreur: "Le texte n’a pas pu être chargé. Rechargez la page, ou lisez-le à la source."
+    sommaire: "Sommaire"
+    mentions: "{n} mentions de l’article {a}"
+    mention: "1 mention de l’article {a}"
+    mention_rang: "Article {a} : mention {i} sur {n}"
+    numerotation: "Dans cette proposition, la numérotation des articles peut différer de celle du texte adopté."
+    commentaire: "Lire le commentaire de la Commission"
+    base: "{n} documents pris sur cette base"
+    base1: "1 document pris sur cette base"
+    defini: "défini à l’article"
+en:
+  accroche: "The text in force, recitals, guidelines, decisions and preparatory documents, linked to each article."
+  actes: "Acts covered"
+  acte: "Act"
+  article: "Article"
+  suivi: "Legislative changes"
+  dictionnaire: "Dictionary"
+  redactions: ["wording", "wordings"]
+  rediges: "whose wording varies from one act to another"
+  outils: "regTracker tools"
+  filtrer: "Filter articles…"
+  documents_lies: "Documents linked to this article"
+  aucun: "No document linked to this article yet."
+  legende: "Colour legend"
+  parcours: "Articles visited"
+  lire_dans: "Read in regTracker, with the linked documents"
+  familles:
+    loi: ["Legislation", "The act and the acts amending it. Binding."]
+    soft: ["Guidelines, codes, opinions", "How the authorities read it. Not binding."]
+    exec: ["Implementing and delegated acts", "Detailed rules adopted by the Commission. Binding."]
+    dec: ["Decisions and judgments", "How authorities and courts apply it."]
+    prep: ["Preparatory documents", "The proposals before the act was adopted."]
+    cons: ["Recitals", "The reasons for the act. They explain, they do not bind."]
+    avroy: ["avroy tech analysis", "Our articles on the subject."]
+  poles:
+    avroy: ["avroy tech analysis", "Our articles on the subject"]
+    prep: ["Preparatory documents", "Proposals and documents from before the act was adopted"]
+    considerants: ["Recitals", "The recitals that explain this article"]
+    liens: ["Related articles", "Articles cited here, or referring here"]
+    "4": ["Enforcement and decisions", "Decisions and measures by the authorities"]
+    cjeu: ["Court of Justice", "Judgments and pending cases"]
+    "3": ["Guidelines, codes, opinions", ""]
+    "2": ["Implementing and delegated acts", ""]
+    modif: ["Amending acts", ""]
+  pluriel: { guidelines: "Guidelines", guidance: "Guidance", code: "Codes of practice", qa: "Q&As", opinion: "Opinions", template: "Templates", report: "Reports", implementing: "Implementing acts", delegated: "Delegated acts", decision: "Decisions", judgment: "Judgments", proposal: "Proposals", amending: "Amending acts", recommendation: "Recommendations", recommendations: "Recommendations", resolution: "Resolutions", action: "Pending actions", reference: "Preliminary references" }
+  mots:
+    et: " and "
+    art: "Art."
+    annexe: "Annex"
+    considerant: "Recital"
+    cites: "Cited here"
+    citants: "Refer here"
+    cite: "cited here"
+    citant: "refers here"
+    projet: "draft"
+    projet_long: "Draft, not yet adopted"
+    abroge: "Repealed"
+    aide: "Hover over a dot to read its title, click to open it. Drag dots to move them."
+    a_lire: "Text available here."
+    a_telecharger: "PDF to download."
+    a_la_source: "Link to the source."
+    deplier: "Expand all"
+    replier: "Collapse all"
+    recadrer: "Fit"
+    reduire: "Reduce"
+    agrandir: "Enlarge"
+    liste: "View as list"
+    graphe: "View as graph"
+    fermer: "Close"
+    precedent: "Previous"
+    suivant: "Next"
+    rang: "{i} of {n}"
+    nature: "Type"
+    auteur: "Author"
+    date: "Date"
+    reference: "Reference"
+    statut: "Status"
+    prevu: "Mandated by"
+    prevu_par: "mandated by"
+    source: "See the source"
+    page_commission: "See the Commission’s page"
+    lire_sur: "Read on {hote}"
+    ouvrir: "Open the article"
+    ouvrir_annexe: "Open the annex"
+    pdf: "Download the PDF"
+    en_fr: "in French"
+    en_en: "in English"
+    seul_fr: "Text available here in French."
+    seul_en: "Text available here in English."
+    images: "Some formulas or figures of this text are not reproduced here: see the source."
+    libre: "Our translation: no official title in English was found at the source."
+    chargement: "Loading the text…"
+    erreur: "The text could not be loaded. Reload the page, or read it at the source."
+    sommaire: "Contents"
+    mentions: "{n} mentions of Article {a}"
+    mention: "1 mention of Article {a}"
+    mention_rang: "Article {a}: mention {i} of {n}"
+    numerotation: "Article numbers in this proposal may differ from those of the adopted act."
+    commentaire: "Read the Commission’s commentary"
+    base: "{n} documents adopted on this basis"
+    base1: "1 document adopted on this basis"
+    defini: "defined in Article"

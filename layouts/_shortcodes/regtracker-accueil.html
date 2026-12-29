@@ -1,0 +1,18 @@
+{{- /* Bloc regTracker de la page d'accueil. N'affiche rien tant que regTracker est en brouillon. Contenu : le texte. */ -}}
+{{- if partial "regtracker/publie.html" . }}
+<section class="section white regtracker-bloc">
+  <div class="wrap two-cols">
+    <div>{{ .Inner }}</div>
+    {{- /* Graphe décoratif : couleurs des familles de documents de regTracker */}}
+    <svg viewBox="0 0 480 320" role="img" aria-label="{{ i18n "regtrackerSchema" }}">
+      {{- $points := slice (slice 372 70 9 "#5b3cc4") (slice 430 142 6 "#5b3cc4") (slice 446 60 5 "#5b3cc4") (slice 392 236 9 "#40e0a2") (slice 452 262 5 "#40e0a2") (slice 236 284 8 "#e2571e") (slice 108 244 8 "#28211e") (slice 52 280 5 "#28211e") (slice 92 98 11 "#f2a600") (slice 38 60 4.5 "#f2a600") (slice 30 112 4.5 "#f2a600") (slice 74 38 4.5 "#f2a600") (slice 216 38 9 "#4a9bf0") (slice 158 20 5 "#4a9bf0") (slice 276 16 5 "#4a9bf0") }}
+      {{- $parents := slice -1 0 0 -1 3 -1 -1 6 -1 8 8 8 -1 12 12 }}
+      <g stroke="#cdc8c4" stroke-width="1.4">
+        {{- range $i, $p := $points }}{{ $j := index $parents $i }}{{ $x := 240 }}{{ $y := 162 }}{{ if ge $j 0 }}{{ $x = index (index $points $j) 0 }}{{ $y = index (index $points $j) 1 }}{{ end }}<line x1="{{ $x }}" y1="{{ $y }}" x2="{{ index $p 0 }}" y2="{{ index $p 1 }}"/>{{ end }}
+      </g>
+      {{- range $points }}<circle cx="{{ index . 0 }}" cy="{{ index . 1 }}" r="{{ index . 2 }}" fill="{{ index . 3 }}"/>{{ end }}
+      <circle cx="240" cy="162" r="27" fill="#28211e"/><text x="240" y="168" text-anchor="middle" fill="#fff" font-size="17" font-weight="500" font-family="Poppins,sans-serif">50</text>
+    </svg>
+  </div>
+</section>
+{{- end }}

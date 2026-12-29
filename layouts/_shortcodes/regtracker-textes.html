@@ -1,0 +1,8 @@
+{{- /* Les textes couverts par regTracker, dans l'ordre du catalogue. */ -}}
+{{- $lang := .Page.Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}
+<ul class="tk-textes">
+  {{- range site.Data.rulebook.catalogue }}
+  <li><a href="{{ partial "regtracker/url.html" (dict "slug" .slug "type" "acte") }}"><strong>{{ index .court $lang }}</strong><span>{{ index .long $lang }}</span><small>{{ index $ui.themes .theme }}, {{ .nb_articles }} {{ $ui.articles }}</small></a></li>
+  {{- end }}
+</ul>
+<p class="rb-avert">{{ $ui.avertissement }}</p>

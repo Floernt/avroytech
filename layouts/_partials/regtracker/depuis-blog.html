@@ -1,0 +1,11 @@
+{{- /* Au bas d'un article du blog : les articles de loi commentés, à lire dans regTracker. D'après data/rulebook/blog.yaml.
+       Rien tant que regTracker est en brouillon ou que ses données sont absentes. Contexte : la page de blog. */ -}}
+{{- $billet := .File.TranslationBaseName }}{{ $lang := .Lang }}{{ $liens := slice }}
+{{- if partial "regtracker/publie.html" . }}
+  {{- range $slug, $arts := site.Data.rulebook.blog }}{{ range $num, $l := $arts }}
+    {{- if in $l $billet }}{{ with site.GetPage (printf "/regtracker/%s/article-%s" $slug $num) }}{{ $liens = $liens | append . }}{{ end }}{{ end }}
+  {{- end }}{{ end }}
+{{- end }}
+{{- with $liens }}
+<aside class="lire-regtracker"><p>{{ (index site.Data.regtracker $lang).lire_dans }}</p><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.rb_intitule }}, {{ . }}{{ end }}</li>{{ end }}</ul></aside>
+{{- end }}

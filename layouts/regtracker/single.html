@@ -1,0 +1,44 @@
+{{- define "head" }}{{ partial "regtracker/head.html" . }}{{ end }}
+{{- define "main" }}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}{{ $l := index site.Data.regtracker $lang }}
+{{- $slug := .Params.rb_slug }}{{ $type := .Params.rb }}
+{{- $acteUrl := partial "regtracker/url.html" (dict "slug" $slug "type" "acte") }}
+{{- if eq $type "considerants" }}
+<div class="tk">
+  {{ partial "regtracker/barre.html" . }}
+  <article class="tk-page">
+    <h1>{{ $ui.considerants }}</h1>
+    <p class="long"><a href="{{ $acteUrl }}">{{ .Params.rb_long }}</a></p>
+    <p class="version">{{ $ui.texte_jo }}</p>
+    <ol class="rb-considerants">
+      {{- range (index site.Data.rulebook.actes (printf "%s.%s" $slug $lang)).considerants }}
+      <li id="recital-{{ .num }}"><span class="rb-n">({{ .num }})</span><div class="rb-c">{{ .corps | safeHTML }}</div></li>
+      {{- end }}
+    </ol>
+  </article>
+</div>
+{{- else }}
+<div class="tk tk-lecture">
+  {{ partial "regtracker/barre.html" . }}
+  <div class="scene">
+    <article class="texte" data-slug="{{ $slug }}" data-type="{{ $type }}" data-num="{{ .Params.rb_num }}" data-nom="{{ .Title }}" data-termes="{{ "regtracker/terms/index.json" | relLangURL }}">
+      <nav class="fil" aria-label="breadcrumb"><a href="{{ "regtracker/" | relLangURL }}">regTracker</a> › <a href="{{ $acteUrl }}">{{ .Params.rb_court }}</a></nav>
+      <h1>{{ .Params.rb_titre_officiel }}</h1>
+      {{- with .Params.rb_intitule }}<p class="intitule">{{ . }}</p>{{ end }}
+      {{ partial "regtracker/statut.html" . }}
+      <div class="corps">{{ .Content }}</div>
+      <nav class="voisins">
+        {{- $t := cond (eq $type "annexe") "annexe" "article" }}{{ $mot := cond (eq $type "annexe") $ui.annexe $ui.article }}
+        {{- with .Params.rb_prec }}<a rel="prev" href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" $t "num" .) }}">{{ $mot }} {{ . }}</a>{{ else }}<span></span>{{ end }}
+        {{- with .Params.rb_suiv }}<a rel="next" href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" $t "num" .) }}">{{ $mot }} {{ . }}</a>{{ end }}
+      </nav>
+      <p class="rb-avert">{{ $ui.avertissement }}</p>
+    </article>
+    {{ partial "regtracker/graphe.html" . }}
+  </div>
+</div>
+{{- end }}
+{{- if eq $type "article" }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Legislation" "name" .Title "headline" (printf "%s, %s" .Params.rb_titre_officiel .Params.rb_intitule) "legislationIdentifier" (printf "CELEX:%s, %s %s" .Params.rb_celex (cond (eq $lang "fr") "article" "Article") .Params.rb_num) "inLanguage" $lang "url" .Permalink "isPartOf" (dict "@type" "Legislation" "name" .Params.rb_long "legislationIdentifier" (printf "CELEX:%s" .Params.rb_celex) "url" (absURL $acteUrl)) | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}

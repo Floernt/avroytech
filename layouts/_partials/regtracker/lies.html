@@ -1,0 +1,28 @@
+{{- /* Tout ce qui est lié à un article ou à une annexe. Contexte : la page. Retourne un dict, lu par le graphe (JSON) et par la liste. */ -}}
+{{- $lang := .Lang }}{{ $slug := .Params.rb_slug }}{{ $num := .Params.rb_num }}{{ $article := eq .Params.rb "article" }}
+{{- $c := dict }}{{ if $article }}{{ $c = index (index (site.Data.rulebook.couches | default dict) $slug | default dict) $num | default dict }}{{ end }}
+{{- $docs := slice }}
+{{- range sort ($c.documents | default slice) "date" "desc" }}
+  {{- $titre := index .titre $lang | default .titre.en }}{{ $libre := hasPrefix $titre "≈" }}
+  {{- $lec := index site.Data.rulebook.lectures .url | default (index site.Data.rulebook.lectures (printf "%s|%s" .url .titre.en)) | default dict }}
+  {{- $texte := "" }}{{ $langue := "" }}
+  {{- range slice $lang "en" "fr" }}
+    {{- if not $texte }}{{ $l := . }}{{ with index ($lec.textes | default dict) $l }}{{ with partialCached "regtracker/texte.html" . . }}{{ $texte = . }}{{ $langue = $l }}{{ end }}{{ end }}{{ end }}
+  {{- end }}
+  {{- $docs = $docs | append (dict "niveau" (string .niveau) "type" .type "source" .source "titre" (strings.TrimLeft "≈ " $titre) "libre" $libre
+      "reference" (.reference | default "") "date" (string (.date | default "")) "statut" (.statut | default "") "mandat" (.mandat | default "")
+      "url" (replace .url "/legal-content/EN/" (printf "/legal-content/%s/" (upper $lang)))
+      "texte" $texte "langue" $langue "autre" ($lec.autre_numerotation | default false) "par" (index ($lec.par | default dict) $langue) "pdf" $lec.pdf) }}
+{{- end }}
+{{- $blog := slice }}
+{{- if $article }}{{ range index (index (site.Data.rulebook.blog | default dict) $slug | default dict) $num | default slice }}
+  {{- with site.GetPage (printf "/blog/%s" .) }}{{ $blog = $blog | append (dict "titre" .Title "date" (.Date.Format "2006-01-02") "url" .RelPermalink) }}{{ end }}
+{{- end }}{{ end }}
+{{- $r := partialCached "regtracker/renvois.html" (dict "slug" $slug "lang" $lang) $slug $lang }}
+{{- $moi := cond $article (printf "article-%s" $num) (printf "annex-%s" (lower $num)) }}
+{{- $cites := slice }}{{ $citants := slice }}{{ $ici := index $r.cites $moi | default slice }}
+{{- range $ici }}{{ $cites = $cites | append (index $r.unites .) }}{{ end }}
+{{- range index $r.citants $moi | default slice }}{{ if not (in $ici .) }}{{ $citants = $citants | append (index $r.unites .) }}{{ end }}{{ end }}
+{{- return (dict "slug" $slug "num" $num "type" .Params.rb "titre" .Params.rb_titre_officiel "intitule" .Params.rb_intitule
+    "base" (partial "regtracker/url.html" (dict "slug" $slug "type" "acte")) "recitals" (partial "regtracker/url.html" (dict "slug" $slug "type" "considerants"))
+    "docs" $docs "considerants" ($c.considerants | default slice) "cites" $cites "citants" $citants "blog" $blog) }}
