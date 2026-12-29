@@ -13,7 +13,6 @@ disableHugoGeneratorInject = true
   email = "hello@avroy.tech"
   linkedin = "https://www.linkedin.com/company/avroytech/"
   twitter = "https://twitter.com/avroytech"
-  termsUrl = "http://terms-and-policies.avroy.tech"
   # URL d'un service de formulaires (Formspree, Web3Forms…). Vide : repli par courriel (voir _partials/form.html).
   formEndpoint = ""
   # Relais de la checklist « Logiciel avec IA » (demande, défi ALTCHA) et page de la politique de confidentialité.
