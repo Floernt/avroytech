@@ -5,9 +5,9 @@ author: "Avroy Tech"
 description: "Code source, usages B2B, contenus éphémères : les lignes directrices de la Commission élargissent les cas où le marquage des contenus IA n'est pas requis."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.fr.png"
 ---
-L'article 50, § 2, de l'AI Act s'applique à tous les systèmes d'IA générative depuis le 2 décembre 2026 au plus tard. Les exclusions et dispenses des lignes directrices de la Commission (code source, sorties très courtes, usages industriels et B2B, contenus éphémères) reposent sur des conditions qu'il faut pouvoir prouver, et sur une interprétation que la Cour de justice n'a pas encore confirmée.
+L'article 50, § 2, du règlement IA s'applique à tous les systèmes d'IA générative depuis le 2 décembre 2026 au plus tard. Les exclusions et dispenses des lignes directrices de la Commission (code source, sorties très courtes, usages industriels et B2B, contenus éphémères) reposent sur des conditions qu'il faut pouvoir prouver, et sur une interprétation que la Cour de justice n'a pas encore confirmée.
 
-Le 2 décembre 2026, le dernier sursis accordé aux fournisseurs d'IA générative pour marquer leurs contenus a expiré. Le règlement (UE) 2026/1744 avait laissé jusqu'à cette date aux systèmes mis sur le marché avant le 2 août 2026 ; les autres y sont tenus depuis le 2 août. Les lignes directrices de la Commission sur l'article 50 du règlement (UE) 2024/1689 ([AI Act](/fr/ai-act-compliance/)), publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), précisent ce qui doit être marqué. Elles écartent du marquage plusieurs catégories de contenus que le texte du règlement ne mentionne pas.
+Le 2 décembre 2026, le dernier sursis accordé aux fournisseurs d'IA générative pour marquer leurs contenus a expiré. Le règlement (UE) 2026/1744 avait laissé jusqu'à cette date aux systèmes mis sur le marché avant le 2 août 2026 ; les autres y sont tenus depuis le 2 août. Les lignes directrices de la Commission sur l'article 50 du règlement (UE) 2024/1689 ([règlement IA](/fr/ai-act-compliance/), ou AI Act), publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), précisent ce qui doit être marqué. Elles écartent du marquage plusieurs catégories de contenus que le texte du règlement ne mentionne pas.
 
 **Marquage lisible par machine et trois exceptions**
 

@@ -31,11 +31,11 @@ Une IA n'est pas une personne physique. Il s'en déduit que le code qu'elle gén
 
 Le versionnement (Git ou équivalent) identifie l'auteur et la date de chaque modification. Revues de code, spécifications et notes d'architecture documentent la conception. Les historiques de conversation avec l'assistant montrent ce qui a été demandé à l'IA et ce que le développeur a fait de ses propositions. Ils jouent dans les deux sens : ils peuvent prouver que le développeur a dirigé et réécrit le travail, ou qu'il s'est contenté d'accepter ce que l'IA produisait.
 
-**Nomenclature du CRA et documentation de l'AI Act**
+**Nomenclature du CRA et documentation du règlement IA**
 
 Le **règlement (UE) 2024/2847** (Cyber Resilience Act) impose aux fabricants de produits comportant des éléments numériques une nomenclature des logiciels (*software bill of materials*) couvrant au moins les dépendances de niveau supérieur (annexe I, partie II, point 1). Cette liste sépare aussi le code tiers du code propre. Elle s'impose à partir du 11 décembre 2027, alors que [l'obligation de signalement](/fr/blog/cyber-resilience-act-reporting-obligations/) s'applique depuis le 11 septembre 2026 (article 71).
 
-L'**AI Act** impose, pour les systèmes d'IA à haut risque, une documentation technique (article 11) et l'enregistrement automatique des événements (article 12). La qualification d'un logiciel écrit avec un assistant restait discutée au 10 décembre 2026 ([voir cet article](/fr/blog/vibe-coding-ai-system-definition/)) ; l'entreprise qui documente déjà son développement pour ces textes dispose d'une partie de la preuve de ses droits.
+Le **règlement IA** impose, pour les systèmes d'IA à haut risque, une documentation technique (article 11) et l'enregistrement automatique des événements (article 12). La qualification d'un logiciel écrit avec un assistant restait discutée au 10 décembre 2026 ([voir cet article](/fr/blog/vibe-coding-ai-system-definition/)) ; l'entreprise qui documente déjà son développement pour ces textes dispose d'une partie de la preuve de ses droits.
 
 **Enregistrements attribués et cession de droits écrite**
 

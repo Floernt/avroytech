@@ -1,13 +1,13 @@
 ---
-title: "Article 50 de l'AI Act : ce que chatbots, générateurs d'images et éditeurs doivent afficher"
+title: "Article 50 du règlement IA : ce que chatbots, générateurs d'images et éditeurs doivent afficher"
 date: 2026-12-17T00:00:00+01:00
 author: "Avroy Tech"
-description: "Chatbots, contenus générés, hypertrucages : les obligations de transparence de l'article 50 de l'AI Act s'appliquent, et le dernier sursis a pris fin."
+description: "Chatbots, contenus générés, hypertrucages : les obligations de transparence de l'article 50 du règlement IA s'appliquent, et le dernier sursis a pris fin."
 image: "/assets/img/blog/ai-act-article-50-transparency-obligations-cover.fr.png"
 ---
-L'information de l'utilisateur d'un chatbot s'impose depuis le 2 août 2026 (article 50 de l'AI Act). Pour le marquage des contenus générés par une IA, plus aucun sursis ne vaut depuis le 2 décembre 2026.
+L'information de l'utilisateur d'un chatbot s'impose depuis le 2 août 2026 (article 50 du règlement IA). Pour le marquage des contenus générés par une IA, plus aucun sursis ne vaut depuis le 2 décembre 2026.
 
-Le 2 décembre 2026 a pris fin le seul sursis accordé pour l'article 50 du **règlement (UE) 2024/1689 sur l'intelligence artificielle** ([AI Act](/fr/ai-act-compliance/)). Cet article, qui impose la transparence aux systèmes d'IA conversationnels et génératifs, s'applique depuis le 2 août 2026, quelle que soit la date de mise sur le marché du système. Le règlement (UE) 2026/1744 du 8 juillet 2026 (« omnibus numérique sur l'IA ») n'avait ménagé qu'un délai de quatre mois, pour le marquage par les systèmes déjà sur le marché.
+Le 2 décembre 2026 a pris fin le seul sursis accordé pour l'article 50 du **règlement (UE) 2024/1689 sur l'intelligence artificielle** ([règlement IA](/fr/ai-act-compliance/), ou AI Act). Cet article, qui impose la transparence aux systèmes d'IA conversationnels et génératifs, s'applique depuis le 2 août 2026, quelle que soit la date de mise sur le marché du système. Le règlement (UE) 2026/1744 du 8 juillet 2026 (« omnibus numérique sur l'IA ») n'avait ménagé qu'un délai de quatre mois, pour le marquage par les systèmes déjà sur le marché.
 
 La Commission a publié ses lignes directrices au Journal officiel le 12 novembre 2026 (C/2026/6005). Elles ne lient pas le juge.
 
@@ -31,7 +31,7 @@ Les textes d'intérêt public échappent à l'obligation lorsqu'ils ont fait l'o
 
 **Contenus antérieurs au 2 août 2026**
 
-Pour les systèmes génératifs déjà sur le marché le 2 août 2026, le nouvel article 111, § 4, de l'AI Act, inséré par le règlement 2026/1744, accordait jusqu'au 2 décembre 2026 pour le seul marquage du § 2. L'information des utilisateurs d'un chatbot n'a jamais bénéficié de ce délai.
+Pour les systèmes génératifs déjà sur le marché le 2 août 2026, le nouvel article 111, § 4, du règlement IA, inséré par le règlement 2026/1744, accordait jusqu'au 2 décembre 2026 pour le seul marquage du § 2. L'information des utilisateurs d'un chatbot n'a jamais bénéficié de ce délai.
 
 Les contenus générés avant le 2 août 2026 n'ont pas à être marqués rétroactivement. En revanche, un texte d'intérêt public généré avant cette date et publié après doit être signalé (point 154).
 

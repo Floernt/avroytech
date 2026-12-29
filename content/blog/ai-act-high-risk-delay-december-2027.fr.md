@@ -5,9 +5,9 @@ author: "Avroy Tech"
 description: "L'omnibus IA reporte le haut risque au 2 décembre 2027 (annexe III) et au 2 août 2028 (annexe I). Ce qui est reporté, ce qui ne l'est pas, ce qui se prépare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.fr.png"
 ---
-Les exigences de l'AI Act pour les systèmes à haut risque s'appliqueront le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Un système déjà sur le marché n'y est soumis que s'il subit d'importantes modifications de sa conception.
+Les exigences du règlement IA pour les systèmes à haut risque s'appliqueront le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Un système déjà sur le marché n'y est soumis que s'il subit d'importantes modifications de sa conception.
 
-Le 27 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », est entré en vigueur. Il a reporté l'échéance la plus lourde du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) : les exigences applicables aux **systèmes d'IA à haut risque**, attendues pour le 2 août 2026 (annexe III) et le 2 août 2027 (annexe I), s'appliqueront respectivement le 2 décembre 2027 et le 2 août 2028.
+Le 27 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », est entré en vigueur. Il a reporté l'échéance la plus lourde du règlement (UE) 2024/1689 sur l'intelligence artificielle (le [règlement IA](/fr/ai-act-compliance/), ou AI Act) : les exigences applicables aux **systèmes d'IA à haut risque**, attendues pour le 2 août 2026 (annexe III) et le 2 août 2027 (annexe I), s'appliqueront respectivement le 2 décembre 2027 et le 2 août 2028.
 
 **Deux dates : annexe III et annexe I**
 
