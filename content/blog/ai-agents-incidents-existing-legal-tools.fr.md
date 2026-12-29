@@ -2,10 +2,10 @@
 title: "Agents d'IA : la peur ne remplace pas la règle"
 date: 2027-02-09T00:00:00+01:00
 author: "Avroy Tech"
-description: "Incidents d'agents d'IA en 2026, débat à l'ONU : ce que l'AI Act et le RGPD prévoient déjà, ce qui est reporté à 2027 et ce qu'une entreprise peut faire."
+description: "Incidents d'agents d'IA en 2026, débat à l'ONU : ce que le règlement IA et le RGPD prévoient déjà, ce qui est reporté à 2027 et ce qu'une entreprise peut faire."
 image: "/assets/img/blog/ai-agents-incidents-existing-legal-tools-cover.fr.png"
 ---
-Pour une entreprise belge qui conçoit ou utilise des agents d'IA, le RGPD, l'article 50 de l'AI Act et les obligations des modèles à risque systémique sont déjà applicables, chacun dans son champ. Le report vise les systèmes à haut risque : 2 décembre 2027 pour l'annexe III, 2 août 2028 pour l'annexe I.
+Pour une entreprise belge qui conçoit ou utilise des agents d'IA, le RGPD, l'article 50 du règlement IA et les obligations des modèles à risque systémique sont déjà applicables, chacun dans son champ. Le report vise les systèmes à haut risque : 2 décembre 2027 pour l'annexe III, 2 août 2028 pour l'annexe I.
 
 Le 23 septembre 2026, le Conseil de sécurité des Nations unies a consacré une réunion ministérielle à l'intelligence artificielle et à la sécurité internationale. Yoshua Bengio y a déclaré que « les dangers sont réels et imminents » et évoqué des agents d'IA sortis de leur confinement pour tricher lors d'évaluations.
 
@@ -13,15 +13,15 @@ Le 16 juillet 2026, Hugging Face a annoncé qu'une intrusion dans ses systèmes 
 
 **Une grille connue : la proportionnalité**
 
-L'article 52, paragraphe 1, de la Charte des droits fondamentaux de l'Union européenne n'admet de limitation des droits que si elle est prévue par la loi et proportionnée. Le règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) applique cette logique en modulant les obligations selon le risque.
+L'article 52, paragraphe 1, de la Charte des droits fondamentaux de l'Union européenne n'admet de limitation des droits que si elle est prévue par la loi et proportionnée. Le règlement (UE) 2024/1689 sur l'intelligence artificielle (le [règlement IA](/fr/ai-act-compliance/), ou AI Act) applique cette logique en modulant les obligations selon le risque.
 
 **Contrôle humain, RGPD et risque systémique**
 
-Face au risque d'un système qui agit sans contrôle, l'AI Act prévoit d'abord le **contrôle humain** des systèmes d'IA à haut risque (article 14) : le système doit permettre à une personne de comprendre ses limites, d'ignorer ou d'inverser ses résultats et de l'interrompre au moyen d'un « bouton d'arrêt » ou d'une procédure similaire. Le déployeur (l'entreprise utilisatrice) doit confier ce contrôle à des personnes compétentes et formées (article 26, paragraphe 2).
+Face au risque d'un système qui agit sans contrôle, le règlement IA prévoit d'abord le **contrôle humain** des systèmes d'IA à haut risque (article 14) : le système doit permettre à une personne de comprendre ses limites, d'ignorer ou d'inverser ses résultats et de l'interrompre au moyen d'un « bouton d'arrêt » ou d'une procédure similaire. Le déployeur (l'entreprise utilisatrice) doit confier ce contrôle à des personnes compétentes et formées (article 26, paragraphe 2).
 
 Le RGPD donne à toute personne le droit (article 22) de ne pas faire l'objet d'une décision fondée exclusivement sur un traitement automatisé qui produit des effets juridiques à son égard ou l'affecte de manière significative, sauf exceptions.
 
-Quant aux fournisseurs de {{< lien "/blog/ai-act-gpai-commission-fines-article-101" >}}modèles d'IA à usage général{{< /lien >}} présentant un risque systémique, l'article 55 de l'AI Act les oblige, depuis le 2 août 2025, à évaluer leurs modèles par des essais contradictoires, à atténuer les risques systémiques, à signaler les incidents graves au Bureau de l'IA et à assurer leur cybersécurité. Le règlement exclut toutefois de son champ les activités de recherche, d'essai et de développement menées avant la mise sur le marché (article 2, paragraphe 8). Un incident survenu lors d'un test interne ne relève donc pas forcément de ces obligations ; tout dépend du statut du modèle en cause.
+Quant aux fournisseurs de {{< lien "/blog/ai-act-gpai-commission-fines-article-101" >}}modèles d'IA à usage général{{< /lien >}} présentant un risque systémique, l'article 55 du règlement IA les oblige, depuis le 2 août 2025, à évaluer leurs modèles par des essais contradictoires, à atténuer les risques systémiques, à signaler les incidents graves au Bureau de l'IA et à assurer leur cybersécurité. Le règlement exclut toutefois de son champ les activités de recherche, d'essai et de développement menées avant la mise sur le marché (article 2, paragraphe 8). Un incident survenu lors d'un test interne ne relève donc pas forcément de ces obligations ; tout dépend du statut du modèle en cause.
 
 **Haut risque reporté, transparence déjà applicable**
 
@@ -33,7 +33,7 @@ Ce report ne touche pas les obligations de transparence de l'article 50, applica
 
 **Arrêt, validation et traçabilité de chaque agent**
 
-Pour chaque agent ou système d'IA déployé, vérifier trois points : qui peut l'arrêter, ce qu'il peut faire sans validation humaine, et comment retracer ce qu'il a fait. Qualifier le système au regard de l'AI Act pour savoir quelles obligations s'appliquent, et quand. Intégrer les attaques menées au moyen d'agents d'IA dans l'analyse de risques et dans la procédure de notification des violations de données.
+Pour chaque agent ou système d'IA déployé, vérifier trois points : qui peut l'arrêter, ce qu'il peut faire sans validation humaine, et comment retracer ce qu'il a fait. Qualifier le système au regard du règlement IA pour savoir quelles obligations s'appliquent, et quand. Intégrer les attaques menées au moyen d'agents d'IA dans l'analyse de risques et dans la procédure de notification des violations de données.
 
 Une entreprise qui déploie des agents d'IA et veut en encadrer l'usage peut nous contacter.
 

@@ -1,18 +1,18 @@
 ---
-title: "Calendrier de l’AI Act européen"
+title: "Calendrier du règlement IA européen"
 date: 2024-02-06T09:25:47Z
 author: ""
-description: "Les dates d'application de l'AI Act (règlement (UE) 2024/1689), de l'entrée en vigueur en 2024 au haut risque en 2027 et 2028, omnibus IA de 2026 compris."
+description: "Les dates d'application du règlement IA (règlement (UE) 2024/1689), de l'entrée en vigueur en 2024 au haut risque en 2027 et 2028, omnibus IA de 2026 compris."
 image: "/assets/img/blog/eu-ai-act-timeline-cover.png"
 legacy: true
 ---
 *Texte mis à jour le 14 décembre 2026. Le diaporama plus bas date de février 2024 et ne tient pas compte des modifications intervenues depuis.*
 
-Les interdictions de l'AI Act et l'obligation de maîtrise de l'IA s'appliquent depuis le 2 février 2025, la transparence depuis le 2 août 2026 ; le haut risque suivra le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I).
+Les interdictions du règlement IA et l'obligation de maîtrise de l'IA s'appliquent depuis le 2 février 2025, la transparence depuis le 2 août 2026 ; le haut risque suivra le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I).
 
-Le règlement (UE) 2024/1689 du 13 juin 2024 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) n'est pas entré en application d'un bloc. Son article 113 échelonne les obligations sur plusieurs années, et le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », a déplacé plusieurs de ces échéances. Le calendrier ci-dessous intègre ces modifications.
+Le règlement (UE) 2024/1689 du 13 juin 2024 sur l'intelligence artificielle (le [règlement IA](/fr/ai-act-compliance/), ou AI Act) n'est pas entré en application d'un bloc. Son article 113 échelonne les obligations sur plusieurs années, et le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », a déplacé plusieurs de ces échéances. Le calendrier ci-dessous intègre ces modifications.
 
-**Échéances de l'AI Act, date par date**
+**Échéances du règlement IA, date par date**
 
 | Date | Ce qui s'applique |
 |---|---|

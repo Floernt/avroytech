@@ -1,13 +1,13 @@
 ---
-title: "Maîtrise de l'IA : le nouvel article 4 de l'AI Act allège-t-il l'obligation de formation ?"
+title: "Maîtrise de l'IA : le nouvel article 4 du règlement IA allège-t-il l'obligation de formation ?"
 date: 2027-02-04T00:00:00+01:00
 author: "Avroy Tech"
-description: "Depuis le 27 juillet 2026, l'article 4 de l'AI Act n'exige plus un niveau suffisant de maîtrise de l'IA, mais des mesures pour la favoriser. Ce qui change."
+description: "Depuis le 27 juillet 2026, l'article 4 du règlement IA n'exige plus un niveau suffisant de maîtrise de l'IA, mais des mesures pour la favoriser. Ce qui change."
 image: "/assets/img/blog/ai-act-article-4-ai-literacy-omnibus-cover.fr.png"
 ---
-Depuis le 27 juillet 2026, l'article 4 de l'AI Act oblige à prendre des mesures pour favoriser la maîtrise de l'IA, sans garantir un niveau individuel. Pour les systèmes à haut risque de l'annexe III, les exigences de compétence liées au contrôle humain s'appliqueront à partir du 2 décembre 2027.
+Depuis le 27 juillet 2026, l'article 4 du règlement IA oblige à prendre des mesures pour favoriser la maîtrise de l'IA, sans garantir un niveau individuel. Pour les systèmes à haut risque de l'annexe III, les exigences de compétence liées au contrôle humain s'appliqueront à partir du 2 décembre 2027.
 
-Le 24 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », a été publié au Journal officiel. Il est entré en vigueur trois jours plus tard, le 27 juillet 2026. L'une de ses modifications du règlement (UE) 2024/1689 sur l'intelligence artificielle (l'[AI Act](/fr/ai-act-compliance/)) touche toute entreprise qui utilise un outil d'IA : l'article 4, consacré à la maîtrise de l'IA, a été entièrement remplacé.
+Le 24 juillet 2026, le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA », a été publié au Journal officiel. Il est entré en vigueur trois jours plus tard, le 27 juillet 2026. L'une de ses modifications du règlement (UE) 2024/1689 sur l'intelligence artificielle (le [règlement IA](/fr/ai-act-compliance/), ou AI Act) touche toute entreprise qui utilise un outil d'IA : l'article 4, consacré à la maîtrise de l'IA, a été entièrement remplacé.
 
 **Version de 2025 : un niveau suffisant garanti**
 

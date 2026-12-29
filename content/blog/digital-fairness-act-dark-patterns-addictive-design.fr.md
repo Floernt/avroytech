@@ -15,7 +15,7 @@ Le Parlement européen et le Conseil peuvent encore amender sensiblement cette p
 
 En Belgique, la directive 2005/29/CE est transposée dans le livre VI du Code de droit économique, qui définit les pratiques commerciales déloyales à l'égard des consommateurs (article VI.93), les interdit (article VI.95) et dresse les listes des pratiques trompeuses et agressives réputées déloyales en toutes circonstances (articles VI.100 et VI.103). Un règlement s'appliquerait directement, sans loi de transposition ; les sanctions resteraient fixées par chaque État membre (article 35 de la proposition).
 
-Le RGPD, le règlement sur les services numériques (DSA), l'AI Act et les autres textes qui règlent un aspect particulier des pratiques commerciales l'emporteraient en cas de conflit (article 4). Le DSA interdit déjà aux plateformes en ligne les interfaces trompeuses (article 25), mais pas celles qui relèvent du droit de la consommation ; la proposition vise ces dernières, chez tout professionnel, plateforme ou non (considérant 51).
+Le RGPD, le règlement sur les services numériques (DSA), le règlement IA et les autres textes qui règlent un aspect particulier des pratiques commerciales l'emporteraient en cas de conflit (article 4). Le DSA interdit déjà aux plateformes en ligne les interfaces trompeuses (article 25), mais pas celles qui relèvent du droit de la consommation ; la proposition vise ces dernières, chez tout professionnel, plateforme ou non (considérant 51).
 
 **Dix interfaces trompeuses interdites**
 

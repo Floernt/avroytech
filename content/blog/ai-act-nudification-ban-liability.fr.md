@@ -2,12 +2,12 @@
 title: "Outils de « nudification » interdits depuis le 2 décembre 2026 : qui est responsable ?"
 date: 2027-02-11T00:00:00+01:00
 author: "Avroy Tech"
-description: "Depuis le 2 décembre 2026, l'AI Act interdit les systèmes qui dénudent une personne sans son accord. Fournisseur, utilisateur, plateforme : qui répond ?"
+description: "Depuis le 2 décembre 2026, le règlement IA interdit les systèmes qui dénudent une personne sans son accord. Fournisseur, utilisateur, plateforme : qui répond ?"
 image: "/assets/img/blog/ai-act-nudification-ban-liability-cover.fr.png"
 ---
-Depuis le 2 décembre 2026, l'article 5 de l'AI Act interdit les systèmes d'IA qui génèrent des images intimes sans consentement ou du matériel pédopornographique, sous peine d'une amende pouvant aller jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial. Le fournisseur répond s'il a conçu le système à cette fin ou omis des garde-fous adéquats ; l'utilisateur professionnel, s'il s'en sert dans ce but.
+Depuis le 2 décembre 2026, l'article 5 du règlement IA interdit les systèmes d'IA qui génèrent des images intimes sans consentement ou du matériel pédopornographique, sous peine d'une amende pouvant aller jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial. Le fournisseur répond s'il a conçu le système à cette fin ou omis des garde-fous adéquats ; l'utilisateur professionnel, s'il s'en sert dans ce but.
 
-Le 2 décembre 2026, deux nouvelles interdictions de l'article 5 du règlement (UE) 2024/1689 (l'[AI Act](/fr/ai-act-compliance/)) sont devenues applicables. Elles visent les systèmes d'IA qui génèrent des images intimes d'une personne sans son consentement (outils de « nudification »), et ceux qui génèrent du matériel pédopornographique. La veille, une dépêche Belga rappelait qu'en début d'année, un assistant conversationnel intégré à un réseau social avait permis de produire des milliers d'images de personnes dénudées, dont des mineurs.
+Le 2 décembre 2026, deux nouvelles interdictions de l'article 5 du règlement (UE) 2024/1689 (le [règlement IA](/fr/ai-act-compliance/), ou AI Act) sont devenues applicables. Elles visent les systèmes d'IA qui génèrent des images intimes d'une personne sans son consentement (outils de « nudification »), et ceux qui génèrent du matériel pédopornographique. La veille, une dépêche Belga rappelait qu'en début d'année, un assistant conversationnel intégré à un réseau social avait permis de produire des milliers d'images de personnes dénudées, dont des mineurs.
 
 Ces interdictions ont été ajoutées par le règlement (UE) 2026/1744 du 8 juillet 2026, dit « omnibus numérique sur l'IA ».
 
@@ -25,7 +25,7 @@ Un générateur d'images généraliste n'est donc pas interdit en soi, mais son 
 
 **L'utilisateur : professionnel ou particulier**
 
-L'utilisation n'est interdite que si le déployeur se sert du système dans le but de produire ce matériel (paragraphe 1 bis, point b). Une production accidentelle n'est pas visée. Or le règlement ne s'applique pas aux obligations des particuliers qui utilisent un système dans un cadre strictement personnel (article 2, paragraphe 10 ; article 3, point 4). Dans cette lecture, le particulier qui fabrique une telle image chez lui échappe à l'AI Act. Il n'échappe pas au droit pénal : selon une étude de l'Institut pour l'égalité des femmes et des hommes, le droit pénal belge punit déjà la création et la diffusion, sans consentement, d'images à caractère sexuel manipulées. La directive (UE) 2024/1385 sur la violence à l'égard des femmes impose aussi aux États membres d'incriminer la production ou la manipulation, puis la diffusion, de tels contenus (article 5), au plus tard le 14 juin 2027.
+L'utilisation n'est interdite que si le déployeur se sert du système dans le but de produire ce matériel (paragraphe 1 bis, point b). Une production accidentelle n'est pas visée. Or le règlement ne s'applique pas aux obligations des particuliers qui utilisent un système dans un cadre strictement personnel (article 2, paragraphe 10 ; article 3, point 4). Dans cette lecture, le particulier qui fabrique une telle image chez lui échappe au règlement IA. Il n'échappe pas au droit pénal : selon une étude de l'Institut pour l'égalité des femmes et des hommes, le droit pénal belge punit déjà la création et la diffusion, sans consentement, d'images à caractère sexuel manipulées. La directive (UE) 2024/1385 sur la violence à l'égard des femmes impose aussi aux États membres d'incriminer la production ou la manipulation, puis la diffusion, de tels contenus (article 5), au plus tard le 14 juin 2027.
 
 **La plateforme qui héberge les images**
 

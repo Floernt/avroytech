@@ -33,7 +33,7 @@ Le règlement (CE) n° 116/2009 du 18 décembre 2008 soumet à autorisation l'ex
 
 > Exemple simplifié et fictif : un bouquiniste liégeois reçoit une offre de rachat de tout son stock, à expédier au Canada. La vente est licite. Mais si le lot comprend une collection d'ouvrages du XIXe siècle estimée à plus de 50 000 euros, il lui faudra une autorisation d'exportation.
 
-**Exception de fouille et obligations de l'AI Act**
+**Exception de fouille et obligations du règlement IA**
 
 Un développeur d'IA qui scanne des livres en Belgique ne peut pas s'appuyer sur la règle américaine : chaque reproduction doit relever de l'exception de fouille. S'il fournit un modèle d'IA à usage général, le règlement (UE) 2024/1689 lui impose aussi une politique de respect du droit d'auteur, notamment des réserves de droits, et la publication d'un résumé suffisamment détaillé des contenus d'entraînement (article 53, § 1er, c et d).
 

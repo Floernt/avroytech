@@ -1,17 +1,17 @@
 ---
-title: "Hypertrucage et satire : jusqu'où va le régime allégé de l'article 50, § 4, de l'AI Act"
+title: "Hypertrucage et satire : jusqu'où va le régime allégé de l'article 50, § 4, du règlement IA"
 date: 2027-01-28T00:00:00+01:00
 author: "Avroy Tech"
-description: "Satire, fiction, création : l'AI Act allège le signalement des hypertrucages sans le supprimer. Ce que la Commission exige pour en bénéficier, avec exemples."
+description: "Satire, fiction, création : le règlement IA allège le signalement des hypertrucages sans le supprimer. Ce que la Commission exige pour en bénéficier, avec exemples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.fr.png"
 ---
 Le signalement d'un hypertrucage reste dû même pour une œuvre satirique ou fictive, sous une forme adaptée à l'œuvre. Le régime allégé suppose que ce caractère soit manifeste pour le public visé, ce que la Commission apprécie strictement.
 
-Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 ([AI Act](/fr/ai-act-compliance/)). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
+Depuis le 2 août 2026, une entreprise qui publie un **hypertrucage** (*deep fake*) produit par une IA doit signaler qu'il a été généré ou manipulé artificiellement. C'est l'obligation de l'article 50, § 4, alinéa 1er, du règlement (UE) 2024/1689 ([règlement IA](/fr/ai-act-compliance/), ou AI Act). Le même texte prévoit un régime plus léger pour les hypertrucages qui font partie d'une œuvre ou d'un programme « manifestement » artistique, créatif, satirique ou fictif. Les lignes directrices de la Commission sur l'article 50, publiées au Journal officiel le 12 novembre 2026 (C/2026/6005), en précisent les contours, qui sont étroits.
 
-**Hypertrucage et déployeur : définitions de l'AI Act**
+**Hypertrucage et déployeur : définitions du règlement IA**
 
-L'article 3, point 60, de l'AI Act vise un contenu image, audio ou vidéo généré ou manipulé par une IA, qui ressemble à des personnes, objets, lieux, entités ou événements existants et que l'on pourrait à tort prendre pour authentique ou véridique. La Commission en tire quatre critères cumulatifs (point 113). Le sujet doit exister ou pouvoir plausiblement exister : un sphinx survolant la tour Eiffel n'est pas un hypertrucage. La capacité à tromper s'apprécie objectivement, sans qu'une intention de tromper soit requise, en tenant compte du public raisonnablement prévisible, y compris les enfants ou les personnes âgées (points 114 et 115).
+L'article 3, point 60, du règlement IA vise un contenu image, audio ou vidéo généré ou manipulé par une IA, qui ressemble à des personnes, objets, lieux, entités ou événements existants et que l'on pourrait à tort prendre pour authentique ou véridique. La Commission en tire quatre critères cumulatifs (point 113). Le sujet doit exister ou pouvoir plausiblement exister : un sphinx survolant la tour Eiffel n'est pas un hypertrucage. La capacité à tromper s'apprécie objectivement, sans qu'une intention de tromper soit requise, en tenant compte du public raisonnablement prévisible, y compris les enfants ou les personnes âgées (points 114 et 115).
 
 L'obligation pèse sur le **déployeur**, celui qui utilise le système à titre professionnel. Le particulier qui crée un hypertrucage dans un cadre purement personnel n'y est pas soumis (article 2, § 10 ; point 19 des lignes directrices).
 
