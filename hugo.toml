@@ -13,7 +13,6 @@ disableHugoGeneratorInject = true
   email = "hello@avroy.tech"
   linkedin = "https://www.linkedin.com/company/avroytech/"
   twitter = "https://twitter.com/avroytech"
-  termsUrl = "http://terms-and-policies.avroy.tech"
   # URL d'un service de formulaires (Formspree, Web3Forms…). Vide : repli par courriel (voir _partials/form.html).
   formEndpoint = ""
 
@@ -83,3 +82,19 @@ disableHugoGeneratorInject = true
 [sitemap]
   changeFreq = ""
   priority = -1
+
+# Données de regTracker (ex-« rulebook ») : clone local du dépôt privé, monté sous data/rulebook (absent = rien à monter).
+[module]
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "../rulebook-donnees/data"
+    target = "data/rulebook"
+  # Textes officiels lus dans regTracker : passés par assets/, donc publiés seulement si une page regTracker y renvoie.
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "../rulebook-donnees/lecture"
+    target = "assets/regtracker-textes"

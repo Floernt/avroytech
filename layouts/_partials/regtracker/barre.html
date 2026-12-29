@@ -1,0 +1,22 @@
+{{- /* Barre de regTracker : marque, choix du texte et de l'article, dictionnaire, suivi. Contexte : la page. */ -}}
+{{- $lang := .Lang }}{{ $l := index site.Data.regtracker $lang }}{{ $slug := .Params.rb_slug }}{{ $ici := .RelPermalink }}
+<div class="barre">
+  <a class="marque" href="{{ "regtracker/" | relLangURL }}">regTracker</a>
+  <select id="choix-acte" aria-label="{{ $l.acte }}">
+    {{- if not $slug }}<option value="">{{ $l.actes }}</option>{{ end }}
+    {{- range site.Data.rulebook.catalogue }}
+    <option value="{{ partial "regtracker/url.html" (dict "slug" .slug "type" "acte") }}"{{ if eq .slug $slug }} selected{{ end }}>{{ index .court $lang }}</option>
+    {{- end }}
+  </select>
+  {{- if in (slice "article" "annexe") .Params.rb }}
+  <select id="choix-article" aria-label="{{ $l.article }}" data-sommaire="{{ partial "regtracker/url.html" (dict "slug" $slug "type" "acte") }}">
+    <option value="{{ $ici }}" selected>{{ .Params.rb_titre_officiel }}{{ with .Params.rb_intitule }}, {{ . }}{{ end }}</option>
+  </select>
+  {{- end }}
+  <nav class="parcours" id="parcours" aria-label="{{ $l.parcours }}"></nav>
+  <nav class="barre-outils" aria-label="{{ $l.outils }}">
+    {{- range slice (slice "regtracker/dictionary/" $l.dictionnaire) (slice "regtracker/changes/" $l.suivi) }}{{ $u := index . 0 | relLangURL }}
+    <a href="{{ $u }}"{{ if eq $u $ici }} aria-current="page"{{ end }}>{{ index . 1 }}</a>
+    {{- end }}
+  </nav>
+</div>

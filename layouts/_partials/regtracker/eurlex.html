@@ -1,0 +1,3 @@
+{{- /* Lien EUR-Lex vers l'acte (version consolidée si elle existe), avec ancre éventuelle. Contexte : dict "page" "ancre". */ -}}
+{{- $p := .page }}{{ $celex := $p.Params.rb_consolide | default $p.Params.rb_celex }}
+{{- printf "https://eur-lex.europa.eu/legal-content/%s/TXT/?uri=CELEX:%s%s" (upper $p.Lang) $celex (cond (ne .ancre "") (printf "#%s" .ancre) "") -}}

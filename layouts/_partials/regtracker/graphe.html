@@ -1,0 +1,50 @@
+{{- /* Le graphe d'un article ou d'une annexe, avec la liste des mêmes documents. Contexte : la page de cet article. */ -}}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}{{ $l := index site.Data.regtracker $lang }}
+{{- $g := partial "regtracker/lies.html" . }}
+<section class="graphe" id="graphe" aria-label="{{ $l.documents_lies }}">
+  <div class="monde" id="monde"><svg aria-hidden="true"></svg></div>
+  <div class="pied" id="pied"><p class="survol vide" id="survol"></p><div class="legende" id="legende" role="group" aria-label="{{ $l.legende }}"></div></div>
+  <div class="liste" id="liste">
+    {{- $n := 0 }}
+    {{- range slice (slice "3" "soft") (slice "avroy" "avroy") (slice "prep" "prep") (slice "modif" "loi") (slice "considerants" "cons") (slice "liens" "loi") (slice "2" "exec") (slice "4" "dec") (slice "cjeu" "dec") }}
+      {{- $cle := index . 0 }}{{ $fam := index . 1 }}{{ $lignes := slice }}{{ $serre := false }}
+      {{- if eq $cle "avroy" }}
+        {{- range $i, $b := $g.blog }}{{ $lignes = $lignes | append (dict "id" (printf "b%d" $i) "url" $b.url "titre" $b.titre "sous" (time.Format (i18n "dateFormat") $b.date)) }}{{ end }}
+      {{- else if eq $cle "considerants" }}{{ $serre = true }}
+        {{- range $g.considerants }}{{ $lignes = $lignes | append (dict "id" (printf "c%v" .) "url" (printf "%s#recital-%v" $g.recitals .) "titre" (string .)) }}{{ end }}
+      {{- else if eq $cle "liens" }}
+        {{- range slice (slice $g.cites $l.mots.cite) (slice $g.citants $l.mots.citant) }}{{ $sens := index . 1 }}{{ range index . 0 }}{{ $lignes = $lignes | append (dict "id" .ref "url" .url "titre" (printf "%s%s" .nom (cond (ne (.intitule | default "") "") (printf ", %s" .intitule) "")) "sous" $sens) }}{{ end }}{{ end }}
+      {{- else }}
+        {{- range $i, $d := $g.docs }}
+          {{- $k := $d.niveau }}{{ if eq $k "histoire" }}{{ $k = cond (eq $d.type "amending") "modif" "prep" }}{{ end }}
+          {{- if eq $k $cle }}
+            {{- $sous := slice (index $ui.types $d.type | default $d.type) (index $ui.sources $d.source | default $d.source) }}
+            {{- with $d.date }}{{ $sous = $sous | append (time.Format (i18n "dateFormat") .) }}{{ end }}
+            {{- if eq $d.statut "draft" }}{{ $sous = $sous | append $l.mots.projet }}{{ end }}
+            {{- $lignes = $lignes | append (dict "id" (printf "doc%d" $i) "url" $d.url "titre" $d.titre "sous" (delimit $sous ", ")) }}
+          {{- end }}
+        {{- end }}
+      {{- end }}
+      {{- with $lignes }}{{ $n = add $n 1 }}
+    <details data-c="{{ $fam }}"{{ if eq $n 1 }} open{{ end }}>
+      <summary>{{ index (index $l.poles $cle) 0 }} ({{ len . }})</summary>
+      <ul{{ if $serre }} class="serre"{{ end }}>
+        {{- range . }}
+        <li><a data-noeud="{{ .id }}" href="{{ .url }}">{{ .titre }}</a>{{ with .sous }}<small>{{ . }}</small>{{ end }}</li>
+        {{- end }}
+      </ul>
+    </details>
+      {{- end }}
+    {{- end }}
+    {{- if eq $n 0 }}<p>{{ $l.aucun }}</p>{{ end }}
+  </div>
+  <div class="outils">
+    <button type="button" id="mode">{{ $l.mots.liste }}</button>
+    <button type="button" id="tout" aria-pressed="false">{{ $l.mots.deplier }}</button>
+    <button type="button" id="cadrer">{{ $l.mots.recadrer }}</button>
+    <button type="button" class="rond" id="moins">−</button>
+    <button type="button" class="rond" id="plus">+</button>
+  </div>
+  <div class="fiche" id="fiche" role="dialog" aria-labelledby="fiche-titre" hidden></div>
+</section>
+<script id="donnees" type="application/json">{{ $g | jsonify | safeJS }}</script>

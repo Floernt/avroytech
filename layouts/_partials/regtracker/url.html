@@ -1,0 +1,6 @@
+{{- /* URL d'une unité de regTracker. Contexte : dict "slug" "type" (article|annexe|considerants|acte) "num". */ -}}
+{{- $chemin := printf "regtracker/%s/" .slug }}
+{{- if eq .type "article" }}{{ $chemin = printf "regtracker/%s/article-%s/" .slug .num }}
+{{- else if eq .type "annexe" }}{{ $chemin = printf "regtracker/%s/annex-%s/" .slug (lower .num) }}
+{{- else if eq .type "considerants" }}{{ $chemin = printf "regtracker/%s/recitals/" .slug }}{{ end }}
+{{- $chemin | relLangURL -}}

@@ -30,6 +30,7 @@
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }} — {{ i18n "blogFeed" }}" href="{{ "blog/feed.xml" | relLangURL }}">
   <link rel="preload" href="/assets/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/style.css">
+  {{- block "head" . }}{{ end }}
 </head>
 <body class="{{ .Params.bodyClass }}">
   <a class="skip-link" href="#page">{{ i18n "skipToContent" }}</a>
@@ -55,7 +56,8 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>Avroy Tech - {{ site.Params.tagline }}</p>
-      <p><a href="{{ site.Params.termsUrl }}">{{ i18n "terms" }}</a></p>
+      <p><a href="{{ if eq site.Language.Lang "fr" }}/fr/conditions-utilisation/{{ else }}/terms/{{ end }}">{{ i18n "terms" }}</a></p>
+      <p><a href="{{ if eq site.Language.Lang "fr" }}/fr/confidentialite/{{ else }}/privacy/{{ end }}">{{ i18n "privacy" }}</a></p>
       <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
       {{ partial "social.html" . }}
     </div>

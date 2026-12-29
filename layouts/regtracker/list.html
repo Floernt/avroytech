@@ -1,0 +1,48 @@
+{{- define "head" }}{{ partial "regtracker/head.html" . }}{{ end }}
+{{- define "main" }}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}{{ $l := index site.Data.regtracker $lang }}
+<div class="tk">
+  {{ partial "regtracker/barre.html" . }}
+{{- if eq .Params.rb "acte" }}
+  {{- $slug := .Params.rb_slug }}{{ $acte := index site.Data.rulebook.actes (printf "%s.%s" $slug $lang) }}
+  {{- $couches := index (site.Data.rulebook.couches | default dict) $slug | default dict }}{{ $blog := index (site.Data.rulebook.blog | default dict) $slug | default dict }}
+  <article class="tk-page">
+    <h1>{{ .Params.rb_court }}</h1>
+    <p class="long">{{ .Params.rb_long }}</p>
+    {{ partial "regtracker/statut.html" . }}
+    <p class="rb-chiffres">
+      <span>{{ len $acte.articles }} {{ $ui.articles }}</span>
+      {{- with $acte.annexes }}<span>{{ len . }} {{ cond (eq (len .) 1) (lower $ui.annexe) $ui.annexes }}</span>{{ end }}
+      <a href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" "considerants") }}">{{ len $acte.considerants }} {{ lower $ui.considerants }}</a>
+      {{- with $acte.definitions }}<a href="{{ "regtracker/dictionary/" | relLangURL }}#acte={{ $slug }}">{{ len . }} {{ $ui.termes }}</a>{{ end }}
+    </p>
+    <input type="search" class="tk-filtre" placeholder="{{ $l.filtrer }}" aria-label="{{ $l.filtrer }}">
+    {{- $ordre := slice "soft" "avroy" "prep" "loi" "cons" "exec" "dec" }}
+    <ul class="cle">{{ range $ordre }}<li data-c="{{ . }}"><i></i>{{ if eq . "loi" }}{{ index $l.poles.modif 0 }}{{ else }}{{ index (index $l.familles .) 0 }}{{ end }}</li>{{ end }}</ul>
+    <div class="rb-sommaire">
+      {{- $chap := "∅" }}{{ $sect := "∅" }}
+      {{- range $acte.articles }}
+        {{- if ne (.chapitre | default "") $chap }}{{ $chap = .chapitre | default "" }}{{ $sect = "∅" }}{{ with .chapitre }}
+      <h2>{{ . }}</h2>{{ end }}{{ end }}
+        {{- if ne (.section | default "") $sect }}{{ $sect = .section | default "" }}{{ with .section }}
+      <h3>{{ . }}</h3>{{ end }}{{ end }}
+        {{- $c := index $couches .num | default dict }}{{ $f := newScratch }}{{ $f.Set "f" dict }}
+        {{- range $c.documents }}{{ $n := string .niveau }}
+          {{- $f.SetInMap "f" (cond (eq $n "3") "soft" (cond (eq $n "2") "exec" (cond (in (slice "4" "cjeu") $n) "dec" (cond (eq .type "amending") "loi" "prep")))) true }}{{ end }}
+        {{- with $c.considerants }}{{ $f.SetInMap "f" "cons" true }}{{ end }}{{ range index $blog .num }}{{ with site.GetPage (printf "/blog/%s" .) }}{{ $f.SetInMap "f" "avroy" true }}{{ end }}{{ end }}
+        {{- $nb := len ($c.documents | default slice) }}
+      <a class="rb-toc" href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" "article" "num" .num) }}" data-nom="{{ .titre }}{{ with .intitule }}, {{ . }}{{ end }}"><span>{{ .titre }}</span><span>{{ .intitule }}</span><span class="points"{{ if $nb }} title="{{ $nb }} {{ cond (gt $nb 1) $ui.documents $ui.document }}"{{ end }}>{{ $m := $f.Get "f" }}{{ range $ordre }}{{ if index $m . }}<i data-c="{{ . }}"></i>{{ end }}{{ end }}{{ if $nb }} {{ $nb }}{{ end }}</span></a>
+      {{- end }}
+      {{- with $acte.annexes }}
+      <h2>{{ $ui.annexes | title }}</h2>
+      {{- range . }}
+      <a class="rb-toc" href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" "annexe" "num" .num) }}" data-nom="{{ .titre }}{{ with .intitule }}, {{ . }}{{ end }}"><span>{{ .titre }}</span><span>{{ .intitule }}</span></a>
+      {{- end }}{{ end }}
+    </div>
+    <p class="rb-avert">{{ $ui.avertissement }}</p>
+  </article>
+{{- else }}
+{{ .Content }}
+{{- end }}
+</div>
+{{- end }}

@@ -1,0 +1,9 @@
+{{- /* Chiffre tiré des données de regTracker : actes | articles | considerants | documents ; avec un texte et un article, les considérants liés. */ -}}
+{{- $quoi := .Get 0 }}{{ $cat := site.Data.rulebook.catalogue }}{{ $n := 0 }}
+{{- if .Get 2 }}{{ $n = len (index (index site.Data.rulebook.couches (.Get 1)) (.Get 2)).considerants }}
+{{- else if eq $quoi "actes" }}{{ $n = len $cat }}
+{{- else if eq $quoi "documents" }}{{ $u := slice }}{{ range site.Data.rulebook.couches }}{{ range . }}{{ range .documents }}{{ $u = $u | append .url }}{{ end }}{{ end }}{{ end }}{{ $n = len (uniq $u) }}
+{{- else }}{{ range $cat }}{{ $n = add $n (index . (printf "nb_%s" $quoi)) }}{{ end }}{{ end }}
+{{- /* Paramètre nommé impossible ici : un nombre jusqu'à seize s'écrit en lettres. */ -}}
+{{- $mots := cond (eq .Page.Lang "fr") (slice "zéro" "un" "deux" "trois" "quatre" "cinq" "six" "sept" "huit" "neuf" "dix" "onze" "douze" "treize" "quatorze" "quinze" "seize") (slice "zero" "one" "two" "three" "four" "five" "six" "seven" "eight" "nine" "ten" "eleven" "twelve" "thirteen" "fourteen" "fifteen" "sixteen") -}}
+{{- if le $n 16 }}{{ index $mots $n }}{{ else }}{{ cond (eq .Page.Lang "fr") (lang.FormatNumberCustom 0 $n "- , \u202f") (lang.FormatNumberCustom 0 $n "- . ,") }}{{ end -}}

@@ -1,0 +1,8 @@
+{{- /* Termes définis par acte, pour souligner les définitions dans le texte : {acte: {terme: [article, point, texte]}}. */ -}}
+{{- $lang := .Lang }}{{ $sortie := dict }}
+{{- range site.Data.rulebook.catalogue }}
+  {{- $acte := index site.Data.rulebook.actes (printf "%s.%s" .slug $lang) }}{{ $art := .definitions }}
+  {{- $t := dict }}{{ range $acte.definitions }}{{ $t = merge $t (dict .terme (slice $art .n .texte)) }}{{ end }}
+  {{- $sortie = merge $sortie (dict .slug $t) }}
+{{- end }}
+{{- $sortie | jsonify -}}
