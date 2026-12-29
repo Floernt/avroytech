@@ -1,7 +1,7 @@
 ---
 title: "regTracker"
 seoTitle: "regTracker : la réglementation européenne de la tech, article par article"
-description: "Outil gratuit d'Avroy Tech : règlement IA, RGPD, Data Act, DSA, NIS2 et sept autres textes européens, article par article, avec les documents qui s'y rattachent."
+description: "Outil d'Avroy Tech : règlement IA, RGPD, Data Act, DSA, NIS2 et sept autres textes européens, article par article, avec les documents qui s'y rattachent."
 outputs: [html]
 cascade:
   params:
@@ -15,7 +15,7 @@ params:
 ---
 <section class="tk-tete"><div class="wrap">
 <h1><span class="marque">regTracker</span>, pour naviguer dans la réglementation tech</h1>
-<p class="chapo">Le droit européen de l’IA, des données, des plateformes et de la cybersécurité, en {{< regtracker-nombre "actes" >}} textes. Chaque article s’ouvre avec les documents qui s’y rattachent. L’accès est gratuit.</p>
+<p class="chapo">Le droit européen de l’IA, des données, des plateformes et de la cybersécurité, en {{< regtracker-nombre "actes" >}} textes. Chaque article s’ouvre avec les documents qui s’y rattachent.</p>
 <p><a class="button" href="#textes">Choisir un texte</a></p>
 </div></section>
 
@@ -37,9 +37,9 @@ params:
 </div>
 </div>
 <div class="recit">
-<h2>Pourquoi regTracker est gratuit</h2>
+<h2>Pourquoi regTracker</h2>
 <div>
-<p>Avroy Tech aide les entreprises à naviguer dans la réglementation tech. Le premier obstacle est souvent de trouver les textes qui s’appliquent et de savoir lesquels obligent. Ces textes sont publics : nous avons fait le travail de les relier, et il nous paraît normal de le partager.</p>
+<p>Avroy Tech aide les entreprises à naviguer dans la réglementation tech. Le premier obstacle est souvent de trouver les textes qui s’appliquent et de savoir lesquels obligent. Ces textes sont publics : nous avons fait le travail de les relier.</p>
 <p>Il reste ensuite à décider ce que ces règles changent pour votre produit, vos contrats ou votre calendrier. regTracker ne le fait pas à votre place, parce que la réponse dépend de votre situation. C’est là que commence notre métier.</p>
 <p><a class="button" href="/fr/contact/">Parler de votre situation</a></p>
 </div>
