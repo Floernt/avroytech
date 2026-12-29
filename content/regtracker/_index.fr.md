@@ -1,7 +1,7 @@
 ---
 title: "regTracker"
 seoTitle: "regTracker : la réglementation européenne de la tech, article par article"
-description: "Outil d'Avroy Tech : règlement IA, RGPD, Data Act, DSA, MiCA et huit autres textes européens, article par article, avec les documents qui s'y rattachent."
+description: "Outil d'Avroy Tech : règlement IA, RGPD, Data Act, DSA, MiCA et d'autres textes européens, article par article, avec les documents qui s'y rattachent."
 outputs: [html]
 cascade:
   params:
