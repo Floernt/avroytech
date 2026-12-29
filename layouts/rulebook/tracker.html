@@ -1,0 +1,55 @@
+{{- define "head" }}{{ partial "rulebook/head.html" . }}{{ end }}
+{{- define "main" }}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}
+{{- $t := site.Data.rulebook.tracker }}
+{{- $cat := site.Data.rulebook.catalogue }}
+<div class="rb-app rb-app-page" data-lang="{{ $lang }}" data-base="{{ "rulebook/" | relLangURL }}">
+  {{ partial "rulebook/barre.html" . }}
+  <div class="rb-page rb-tracker">
+    <div class="rb-tracker-principal">
+      <h1>{{ $ui.tracker }}</h1>
+      <p>{{ $ui.tracker_intro }}{{ with $t.etat_au }} {{ $ui.etat_au }} {{ time.Format "2 January 2006" . }}.{{ end }}</p>
+      <h2>{{ $ui.par_dossier }}</h2>
+      <table class="rb-table rb-table-tracker">
+        <thead><tr><th>{{ $ui.dossier }}</th><th>{{ $ui.stade }}</th><th>{{ $ui.dernier_evenement }}</th><th>{{ $ui.actes_modifies }}</th></tr></thead>
+        <tbody>
+        {{- range sort $t.dossiers "id" }}
+          {{- $dernier := index (last 1 .evenements) 0 }}
+          <tr id="{{ .id }}">
+            <td><strong>{{ index .nom $lang }}</strong>{{ with .procedure }}<br><small>{{ . }}</small>{{ end }}
+              {{- with .proposition }}<br><small><a href="{{ .url }}" rel="noopener" target="_blank">{{ .ref }} ↗</a></small>{{ end }}
+              {{- with .acte_adopte }}<br><small><a href="{{ .url }}" rel="noopener" target="_blank">{{ .ref }} ↗</a></small>{{ end }}</td>
+            <td><span class="rb-pastille rb-stade-{{ .stade }}">{{ index $ui.stades .stade }}</span></td>
+            <td>{{ with $dernier }}<time datetime="{{ .date }}">{{ time.Format "2/1/2006" .date }}</time> {{ index . $lang }}{{ with .url }} <a href="{{ . }}" rel="noopener" target="_blank">↗</a>{{ end }}{{ end }}</td>
+            <td>{{ range .actes_modifies }}{{ $a := index (where $cat "slug" .acte) 0 }}<span class="rb-badge" title="{{ .articles }}">{{ with $a }}<a href="{{ partial "rulebook/url.html" (dict "slug" .slug "type" "acte") }}">{{ index .court $lang }}</a>{{ else }}{{ .acte }}{{ end }}</span>{{ end }}</td>
+          </tr>
+          <tr class="rb-tracker-detail"><td colspan="4">
+            <details><summary>{{ len .evenements }} {{ cond (eq $lang "fr") "événements" "events" }}</summary>
+              <ol class="rb-chrono">
+                {{- range .evenements }}<li><time datetime="{{ .date }}">{{ time.Format "2/1/2006" .date }}</time> {{ index . $lang }}{{ with .url }} <a href="{{ . }}" rel="noopener" target="_blank">↗</a>{{ end }}</li>{{ end }}
+              </ol>
+              {{- with .actes_modifies }}<p>{{ range . }}<strong>{{ .acte }}</strong> : {{ .articles }}<br>{{ end }}</p>{{ end }}
+              {{- with .blog }}<p>{{ $ui.analyse_avroy }} : {{ range $i, $b := . }}{{ if $i }} · {{ end }}{{ with site.GetPage (printf "/blog/%s" $b) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ $b }}{{ end }}{{ end }}</p>{{ end }}
+            </details>
+          </td></tr>
+        {{- end }}
+        </tbody>
+      </table>
+      <h2>{{ $ui.par_acte }}</h2>
+      <table class="rb-table">
+        <thead><tr><th>{{ $ui.actes }}</th><th>{{ $ui.dossier }}</th></tr></thead>
+        <tbody>
+        {{- range $cat }}{{ $slug := .slug }}{{ $court := index .court $lang }}
+          {{- $lies := slice }}{{ range $t.dossiers }}{{ $d := . }}{{ range .actes_modifies }}{{ if eq .acte $slug }}{{ $lies = $lies | append (dict "id" $d.id "nom" (index $d.nom $lang) "articles" .articles) }}{{ end }}{{ end }}{{ end }}
+          {{- with $lies }}
+          <tr><td><a href="{{ partial "rulebook/url.html" (dict "slug" $slug "type" "acte") }}">{{ $court }}</a></td>
+            <td>{{ range . }}<a class="rb-badge" href="#{{ .id }}" title="{{ .articles }}">{{ .nom }}</a>{{ end }}</td></tr>
+          {{- end }}
+        {{- end }}
+        </tbody>
+      </table>
+    </div>
+    <div class="rb-tracker-cote">{{ partial "rulebook/maj-recentes.html" (dict "lang" $lang "nb" 10) }}</div>
+  </div>
+</div>
+{{- end }}

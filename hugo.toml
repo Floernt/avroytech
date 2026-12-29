@@ -83,3 +83,12 @@ disableHugoGeneratorInject = true
 [sitemap]
   changeFreq = ""
   priority = -1
+
+# Données du rulebook : clone local du dépôt privé, monté sous data/rulebook (absent = rien à monter).
+[module]
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "../rulebook-donnees/data"
+    target = "data/rulebook"

@@ -1,0 +1,5 @@
+{{- /* Feuille de style et script du rulebook, publiés seulement si une page du rulebook est rendue. */ -}}
+{{- $css := resources.Get "rulebook/rulebook.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $js := resources.Get "rulebook/rulebook.js" | js.Build (dict "minify" true) | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

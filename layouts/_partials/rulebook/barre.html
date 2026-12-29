@@ -1,0 +1,38 @@
+{{- /* Barre latérale « Législation » : actes par thème ou par autorité, filtre, accès au dictionnaire et au suivi. */ -}}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}
+{{- $courant := .Params.rb_slug }}
+{{- $cat := site.Data.rulebook.catalogue }}
+<aside class="rb-side" id="rb-side" aria-label="{{ $ui.actes }}">
+  <div class="rb-side-head">
+    <a class="rb-side-titre" href="{{ "rulebook/" | relLangURL }}">{{ $ui.nom }}</a>
+    <input type="search" class="rb-filtre" placeholder="{{ $ui.filtrer }}" aria-label="{{ $ui.filtrer }}">
+    <div class="rb-onglets" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-groupe="theme">{{ $ui.par_theme }}</button>
+      <button type="button" role="tab" aria-selected="false" data-groupe="autorite">{{ $ui.par_autorite }}</button>
+    </div>
+  </div>
+  {{- range $groupe := slice "theme" "autorite" }}
+  <nav class="rb-liste" data-groupe="{{ $groupe }}"{{ if eq $groupe "autorite" }} hidden{{ end }}>
+    {{- $cles := cond (eq $groupe "theme") (slice "ai" "data" "platforms" "cyber" "liability" "contracts" "identity") (slice "ai-office" "edpb" "commission" "enisa" "national") }}
+    {{- range $cle := $cles }}
+      {{- $actes := where $cat $groupe $cle }}
+      {{- if $actes }}
+      <p class="rb-groupe">{{ index (index $ui (cond (eq $groupe "theme") "themes" "autorites")) $cle }}</p>
+      <ul>
+        {{- range $actes }}
+        <li><a href="{{ partial "rulebook/url.html" (dict "slug" .slug "type" "acte") }}"{{ if eq .slug $courant }} aria-current="true"{{ end }} data-cherche="{{ lower (printf "%s %s %s" (index .court $lang) (index .long $lang) .celex) }}">
+          <span class="rb-acte-court">{{ index .court $lang }}</span>
+          <span class="rb-acte-ref">{{ partial "rulebook/celex-nom.html" (dict "celex" .celex "lang" $lang) }}</span>
+        </a></li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    {{- end }}
+  </nav>
+  {{- end }}
+  <p class="rb-side-outils">
+    <a href="{{ "rulebook/dictionary/" | relLangURL }}">{{ $ui.dictionnaire }}</a>
+    <a href="{{ "rulebook/tracker/" | relLangURL }}">{{ $ui.tracker }}</a>
+  </p>
+  <p class="rb-avert">{{ $ui.avertissement }}</p>
+</aside>

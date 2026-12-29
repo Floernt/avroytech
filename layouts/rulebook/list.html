@@ -1,0 +1,79 @@
+{{- define "head" }}{{ partial "rulebook/head.html" . }}{{ end }}
+{{- define "main" }}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}
+<div class="rb-app" data-lang="{{ $lang }}" data-base="{{ "rulebook/" | relLangURL }}" data-termes="{{ "rulebook/terms/index.json" | relLangURL }}">
+  {{ partial "rulebook/barre.html" . }}
+  <div class="rb-fenetres{{ if ne .Params.rb "acte" }} rb-une{{ end }}">
+    <section class="rb-pane" data-pane="1">
+{{- if eq .Params.rb "acte" }}
+  {{- $slug := .Params.rb_slug }}
+  {{- $acte := index site.Data.rulebook.actes (printf "%s.%s" $slug $lang) }}
+      {{ partial "rulebook/entete-fenetre.html" (dict "page" . "n" 1) }}
+      <div class="rb-pane-corps">
+        <article class="rb-article rb-acte" data-slug="{{ $slug }}" data-type="acte" data-url="{{ .RelPermalink }}" data-titre="{{ .Title }}">
+          <nav class="rb-fil" aria-label="breadcrumb"><a href="{{ "rulebook/" | relLangURL }}">{{ $ui.nom }}</a> › <span>{{ .Params.rb_court }}</span></nav>
+          {{ partial "rulebook/statut.html" . }}
+          <h1>{{ .Params.rb_court }} <span class="rb-intitule">{{ .Params.rb_long }}</span></h1>
+          <p class="rb-chiffres">
+            <span><strong>{{ len $acte.articles }}</strong> {{ $ui.articles }}</span>
+            {{- with $acte.annexes }}<span><strong>{{ len . }}</strong> {{ $ui.annexes }}</span>{{ end }}
+            <a href="{{ partial "rulebook/url.html" (dict "slug" $slug "type" "considerants") }}"><strong>{{ len $acte.considerants }}</strong> {{ lower $ui.considerants }}</a>
+            {{- with $acte.definitions }}<a href="{{ "rulebook/dictionary/" | relLangURL }}#acte={{ $slug }}"><strong>{{ len . }}</strong> {{ $ui.termes }}</a>{{ end }}
+          </p>
+          <h2>{{ $ui.sommaire }}</h2>
+          <div class="rb-sommaire">
+            {{- $chap := "∅" }}{{ $sect := "∅" }}
+            {{- range $acte.articles }}
+              {{- if ne (.chapitre | default "") $chap }}
+                {{- $chap = .chapitre | default "" }}{{ $sect = "∅" }}
+                {{- with .chapitre }}<h3>{{ . }}</h3>{{ end }}
+              {{- end }}
+              {{- if ne (.section | default "") $sect }}
+                {{- $sect = .section | default "" }}
+                {{- with .section }}<h4>{{ . }}</h4>{{ end }}
+              {{- end }}
+            <a class="rb-toc" href="{{ partial "rulebook/url.html" (dict "slug" $slug "type" "article" "num" .num) }}" data-ref="article-{{ .num }}"><span class="rb-toc-num">{{ .titre }}</span> <span>{{ .intitule }}</span>{{ with .modifie_par }} <span class="rb-pastille rb-modif" title="{{ $ui.modifie_par }}">M</span>{{ end }}</a>
+            {{- end }}
+            {{- with $acte.annexes }}
+            <h3>{{ $ui.annexes | title }}</h3>
+            {{- range . }}
+            <a class="rb-toc" href="{{ partial "rulebook/url.html" (dict "slug" $slug "type" "annexe" "num" .num) }}" data-ref="annex-{{ lower .num }}"><span class="rb-toc-num">{{ .titre }}</span> <span>{{ .intitule }}</span></a>
+            {{- end }}
+            {{- end }}
+          </div>
+        </article>
+      </div>
+{{- else }}
+  {{- /* Accueil du rulebook */}}
+      <div class="rb-pane-corps rb-accueil">
+        <h1>{{ $ui.nom }}</h1>
+        <p class="rb-chapo">{{ $ui.accroche }}</p>
+        <p class="rb-side-outils rb-accueil-outils">
+          <a class="button" href="{{ "rulebook/dictionary/" | relLangURL }}">{{ $ui.dictionnaire }}</a>
+          <a class="button" href="{{ "rulebook/tracker/" | relLangURL }}">{{ $ui.tracker }}</a>
+        </p>
+        {{- range $theme := slice "ai" "data" "platforms" "cyber" "liability" "contracts" "identity" }}
+          {{- with where site.Data.rulebook.catalogue "theme" $theme }}
+        <h2>{{ index $ui.themes $theme }}</h2>
+        <div class="rb-cartes">
+            {{- range . }}
+          <a class="rb-carte" href="{{ partial "rulebook/url.html" (dict "slug" .slug "type" "acte") }}">
+            <strong>{{ index .court $lang }}</strong>
+            <span>{{ index .long $lang }}</span>
+            <small>{{ .nb_articles }} {{ $ui.articles }}{{ with .nb_annexes }} · {{ . }} {{ $ui.annexes }}{{ end }}{{ with .version_du }} · {{ $ui.version_du }} {{ time.Format "2/1/2006" . }}{{ end }}</small>
+          </a>
+            {{- end }}
+        </div>
+          {{- end }}
+        {{- end }}
+        {{- with site.Data.rulebook.tracker }}
+        {{ partial "rulebook/maj-recentes.html" (dict "lang" $lang "nb" 6) }}
+        {{- end }}
+        <p class="rb-avert">{{ $ui.avertissement }}</p>
+      </div>
+{{- end }}
+    </section>
+    {{- if eq .Params.rb "acte" }}{{ partial "rulebook/fenetres-vides.html" . }}{{ end }}
+  </div>
+</div>
+{{- end }}

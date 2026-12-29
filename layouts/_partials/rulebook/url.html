@@ -1,0 +1,6 @@
+{{- /* URL d'une unité du rulebook. Contexte : dict "slug" "type" (article|annexe|considerants|acte) "num". */ -}}
+{{- $chemin := printf "rulebook/%s/" .slug }}
+{{- if eq .type "article" }}{{ $chemin = printf "rulebook/%s/article-%s/" .slug .num }}
+{{- else if eq .type "annexe" }}{{ $chemin = printf "rulebook/%s/annex-%s/" .slug (lower .num) }}
+{{- else if eq .type "considerants" }}{{ $chemin = printf "rulebook/%s/recitals/" .slug }}{{ end }}
+{{- $chemin | relLangURL -}}

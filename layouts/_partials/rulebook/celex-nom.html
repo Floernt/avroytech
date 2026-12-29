@@ -1,0 +1,6 @@
+{{- /* « Regulation (EU) 2026/1744 » à partir de « 32026R1744 ». Contexte : dict "celex" "lang". */ -}}
+{{- $c := .celex }}{{ $fr := eq .lang "fr" }}
+{{- $annee := substr $c 1 4 }}{{ $type := substr $c 5 1 }}{{ $num := int (strings.TrimLeft "0" (substr $c 6)) }}
+{{- $mot := cond $fr "Règlement (UE)" "Regulation (EU)" }}
+{{- if eq $type "L" }}{{ $mot = cond $fr "Directive (UE)" "Directive (EU)" }}{{ else if eq $type "D" }}{{ $mot = cond $fr "Décision (UE)" "Decision (EU)" }}{{ end }}
+{{- printf "%s %s/%d" $mot $annee $num -}}

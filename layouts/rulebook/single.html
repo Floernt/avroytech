@@ -1,0 +1,49 @@
+{{- define "head" }}{{ partial "rulebook/head.html" . }}{{ end }}
+{{- define "main" }}
+{{- $lang := .Lang }}{{ $ui := index site.Data.rulebook.ui $lang }}
+{{- $slug := .Params.rb_slug }}{{ $type := .Params.rb }}
+{{- $acteUrl := partial "rulebook/url.html" (dict "slug" $slug "type" "acte") }}
+<div class="rb-app" data-lang="{{ $lang }}" data-base="{{ "rulebook/" | relLangURL }}" data-termes="{{ "rulebook/terms/index.json" | relLangURL }}">
+  {{ partial "rulebook/barre.html" . }}
+  <div class="rb-fenetres">
+    <section class="rb-pane" data-pane="1">
+      {{ partial "rulebook/entete-fenetre.html" (dict "page" . "n" 1) }}
+      <div class="rb-pane-corps">
+        <article class="rb-article" data-slug="{{ $slug }}" data-type="{{ $type }}" data-num="{{ .Params.rb_num }}" data-url="{{ .RelPermalink }}" data-titre="{{ .Title }}">
+          <nav class="rb-fil" aria-label="breadcrumb">
+            <a href="{{ "rulebook/" | relLangURL }}">{{ $ui.nom }}</a> ›
+            <a href="{{ $acteUrl }}">{{ .Params.rb_court }}</a>
+            {{- with .Params.rb_chapitre }} › <span>{{ . }}</span>{{ end }}
+          </nav>
+          {{- if eq $type "considerants" }}
+          <h1>{{ $ui.considerants }} <span class="rb-intitule">{{ .Params.rb_court }}</span></h1>
+          <p class="rb-statut">{{ $ui.texte_jo }}</p>
+          {{- $acte := index site.Data.rulebook.actes (printf "%s.%s" $slug $lang) }}
+          <ol class="rb-considerants">
+            {{- range $acte.considerants }}
+            <li id="recital-{{ .num }}" value="{{ .num }}"><span class="rb-n">({{ .num }})</span>{{ .corps | safeHTML }}</li>
+            {{- end }}
+          </ol>
+          {{- else }}
+          {{ partial "rulebook/statut.html" . }}
+          <h1>{{ .Params.rb_titre_officiel }}{{ with .Params.rb_intitule }} <span class="rb-intitule">{{ . }}</span>{{ end }}</h1>
+          {{- with .Params.rb_section }}<p class="rb-section">{{ . }}</p>{{ end }}
+          <div class="rb-texte">{{ .Content }}</div>
+          <nav class="rb-precsuiv">
+            {{- $t := cond (eq $type "annexe") "annexe" "article" }}
+            {{- $mot := cond (eq $type "annexe") $ui.annexe $ui.article }}
+            {{- with .Params.rb_prec }}<a rel="prev" href="{{ partial "rulebook/url.html" (dict "slug" $slug "type" $t "num" .) }}">← {{ $mot }} {{ . }}</a>{{ else }}<span></span>{{ end }}
+            {{- with .Params.rb_suiv }}<a rel="next" href="{{ partial "rulebook/url.html" (dict "slug" $slug "type" $t "num" .) }}">{{ $mot }} {{ . }} →</a>{{ end }}
+          </nav>
+          {{- end }}
+        </article>
+        {{- if eq $type "article" }}{{ partial "rulebook/couches.html" . }}{{ end }}
+      </div>
+    </section>
+    {{ partial "rulebook/fenetres-vides.html" . }}
+  </div>
+</div>
+{{- if eq $type "article" }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Legislation" "name" .Title "headline" (printf "%s — %s" .Params.rb_titre_officiel .Params.rb_intitule) "legislationIdentifier" (printf "CELEX:%s, %s %s" .Params.rb_celex (cond (eq $lang "fr") "article" "Article") .Params.rb_num) "inLanguage" $lang "url" .Permalink "isPartOf" (dict "@type" "Legislation" "name" .Params.rb_long "legislationIdentifier" (printf "CELEX:%s" .Params.rb_celex) "url" (absURL $acteUrl)) | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}

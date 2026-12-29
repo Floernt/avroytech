@@ -1,0 +1,227 @@
+/* Rulebook avroy tech : lecteur à trois fenêtres, dictionnaire, suivi législatif.
+   Reprend les variables de /assets/css/style.css (Poppins, accent vert). */
+
+body.rb { background: var(--light-bg); }
+body.rb .site-footer { display: none; }
+body.rb main { padding: 0; }
+
+.rb-app {
+  --rb-line: #dcdcdc;
+  --rb-serif: "Georgia", "Times New Roman", serif;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  height: calc(100vh - 92px);
+  min-height: 520px;
+  font-size: .92rem;
+  line-height: 1.55;
+}
+.rb-app-page { height: auto; min-height: calc(100vh - 92px); }
+
+/* Barre latérale */
+.rb-side {
+  background: var(--white);
+  border-right: 1px solid var(--rb-line);
+  overflow-y: auto;
+  padding: .9rem .8rem 1.5rem;
+  font-size: .85rem;
+}
+.rb-side-head { position: sticky; top: -.9rem; background: var(--white); padding-top: .9rem; margin-top: -.9rem; z-index: 1; }
+.rb-side-titre { display: block; font-weight: 500; text-decoration: none; margin-bottom: .5rem; }
+.rb-filtre, .rb-dico-cherche, .rb-dico-acte {
+  width: 100%; font: inherit; padding: .45rem .6rem; border: 1px solid var(--rb-line); border-radius: 8px; background: var(--white);
+}
+.rb-onglets { display: flex; gap: .3rem; margin: .5rem 0 .3rem; }
+.rb-onglets button {
+  flex: 1; font: inherit; font-size: .78rem; padding: .3rem; border: 1px solid var(--rb-line); border-radius: 6px; background: var(--white); cursor: pointer;
+}
+.rb-onglets button[aria-selected="true"] { background: var(--dark-accent); border-color: var(--dark-accent); color: var(--white); }
+.rb-groupe { margin: .9rem 0 .2rem; font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 500; }
+.rb-liste ul { list-style: none; margin: 0; padding: 0; }
+.rb-liste a { display: block; padding: .3rem .45rem; border-radius: 6px; text-decoration: none; }
+.rb-liste a:hover { background: var(--light-bg); color: inherit; }
+.rb-liste a[aria-current] { background: hsl(155, 60%, 94%); box-shadow: inset 3px 0 0 var(--accent); }
+.rb-acte-court { display: block; font-weight: 500; }
+.rb-acte-ref { display: block; font-size: .72rem; color: var(--muted); }
+.rb-side-outils { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.2rem 0 .8rem; }
+.rb-side .rb-side-outils a { font-size: .8rem; padding: .25rem .6rem; border: 1px solid var(--rb-line); border-radius: 999px; text-decoration: none; }
+.rb-avert { font-size: .72rem; color: var(--muted); line-height: 1.45; }
+
+/* Fenêtres */
+.rb-fenetres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; padding: .6rem; min-height: 0; }
+.rb-fenetres.rb-une { grid-template-columns: 1fr; }
+.rb-fenetres.rb-deux { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.rb-pane { display: flex; flex-direction: column; min-height: 0; background: var(--white); border: 1px solid var(--rb-line); border-radius: var(--radius); overflow: hidden; }
+.rb-pane.rb-vide .rb-pane-corps { display: flex; align-items: center; justify-content: center; border: 2px dashed var(--rb-line); margin: .6rem; border-radius: 10px; }
+.rb-pane.rb-reduite { display: none; }
+.rb-pane-head { display: flex; align-items: center; gap: .5rem; padding: .45rem .6rem; border-bottom: 1px solid var(--rb-line); }
+.rb-n-fen { flex: none; width: 1.4rem; height: 1.4rem; border-radius: 5px; background: var(--dark-accent); color: var(--white); font-size: .75rem; font-weight: 500; display: grid; place-items: center; }
+.rb-pane-titre { flex: 1; min-width: 0; line-height: 1.2; }
+.rb-pane-titre a, .rb-pane-titre span { font-weight: 500; text-decoration: none; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rb-pane-titre small { color: var(--muted); font-size: .72rem; }
+.rb-pane-actions { display: flex; gap: .3rem; }
+.rb-bouton { font: inherit; font-size: .75rem; padding: .2rem .55rem; border: 1px solid var(--rb-line); border-radius: 6px; background: var(--white); text-decoration: none; cursor: pointer; white-space: nowrap; }
+.rb-bouton:hover { border-color: var(--accent); color: inherit; }
+.rb-pane-corps { flex: 1; overflow-y: auto; padding: .9rem 1.1rem 2rem; min-height: 0; }
+.rb-aide { color: var(--muted); text-align: center; max-width: 24ch; font-size: .85rem; }
+
+/* Texte des articles : romain, comme au Journal officiel */
+.rb-article h1 { font-size: 1.15rem; font-weight: 500; margin: .4rem 0 .8rem; }
+.rb-intitule { display: block; font-weight: 300; font-size: .95rem; color: var(--muted); }
+.rb-fil { font-size: .75rem; color: var(--muted); }
+.rb-fil a { text-decoration: none; }
+.rb-statut { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: .75rem; color: var(--muted); margin: .3rem 0; }
+.rb-pastille { display: inline-block; font-size: .7rem; padding: .05rem .45rem; border-radius: 999px; border: 1px solid var(--rb-line); color: var(--text); }
+.rb-en-vigueur { background: hsl(155, 60%, 94%); border-color: var(--accent); }
+.rb-modif { background: #fff4d6; border-color: #e2b93b; }
+.rb-section { font-size: .8rem; color: var(--muted); font-style: italic; }
+.rb-texte, .rb-considerants, .rb-dico blockquote p { font-family: var(--rb-serif); font-size: .98rem; line-height: 1.6; }
+.rb-texte p { margin: 0 0 .65em; text-align: justify; hyphens: auto; }
+.rb-pt { display: grid; grid-template-columns: 2.4em 1fr; gap: .2em; margin: 0 0 .45em; }
+.rb-pt .rb-pt { margin-top: .35em; }
+.rb-n { font-variant-numeric: tabular-nums; }
+.rb-c > p:last-child { margin-bottom: 0; }
+.rb-table { border-collapse: collapse; width: 100%; font-size: .85rem; margin: .6em 0 1em; }
+.rb-table td, .rb-table th { border: 1px solid var(--rb-line); padding: .35em .5em; vertical-align: top; text-align: left; }
+.rb-ref { text-decoration-thickness: 1px; text-decoration-color: var(--accent); }
+.rb-ref.rb-actif { background: hsl(155, 60%, 90%); }
+.rb-def { text-decoration: underline dotted var(--muted); text-underline-offset: 3px; cursor: help; }
+.rb-precsuiv { display: flex; justify-content: space-between; margin-top: 1.5rem; padding-top: .8rem; border-top: 1px solid var(--rb-line); font-size: .85rem; }
+.rb-considerants { list-style: none; padding: 0; }
+.rb-considerants li { display: grid; grid-template-columns: 3em 1fr; margin-bottom: .6em; scroll-margin-top: 1rem; }
+.rb-considerants li:target, .rb-considerants li.rb-cible { background: hsl(155, 60%, 95%); }
+.rb-considerants li[hidden] { display: none; }
+
+/* Sommaire d'un acte */
+.rb-chiffres { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .85rem; }
+.rb-chiffres a { text-decoration: none; }
+.rb-sommaire h3 { font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; margin: 1.2rem 0 .3rem; color: var(--dark-accent); }
+.rb-sommaire h4 { font-size: .8rem; font-style: italic; font-weight: 400; margin: .7rem 0 .2rem; color: var(--muted); }
+.rb-toc { display: grid; grid-template-columns: 6.2em 1fr auto; gap: .4rem; padding: .2rem .3rem; text-decoration: none; border-radius: 5px; font-size: .85rem; }
+.rb-toc:hover { background: var(--light-bg); color: inherit; }
+.rb-toc-num { color: var(--muted); }
+
+/* Couches */
+.rb-couches { margin-top: 2rem; padding-top: 1rem; border-top: 2px solid var(--dark-accent); }
+.rb-couches h2 { font-size: 1rem; }
+.rb-couche h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 1rem 0 .3rem; }
+.rb-compte { display: inline-block; min-width: 1.4em; text-align: center; border-radius: 999px; background: var(--light-bg); color: var(--text); font-size: .7rem; padding: 0 .3em; }
+.rb-couche ul { list-style: none; margin: 0; padding: 0; }
+.rb-couche li { padding: .45rem 0; border-bottom: 1px solid var(--light-bg); }
+/* Fiches de documents liés : type, auteur et date d'abord, titre lisible, provenance en pied */
+.rb-couche li.rb-doc { padding: .75rem .85rem; margin: 0 0 .5rem; border: 1px solid var(--rb-line); border-bottom: 1px solid var(--rb-line); border-radius: var(--radius); background: var(--white); transition: border-color .15s; }
+.rb-couche li.rb-doc:hover { border-color: var(--accent-dark); }
+.rb-doc p { margin: 0; }
+.rb-doc-meta { display: flex; flex-wrap: wrap; gap: .15rem .5rem; align-items: baseline; font-size: .74rem; color: var(--muted); margin-bottom: .25rem !important; }
+.rb-doc-type { color: var(--text); font-weight: 500; }
+.rb-libre { font-style: italic; cursor: help; }
+.rb-source { font-weight: 400; color: var(--muted); }
+.rb-doc-meta > * + *::before { content: "·"; margin-right: .5rem; color: #aaa; }
+.rb-doc-meta > .rb-etat::before { content: none; }
+.rb-etat { font-weight: 500; font-size: .7rem; border-radius: 999px; padding: 0 .55em; }
+.rb-etat-draft { background: hsl(42, 90%, 90%); color: hsl(35, 80%, 26%); }
+.rb-etat-repealed { background: var(--light-bg); color: var(--muted); }
+.rb-doc[data-etat="repealed"] .rb-doc-titre { color: var(--muted); }
+a.rb-doc-titre { display: block; text-decoration: none; font-weight: 400; color: var(--text); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+a.rb-doc-titre:hover { color: var(--accent-dark); }
+a.rb-doc-titre::after { content: ""; position: absolute; inset: 0; }
+.rb-couche li.rb-doc { position: relative; }
+.rb-doc-pied { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem .8rem; margin-top: .35rem !important; font-size: .72rem; color: var(--muted); }
+.rb-mandat { font-size: .72rem; color: var(--accent-dark); font-weight: 400; }
+.rb-hote { margin-left: auto; }
+.rb-couches-vide { color: var(--muted); font-size: .85rem; }
+
+/* Volet « Textes liés » : résumé, onglets par famille, filtre par auteur */
+.rb-couches-fenetre h2 { font-size: 1.05rem; margin: 0 0 .1rem; }
+.rb-couches-resume { color: var(--muted); font-size: .78rem; margin: 0 0 .8rem; }
+.rb-couches-outils { position: sticky; top: -1rem; z-index: 1; background: var(--white); padding: .5rem 0 .6rem; margin-bottom: .4rem; border-bottom: 1px solid var(--rb-line); display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.rb-familles { display: flex; flex-wrap: wrap; gap: .3rem; }
+.rb-familles button { font: inherit; font-size: .76rem; border: 1px solid var(--rb-line); background: var(--white); color: var(--text); border-radius: 999px; padding: .2rem .7rem; cursor: pointer; }
+.rb-familles button:hover:not(:disabled) { border-color: var(--dark-accent); }
+.rb-familles button[aria-selected="true"] { background: var(--dark-accent); color: var(--white); border-color: var(--dark-accent); }
+.rb-familles button:disabled { opacity: .4; cursor: default; }
+.rb-nb { opacity: .65; margin-left: .15rem; }
+.rb-auteur { font: inherit; font-size: .76rem; padding: .25rem .5rem; border: 1px solid var(--rb-line); border-radius: 8px; background: var(--white); margin-left: auto; }
+.rb-couches-fenetre .rb-couche h3 { margin: 1rem 0 .5rem; }
+.rb-couches-fenetre .rb-couche:first-of-type h3 { margin-top: .6rem; }
+
+/* Menu contextuel */
+.rb-menu {
+  position: fixed; z-index: 50; min-width: 260px; max-width: 340px; background: var(--white); border: 1px solid var(--rb-line);
+  border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.15); padding: .35rem 0; font-size: .82rem;
+}
+.rb-menu p { margin: 0; padding: .25rem .8rem; font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.rb-menu-ligne { display: flex; align-items: center; gap: .4rem; padding: .2rem .8rem; }
+.rb-menu-ligne span { flex: 1; }
+.rb-menu-ligne.rb-inactif { color: #aaa; }
+.rb-menu button { font: inherit; font-size: .72rem; width: 1.6rem; height: 1.5rem; border: 1px solid var(--rb-line); border-radius: 5px; background: var(--white); cursor: pointer; }
+.rb-menu button:hover { background: var(--dark-accent); color: var(--white); }
+.rb-menu button:disabled { opacity: .35; cursor: default; background: var(--white); color: inherit; }
+
+/* Infobulle de définition */
+.rb-bulle { position: fixed; z-index: 60; max-width: 420px; background: var(--dark-accent); color: var(--white); padding: .6rem .8rem; border-radius: 8px; font-size: .8rem; line-height: 1.45; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+.rb-bulle small { display: block; margin-top: .3rem; opacity: .75; }
+
+/* Accueil */
+.rb-accueil { max-width: 980px; }
+.rb-accueil h1 { font-size: 2rem; }
+.rb-chapo { font-size: 1.05rem; color: var(--muted); max-width: 60ch; }
+.rb-accueil h2 { font-size: 1.05rem; margin-top: 1.6rem; }
+.rb-cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .6rem; }
+.rb-carte { display: flex; flex-direction: column; gap: .2rem; padding: .8rem; border: 1px solid var(--rb-line); border-radius: 10px; text-decoration: none; background: var(--white); }
+.rb-carte:hover { border-color: var(--accent); color: inherit; }
+.rb-carte span { font-size: .8rem; color: var(--muted); line-height: 1.4; }
+.rb-carte small { font-size: .72rem; color: var(--muted); margin-top: auto; }
+.rb-accueil-outils .button { font-size: .85rem; }
+.rb-maj ol { list-style: none; padding: 0; margin: 0; }
+.rb-maj li { padding: .45rem 0; border-bottom: 1px solid var(--rb-line); font-size: .85rem; }
+.rb-maj time { display: inline-block; min-width: 6.5em; color: var(--muted); }
+.rb-maj strong { font-weight: 500; }
+.rb-maj span { display: block; }
+
+/* Pages dictionnaire et suivi */
+.rb-page { padding: 1.4rem 2rem 3rem; max-width: 1200px; }
+.rb-page h1 { font-size: 1.8rem; }
+.rb-dico-tete { display: grid; grid-template-columns: 1fr 380px; gap: 2rem; align-items: start; }
+.rb-top { background: var(--white); border: 1px solid var(--rb-line); border-radius: 10px; padding: .7rem 1rem .7rem 2.2rem; columns: 2; font-size: .8rem; margin: 0; }
+.rb-top li { break-inside: avoid; }
+.rb-top a { text-decoration: none; }
+.rb-top span { color: var(--muted); font-size: .7rem; display: block; }
+.rb-dico-outils { position: sticky; top: 0; background: var(--light-bg); padding: .8rem 0; display: grid; grid-template-columns: 1fr 220px; gap: .6rem; z-index: 2; }
+.rb-lettres { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .1rem .55rem; font-size: .85rem; }
+.rb-lettres a { text-decoration: none; }
+.rb-dico h2 { font-size: 1.3rem; margin: 1.4rem 0 .4rem; border-bottom: 2px solid var(--dark-accent); scroll-margin-top: 7rem; }
+.rb-terme { background: var(--white); border: 1px solid var(--rb-line); border-radius: 8px; margin: .3rem 0; scroll-margin-top: 7rem; }
+.rb-terme summary { display: grid; grid-template-columns: 1fr auto 7em; gap: .8rem; align-items: center; padding: .45rem .8rem; cursor: pointer; }
+.rb-terme-nom { font-weight: 500; }
+.rb-terme-sens { text-align: right; font-size: .75rem; color: var(--muted); }
+.rb-terme-sens[data-divergent] { color: #9a6a00; }
+.rb-badge { display: inline-block; font-size: .68rem; padding: .05rem .4rem; margin: .1rem; border-radius: 4px; background: var(--light-bg); border: 1px solid var(--rb-line); text-decoration: none; }
+.rb-terme blockquote { margin: 0; padding: .6rem 1rem; border-top: 1px solid var(--light-bg); }
+.rb-terme blockquote p { margin: 0 0 .3rem; }
+.rb-terme footer { font-size: .75rem; }
+.rb-terme[hidden], .rb-dico h2[hidden] { display: none; }
+.rb-tracker { display: grid; grid-template-columns: 1fr 320px; gap: 2rem; max-width: 1400px; }
+.rb-table-tracker td { background: var(--white); }
+.rb-tracker-detail td { background: var(--light-bg) !important; font-size: .8rem; }
+.rb-chrono { margin: .4rem 0; padding-left: 1.2rem; }
+.rb-chrono time { color: var(--muted); margin-right: .4rem; }
+.rb-stade-adopted, .rb-stade-published { background: hsl(155, 60%, 94%); border-color: var(--accent); }
+.rb-stade-provisional-agreement, .rb-stade-trilogue { background: #fff4d6; border-color: #e2b93b; }
+.rb-tracker-cote { position: sticky; top: 1rem; align-self: start; }
+
+/* Écrans étroits : une fenêtre, barre repliée en tête */
+@media (max-width: 1100px) {
+  .rb-fenetres { grid-template-columns: 1fr; }
+  .rb-pane.rb-vide { display: none; }
+  .rb-app { height: auto; }
+  .rb-pane-corps { overflow: visible; }
+}
+@media (max-width: 800px) {
+  .rb-app { grid-template-columns: 1fr; }
+  .rb-side { border-right: 0; border-bottom: 1px solid var(--rb-line); max-height: 40vh; }
+  .rb-dico-tete, .rb-tracker { grid-template-columns: 1fr; }
+  .rb-page { padding: 1rem; }
+  .rb-dico-outils { grid-template-columns: 1fr; }
+}
+.rb-couches-fenetre { margin-top: 0; padding-top: 0; border-top: 0; }
+.rb-article h2, .rb-maj h2 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
