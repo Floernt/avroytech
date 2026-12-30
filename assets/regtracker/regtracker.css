@@ -156,6 +156,9 @@ a.marque:hover{color:var(--brun)}
 /* Légende du sommaire : reste sous l'en-tête du site (84 px et son filet) pendant le défilement. */
 .cle{position:sticky;top:84px;z-index:2;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.85rem;color:var(--gris);margin:0 -.6rem 1rem;padding:.7rem .6rem;list-style:none;background:#fff;border-bottom:1px solid var(--trait)}
 .cle li{display:flex;gap:.45rem;align-items:center}.cle i{flex:none;width:.6rem;height:.6rem;border-radius:50%;background:var(--c)}.cle b{font-weight:500;color:var(--brun);white-space:nowrap}
+.cle button{display:flex;gap:.45rem;align-items:center;margin:0 -.5rem;padding:.1rem .5rem;border:0;border-radius:99px;background:none;text-align:left}
+.cle button:hover{background:var(--fond);color:var(--brun)}.cle button[aria-pressed=true]{background:var(--fond);color:var(--brun);box-shadow:inset 0 0 0 1.5px var(--c)}
+.tk-vide{margin:0}
 .rb-toc{scroll-margin-top:11rem}
 @media (max-width:760px){.cle{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;white-space:nowrap;margin:0 -1.5rem 1rem;padding:.7rem 1.5rem}.cle li{flex:none}}
 @media print{.cle{position:static}}

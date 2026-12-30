@@ -432,12 +432,25 @@ async function initBarre() {
   }
 }
 
-/* ---------- Sommaire d'un texte : filtre ---------- */
+/* ---------- Sommaire d'un texte : filtre par mots et par couleur ---------- */
 function initSommaire() {
   const f = document.querySelector(".tk-filtre"); if (!f) return;
   const plat = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  const l = [...document.querySelectorAll(".rb-toc")].map((a) => [a, plat(a.textContent)]);
-  f.oninput = () => { const q = plat(f.value.trim()); document.querySelector(".rb-sommaire").classList.toggle("filtre", !!q); for (const [a, t] of l) a.hidden = !!q && !t.includes(q); };
+  const l = [...document.querySelectorAll(".rb-toc")].map((a) => [a, plat(a.textContent), [...a.querySelectorAll(".points i")].map((i) => i.dataset.c)]);
+  const sommaire = document.querySelector(".rb-sommaire"), cle = document.querySelector(".cle"), vide = document.querySelector(".tk-vide"), couleurs = new Set();
+  // Les couleurs choisies s'additionnent ; les mots cherchés restreignent encore.
+  const filtrer = () => {
+    const q = plat(f.value.trim()); let n = 0;
+    for (const [a, t, c] of l) { a.hidden = !t.includes(q) || (couleurs.size > 0 && !c.some((x) => couleurs.has(x))); n += !a.hidden; }
+    sommaire.classList.toggle("filtre", !!q || couleurs.size > 0); vide.textContent = n ? "" : vide.dataset.vide;
+  };
+  f.oninput = filtrer;
+  cle?.querySelectorAll("button").forEach((b) => b.onclick = () => {
+    const c = b.parentElement.dataset.c, actif = !couleurs.delete(c); if (actif) couleurs.add(c);
+    b.setAttribute("aria-pressed", actif); filtrer();
+    // Légende déjà collée sous l'en-tête : on revient au premier article retenu, au lieu de rester au milieu d'une liste raccourcie.
+    const ecart = vide.getBoundingClientRect().top - cle.getBoundingClientRect().bottom; if (ecart < 0) scrollBy({ top: ecart, behavior: "instant" });
+  });
 }
 
 // --- définitions soulignées -----------------------------------------------------------------------
