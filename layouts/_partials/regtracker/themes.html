@@ -1,0 +1,2 @@
+{{- /* Thèmes de regTracker, dans l'ordre d'apparition au catalogue. Retourne une liste d'identifiants. */ -}}
+{{- $t := slice }}{{ range site.Data.rulebook.catalogue }}{{ $t = $t | append .theme }}{{ end }}{{ return (uniq $t) }}
