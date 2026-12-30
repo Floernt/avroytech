@@ -11,8 +11,28 @@
   var textes = function (theme) { return tous('[name=texte][data-theme="' + theme + '"]'); };
   var theme = function (id) { return tous("[name=theme]").filter(function (c) { return c.value === id; })[0]; };
 
-  function accords() {
+  // Ce qui dépend des choix : consentements, textes des thèmes choisis, aperçu des lettres.
+  function suivre() {
     tous("[data-accord]").forEach(function (p) { p.hidden = !f[p.dataset.accord].checked; });
+    var affines = 0;
+    tous("[data-affiner]").forEach(function (g) {
+      var t = theme(g.dataset.affiner);
+      g.hidden = !(t.checked || t.indeterminate);
+      if (!g.hidden) affines++;
+    });
+    form.querySelector(".affiner").hidden = !affines;
+    var c = criteres(), n = 0, tout = !c.themes.length && !c.textes.length;
+    tous("[data-actes]").forEach(function (li) {
+      var garde = n < 3 && (tout || c.themes.indexOf(li.dataset.theme) >= 0 ||
+        li.dataset.actes.split(" ").some(function (a) { return c.textes.indexOf(a) >= 0; }));
+      li.hidden = !garde;
+      if (garde) n++;
+    });
+    form.querySelector(".apercu-vide").hidden = n > 0;
+    var m = f.mensuelle.checked;
+    form.querySelector(".lettres-themes").hidden = m && !f.alerte.checked;
+    form.querySelector("[data-apercu=alerte]").hidden = m && !f.alerte.checked;
+    form.querySelector("[data-apercu=mensuelle]").hidden = !m;
   }
   // Le thème reflète ses textes : coché s'ils le sont tous, à demi s'il en manque.
   function refleter(id) {
@@ -24,7 +44,7 @@
     if (e.target.name === "theme") textes(e.target.value).forEach(function (c) { c.checked = e.target.checked; });
     if (e.target.name === "texte") refleter(e.target.dataset.theme);
     if ((e.target.name === "theme" || e.target.name === "texte") && e.target.checked) f.alerte.checked = true;
-    accords();
+    suivre();
   });
 
   function choisir() {
@@ -35,10 +55,10 @@
     });
     p.getAll("texte").forEach(function (v) {
       var c = tous("[name=texte]").filter(function (x) { return x.value === v; })[0];
-      if (c) { c.checked = true; f.alerte.checked = true; refleter(c.dataset.theme); c.closest("details").open = true; }
+      if (c) { c.checked = true; f.alerte.checked = true; refleter(c.dataset.theme); }
     });
     if (p.has("mensuelle")) f.mensuelle.checked = true;
-    accords();
+    suivre();
   }
 
   function charger() {

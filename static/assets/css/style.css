@@ -350,49 +350,82 @@ a:hover { color: var(--accent-dark); }
 .lire-regtracker p { font-weight: 500; margin: 0 0 .3rem; }
 .lire-regtracker ul { margin: 0; padding-left: 1.1rem; }
 
-/* Inscription aux lettres (alerte regTracker et lettre mensuelle) */
+/* Inscription aux lettres (alerte regTracker et lettre mensuelle).
+   Quatre surfaces : page, creux (en retrait), carte (contenu), flot (l'aperçu, seul élément qui porte une ombre).
+   Un survol ou un appui est l'encre mêlée à la surface ; un contour ne s'ajoute jamais à une ombre. */
 .sr-seul { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.lettres-page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 2rem clamp(2rem, 5vw, 5rem); align-items: start; }
-.lettres-champs { display: grid; gap: 1.25rem; }
-.lettres-champs[hidden], .lettres-form [hidden] { display: none; }
+.lettres-page {
+  --encre: var(--dark-accent); --second: #5b5350; --page: #efecea; --creux: #f5f2f0; --carte: #fff; --bord: #8b817c;
+  background: var(--page); color: var(--encre); padding-top: clamp(2.5rem, 5vw, 4rem);
+}
+.lettres-page h1 { max-width: 20ch; margin-bottom: 1.75rem; }
+.contact-form.lettres-form { display: block; }
+.lettres-form [hidden] { display: none !important; }
 .contact-form.lettres-form fieldset { display: block; min-width: 0; }
-.lettres-form .lettres-offres > legend { font-size: 1.3rem; font-weight: 500; margin-bottom: .75rem; }
-.lettres-form input[type=checkbox] { width: 1.25rem; height: 1.25rem; flex: none; margin: .2rem 0 0; accent-color: var(--accent-dark); }
-.lettre-offre { padding: 1.25rem 1.4rem; background: var(--light-bg); border-radius: var(--radius); }
-.lettre-offre + .lettre-offre { margin-top: .75rem; }
-.lettre-offre > p { margin: .15rem 0 0 1.95rem; font-size: .98rem; line-height: 1.55; }
-.lettres-form .lettre-offre label { display: flex; align-items: flex-start; gap: .7rem; cursor: pointer; }
-.lettre-nom { font-size: 1.12rem; font-weight: 500; }
-.contact-form.lettres-form .lettres-themes { margin: 1rem 0 0 1.95rem; }
-.lettre-offre:not(:has(#lettre-alerte:checked)) .lettres-themes { display: none; }
-.lettres-themes > legend { font-weight: 500; }
-.lettres-aide { margin: 0 0 .5rem; font-size: .92rem; color: var(--muted); }
-.lettres-themes ul { list-style: none; margin: 0; padding: 0; }
-.lettres-themes li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0 1rem; padding: .5rem 0; border-top: 1px solid #ddd; }
-.lettres-themes details { display: contents; }
-.lettres-themes summary { font-size: .92rem; color: var(--accent-dark); cursor: pointer; padding: .1rem 0; text-decoration: underline; text-underline-offset: 3px; }
-.lettres-themes details::details-content { grid-column: 1 / -1; }
-.lettres-themes details fieldset { padding: .5rem 0 .4rem 1.95rem; }
-.lettres-themes details label { display: inline-flex !important; margin: .15rem 1.3rem .15rem 0; font-weight: 300; }
-.lettre-seul { font-size: .92rem; color: var(--muted); text-align: right; }
+.lettres-champs { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.25rem clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.lettres-gauche { display: grid; gap: .75rem; }
+.lettres-form .lettres-carte.lettres-carte { background: var(--carte); border-radius: 16px; padding: clamp(1.25rem, 2.6vw, 1.9rem); }
+.lettres-form legend { float: left; width: 100%; padding: 0; margin: 0 0 1rem; font-size: 1.25rem; font-weight: 500; line-height: 1.3; }
+.lettres-form legend + * { clear: both; }
+
+.lettres-offres { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.contact-form.lettres-form .offre { --fond: var(--creux); position: relative; display: block; padding: 1.1rem 1.15rem 1.15rem 3.35rem; border-radius: 12px; background: var(--fond); cursor: pointer; line-height: 1.5; box-shadow: inset 0 0 0 1px transparent; transition: background .15s, box-shadow .15s; }
+.lettres-form.contact-form .offre:hover { background: color-mix(in srgb, var(--encre) 7%, var(--fond)); } .lettres-form.contact-form .offre:active { background: color-mix(in srgb, var(--encre) 13%, var(--fond)); }
+.lettres-form.contact-form .offre:has(:checked) { --fond: hsl(155, 50%, 93%); box-shadow: inset 0 0 0 2px var(--accent-dark); }
+.contact-form.lettres-form .offre input { position: absolute; left: 1.15rem; top: 1.2rem; width: 1.3rem; height: 1.3rem; margin: 0; accent-color: var(--accent-dark); }
+.offre b { display: block; font-weight: 500; font-size: 1.08rem; margin-bottom: .2rem; }
+.offre span { font-weight: 300; font-size: .95rem; }
+
+/* Étiquettes : la case reste dans la page, pour le clavier et les lecteurs d'écran. */
+.lettres-aide { margin: -.6rem 0 1rem; font-size: .95rem; color: var(--second); }
+.etiquettes { display: flex; flex-wrap: wrap; gap: .5rem; }
+.contact-form.lettres-form .etiquette { position: relative; display: block; cursor: pointer; }
+.contact-form.lettres-form .etiquette input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.etiquette span { --fond: var(--carte); display: flex; align-items: center; min-height: 2.75rem; padding: .3rem 1.05rem; border-radius: 99px; background: var(--fond); box-shadow: inset 0 0 0 1px var(--bord); font-weight: 400; font-size: .98rem; line-height: 1.25; transition: background .15s, color .15s; }
+.etiquette:hover span { background: color-mix(in srgb, var(--encre) 7%, var(--fond)); } .etiquette:active span { background: color-mix(in srgb, var(--encre) 13%, var(--fond)); }
+.etiquette :checked + span { --fond: var(--encre); background: var(--fond); color: #fff; box-shadow: none; }
+.etiquette:hover :checked + span { background: color-mix(in srgb, #fff 14%, var(--encre)); }
+.etiquette :checked + span::before, .etiquette :indeterminate + span::before { content: ""; width: .8rem; height: .45rem; margin: -.2rem .55rem 0 0; border: solid var(--accent); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.etiquette :indeterminate + span { box-shadow: inset 0 0 0 2px var(--encre); }
+.etiquette :indeterminate + span::before { width: .7rem; height: 0; margin: 0 .55rem 0 0; border-color: var(--accent-dark); border-width: 0 0 2px; transform: none; }
+.etiquette :focus-visible + span, .offre:has(:focus-visible) { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+.affiner { margin-top: 1.1rem; padding: 1.1rem 1.15rem 1.2rem; border-radius: 12px; background: var(--creux); }
+.affiner > p { margin: 0 0 .9rem; font-size: .95rem; color: var(--second); }
+.affiner fieldset + fieldset { margin-top: 1.1rem !important; }
+.lettres-form .affiner legend { font-size: 1rem; margin-bottom: .5rem; }
+.affiner .etiquette span { min-height: 2.4rem; padding: .2rem .9rem; font-size: .93rem; }
+
+.contact-form.lettres-form .champ { display: grid; gap: .4rem; font-size: 1.05rem; font-weight: 500; }
+.contact-form.lettres-form .champ input { min-height: 3.1rem; border: 0; border-radius: 10px; background: var(--creux); box-shadow: inset 0 0 0 1px var(--bord); font-weight: 400; }
+.contact-form.lettres-form .champ input:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 1px; }
+.contact-form.lettres-form .champ input[aria-invalid] { box-shadow: inset 0 0 0 2px #a8123e; }
 .lettres-form .champ-piege { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
-.lettres-form input[aria-invalid] { border-color: #a8123e; }
-.lettres-accords p { margin: 0 0 .3rem; font-size: .95rem; }
-.lettres-erreur { margin: 0; color: #a8123e; font-weight: 400; }
-.lettres-form button { min-height: 3rem; }
-.lettres-note { margin: 0; font-size: .92rem; color: var(--muted); }
-.lettres-merci { margin: 0; padding: 1.4rem; border-radius: var(--radius); background: hsl(155, 46%, 93%); font-weight: 400; }
-.lettres-exemple { border-radius: var(--radius); overflow: hidden; border: 1px solid #ddd; font-size: .92rem; line-height: 1.5; }
-.lettres-exemple header { background: var(--dark-accent); color: #fff; padding: 1.1rem 1.4rem 1.3rem; }
-.lettres-exemple header p { margin: 0; font-size: .9rem; color: #e4dfdc; }
-.lettres-exemple header .titre { font-size: 1.25rem; font-weight: 500; line-height: 1.3; color: #fff; margin-bottom: .3rem; }
-.lettres-exemple .corps { padding: 1.1rem 1.4rem 1.2rem; }
-.lettres-exemple .rubrique { font-weight: 500; font-size: 1.05rem; margin: 0 0 .5rem; }
-.lettres-exemple ul { list-style: none; margin: 0 0 1.1rem; padding: 0; }
-.lettres-exemple li { position: relative; padding-left: 1.3rem; margin-bottom: .75rem; }
-.lettres-exemple li::before { content: ""; position: absolute; left: 0; top: .42em; width: .7em; height: .7em; border-radius: 50%; background: var(--point, var(--dark-accent)); }
-.lettres-exemple small { display: block; color: var(--muted); font-size: .88em; }
-.lettres-exemples { display: grid; gap: 1rem; }
-.lettres-exemples h2 { font-size: 1.3rem; margin: 0; }
-@media (max-width: 900px) { .lettres-page { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 480px) { .contact-form.lettres-form .lettres-themes { margin-left: 0; } .lettres-themes li:has(.lettre-seul) { grid-template-columns: minmax(0, 1fr); } .lettre-seul { padding-left: 1.95rem; text-align: left; } .lettre-offre { padding: 1.1rem; } }
+.lettres-accords { margin: 1rem 0 0; } .lettres-accords p { margin: 0 0 .3rem; font-size: .98rem; font-weight: 400; }
+.lettres-erreur { margin: 1rem 0 0; color: #a8123e; font-weight: 400; }
+.lettres-form .button { min-height: 3.1rem; margin: 1.1rem 0 1rem; color: var(--encre); }
+.lettres-form .button:hover { background: color-mix(in srgb, var(--encre) 20%, var(--accent)); color: #000; }
+.lettres-form .button:active { background: color-mix(in srgb, var(--encre) 24%, var(--accent)); color: #000; }
+.lettres-form .button:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
+.lettres-note { margin: 0; font-size: .93rem; color: var(--second); }
+.lettres-merci { margin: 0; max-width: 44rem; padding: 1.75rem; border-radius: 16px; background: var(--carte); font-size: 1.1rem; font-weight: 400; }
+
+/* Aperçu : la lettre posée au-dessus de la page. Chaque ombre fait la moitié de la précédente ; le flou, deux fois le décalage. */
+.lettres-apercus { position: sticky; top: 104px; display: grid; gap: 1.5rem; }
+.apercu > h2 { font-size: 1.1rem; margin: 0 0 .75rem; }
+.apercu-lettre { border-radius: 16px; overflow: hidden; background: var(--carte); box-shadow: 0 24px 48px rgb(40 33 30 / .07), 0 12px 24px rgb(40 33 30 / .06), 0 6px 12px rgb(40 33 30 / .05), 0 3px 6px rgb(40 33 30 / .04); }
+.apercu-lettre header { background: var(--encre); color: #fff; padding: 1.15rem 1.4rem 1.3rem; }
+.apercu-lettre header p { margin: 0 0 .5rem; font-size: .88rem; color: #e4dfdc; }
+.apercu-lettre header strong { display: block; font-size: 1.3rem; line-height: 1.25; }
+.apercu-lettre .corps { padding: 1.35rem 1.4rem 1.4rem; font-size: .96rem; line-height: 1.5; }
+.apercu-lettre h3 { font-size: 1.05rem; margin: 0 0 .6rem; } .apercu-lettre ul + h3 { margin-top: 1.4rem; }
+.apercu-lettre ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.15rem; }
+.apercu-lettre .t { display: block; font-weight: 500; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; padding-bottom: 2px; }
+.apercu-lettre small { display: block; font-size: .88rem; color: var(--second); }
+.apercu-lettre .nature { display: inline-block; margin: 0 .5rem .35rem 0; padding: .1rem .7rem .1rem .6rem; border-radius: 99px; background: color-mix(in srgb, var(--famille) 13%, #fff); color: var(--encre); }
+.apercu-lettre .nature::before { content: ""; display: inline-block; width: .55rem; height: .55rem; margin-right: .4rem; border-radius: 50%; background: var(--famille); }
+.apercu-lettre time { white-space: nowrap; }
+.apercu-vide { margin: 0; }
+.apercu > .lettres-note { margin-top: .8rem; }
+@media (max-width: 960px) { .lettres-champs { grid-template-columns: minmax(0, 1fr); } .lettres-apercus { position: static; margin-top: 1rem; } .lettres-page h1 { max-width: none; } }
+@media (max-width: 560px) { .lettres-offres { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .lettres-form * { transition: none !important; } }
