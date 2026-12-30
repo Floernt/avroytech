@@ -58,6 +58,7 @@
       <p>Avroy Tech - {{ site.Params.tagline }}</p>
       <p><a href="{{ if eq site.Language.Lang "fr" }}/fr/conditions-utilisation/{{ else }}/terms/{{ end }}">{{ i18n "terms" }}</a></p>
       <p><a href="{{ if eq site.Language.Lang "fr" }}/fr/confidentialite/{{ else }}/privacy/{{ end }}">{{ i18n "privacy" }}</a></p>
+      <p><a href="{{ if eq site.Language.Lang "fr" }}/fr/lettres/{{ else }}/newsletters/{{ end }}">{{ (index site.Data.lettres_inscription site.Language.Lang).pied }}</a></p>
       <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
       {{ partial "social.html" . }}
     </div>

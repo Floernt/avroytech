@@ -1,0 +1,74 @@
+{{- /* Inscription à l'alerte regTracker et à la lettre mensuelle. Envoi au relais : assets/js/lettres-inscription.js.
+       Étiquettes : les thèmes du catalogue de regTracker, puis, pour un thème choisi qui compte plusieurs textes, ses textes.
+       L'aperçu montre de vraies nouveautés, selon les choix. Contexte : la page. */ -}}
+{{- $lang := .Lang }}{{ $t := index site.Data.lettres_inscription $lang }}{{ $relais := site.Params.checklistEndpoint }}
+{{- $ui := index site.Data.rulebook.ui $lang }}{{ $cat := site.Data.rulebook.catalogue }}
+{{- $n := (partialCached "regtracker/nouveautes.html" .).nouveautes }}
+{{- $couleurs := dict "loi" "#28211e" "soft" "#5b3cc4" "exec" "#4a9bf0" "dec" "#a8123e" "prep" "#e2571e" }}
+<form class="contact-form lettres-form" id="form-lettres" novalidate data-relais="{{ $relais }}" data-lang="{{ $lang }}"
+  data-envoi="{{ $t.envoi }}" data-err-choix="{{ $t.err_choix }}" data-err-adresse="{{ $t.err_adresse }}" data-err-envoi="{{ $t.err_envoi }}">
+  <noscript><p class="lettres-erreur">{{ $t.sans_js }}</p></noscript>
+  <div class="lettres-champs">
+    <div class="lettres-gauche">
+      <fieldset class="lettres-carte">
+        <legend>{{ $t.choix }}</legend>
+        <div class="lettres-offres">
+          <label class="offre"><input type="checkbox" name="alerte"><b>{{ $t.alerte }}</b><span>{{ $t.alerte_quand }}</span></label>
+          <label class="offre"><input type="checkbox" name="mensuelle"><b>{{ $t.mensuelle }}</b><span>{{ $t.mensuelle_quand }}</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="lettres-carte lettres-themes">
+        <legend>{{ $t.themes }}</legend>
+        <p class="lettres-aide">{{ $t.aucun }}</p>
+        <div class="etiquettes">
+          {{- range partial "regtracker/themes.html" . }}<label class="etiquette"><input type="checkbox" name="theme" value="{{ . }}"><span>{{ index $ui.themes . }}</span></label>{{ end -}}
+        </div>
+        <div class="affiner" hidden>
+          <p>{{ $t.affiner }}</p>
+          {{- range partial "regtracker/themes.html" . }}{{ $th := . }}{{ $actes := where $cat "theme" $th }}
+          {{- if gt (len $actes) 1 }}
+          <fieldset data-affiner="{{ $th }}" hidden><legend><span class="sr-seul">{{ $t.textes_de }} </span>{{ index $ui.themes $th }}</legend>
+            <div class="etiquettes">{{ range $actes }}<label class="etiquette"><input type="checkbox" name="texte" value="{{ .slug }}" data-theme="{{ $th }}"><span>{{ index .court $lang }}</span></label>{{ end }}</div>
+          </fieldset>
+          {{- end }}{{ end }}
+        </div>
+      </fieldset>
+      <div class="lettres-carte">
+        <label class="champ">{{ $t.adresse }}<input type="email" id="lettres-email" name="email" autocomplete="email" required maxlength="254" aria-describedby="lettres-erreur"></label>
+        <div class="champ-piege" aria-hidden="true"><label for="lettres-website">{{ $t.piege }}</label><input type="text" id="lettres-website" name="website" value="" tabindex="-1" autocomplete="off"></div>
+        <div class="lettres-accords" aria-live="polite"><p data-accord="alerte" hidden>{{ $t.alerte_accord }}</p><p data-accord="mensuelle" hidden>{{ $t.mensuelle_accord }}</p></div>
+        <p class="lettres-erreur" id="lettres-erreur" role="alert" hidden></p>
+        <button class="button" type="submit" disabled>{{ $t.bouton }}</button>
+        <p class="lettres-note">{{ $t.note }} <a href="{{ if eq $lang "fr" }}/fr/confidentialite/{{ else }}/privacy/{{ end }}">{{ $t.prive }}</a>.</p>
+      </div>
+    </div>
+    <div class="lettres-apercus">
+      <section class="apercu" data-apercu="alerte" aria-labelledby="apercu-alerte">
+        <h2 id="apercu-alerte">{{ $t.apercu }}</h2>
+        <div class="apercu-lettre"><header><p>{{ $t.apercu_objet }}</p><strong>{{ $t.apercu_titre }}</strong></header>
+          <div class="corps"><ul>
+            {{- range $i, $d := where $n "genre" "document" }}{{ $actes := slice }}{{ range .cibles }}{{ $actes = $actes | append .acte }}{{ end }}
+            {{- $c := index .cibles 0 }}{{ $acte := index (where $cat "slug" $c.acte) 0 }}
+            <li data-theme="{{ index .themes 0 }}" data-actes="{{ delimit $actes " " }}"{{ if ge $i 3 }} hidden{{ end }}>
+              <small><span class="nature" style="--famille:{{ index $couleurs .famille | safeCSS }}">{{ index .nature $lang }}{{ if .projet }} ({{ index (index site.Data.regtracker $lang).mots "projet" }}){{ end }}</span><time datetime="{{ .date }}">{{ time.Format "2 January 2006" .date }}</time></small>
+              <span class="t">{{ index .titre $lang }}</span>
+              <small>{{ index $acte.court $lang }}, {{ cond (eq $lang "fr") "article" "Article" }}{{ if gt (len $c.articles) 1 }}s{{ end }} {{ delimit $c.articles ", " (cond (eq $lang "fr") " et " " and ") }}</small></li>
+            {{- end }}
+          </ul><p class="apercu-vide" hidden>{{ $t.apercu_vide }}</p></div></div>
+        <p class="lettres-note">{{ $t.apercu_note }}</p>
+      </section>
+      <section class="apercu" data-apercu="mensuelle" aria-labelledby="apercu-mois" hidden>
+        <h2 id="apercu-mois">{{ $t.apercu_mois }}</h2>
+        <div class="apercu-lettre"><header><p>{{ $t.apercu_mois_objet }}</p><strong>{{ $t.apercu_mois_titre }}</strong></header>
+          <div class="corps"><h3>{{ $t.etapes }}</h3><ul>
+            {{- $vus := slice }}{{ range where $n "genre" "etape" }}{{ if and (lt (len $vus) 2) (not (in $vus .dossierId)) }}{{ $vus = $vus | append .dossierId }}
+            <li><small><time datetime="{{ .date }}">{{ time.Format "2 January 2006" .date }}</time></small><span class="t">{{ index .dossier $lang }}</span><small>{{ index .titre $lang }}</small></li>{{ end }}{{ end }}
+          </ul><h3>{{ $t.articles }}</h3><ul>
+            {{- with site.GetPage "/blog" }}{{ range first 2 .RegularPages.ByDate.Reverse }}<li><span class="t">{{ .Title }}</span></li>{{ end }}{{ end }}
+          </ul></div></div>
+      </section>
+    </div>
+  </div>
+  <p class="lettres-merci" role="status" tabindex="-1" hidden>{{ $t.merci }}</p>
+</form>
+<script src="/assets/js/lettres-inscription.js" defer></script>

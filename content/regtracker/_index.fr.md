@@ -53,4 +53,5 @@ params:
 
 <section class="section white"><div class="wrap">
 {{< regtracker-recent >}}
+{{< lettres-lien >}}
 </div></section>

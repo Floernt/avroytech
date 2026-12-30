@@ -9,6 +9,7 @@
     <div class="rb-tracker-principal">
       <h1>{{ $l.suivi }}</h1>
       <p>{{ $ui.tracker_intro }}{{ with $t.etat_au }} {{ $ui.etat_au }} {{ time.Format "2 January 2006" . }}.{{ end }}</p>
+      {{ partial "lettres-lien.html" (dict "lang" $lang) }}
       <h2>{{ $ui.par_dossier }}</h2>
       <table class="rb-table rb-table-tracker">
         <thead><tr><th>{{ $ui.dossier }}</th><th>{{ $ui.stade }}</th><th>{{ $ui.dernier_evenement }}</th><th>{{ $ui.actes_modifies }}</th></tr></thead>

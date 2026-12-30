@@ -1,0 +1,3 @@
+{{- /* Invitation à l'alerte regTracker. Contexte : dict "lang", et au choix "texte" (slug d'un texte, présélectionné) et "nom" (son nom court). */ -}}
+{{- $t := index site.Data.lettres_inscription .lang }}{{ $url := cond (eq .lang "fr") "/fr/lettres/" "/newsletters/" -}}
+<p class="lettres-lien"><a href="{{ $url }}{{ with .texte }}#texte={{ . }}{{ end }}">{{ with .nom }}{{ printf $t.suivre_texte . }}{{ else }}{{ $t.suivre }}{{ end }}</a>{{ $t.suivre_note }}</p>

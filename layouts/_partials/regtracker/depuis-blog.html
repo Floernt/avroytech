@@ -7,5 +7,5 @@
   {{- end }}{{ end }}
 {{- end }}
 {{- with $liens }}
-<aside class="lire-regtracker"><p>{{ (index site.Data.regtracker $lang).lire_dans }}</p><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.rb_intitule }}, {{ . }}{{ end }}</li>{{ end }}</ul></aside>
+<aside class="lire-regtracker"><p>{{ (index site.Data.regtracker $lang).lire_dans }}</p><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.rb_intitule }}, {{ . }}{{ end }}</li>{{ end }}</ul>{{ partial "lettres-lien.html" (dict "lang" $lang) }}</aside>
 {{- end }}
