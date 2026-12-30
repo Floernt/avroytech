@@ -14,6 +14,7 @@ fr:
   documents_lies: "Documents liés à l’article"
   aucun: "Aucun document n’est encore rattaché à cet article."
   legende: "Légende des couleurs"
+  legende_nombre: "nombre de documents liés, hors considérants et analyses"
   parcours: "Articles consultés"
   lire_dans: "Lire dans regTracker, avec les documents liés"
   familles:
@@ -106,6 +107,7 @@ en:
   documents_lies: "Documents linked to this article"
   aucun: "No document linked to this article yet."
   legende: "Colour legend"
+  legende_nombre: "number of linked documents, excluding recitals and analyses"
   parcours: "Articles visited"
   lire_dans: "Read in regTracker, with the linked documents"
   familles:
