@@ -29,8 +29,9 @@
       {{- $points.Set (string .num) ($f.Get "f") }}
     {{- end }}
     {{- with $vues.Get "f" }}{{ $v := . }}
-    <ul class="cle" aria-label="{{ $l.legende }}">{{ range $ordre }}{{ if index $v . }}<li data-c="{{ . }}"><i></i>{{ if eq . "loi" }}{{ index $l.poles.modif 0 }}{{ else }}{{ index (index $l.familles .) 0 }}{{ end }}</li>{{ end }}{{ end }}{{ if $chiffres }}<li class="cle-nb"><b>3 =</b>{{ $l.legende_nombre }}</li>{{ end }}</ul>
+    <ul class="cle" aria-label="{{ $l.legende }}">{{ range $ordre }}{{ if index $v . }}<li data-c="{{ . }}"><button type="button" aria-pressed="false" title="{{ $l.filtrer_couleur }}"><i></i>{{ if eq . "loi" }}{{ index $l.poles.modif 0 }}{{ else }}{{ index (index $l.familles .) 0 }}{{ end }}</button></li>{{ end }}{{ end }}{{ if $chiffres }}<li class="cle-nb"><b>3 =</b>{{ $l.legende_nombre }}</li>{{ end }}</ul>
     {{- end }}
+    <p class="tk-vide" role="status" data-vide="{{ $l.filtre_vide }}"></p>
     <div class="rb-sommaire">
       {{- $chap := "∅" }}{{ $sect := "∅" }}
       {{- range $acte.articles }}
