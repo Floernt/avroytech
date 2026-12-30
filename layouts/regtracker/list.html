@@ -18,7 +18,19 @@
     </p>
     <input type="search" class="tk-filtre" placeholder="{{ $l.filtrer }}" aria-label="{{ $l.filtrer }}">
     {{- $ordre := slice "soft" "avroy" "prep" "loi" "cons" "exec" "dec" }}
-    <ul class="cle">{{ range $ordre }}<li data-c="{{ . }}"><i></i>{{ if eq . "loi" }}{{ index $l.poles.modif 0 }}{{ else }}{{ index (index $l.familles .) 0 }}{{ end }}</li>{{ end }}</ul>
+    {{- /* Familles de documents de chaque article, relevées avant la légende, qui n'annonce que les couleurs présentes. */ -}}
+    {{- $points := newScratch }}{{ $vues := newScratch }}{{ $vues.Set "f" dict }}{{ $chiffres := false }}
+    {{- range $acte.articles }}
+      {{- $c := index $couches .num | default dict }}{{ $f := newScratch }}{{ $f.Set "f" dict }}
+      {{- range $c.documents }}{{ $chiffres = true }}{{ $n := string .niveau }}
+        {{- $f.SetInMap "f" (cond (eq $n "3") "soft" (cond (eq $n "2") "exec" (cond (in (slice "4" "cjeu") $n) "dec" (cond (eq .type "amending") "loi" "prep")))) true }}{{ end }}
+      {{- with $c.considerants }}{{ $f.SetInMap "f" "cons" true }}{{ end }}{{ range index $blog .num }}{{ with site.GetPage (printf "/blog/%s" .) }}{{ $f.SetInMap "f" "avroy" true }}{{ end }}{{ end }}
+      {{- range $k, $_ := $f.Get "f" }}{{ $vues.SetInMap "f" $k true }}{{ end }}
+      {{- $points.Set (string .num) ($f.Get "f") }}
+    {{- end }}
+    {{- with $vues.Get "f" }}{{ $v := . }}
+    <ul class="cle" aria-label="{{ $l.legende }}">{{ range $ordre }}{{ if index $v . }}<li data-c="{{ . }}"><i></i>{{ if eq . "loi" }}{{ index $l.poles.modif 0 }}{{ else }}{{ index (index $l.familles .) 0 }}{{ end }}</li>{{ end }}{{ end }}{{ if $chiffres }}<li class="cle-nb"><b>3 =</b>{{ $l.legende_nombre }}</li>{{ end }}</ul>
+    {{- end }}
     <div class="rb-sommaire">
       {{- $chap := "∅" }}{{ $sect := "∅" }}
       {{- range $acte.articles }}
@@ -26,12 +38,9 @@
       <h2>{{ . }}</h2>{{ end }}{{ end }}
         {{- if ne (.section | default "") $sect }}{{ $sect = .section | default "" }}{{ with .section }}
       <h3>{{ . }}</h3>{{ end }}{{ end }}
-        {{- $c := index $couches .num | default dict }}{{ $f := newScratch }}{{ $f.Set "f" dict }}
-        {{- range $c.documents }}{{ $n := string .niveau }}
-          {{- $f.SetInMap "f" (cond (eq $n "3") "soft" (cond (eq $n "2") "exec" (cond (in (slice "4" "cjeu") $n) "dec" (cond (eq .type "amending") "loi" "prep")))) true }}{{ end }}
-        {{- with $c.considerants }}{{ $f.SetInMap "f" "cons" true }}{{ end }}{{ range index $blog .num }}{{ with site.GetPage (printf "/blog/%s" .) }}{{ $f.SetInMap "f" "avroy" true }}{{ end }}{{ end }}
+        {{- $c := index $couches .num | default dict }}{{ $m := $points.Get (string .num) }}
         {{- $nb := len ($c.documents | default slice) }}
-      <a class="rb-toc" href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" "article" "num" .num) }}" data-nom="{{ .titre }}{{ with .intitule }}, {{ . }}{{ end }}"><span>{{ .titre }}</span><span>{{ .intitule }}</span><span class="points"{{ if $nb }} title="{{ $nb }} {{ cond (gt $nb 1) $ui.documents $ui.document }}"{{ end }}>{{ $m := $f.Get "f" }}{{ range $ordre }}{{ if index $m . }}<i data-c="{{ . }}"></i>{{ end }}{{ end }}{{ if $nb }} {{ $nb }}{{ end }}</span></a>
+      <a class="rb-toc" href="{{ partial "regtracker/url.html" (dict "slug" $slug "type" "article" "num" .num) }}" data-nom="{{ .titre }}{{ with .intitule }}, {{ . }}{{ end }}"><span>{{ .titre }}</span><span>{{ .intitule }}</span><span class="points"{{ if $nb }} title="{{ $nb }} {{ cond (gt $nb 1) $ui.documents $ui.document }}"{{ end }}>{{ range $ordre }}{{ if index $m . }}<i data-c="{{ . }}"></i>{{ end }}{{ end }}{{ if $nb }} {{ $nb }}{{ end }}</span></a>
       {{- end }}
       {{- with $acte.annexes }}
       <h2>{{ $ui.annexes | title }}</h2>
