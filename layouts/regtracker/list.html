@@ -10,6 +10,7 @@
     <h1>{{ .Params.rb_court }}</h1>
     <p class="long">{{ .Params.rb_long }}</p>
     {{ partial "regtracker/statut.html" . }}
+    {{ partial "lettres-lien.html" (dict "lang" $lang "texte" $slug "nom" .Params.rb_court) }}
     <p class="rb-chiffres">
       <span>{{ len $acte.articles }} {{ $ui.articles }}</span>
       {{- with $acte.annexes }}<span>{{ len . }} {{ cond (eq (len .) 1) (lower $ui.annexe) $ui.annexes }}</span>{{ end }}

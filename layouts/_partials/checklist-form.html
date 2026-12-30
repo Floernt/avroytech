@@ -1,8 +1,9 @@
 {{- /*
   Formulaire de demande de la checklist « Logiciel avec IA ». Il envoie un JSON au relais
-  (site.Params.checklistEndpoint) : { email, veille, lang, website, altcha }.
+  (site.Params.checklistEndpoint) : { email, veille, texte, lang, website, altcha }.
   - altcha : preuve de travail produite par le widget ALTCHA (servi par le site, défi pris sur le relais).
   - website : champ-piège, envoyé tel quel (chaîne vide pour un visiteur) ; toute autre valeur est traitée comme un robot.
+  `texte` est la version du texte de la case, gardée comme preuve : il change avec lui (TEXTES.md du relais).
   Rien n'est stocké dans le navigateur. Le relais répond 202 quand la demande est acceptée.
 */ -}}
 {{- $relais := site.Params.checklistEndpoint }}
@@ -15,12 +16,12 @@
   </div>
   <label class="case" for="checklist-veille">
     <input type="checkbox" id="checklist-veille" name="veille" value="1">
-    <span>Je veux aussi recevoir chaque mois le récapitulatif des articles d'Avroy Tech.</span>
+    <span>J'accepte de recevoir aussi la lettre mensuelle d'Avroy Tech par courriel : nouveautés législatives européennes et articles.</span>
   </label>
   <altcha-widget challengeurl="{{ $relais }}/altcha" auto="onsubmit" hidefooter strings='{"label":"Je ne suis pas un robot","verify":"Vérifier","verifying":"Vérification en cours…","verified":"Vérifié","error":"La vérification a échoué. Réessayez dans un moment.","expired":"La vérification a expiré. Réessayez.","waitAlert":"Vérification en cours, veuillez patienter."}'></altcha-widget>
   <button class="button" type="submit">Recevoir la checklist</button>
   <p class="checklist-etat" role="status"></p>
-  <p class="checklist-note">Votre adresse sert à vous envoyer la checklist. Si vous cochez la case, elle sert aussi à vous envoyer, une fois par mois, la liste des articles parus sur le blog d'Avroy Tech. Vous pourrez vous désinscrire depuis chaque envoi. <a href="{{ site.Params.checklistPrivacyUrl }}">Politique de confidentialité</a></p>
+  <p class="checklist-note">Votre adresse sert à vous envoyer la checklist. Si vous cochez la case, elle sert aussi à vous envoyer cette lettre, une fois par mois. Vous pourrez vous désinscrire depuis chaque envoi. <a href="{{ site.Params.checklistPrivacyUrl }}">Politique de confidentialité</a></p>
 </form>
 <script src="/assets/js/altcha.min.js" defer></script>
 <script>
@@ -46,6 +47,7 @@
         body: JSON.stringify({
           email: f.email.value.trim(),
           veille: f.veille.checked,
+          texte: "2026-12-30",
           lang: "fr",
           website: f.website.value,
           altcha: preuve

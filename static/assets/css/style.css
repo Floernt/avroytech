@@ -350,6 +350,8 @@ a:hover { color: var(--accent-dark); }
 .lire-regtracker p { font-weight: 500; margin: 0 0 .3rem; }
 .lire-regtracker ul { margin: 0; padding-left: 1.1rem; }
 
+.lettres-lien { margin: 1rem 0; font-size: .98rem; }
+
 /* Inscription aux lettres (alerte regTracker et lettre mensuelle).
    Quatre surfaces : page, creux (en retrait), carte (contenu), flot (l'aperçu, seul élément qui porte une ombre).
    Un survol ou un appui est l'encre mêlée à la surface ; un contour ne s'ajoute jamais à une ombre. */

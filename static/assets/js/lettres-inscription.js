@@ -7,6 +7,7 @@
   if (!form) return;
   var d = form.dataset, f = form.elements, bouton = form.querySelector("button[type=submit]");
   var erreur = document.getElementById("lettres-erreur"), DELAI = 30000, chargement = null;
+  var VERSION = "2026-12-30"; // version des textes « J'accepte… » affichés : TEXTES.md du relais
   var tous = function (s) { return Array.prototype.slice.call(form.querySelectorAll(s)); };
   var textes = function (theme) { return tous('[name=texte][data-theme="' + theme + '"]'); };
   var theme = function (id) { return tous("[name=theme]").filter(function (c) { return c.value === id; })[0]; };
@@ -116,7 +117,7 @@
         method: "POST", headers: { "Content-Type": "application/json" }, signal: arret.signal,
         body: JSON.stringify({
           email: f.email.value.trim(), lang: d.lang, mensuelle: f.mensuelle.checked,
-          alerte: f.alerte.checked ? criteres() : null, website: f.website.value, altcha: preuve
+          alerte: f.alerte.checked ? criteres() : null, texte: VERSION, website: f.website.value, altcha: preuve
         })
       }).finally(function () { clearTimeout(m); });
     }).then(function (r) {

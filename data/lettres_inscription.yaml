@@ -1,6 +1,11 @@
 # Page d'inscription aux deux lettres. Le texte des cases vaut consentement : tout changement demande une nouvelle version
 # dans TEXTES.md et dans le relais (CONSENT_VERSION).
 fr:
+  suivre: "Recevoir les nouveautés par courriel"
+  suivre_texte: "Suivre ce texte par courriel (%s)"
+  suivre_note: ", le lundi, seulement s'il y a du neuf."
+  alertes: "Alertes"
+  pied: "Lettres"
   choix: "Que voulez-vous recevoir ?"
   alerte: "L'alerte regTracker"
   alerte_quand: "Le lundi matin, seulement s'il y a du neuf sur les thèmes que vous suivez."
@@ -34,6 +39,11 @@ fr:
   err_adresse: "Indiquez une adresse e-mail valide, par exemple nom@exemple.be."
   err_envoi: "L'inscription n'a pas été envoyée. Vérifiez votre connexion, puis réessayez."
 en:
+  suivre: "Get updates by email"
+  suivre_texte: "Follow this act by email (%s)"
+  suivre_note: ", on Mondays, only when there is something new."
+  alertes: "Alerts"
+  pied: "Newsletters"
   choix: "What would you like to receive?"
   alerte: "The regTracker alert"
   alerte_quand: "On Monday morning, only when there is something new on the topics you follow."
