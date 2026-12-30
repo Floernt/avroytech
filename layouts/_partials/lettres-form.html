@@ -1,0 +1,49 @@
+{{- /* Inscription à l'alerte regTracker et à la lettre mensuelle. Envoi au relais : assets/js/lettres-inscription.js.
+       Les thèmes et les textes viennent du catalogue de regTracker. « Choisir les textes » n'apparaît que pour un thème
+       qui en compte plusieurs. Contexte : la page. */ -}}
+{{- $lang := .Lang }}{{ $t := index site.Data.lettres_inscription $lang }}{{ $relais := site.Params.checklistEndpoint }}
+{{- $ui := index site.Data.rulebook.ui $lang }}{{ $cat := site.Data.rulebook.catalogue }}
+<form class="contact-form lettres-form" id="form-lettres" novalidate data-relais="{{ $relais }}" data-lang="{{ $lang }}"
+  data-envoi="{{ $t.envoi }}" data-err-choix="{{ $t.err_choix }}" data-err-adresse="{{ $t.err_adresse }}" data-err-envoi="{{ $t.err_envoi }}">
+  <noscript><p class="lettres-erreur">{{ $t.sans_js }}</p></noscript>
+  <div class="lettres-champs">
+    <fieldset class="lettres-offres">
+      <legend>{{ $t.choix }}</legend>
+      <div class="lettre-offre">
+        <label for="lettre-alerte"><input type="checkbox" id="lettre-alerte" name="alerte" aria-describedby="lettre-alerte-quand"><span class="lettre-nom">{{ $t.alerte }}</span></label>
+        <p id="lettre-alerte-quand">{{ $t.alerte_quand }}</p>
+        <fieldset class="lettres-themes">
+          <legend>{{ $t.themes }}</legend>
+          <p class="lettres-aide">{{ $t.aucun }}</p>
+          <ul>
+            {{- range partial "regtracker/themes.html" . }}{{ $th := . }}{{ $actes := where $cat "theme" $th }}
+            <li>
+              <label class="lettre-theme"><input type="checkbox" name="theme" value="{{ $th }}"><span>{{ index $ui.themes $th }}</span></label>
+              {{- if gt (len $actes) 1 }}
+              <details><summary>{{ $t.preciser }}<span class="sr-seul"> ({{ index $ui.themes $th }})</span></summary>
+                <fieldset><legend class="sr-seul">{{ $t.textes_de }} {{ index $ui.themes $th }}</legend>
+                {{- range $actes }}<label><input type="checkbox" name="texte" value="{{ .slug }}" data-theme="{{ $th }}"><span>{{ index .court $lang }}</span></label>{{ end -}}
+                </fieldset>
+              </details>
+              {{- else }}<span class="lettre-seul">{{ index (index $actes 0).court $lang }}</span>{{ end }}
+            </li>
+            {{- end }}
+          </ul>
+        </fieldset>
+      </div>
+      <div class="lettre-offre">
+        <label for="lettre-mensuelle"><input type="checkbox" id="lettre-mensuelle" name="mensuelle" aria-describedby="lettre-mensuelle-quand"><span class="lettre-nom">{{ $t.mensuelle }}</span></label>
+        <p id="lettre-mensuelle-quand">{{ $t.mensuelle_quand }}</p>
+      </div>
+    </fieldset>
+    <label for="lettres-email">{{ $t.adresse }}
+      <input type="email" id="lettres-email" name="email" autocomplete="email" required maxlength="254" aria-describedby="lettres-erreur"></label>
+    <div class="champ-piege" aria-hidden="true"><label for="lettres-website">{{ $t.piege }}</label><input type="text" id="lettres-website" name="website" value="" tabindex="-1" autocomplete="off"></div>
+    <div class="lettres-accords" aria-live="polite"><p data-accord="alerte" hidden>{{ $t.alerte_accord }}</p><p data-accord="mensuelle" hidden>{{ $t.mensuelle_accord }}</p></div>
+    <p class="lettres-erreur" id="lettres-erreur" role="alert" hidden></p>
+    <button class="button" type="submit" disabled>{{ $t.bouton }}</button>
+    <p class="lettres-note">{{ $t.note }} <a href="{{ if eq $lang "fr" }}/fr/confidentialite/{{ else }}/privacy/{{ end }}">{{ $t.prive }}</a>.</p>
+  </div>
+  <p class="lettres-merci" role="status" tabindex="-1" hidden>{{ $t.merci }}</p>
+</form>
+<script src="/assets/js/lettres-inscription.js" defer></script>
