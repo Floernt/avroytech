@@ -2,15 +2,14 @@
 title: "Article 877/1 du Code judiciaire : la production forcée de preuves face au secret d'affaires"
 date: 2027-04-15T00:00:00+02:00
 author: "Avroy Tech"
-description: "Produits défectueux : l'article 877/1 en projet du Code judiciaire permettra au juge d'ordonner la production de preuves, en protégeant le secret d'affaires."
-notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
+description: "Produits défectueux : l'article 877/1 du Code judiciaire permet au juge d'ordonner la production de preuves, en protégeant le secret d'affaires."
 image: "/assets/img/blog/judicial-code-877-1-evidence-disclosure-trade-secrets-cover.fr.png"
 ---
-Dès la publication de la loi, l'article 877/1 du Code judiciaire permettra au juge d'ordonner la production de preuves techniques dans les litiges relatifs aux produits défectueux mis sur le marché depuis le 9 décembre 2026, et un refus de produire fera présumer le défaut.
+Depuis le 24 décembre 2026, l'article 877/1 du Code judiciaire permet au juge d'ordonner la production de preuves techniques dans les litiges relatifs aux produits défectueux mis sur le marché depuis le 9 décembre 2026, et un refus de produire fait présumer le défaut.
 
-Le projet de loi qui transpose la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux a été adopté en deuxième lecture par la commission de la Justice de la Chambre le 25 novembre 2026 (DOC 56 1784/006), puis par la Chambre en séance plénière le 15 décembre 2026 (DOC 56 1784/007). Outre la réécriture des articles 6.41 et suivants du Code civil, il insère dans le Code judiciaire un **article 877/1**, consacré à la [production d'éléments de preuve](/fr/it-disputes/). Cette disposition peut obliger un fabricant de logiciels, d'objets connectés ou de systèmes d'IA à ouvrir sa documentation technique à la victime qui l'attaque.
+La loi du 18 décembre 2026, qui transpose la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux, a été publiée au Moniteur belge du 24 décembre 2026. Outre la réécriture des articles 6.41 et suivants du Code civil, elle insère dans le Code judiciaire un **article 877/1**, consacré à la [production d'éléments de preuve](/fr/it-disputes/). Cette disposition peut obliger un fabricant de logiciels, d'objets connectés ou de systèmes d'IA à ouvrir sa documentation technique à la victime qui l'attaque.
 
-Au 18 décembre 2026, la loi n'était pas encore publiée au Moniteur belge. L'article 877/1 entrera en vigueur le jour de cette publication ; la version publiée fera foi.
+L'article 877/1 est entré en vigueur le jour de cette publication, alors que les règles de fond du Code civil produisent leurs effets depuis le 9 décembre 2026 (article 20 de la loi).
 
 **Les limites des articles 877 à 882**
 
@@ -34,7 +33,7 @@ Le nouvel article 6.46 du Code civil présume le défaut du produit lorsque l'op
 
 **Produits mis sur le marché depuis décembre 2026**
 
-L'article 877/1 ne s'applique qu'aux demandes relatives aux produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 19 du texte adopté). Pour les produits plus anciens, même dans les procédures en cours, seuls les articles 877 à 882 restent disponibles. La justification des amendements (DOC 56 1784/004) en tire une conséquence : la présomption tirée du refus de produire ne peut jouer qu'à partir de l'entrée en vigueur de l'article 877/1, puisqu'elle suppose une injonction fondée sur lui.
+L'article 877/1 ne s'applique qu'aux demandes relatives aux produits mis sur le marché ou mis en service à partir du 9 décembre 2026 (article 19 de la loi). Pour les produits plus anciens, même dans les procédures en cours, seuls les articles 877 à 882 restent disponibles. La justification des amendements (DOC 56 1784/004) en tire une conséquence : la présomption tirée du refus de produire ne peut jouer qu'à partir de l'entrée en vigueur de l'article 877/1, le 24 décembre 2026, puisqu'elle suppose une injonction fondée sur lui.
 
 La directive laisse aux États membres la divulgation avant le procès et ne vise pas les tiers (article 9, § 7, et considérant 43).
 
@@ -48,4 +47,4 @@ Voir aussi [le nouveau régime de responsabilité du fait des produits](/fr/blog
 
 Un fabricant qui prépare sa documentation technique à une demande de production peut nous contacter.
 
-*Source : Chambre des représentants, DOC 56 1784/001 (projet de loi et exposé des motifs, 16 octobre 2026), 1784/004 (amendements), 1784/006 (texte adopté en deuxième lecture par la commission de la Justice, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026) ; directive (UE) 2024/2853 du 23 octobre 2024, article 9 et considérants 42 et 43.*
+*Source : loi du 18 décembre 2026 modifiant les dispositions du Code civil relatives à la responsabilité du fait des produits défectueux et insérant l'article 877/1 dans le Code judiciaire, [Moniteur belge du 24 décembre 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/12/18/2026009626/moniteur) ; Chambre des représentants, DOC 56 1784/001 (projet de loi et exposé des motifs, 16 octobre 2026), 1784/004 (amendements), 1784/006 (texte adopté en deuxième lecture par la commission de la Justice, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026) ; directive (UE) 2024/2853 du 23 octobre 2024, article 9 et considérants 42 et 43.*

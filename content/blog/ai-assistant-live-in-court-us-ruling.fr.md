@@ -4,6 +4,7 @@ date: 2026-12-24T00:00:00+01:00
 author: "Avroy Tech"
 description: "Un juge fédéral de l'Illinois interdit l'IA pendant les plaidoiries. Ce que la décision enseigne aux entreprises qui dotent leurs équipes d'assistants IA."
 image: "/assets/img/blog/ai-assistant-live-in-court-us-ruling-cover.fr.png"
+checklist: true
 ---
 Une juge fédérale américaine a interdit l'usage de l'IA pendant les plaidoiries tenues devant elle, après qu'un avocat a lu en séance les réponses de son outil. En Europe, le règlement IA n'interdit pas cet usage mais oblige les déployeurs à former leurs équipes, et la réponse prononcée reste celle de la personne qui parle.
 
@@ -44,6 +45,8 @@ La décision vise un avocat devant un juge, et les règles applicables en Belgiq
 - Vérifier les paramètres de confidentialité de l'outil et le contrat de sous-traitance avant d'y verser des pièces de dossier ou des données de clients.
 - Avant une audience ou une audition, vérifier les règles de la juridiction ou de l'autorité, et en cas de doute, poser la question à celui qui préside.
 - Pour les éditeurs d'assistants : afficher les sources et références de chaque réponse facilite la vérification que la décision attend de l'utilisateur.
+
+L'éditeur d'un tel assistant a aussi ses obligations, distinctes de celles de l'entreprise qui l'utilise. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) précise, pour chaque texte, le rôle de chacun.
 
 Une entreprise qui équipe ses équipes d'assistants d'IA peut nous contacter pour encadrer leur usage.
 

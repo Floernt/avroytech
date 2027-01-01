@@ -4,6 +4,7 @@ date: 2027-02-02T00:00:00+01:00
 author: "Avroy Tech"
 description: "Spain's data protection authority received its first notification of a breach carried out by an AI agent. GDPR and NIS2 duties for a business in Belgium."
 image: "/assets/img/blog/ai-agent-data-breach-gdpr-notification-cover.png"
+checklist: true
 ---
 A data breach carried out by an AI agent is notified like any other: to the supervisory authority within 72 hours unless it is unlikely to result in a risk (Article 33 GDPR) and, for an entity covered by NIS2 facing a significant incident, with an early warning to the Centre for Cybersecurity Belgium (CCB) within 24 hours.
 
@@ -39,6 +40,8 @@ The AEPD recommends reviewing risk analyses, response times and the management o
 On 18 February 2026, the AEPD published guidance on agentic AI from a data protection perspective, which sets out possible measures for controllers and processors.
 
 The rights of those affected are set out in the {{< lien "/data-breach" >}}data breach{{< /lien >}} guide.
+
+The GDPR and NIS2 are not the only texts that provide for notifications or cover software with agents: the ["Software with AI" checklist](/ai-checklist/) presents the others, with the competent Belgian authority where it is known.
 
 To review a data breach procedure or set a framework for the use of AI agents, contact us.
 

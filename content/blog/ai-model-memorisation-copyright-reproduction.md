@@ -4,6 +4,7 @@ date: 2027-01-26T00:00:00+01:00
 author: "Avroy Tech"
 description: "The Munich Regional Court holds that an AI model able to output a song reproduces that song. What this means under Belgian and European Union copyright law."
 image: "/assets/img/blog/ai-model-memorisation-copyright-reproduction-cover.png"
+checklist: true
 ---
 For the Munich Regional Court I, a model that outputs a work recognisably contains it, and making it available is an act of communication to the public. As at 10 December 2026, the judgment of 31 July 2026 was under appeal.
 
@@ -41,6 +42,8 @@ Article XI.165(1) of the Code of Economic Law sets out the broad definition of t
 **Output testing and supplier warranty**
 
 A business that develops, fine-tunes or distributes a model has good reason to test its ability to output protected content present in its training data, to document the measures taken to prevent it and to trace the origin of that data. A business that integrates a third party's model can provide for a contractual warranty against rightholders' claims.
+
+The provider of a model and the business that integrates it do not have the same obligations. The ["Software with AI" checklist](/ai-checklist/) deals with general-purpose models in step 4 and with copyright in the common core.
 
 If you develop or integrate a generative AI model, write to us.
 

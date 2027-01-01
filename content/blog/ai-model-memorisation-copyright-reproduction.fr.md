@@ -4,6 +4,7 @@ date: 2027-01-26T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le tribunal régional de Munich juge qu'un modèle d'IA capable de restituer une chanson la reproduit. Portée en droit belge et européen du droit d'auteur."
 image: "/assets/img/blog/ai-model-memorisation-copyright-reproduction-cover.fr.png"
+checklist: true
 ---
 Pour le tribunal régional de Munich I, un modèle qui restitue une œuvre de manière reconnaissable la contient, et sa mise à disposition est un acte de communication au public. Au 10 décembre 2026, le jugement du 31 juillet 2026 était frappé d'appel.
 
@@ -41,6 +42,8 @@ L'article XI.165, § 1er, du Code de droit économique reprend la définition la
 **Tests de restitution et garantie du fournisseur**
 
 Une entreprise qui développe, affine ou distribue un modèle a intérêt à tester sa capacité à restituer des contenus protégés présents dans ses données d'entraînement, à documenter les mesures prises pour l'empêcher et à tracer l'origine de ces données. Celle qui intègre le modèle d'un tiers peut prévoir une garantie contractuelle contre les réclamations des titulaires de droits.
+
+Le fournisseur d'un modèle et l'entreprise qui l'intègre ne répondent pas des mêmes obligations. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) traite des modèles à usage général à l'étape 4 et du droit d'auteur dans le socle commun.
 
 Si vous développez ou intégrez un modèle d'IA générative, écrivez-nous.
 

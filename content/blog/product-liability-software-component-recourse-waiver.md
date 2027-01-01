@@ -3,7 +3,6 @@ title: "Defective software component: the clause waiving recourse between manufa
 date: 2027-03-18T00:00:00+01:00
 author: "Avroy Tech"
 description: "Waiving recourse against the publisher of defective software: the law gives effect to the clause if the publisher is a small enterprise. Conditions and limits."
-notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/product-liability-software-component-recourse-waiver-cover.png"
 checklist: true
 ---
@@ -11,7 +10,7 @@ The waiver of recourse has a certain legal effect only if the publisher of the s
 
 Directive (EU) 2024/2853 on liability for defective products covers products, software included, placed on the market or put into service from 9 December 2026. Under its Article 12(2), a manufacturer that integrates a software component made by a micro or small enterprise may waive its right of recourse against that enterprise.
 
-The Belgian transposing bill takes over this rule in future Article 6.48(2) of the Civil Code. The text was passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007); as at 18 December 2026, it had not yet been published in the Belgian Official Gazette (Moniteur belge). Its substantive rules will take effect on 9 December 2026. The references below are to that text; the law as published will prevail.
+The Belgian transposing law of 18 December 2026, published in the Belgian Official Gazette (Moniteur belge) of 24 December 2026, takes over this rule in Article 6.48(2) of the Civil Code. Its substantive rules have effect from 9 December 2026.
 
 **Two persons liable for the same damage**
 
@@ -50,4 +49,4 @@ Where the component includes AI, the allocation of risk between the parties also
 
 A manufacturer that integrates software into its product, or a publisher that supplies a software component, can contact us.
 
-*Source: Directive (EU) 2024/2853 of 23 October 2024, Articles 12, 14 and 15 and recital 54; Commission Recommendation 2003/361/EC of 6 May 2003, Annex, Article 2; Belgian Chamber of Representatives, DOC 56 1784/001 (bill, 16 October 2026), 1784/006 (text adopted in committee, 2 December 2026) and 1784/007 (text adopted in plenary, 15 December 2026), Article 11 (Article 6.48 of the Civil Code); Civil Code, Article 5.89; Code of Economic Law, Articles VI.91/3 and VI.91/5.*
+*Source: Directive (EU) 2024/2853 of 23 October 2024, Articles 12, 14 and 15 and recital 54; Commission Recommendation 2003/361/EC of 6 May 2003, Annex, Article 2; Belgian law of 18 December 2026 amending the Civil Code provisions on liability for defective products and inserting Article 877/1 into the Judicial Code, [Moniteur belge of 24 December 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/12/18/2026009626/moniteur) (in French), Article 11 (Article 6.48 of the Civil Code); Belgian Chamber of Representatives, DOC 56 1784/001 (bill, 16 October 2026), 1784/006 (text adopted in committee, 2 December 2026) and 1784/007 (text adopted in plenary, 15 December 2026); Civil Code, Article 5.89; Code of Economic Law, Articles VI.91/3 and VI.91/5.*

@@ -4,6 +4,7 @@ date: 2027-03-02T00:00:00+01:00
 author: "Avroy Tech"
 description: "Généré par une IA sans apport créatif humain, un contenu n'est pas protégé ; créé avec son aide, il peut l'être. La frontière en droit belge et européen."
 image: "/assets/img/blog/ai-assisted-creations-copyright-cover.fr.png"
+checklist: true
 ---
 Un contenu généré par une IA sans apport créatif humain n'est pas protégé par le droit d'auteur. Celui qui porte l'empreinte des choix libres et créatifs d'une personne physique peut l'être, pour cette part seulement.
 
@@ -42,6 +43,8 @@ Un salarié ou un créateur sous contrat de commande reste auteur de son apport,
 **Traces du processus créatif et clauses contractuelles**
 
 Documenter le processus créatif lorsque l'IA intervient : versions successives, éléments fournis à l'outil, retouches apportées et par qui. Cette documentation permettra, en cas de litige, de démontrer un apport personnel. Indiquer dans les contrats si et comment l'IA est utilisée, et ne pas garantir de droits exclusifs sur des éléments qui pourraient n'en faire l'objet d'aucun.
+
+Pour l'éditeur de l'outil qui génère ces contenus, le droit d'auteur n'est qu'un des textes à examiner : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) y ajoute notamment les obligations de transparence.
 
 Une agence ou une entreprise qui livre à ses clients des contenus produits avec l'IA peut nous contacter pour revoir la clause de droits exclusifs de ses contrats.
 

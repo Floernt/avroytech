@@ -4,6 +4,7 @@ date: 2027-04-01T00:00:00+02:00
 author: "Avroy Tech"
 description: "Un chatbot qui reformule des articles de presse viole-t-il le droit voisin des éditeurs ? Deux affaires pendantes à la CJUE et leur portée en Belgique."
 image: "/assets/img/blog/chatbots-press-publishers-right-cjeu-cover.fr.png"
+checklist: true
 ---
 Pour l'avocat général dans l'affaire C-250/25, le droit voisin des éditeurs est en jeu lorsque le chatbot reprend de manière reconnaissable la forme d'expression des articles, et non les seuls faits. La Cour de justice devra aussi dire ce que vaut le silence de l'éditeur.
 
@@ -40,6 +41,8 @@ Le **règlement (UE) 2024/1689** sur l'intelligence artificielle impose déjà a
 Un éditeur a intérêt à exprimer dès maintenant sa réserve de fouille par des procédés lisibles par machine (fichier robots.txt, métadonnées, conditions d'utilisation), puisque le sort du silence est l'une des questions posées à la Cour, et à utiliser son droit d'information (article XI.216/2, § 3).
 
 Une entreprise qui intègre un chatbot vérifie comment le système obtient les contenus de presse, si ses réponses reprennent la forme des articles et qui supporte contractuellement le risque d'une réclamation.
+
+Un chatbot relève aussi d'obligations de transparence et, selon son public, du droit de la consommation : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) permet de repérer les textes qui le visent.
 
 Un éditeur de presse, ou une entreprise qui intègre de l'IA générative dans ses services, peut nous contacter.
 

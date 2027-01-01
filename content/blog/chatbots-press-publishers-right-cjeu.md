@@ -4,6 +4,7 @@ date: 2027-04-01T00:00:00+02:00
 author: "Avroy Tech"
 description: "Does a chatbot that rewrites press articles infringe the press publishers' right? Two cases pending before the CJEU and what they mean for Belgium today."
 image: "/assets/img/blog/chatbots-press-publishers-right-cjeu-cover.png"
+checklist: true
 ---
 For the Advocate General in Case C-250/25, the press publishers' right is engaged where the chatbot recognisably reuses the articles' form of expression, and not merely the facts. The Court of Justice will also have to say what the publisher's silence means.
 
@@ -40,6 +41,8 @@ The Pécs court asks whether displaying a new summary or synthesised text from w
 A publisher has an interest in expressing its text and data mining reservation now by machine-readable means (robots.txt file, metadata, terms of use), since the effect of silence is one of the questions put to the Court, and in using its right to information (Article XI.216/2(3)).
 
 A business integrating a chatbot checks how the system obtains press content, whether its answers reproduce the form of the articles and who bears the risk of a claim under the contract.
+
+A chatbot is also subject to transparency obligations and, depending on its audience, to consumer law: the ["Software with AI" checklist](/ai-checklist/) helps identify the texts that cover it.
 
 A press publisher, or a business that integrates generative AI into its services, can contact us.
 

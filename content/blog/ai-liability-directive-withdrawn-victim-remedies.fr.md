@@ -2,8 +2,7 @@
 title: "Sans directive sur la responsabilité en matière d'IA : quelles voies pour la victime ?"
 date: 2027-03-11T00:00:00+01:00
 author: "Avroy Tech"
-description: "La proposition de directive sur la responsabilité en matière d'IA a été retirée en 2025. Les recours d'une victime d'un dommage causé par une IA en droit belge."
-notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
+description: "La proposition de directive sur la responsabilité en matière d'IA a été retirée en 2025. Les recours de la victime d'une IA en droit belge."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.fr.png"
 checklist: true
 ---
@@ -19,7 +18,7 @@ La **directive (UE) 2024/2853** du 23 octobre 2024 range les logiciels, y compri
 
 Ce régime est réservé aux personnes physiques (article 5) et ne couvre que la mort et les lésions corporelles, y compris psychologiques médicalement reconnues, les dommages aux biens, à l'exception notamment du produit lui-même et des biens à usage exclusivement professionnel, et la destruction ou la corruption de données non professionnelles (article 6).
 
-En Belgique, le projet de loi de transposition a été adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007) ; au 18 décembre 2026, il n'était pas encore publié au Moniteur belge. Le texte voté fait produire ses règles de fond au 9 décembre 2026 et insère un article 877/1 dans le Code judiciaire pour la divulgation des preuves (voir [l'article consacré à ce régime](/fr/blog/product-liability-software-ai-belgium/)) ; la loi publiée fera foi.
+En Belgique, la loi de transposition du 18 décembre 2026 a été publiée au Moniteur belge le 24 décembre 2026 et est entrée en vigueur le même jour. Ses règles de fond produisent leurs effets depuis le 9 décembre 2026. Elle insère aussi un article 877/1 dans le Code judiciaire pour la divulgation des preuves (voir [l'article consacré à ce régime](/fr/blog/product-liability-software-ai-belgium/)).
 
 **Faute et garde de la chose corporelle**
 
@@ -41,10 +40,10 @@ Le règlement IA ne crée pas de droit à réparation ; il permet une réclamati
 
 **Documentation, contrats et conservation des traces**
 
-Documenter les tests, les mises à jour et le contrôle humain sert à la fois la conformité et la défense en justice. Les contrats répartissent les responsabilités entre fournisseur, intégrateur et utilisateur, sachant que la responsabilité du fait des produits ne peut être ni exclue ni limitée à l'égard de la victime (article 15 de la directive). La victime a intérêt à conserver dès l'incident les traces disponibles.
+Documenter les tests, les mises à jour et le contrôle humain sert à la fois la conformité et la défense en justice. Les contrats répartissent les responsabilités entre fournisseur, intégrateur et utilisateur, sachant que la responsabilité du fait des produits ne peut être ni exclue ni limitée à l'égard de la victime (article 15 de la directive, article 6.51 du Code civil). La victime a intérêt à conserver dès l'incident les traces disponibles.
 
 Du côté du fournisseur, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) recense les obligations dont le non-respect peut être invoqué contre lui.
 
 Une personne ou une entreprise qui a subi un dommage causé par un outil d'IA peut nous contacter pour choisir le fondement de son action.
 
-*Sources : JO C/2025/5423 du 6 octobre 2025 ; COM(2022) 496 ; COM(2025) 45, annexe IV ; directive (UE) 2024/2853, articles 2, 5, 6, 9, 10 et 15, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; Chambre, DOC 56 1784/004, 1784/006 et 1784/007 ; Code civil, articles 6.5, 6.6, 6.16, 8.4 et 8.6 ; Code judiciaire, article 877 ; RGPD, article 82 ; règlement (UE) 2024/1689, articles 50, 85, 86 et 113 ; règlement (UE) 2026/1744.*
+*Sources : JO C/2025/5423 du 6 octobre 2025 ; COM(2022) 496 ; COM(2025) 45, annexe IV ; directive (UE) 2024/2853, articles 2, 5, 6, 9, 10 et 15, et rectificatif, JO L 2026/90364 du 7 mai 2026 ; loi du 18 décembre 2026 modifiant les dispositions du Code civil relatives à la responsabilité du fait des produits défectueux et insérant l'article 877/1 dans le Code judiciaire, [Moniteur belge du 24 décembre 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/12/18/2026009626/moniteur) ; Chambre, DOC 56 1784/004, 1784/006 et 1784/007 ; Code civil, articles 6.5, 6.6, 6.16, 6.51, 8.4 et 8.6 ; Code judiciaire, articles 877 et 877/1 ; RGPD, article 82 ; règlement (UE) 2024/1689, articles 50, 85, 86 et 113 ; règlement (UE) 2026/1744.*

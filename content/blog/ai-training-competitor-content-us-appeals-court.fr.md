@@ -4,6 +4,7 @@ date: 2026-12-31T00:00:00+01:00
 author: "Avroy Tech"
 description: "Une cour d'appel américaine refuse le fair use pour l'entraînement d'une IA sur les résumés d'un concurrent. En Belgique : fouille de textes et opt-out."
 image: "/assets/img/blog/ai-training-competitor-content-us-appeals-court-cover.fr.png"
+checklist: true
 ---
 Une cour fédérale d'appel américaine refuse le fair use pour l'entraînement d'une IA non générative sur les contenus d'un concurrent, notamment parce que cet usage prive le titulaire d'un marché de licences en développement. En Belgique, l'exception de fouille de textes et de données (article XI.190, 20°, du Code de droit économique) ne joue plus lorsque le titulaire a exprimé une réserve lisible par machine.
 
@@ -44,6 +45,8 @@ Le **règlement (UE) 2024/1689 sur l'intelligence artificielle** pousse dans le 
 - Cartographier les sources d'entraînement : origine, conditions d'utilisation, présence d'une réserve de fouille lisible par machine.
 - Lorsque les données sont constituées par un prestataire, exiger des garanties contractuelles sur la licéité des sources et une clause de garantie en cas de réclamation de tiers.
 - Préférer, lorsque c'est possible, les sources primaires libres de droits (ici, les décisions elles-mêmes) aux contenus éditoriaux qui les accompagnent.
+
+L'origine des données d'entraînement est l'un des points à vérifier avant de commercialiser un produit en Europe. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) recense les textes européens et belges qui peuvent s'y appliquer.
 
 Une entreprise qui développe un produit fondé sur l'IA peut nous contacter pour sécuriser ses données d'entraînement.
 
