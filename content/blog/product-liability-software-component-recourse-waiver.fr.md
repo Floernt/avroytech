@@ -3,7 +3,6 @@ title: "Composant logiciel défectueux : la clause de renonciation au recours en
 date: 2027-03-18T00:00:00+01:00
 author: "Avroy Tech"
 description: "Renoncer au recours contre l'éditeur d'un logiciel défectueux : la loi donne effet à la clause si l'éditeur est une petite entreprise. Conditions et limites."
-notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/product-liability-software-component-recourse-waiver-cover.fr.png"
 checklist: true
 ---
@@ -11,7 +10,7 @@ La renonciation au recours n'a d'effet légal certain que si l'éditeur du compo
 
 La directive (UE) 2024/2853 relative à la responsabilité du fait des produits défectueux vise les produits, logiciels compris, mis sur le marché ou mis en service à partir du 9 décembre 2026. Selon son article 12, § 2, le fabricant qui intègre le composant logiciel d'une micro ou petite entreprise peut renoncer à se retourner contre elle.
 
-Le projet de loi belge de transposition reprend cette règle dans le futur article 6.48, § 2, du Code civil. Le texte a été adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007) ; au 18 décembre 2026, il n'était pas encore publié au Moniteur belge. Ses règles de fond produiront leurs effets le 9 décembre 2026. Les références qui suivent sont celles de ce texte ; la loi publiée fera foi.
+La loi belge de transposition du 18 décembre 2026, publiée au Moniteur belge du 24 décembre 2026, reprend cette règle à l'article 6.48, § 2, du Code civil. Ses règles de fond produisent leurs effets depuis le 9 décembre 2026.
 
 **Deux responsables pour un même dommage**
 
@@ -50,4 +49,4 @@ Lorsque le composant intègre de l'IA, la répartition des risques entre les par
 
 Un fabricant qui intègre un logiciel dans son produit, ou un éditeur qui fournit un composant logiciel, peut nous contacter.
 
-*Source : directive (UE) 2024/2853 du 23 octobre 2024, articles 12, 14 et 15 et considérant 54 ; recommandation 2003/361/CE de la Commission du 6 mai 2003, annexe, article 2 ; Chambre des représentants, DOC 56 1784/001 (projet de loi, 16 octobre 2026), 1784/006 (texte adopté en commission, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026), article 11 (article 6.48 du Code civil) ; Code civil, article 5.89 ; Code de droit économique, articles VI.91/3 et VI.91/5.*
+*Source : directive (UE) 2024/2853 du 23 octobre 2024, articles 12, 14 et 15 et considérant 54 ; recommandation 2003/361/CE de la Commission du 6 mai 2003, annexe, article 2 ; loi du 18 décembre 2026 modifiant les dispositions du Code civil relatives à la responsabilité du fait des produits défectueux et insérant l'article 877/1 dans le Code judiciaire, [Moniteur belge du 24 décembre 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/12/18/2026009626/moniteur), article 11 (article 6.48 du Code civil) ; Chambre des représentants, DOC 56 1784/001 (projet de loi, 16 octobre 2026), 1784/006 (texte adopté en commission, 2 décembre 2026) et 1784/007 (texte adopté en séance plénière, 15 décembre 2026) ; Code civil, article 5.89 ; Code de droit économique, articles VI.91/3 et VI.91/5.*
