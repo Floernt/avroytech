@@ -4,6 +4,7 @@ date: 2027-03-25T00:00:00+01:00
 author: "Avroy Tech"
 description: "Achat massif de livres d'occasion, numérisation pour entraîner une IA, destruction des exemplaires : ce que permettent le droit d'auteur belge et européen."
 image: "/assets/img/blog/ai-training-destructive-book-scanning-cover.fr.png"
+checklist: true
 ---
 Acheter et revendre des livres d'occasion en masse est licite. Les scanner pour entraîner un modèle n'est permis que dans les limites de l'exception de fouille, et l'exportation de livres anciens de valeur reste soumise à autorisation.
 
@@ -42,6 +43,8 @@ Un développeur d'IA qui scanne des livres en Belgique ne peut pas s'appuyer sur
 - Éditeurs : exprimer la réserve de fouille par des procédés lisibles par machine en ligne et par une mention expresse dans les ouvrages imprimés.
 - Développeurs : documenter l'origine des livres, la vérification des réserves et la suppression des copies après la fouille.
 - Libraires : repérer les ouvrages anciens de valeur avant une vente en lot destinée à l'exportation.
+
+Le développeur trouvera la fouille de textes et de données dans le socle commun de la [checklist « Logiciel avec IA »](/fr/checklist-ia/), à côté des autres textes qui peuvent viser son produit.
 
 Un éditeur qui veut exprimer sa réserve de fouille, un libraire qui prépare une vente de stock à l'export ou un développeur d'IA qui scanne des livres peut nous contacter.
 

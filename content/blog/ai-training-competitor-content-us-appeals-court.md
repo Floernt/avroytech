@@ -4,6 +4,7 @@ date: 2026-12-31T00:00:00+01:00
 author: "Avroy Tech"
 description: "A US federal appeals court rejects fair use for training an AI on a competitor's summaries. What applies in Belgium: text and data mining and the opt-out."
 image: "/assets/img/blog/ai-training-competitor-content-us-appeals-court-cover.png"
+checklist: true
 ---
 A US federal appeals court has rejected fair use for training a non-generative AI on a competitor's content, in particular because that use deprives the rightholder of a developing licensing market. In Belgium, the text and data mining exception (Article XI.190, 20°, of the Code of Economic Law) no longer applies where the rightholder has expressed a machine-readable reservation.
 
@@ -44,6 +45,8 @@ The US judgment does not bind Belgian courts. It does show how a court assesses 
 - Map training sources: origin, terms of use, presence of a machine-readable text and data mining reservation.
 - Where data is compiled by a contractor, require contractual warranties on the lawfulness of the sources and an indemnity in the event of a third-party claim.
 - Where possible, prefer rights-free primary sources (here, the judgments themselves) to the editorial content that accompanies them.
+
+The origin of the training data is one of the points to check before marketing a product in Europe. The ["Software with AI" checklist](/ai-checklist/) lists the European and Belgian texts that may apply to it.
 
 A business that develops an AI-based product can contact us to secure its training data.
 

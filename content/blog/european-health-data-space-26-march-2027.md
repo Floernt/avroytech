@@ -4,6 +4,7 @@ date: 2027-03-23T00:00:00+01:00
 author: "Avroy Tech"
 description: "The European Health Data Space Regulation applies from 26 March 2027, but its substantive obligations arrive in 2029 and 2031. The timeline explained."
 image: "/assets/img/blog/european-health-data-space-26-march-2027-cover.png"
+checklist: true
 ---
 26 March 2027 puts in place the authorities and the Commission's tools; the obligations of electronic health record (EHR) system manufacturers and patients' rights follow in 2029 and 2031 depending on the data categories, and secondary access, useful for training AI models, opens only in 2029.
 
@@ -44,6 +45,8 @@ In Belgium, as at 10 December 2026, official sources entrusted the coordination 
 - Put 2029 and 2031 in compliance roadmaps, depending on the data categories processed.
 - Follow the implementing acts due by 26 March 2027 (forms and technical requirements for secondary access).
 - Review the marketing material for EHR systems now in the light of Article 28.
+
+Step 7 of the ["Software with AI" checklist](/ai-checklist/) brings together the texts specific to health, alongside those that apply to almost all software including AI.
 
 To place health software or an AI model trained on health data within this timeline, contact us.
 

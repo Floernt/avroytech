@@ -4,6 +4,7 @@ date: 2027-02-16T00:00:00+01:00
 author: "Avroy Tech"
 description: "A Paris judge ordered a video platform to reveal who was using an actor's AI-cloned voice. What routes exist in Belgium to identify the person behind it?"
 image: "/assets/img/blog/ai-voice-clone-identify-channel-operator-cover.png"
+checklist: true
 ---
 A court can order a platform to reveal who is using a cloned voice, if the intended action is not manifestly bound to fail and the measure is proportionate. In Belgium, the application goes through the Judicial Code (Articles 584 and 877) and falls within Article 10 of the Digital Services Act (DSA).
 
@@ -38,6 +39,8 @@ Finally, since 2 August 2026, Article 50(4) of Regulation (EU) 2024/1689 (the AI
 **Evidence, notice and data to request**
 
 Preserve the evidence first: screenshots, links, dates and, ideally, a bailiff's report. Report the content through the notice mechanism of Article 16 of the DSA. If the platform refuses to remove it, that refusal can be challenged through its internal complaint-handling system (Article 20) or before a {{< lien "/blog/dsa-out-of-court-dispute-settlement-belgium" >}}certified out-of-court dispute settlement body{{< /lien >}} (Article 21), free of charge or for a nominal fee. If the author remains unknown, target the identification request at the useful data (declared identity, email address, telephone) before IP addresses, and expect that the costs of this preliminary step may stay with the applicant.
+
+The publisher of a voice synthesis tool, for its part, is subject to the rules on AI-generated content, presented in step 3 of the ["Software with AI" checklist](/ai-checklist/).
 
 A person whose voice or image circulates without permission in AI-generated content can write to us to prepare the identification request.
 

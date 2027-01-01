@@ -4,6 +4,7 @@ date: 2027-02-02T00:00:00+01:00
 author: "Avroy Tech"
 description: "L'autorité espagnole a reçu la première notification d'une violation de données exécutée par un agent d'IA. Obligations RGPD et NIS2 d'une entreprise belge."
 image: "/assets/img/blog/ai-agent-data-breach-gdpr-notification-cover.fr.png"
+checklist: true
 ---
 Une violation de données exécutée par un agent d'IA se notifie comme toute autre : à l'autorité de contrôle dans les 72 heures, sauf absence de risque (article 33 du RGPD), et, pour une entité soumise à NIS2 dont l'incident est significatif, par une alerte précoce au Centre pour la cybersécurité Belgique (CCB) dans les 24 heures.
 
@@ -39,6 +40,8 @@ L'AEPD recommande de réviser l'analyse de risques, les délais de réponse et l
 L'AEPD a publié le 18 février 2026 des orientations sur l'IA agentique du point de vue de la protection des données, qui détaillent des mesures possibles pour les responsables et les sous-traitants.
 
 Les droits des personnes touchées sont présentés dans le dossier {{< lien "/data-breach" >}}fuite de données{{< /lien >}}.
+
+Le RGPD et NIS2 ne sont pas les seuls textes à prévoir des notifications ou à viser un logiciel doté d'agents : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) présente les autres, avec l'autorité belge compétente lorsqu'elle est connue.
 
 Pour vérifier une procédure de gestion des violations de données ou encadrer l'usage d'agents d'IA, contactez-nous.
 

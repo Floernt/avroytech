@@ -4,6 +4,7 @@ date: 2026-12-24T00:00:00+01:00
 author: "Avroy Tech"
 description: "An Illinois federal judge bans AI during oral argument. What the ruling teaches the businesses that equip their teams with AI assistants for their work."
 image: "/assets/img/blog/ai-assistant-live-in-court-us-ruling-cover.png"
+checklist: true
 ---
 A US federal judge has banned the use of AI during oral argument held before her, after a lawyer read out his tool's answers in court. In Europe, the AI Act does not prohibit such use but requires deployers to train their teams, and the answer given remains that of the person speaking.
 
@@ -44,6 +45,8 @@ The ruling concerns a lawyer before a judge, and the rules that apply in Belgium
 - Check the tool's confidentiality settings and the processing agreement before loading case documents or client data into it.
 - Before a hearing or an interview, check the rules of the court or authority and, if in doubt, ask the person presiding.
 - For publishers of assistants: displaying the sources and citations behind each answer makes the verification the ruling expects of the user easier.
+
+The publisher of such an assistant also has obligations, distinct from those of the company that uses it. The ["Software with AI" checklist](/ai-checklist/) specifies, for each text, the role of each party.
 
 A business that equips its teams with AI assistants can contact us to set rules for their use.
 

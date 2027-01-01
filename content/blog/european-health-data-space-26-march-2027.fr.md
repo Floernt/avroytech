@@ -4,6 +4,7 @@ date: 2027-03-23T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le règlement sur l'espace européen des données de santé s'applique le 26 mars 2027, mais ses obligations de fond arrivent en 2029 et 2031. Le calendrier."
 image: "/assets/img/blog/european-health-data-space-26-march-2027-cover.fr.png"
+checklist: true
 ---
 Le 26 mars 2027 met en place les autorités et les outils de la Commission ; les obligations des fabricants de systèmes de dossiers médicaux électroniques (DME) et les droits des patients suivent en 2029 et 2031 selon les catégories de données, et l'accès secondaire, utile à l'entraînement de modèles d'IA, ne s'ouvre qu'en 2029.
 
@@ -44,6 +45,8 @@ En Belgique, au 10 décembre 2026, les sources officielles confiaient la coordin
 - Inscrire 2029 et 2031 dans les feuilles de route de conformité, selon les catégories de données traitées.
 - Suivre les actes d'exécution attendus pour le 26 mars 2027 (formulaires et exigences techniques de l'accès secondaire).
 - Relire dès maintenant la documentation commerciale des systèmes de DME au regard de l'article 28.
+
+L'étape 7 de la [checklist « Logiciel avec IA »](/fr/checklist-ia/) réunit les textes propres à la santé, à côté de ceux qui s'appliquent à presque tous les logiciels intégrant de l'IA.
 
 Pour situer un logiciel de santé ou un modèle d'IA entraîné sur des données de santé dans ce calendrier, contactez-nous.
 

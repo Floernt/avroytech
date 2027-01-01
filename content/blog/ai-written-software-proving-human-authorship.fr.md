@@ -4,6 +4,7 @@ date: 2027-03-16T00:00:00+01:00
 author: "Avroy Tech"
 description: "Un juge anversois rappelle qu'il faudra prouver la part humaine d'un code écrit avec l'IA. Le cadre légal, les preuves utiles et les outils de traçabilité."
 image: "/assets/img/blog/ai-written-software-proving-human-authorship-cover.fr.png"
+checklist: true
 ---
 Celui qui invoque le droit d'auteur sur un logiciel doit pouvoir montrer la part humaine du code et la manière dont il en a acquis les droits, comme l'a relevé à titre incident le président du tribunal de l'entreprise d'Anvers le 4 novembre 2026. Le versionnement et les contrats de cession en fournissent les éléments.
 
@@ -40,6 +41,8 @@ Le **règlement IA** impose, pour les systèmes d'IA à haut risque, une documen
 **Enregistrements attribués et cession de droits écrite**
 
 Adopter une politique d'usage des assistants de programmation. Conserver avec le code les historiques de conversation des projets importants. Préférer des enregistrements granulaires, attribués à leur auteur réel, aux imports massifs. Tenir à jour la liste des bibliothèques et de leurs licences. Prévoir une cession de droits écrite pour chaque prestataire et une clause sur l'usage de l'IA dans les contrats de développement.
+
+Un logiciel écrit avec l'IA n'est pas toujours un logiciel qui contient de l'IA. Si le produit en intègre, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) indique les textes applicables au-delà du droit d'auteur.
 
 Une entreprise qui développe son logiciel avec l'IA peut nous contacter pour vérifier que la chaîne de ses droits est documentée.
 

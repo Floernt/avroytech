@@ -4,6 +4,7 @@ date: 2027-03-16T00:00:00+01:00
 author: "Avroy Tech"
 description: "An Antwerp judge notes that the human share of code written with AI will have to be proved. The legal framework, useful evidence and traceability tools."
 image: "/assets/img/blog/ai-written-software-proving-human-authorship-cover.png"
+checklist: true
 ---
 A party relying on copyright in software must be able to show the human contribution to the code and how it acquired the rights, as the president of the Antwerp Enterprise Court remarked in passing on 4 November 2026. Version control and assignment agreements supply the evidence.
 
@@ -40,6 +41,8 @@ The **AI Act** requires technical documentation (Article 11) and automatic recor
 **Attributed commits and written assignments**
 
 Adopt a policy on the use of coding assistants. Keep the conversation histories of important projects alongside the code. Prefer granular commits, attributed to their real author, to bulk imports. Keep the list of libraries and their licences up to date. Provide a written assignment of rights for each contractor and a clause on the use of AI in development agreements.
+
+Software written with AI is not always software that contains AI. If the product does include AI, the ["Software with AI" checklist](/ai-checklist/) shows which texts apply beyond copyright.
 
 A business that develops its software with AI can contact us to check that its chain of title is documented.
 

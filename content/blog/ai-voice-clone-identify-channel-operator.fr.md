@@ -4,6 +4,7 @@ date: 2027-02-16T00:00:00+01:00
 author: "Avroy Tech"
 description: "Un juge parisien a ordonné à une plateforme vidéo de révéler qui exploitait la voix clonée d'un comédien. Quelles voies pour identifier l'auteur en Belgique ?"
 image: "/assets/img/blog/ai-voice-clone-identify-channel-operator-cover.fr.png"
+checklist: true
 ---
 Un juge peut ordonner à une plateforme de révéler l'identité de celui qui exploite une voix clonée, si l'action envisagée n'est pas manifestement vouée à l'échec et si la mesure est proportionnée. En Belgique, la demande passe par le Code judiciaire (articles 584 et 877) et s'inscrit dans l'article 10 du règlement sur les services numériques (DSA).
 
@@ -38,6 +39,8 @@ Enfin, depuis le 2 août 2026, l'article 50, paragraphe 4, du règlement (UE) 20
 **Constat, notification et données à demander**
 
 Conserver la preuve avant tout : captures, liens, dates, et idéalement un constat d'huissier de justice. Signaler le contenu par le mécanisme de notification de l'article 16 du DSA. Si la plateforme refuse de le retirer, ce refus peut être contesté par sa procédure interne de réclamation (article 20) ou devant un {{< lien "/blog/dsa-out-of-court-dispute-settlement-belgium" >}}organe de règlement extrajudiciaire certifié{{< /lien >}} (article 21), gratuitement ou pour une somme symbolique. Si l'auteur reste inconnu, cibler la demande d'identification sur les données utiles (identité déclarée, adresse électronique, téléphone) avant les adresses IP, et anticiper que les frais de cette étape préalable peuvent rester à charge du demandeur.
+
+L'éditeur d'un outil de synthèse vocale relève, de son côté, des règles sur les contenus générés par IA, présentées à l'étape 3 de la [checklist « Logiciel avec IA »](/fr/checklist-ia/).
 
 Une personne dont la voix ou l'image circule sans autorisation dans des contenus générés par IA peut nous écrire pour préparer la demande d'identification.
 
