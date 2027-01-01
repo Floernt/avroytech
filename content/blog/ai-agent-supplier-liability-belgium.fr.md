@@ -5,6 +5,7 @@ author: "Avroy Tech"
 seoTitle: "Agent d'IA hors budget : quel recours contre le fournisseur ?"
 description: "Agent d'IA hors budget : en droit belge, le recours contre le fournisseur dépend de ce qu'il a garanti et de la validité de ses clauses limitatives."
 image: "/assets/img/blog/ai-agent-supplier-liability-belgium-cover.fr.png"
+checklist: true
 ---
 Lorsqu'un agent d'IA dépasse le budget fixé et que l'entreprise doit payer, son recours en droit belge vise principalement le fournisseur de l'agent, sur la base de leur contrat. Il dépend de ce que ce fournisseur a garanti et de la validité des clauses qui limitent sa responsabilité. L'agent lui-même n'est pas une personne et ne peut être tenu de rien.
 
@@ -52,6 +53,8 @@ Trois points peuvent se négocier avant le déploiement. Le contrat peut qualifi
 **Mise en demeure et notification du défaut**
 
 L'article 5.83 du Code civil exige en principe une mise en demeure avant de réclamer réparation. Si le contrat est un contrat de service (article 7.4.1) conclu à partir du 1er septembre 2027, l'article 7.4.18 ajoute une notification du défaut de conformité dans un délai raisonnable, à compter du moment où le client l'a constaté ou aurait dû le constater, et au plus tôt à compter de la délivrance. Passé ce délai, le client ne peut plus s'en prévaloir, sauf si le prestataire connaissait le défaut et l'a tu. Un dépassement de plafond pourrait être un tel défaut.
+
+Avant de négocier ces clauses, client et fournisseur ont intérêt à savoir quels textes s'imposent à l'agent vendu : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) en dresse la carte.
 
 Une entreprise qui négocie la fourniture d'un agent d'IA, ou qui subit les suites d'une commande imprévue, peut [nous écrire](/fr/tech-contracts/#contact).
 

@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "Le logiciel libre fourni hors activité commerciale échappe à la responsabilité du fait des produits. Portée de l'exclusion, et qui répond en cas d'intégration."
 notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/open-source-software-product-liability-exclusion-cover.fr.png"
+checklist: true
 ---
 Lorsqu'un logiciel libre est intégré dans un produit vendu, c'est le fabricant de ce produit qui répond de ses défauts envers la victime. L'exclusion des logiciels libres ne protège que le développeur qui agit hors de toute activité commerciale.
 
@@ -39,6 +40,8 @@ Le **règlement (UE) 2024/2847** sur la cyberrésilience (*Cyber Resilience Act*
 Pour le fabricant qui intègre des composants libres, la mesure de base est l'inventaire des composants, de leurs versions et de leurs mises à jour (une nomenclature logicielle, ou *software bill of materials*), complété par des tests, une politique de correctifs et, le cas échéant, une assurance adaptée.
 
 L'éditeur qui publie lui-même du logiciel libre a intérêt à distinguer ce qu'il fournit gratuitement de ce qu'il vend, et à vérifier si sa version gratuite collecte des données personnelles au-delà de ce qu'exigent sa sécurité, sa compatibilité ou son interopérabilité : ce seul critère peut faire entrer une diffusion gratuite dans le régime.
+
+L'exclusion ne vaut que pour la responsabilité du fait des produits. Pour un logiciel libre qui intègre de l'IA, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) aide à repérer les autres textes à examiner.
 
 Une entreprise qui intègre un logiciel libre dans son produit, ou qui publie elle-même du logiciel libre, peut nous contacter.
 

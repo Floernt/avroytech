@@ -4,6 +4,7 @@ date: 2026-12-17T00:00:00+01:00
 author: "Avroy Tech"
 description: "Chatbots, contenus générés, hypertrucages : les obligations de transparence de l'article 50 du règlement IA s'appliquent, et le dernier sursis a pris fin."
 image: "/assets/img/blog/ai-act-article-50-transparency-obligations-cover.fr.png"
+checklist: true
 ---
 L'information de l'utilisateur d'un chatbot s'impose depuis le 2 août 2026 (article 50 du règlement IA). Pour le marquage des contenus générés par une IA, plus aucun sursis ne vaut depuis le 2 décembre 2026.
 
@@ -46,6 +47,8 @@ Le code de bonnes pratiques sur le marquage et l'étiquetage des contenus géné
 **Rôle, interface et relecture humaine**
 
 Déterminez votre rôle pour chaque système d'IA. Placez la mention d'IA dans l'interface, au premier échange. Documentez la solution de marquage offerte par vos fournisseurs de modèles. Si vous publiez des contenus générés, formalisez la relecture humaine et gardez-en la trace. Examinez l'intérêt d'adhérer au code de bonnes pratiques.
+
+L'article 50 s'ajoute à d'autres textes, comme le RGPD ou le Data Act, selon ce que fait le produit et à qui il est vendu. Une [checklist des textes applicables à un logiciel avec IA](/fr/checklist-ia/) aide à les repérer.
 
 Une entreprise qui intègre de l'IA conversationnelle ou générative dans ses services peut nous contacter pour vérifier sa conformité à l'article 50.
 

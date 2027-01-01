@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "Renoncer au recours contre l'éditeur d'un logiciel défectueux : la loi donne effet à la clause si l'éditeur est une petite entreprise. Conditions et limites."
 notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/product-liability-software-component-recourse-waiver-cover.fr.png"
+checklist: true
 ---
 La renonciation au recours n'a d'effet légal certain que si l'éditeur du composant logiciel était une micro ou petite entreprise lors de la mise sur le marché du composant et si elle a été convenue par contrat. Envers la victime, le fabricant du produit répond de tout.
 
@@ -44,6 +45,8 @@ Pour le fabricant, la clause signifie assumer seul le risque du logiciel envers 
 - vérifier et documenter la taille de l'éditeur, groupe compris, à la date de mise sur le marché du composant (et, par prudence, de ses versions successives), par exemple par une déclaration jointe au contrat ;
 - rédiger la clause de manière expresse, en distinguant le recours lié à l'indemnisation des victimes et les autres préjudices du fabricant ;
 - ajuster le prix, les garanties techniques, les obligations de mise à jour et l'assurance.
+
+Lorsque le composant intègre de l'IA, la répartition des risques entre les parties dépend aussi d'autres textes, recensés dans la [checklist « Logiciel avec IA »](/fr/checklist-ia/).
 
 Un fabricant qui intègre un logiciel dans son produit, ou un éditeur qui fournit un composant logiciel, peut nous contacter.
 

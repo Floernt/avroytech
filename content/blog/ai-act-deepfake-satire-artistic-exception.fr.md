@@ -4,6 +4,7 @@ date: 2027-01-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Satire, fiction, création : le règlement IA allège le signalement des hypertrucages sans le supprimer. Ce que la Commission exige pour en bénéficier, avec exemples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.fr.png"
+checklist: true
 ---
 Le signalement d'un hypertrucage reste dû même pour une œuvre satirique ou fictive, sous une forme adaptée à l'œuvre. Le régime allégé suppose que ce caractère soit manifeste pour le public visé, ce que la Commission apprécie strictement.
 
@@ -38,6 +39,8 @@ Le contrôle de l'article 50 revient en règle générale aux autorités nationa
 **Documentation de chaque hypertrucage**
 
 Une entreprise qui produit des contenus humoristiques ou créatifs avec l'IA peut documenter, pour chaque hypertrucage, la catégorie invoquée et ce qui la rend manifeste (format, canal, public). Chaque déclinaison mérite un examen distinct : un extrait recadré pour les réseaux sociaux ne bénéficie pas automatiquement de l'appréciation faite pour l'œuvre complète. Les contrats avec les agences et les créateurs peuvent préciser qui signale, et sous quelle forme.
+
+L'éditeur de l'outil qui a servi à produire l'hypertrucage a ses propres obligations : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) les présente avec les autres textes applicables à son produit.
 
 Une entreprise qui produit ou diffuse des contenus générés par IA à visée humoristique ou créative peut nous contacter.
 

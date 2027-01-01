@@ -4,6 +4,7 @@ date: 2027-06-01T00:00:00+02:00
 author: "Avroy Tech"
 description: "From 2029, the EHDS will allow algorithms to be trained on health data under a data permit. Permitted purposes, prohibited uses and practical constraints."
 image: "/assets/img/blog/ehds-secondary-use-ai-training-health-data-cover.png"
+checklist: true
 ---
 From 2029 (2031 for certain categories of data), an AI developer will be able to apply for access to health data to train an algorithm, in a secure processing environment, with the results published in anonymised form and without the uses that Article 54 of the EHDS Regulation prohibits. Before those dates, the applicable framework remains the one described in [the article on the Regulation's timetable](/blog/european-health-data-space-26-march-2027/).
 
@@ -46,6 +47,8 @@ In Belgium, as at 10 December 2026, the Health Data Agency presented itself as t
 - Link each project to a purpose in Article 53(1), and check that no planned commercial use falls under Article 54.
 - Document now why pseudonymised data, rather than anonymised data, would be needed.
 - Prepare the policy for publishing results and identify what is a trade secret.
+
+AI-based health software often also comes under the Medical Devices Regulation and the AI Act. Step 7 of the ["Software with AI" checklist](/ai-checklist/) brings them together.
 
 An AI developer planning to train a model on health data can write to us to prepare its access application.
 

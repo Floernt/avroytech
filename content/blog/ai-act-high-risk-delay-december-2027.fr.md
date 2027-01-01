@@ -4,6 +4,7 @@ date: 2027-03-04T00:00:00+01:00
 author: "Avroy Tech"
 description: "L'omnibus IA reporte le haut risque au 2 décembre 2027 (annexe III) et au 2 août 2028 (annexe I). Ce qui est reporté, ce qui ne l'est pas, ce qui se prépare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.fr.png"
+checklist: true
 ---
 Les exigences du règlement IA pour les systèmes à haut risque s'appliqueront le 2 décembre 2027 pour l'annexe III et le 2 août 2028 pour l'annexe I ; les interdictions, la maîtrise de l'IA et la transparence s'appliquent déjà. Un système déjà sur le marché n'y est soumis que s'il subit d'importantes modifications de sa conception.
 
@@ -39,6 +40,8 @@ Le déployeur devra notamment confier le contrôle humain à des personnes comp�
 **Répartition des tâches entre fournisseur et déployeur**
 
 Recenser les systèmes d'IA développés ou utilisés et rattacher chacun à une catégorie (annexe III, annexe I ou hors haut risque), avec la justification. Pour chaque système à haut risque, répartir les tâches entre fournisseur et déployeur. Le fournisseur précise en outre, par accord écrit avec les tiers qui lui fournissent des composants, outils ou modèles intégrés au système, les informations, l'accès technique et l'assistance nécessaires (article 25, paragraphe 4). Noter la date de première mise sur le marché et toute modification de conception envisagée.
+
+Le haut risque correspond à l'étape 2 de la [checklist « Logiciel avec IA »](/fr/checklist-ia/), qui signale aussi les textes dont l'application n'a pas été reportée.
 
 Un fournisseur ou un déployeur dont le système d'IA relève peut-être de l'annexe III peut nous contacter pour le classer avant le 2 décembre 2027.
 

@@ -4,6 +4,7 @@ date: 2027-01-05T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le règlement IA s'applique, mais au 10 décembre 2026 la Belgique n'avait désigné aucune autorité de surveillance. Ce qui vaut déjà, ce qui manque, les recours ouverts."
 image: "/assets/img/blog/ai-act-belgium-no-supervisory-authority-cover.fr.png"
+checklist: true
 ---
 Au 10 décembre 2026, la Belgique n'avait notifié aucune autorité de surveillance du marché pour le règlement IA, alors que celui-ci attendait leurs coordonnées pour le 2 août 2025. Les obligations s'appliquent pourtant, et les voies du RGPD et du juge restent ouvertes.
 
@@ -38,6 +39,8 @@ Reste le juge. Le non-respect d'une disposition du règlement IA peut être invo
 **Un dossier de conformité par système d'IA**
 
 Tenir un inventaire des systèmes d'IA utilisés ou mis sur le marché, avec pour chacun la qualification retenue (pratique interdite, haut risque, obligation de transparence, aucune obligation particulière) et sa justification. Vérifier dès maintenant la conformité aux articles 5 et 50, qui s'appliquent déjà. Documenter les mesures prises : ce dossier servira devant l'autorité désignée comme devant un juge.
+
+Pour constituer ce dossier, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) indique, texte par texte, le rôle de l'entreprise, ce qui est exigé et l'autorité belge compétente lorsqu'elle est connue.
 
 Pour faire le point sur les obligations attachées à vos systèmes d'IA, contactez-nous.
 

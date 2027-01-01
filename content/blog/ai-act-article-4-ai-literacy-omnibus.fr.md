@@ -4,6 +4,7 @@ date: 2027-02-04T00:00:00+01:00
 author: "Avroy Tech"
 description: "Depuis le 27 juillet 2026, l'article 4 du règlement IA n'exige plus un niveau suffisant de maîtrise de l'IA, mais des mesures pour la favoriser. Ce qui change."
 image: "/assets/img/blog/ai-act-article-4-ai-literacy-omnibus-cover.fr.png"
+checklist: true
 ---
 Depuis le 27 juillet 2026, l'article 4 du règlement IA oblige à prendre des mesures pour favoriser la maîtrise de l'IA, sans garantir un niveau individuel. Pour les systèmes à haut risque de l'annexe III, les exigences de compétence liées au contrôle humain s'appliqueront à partir du 2 décembre 2027.
 
@@ -40,6 +41,8 @@ Côté sanctions, l'article 99, paragraphe 4, qui fixe le plafond de 15 millions
 **Inventaire des outils et formation proportionnée**
 
 Recenser les outils d'IA utilisés et les personnes qui s'en servent. Prévoir, pour chaque usage, des mesures proportionnées : information de base, note d'usage, formation plus poussée pour les usages sensibles. Garder une trace datée de ces mesures. Pour les systèmes à haut risque, préparer dès maintenant la formation des personnes chargées du contrôle humain, qui relève d'obligations distinctes et plus exigeantes.
+
+La maîtrise de l'IA fait partie du socle commun à presque toutes les entreprises qui éditent un logiciel avec IA. La [checklist consacrée à ces logiciels](/fr/checklist-ia/) présente ce socle et les textes qui s'y ajoutent.
 
 Pour organiser la formation de vos équipes à l'usage de l'IA, contactez-nous.
 

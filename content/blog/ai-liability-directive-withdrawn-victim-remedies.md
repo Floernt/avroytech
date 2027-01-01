@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "The proposed AI liability directive was withdrawn in 2025. The remedies available under Belgian law to a person harmed by an AI system, and their limits."
 notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.png"
+checklist: true
 ---
 Directive (EU) 2024/2853 on defective products applies to products placed on the market from 9 December 2026, but only to natural persons and for certain types of damage. Outside that regime, the victim brings a fault-based claim (Article 6.5 of the Civil Code), or relies on the contract or the GDPR.
 
@@ -41,6 +42,8 @@ The AI Act does not create a right to compensation; it allows a complaint to the
 **Documentation, contracts and preserved evidence**
 
 Documenting testing, updates and human oversight serves both compliance and the defence of claims. Contracts allocate responsibilities between provider, integrator and user, bearing in mind that product liability cannot be excluded or limited in relation to the injured person (Article 15 of the directive). A victim should keep the available traces from the moment of the incident.
+
+On the supplier's side, the ["Software with AI" checklist](/ai-checklist/) lists the obligations whose breach may be relied on against it.
 
 A person or business that has suffered damage caused by an AI tool can contact us to choose the basis for its action.
 

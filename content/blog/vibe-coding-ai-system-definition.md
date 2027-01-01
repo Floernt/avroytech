@@ -4,6 +4,7 @@ date: 2027-03-09T00:00:00+01:00
 author: "Avroy Tech"
 description: "For the Dutch authority, software written with an AI assistant may be an AI system. What the AI Act and the Commission's guidelines say about that view."
 image: "/assets/img/blog/vibe-coding-ai-system-definition-cover.png"
+checklist: true
 ---
 According to the Dutch data protection authority (AP), software written with a coding assistant can be an AI system; as at 10 December 2026, neither a court nor the Commission had settled the question. The risk is clearer where the software calls a model while running or where the developer lets the model choose the rules.
 
@@ -38,6 +39,8 @@ As at 10 December 2026, neither a court nor the Commission had settled the quest
 **Examining the software and review records**
 
 The analysis looks at the software itself: does it infer anything while running, was its logic learned from data, were its rules defined and approved by a person? Keeping the specifications, the requests sent to the assistant and a record of human review documents that last point.
+
+If the software is indeed an AI system, or if it processes personal data, the ["Software with AI" checklist](/ai-checklist/) shows which texts to examine next.
 
 A team that develops its tools with a coding assistant can contact us to determine whether any of them is an AI system.
 

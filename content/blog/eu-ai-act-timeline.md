@@ -5,6 +5,7 @@ author: ""
 description: "When each part of the EU AI Act (Regulation (EU) 2024/1689) applies, from entry into force in 2024 to high-risk AI in 2027 and 2028, incl. the 2026 AI omnibus."
 image: "/assets/img/blog/eu-ai-act-timeline-cover.png"
 legacy: true
+checklist: true
 ---
 *Text updated on 14 December 2026. The slide deck further down dates from February 2024 and does not reflect the amendments made since.*
 
@@ -37,6 +38,8 @@ As adopted in 2024, Article 113 provided for the high-risk rules to apply on 2 A
 A single business may fall under several rows at once. Example (fictitious and simplified): a Belgian company offers a chatbot to its customers and uses an AI tool to sort applications to its job offers. Since 2 February 2025, it must take AI literacy measures for its staff. Since 2 August 2026, the chatbot must tell users that they are interacting with an AI (Article 50(1)). The sorting tool falls under Annex III: the obligations of a deployer of a high-risk system will apply from 2 December 2027.
 
 The high-risk postponement only covers Chapter III. A high-risk system may therefore already be caught by the prohibitions or the transparency rules.
+
+The AI Act is not the only timetable a software publisher has to follow: the ["Software with AI" checklist](/ai-checklist/) brings together its deadlines and those of other European and Belgian texts.
 
 A business that wants to place its AI systems on this timeline can contact us.
 

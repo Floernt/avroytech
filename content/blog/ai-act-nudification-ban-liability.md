@@ -4,6 +4,7 @@ date: 2027-02-11T00:00:00+01:00
 author: "Avroy Tech"
 description: "Since 2 December 2026, the AI Act has banned AI systems that undress an identifiable person without their consent. Provider, user, platform: who is liable?"
 image: "/assets/img/blog/ai-act-nudification-ban-liability-cover.png"
+checklist: true
 ---
 Since 2 December 2026, Article 5 of the AI Act prohibits AI systems that generate intimate images without consent or child sexual abuse material, with fines of up to EUR 35 million or 7% of worldwide annual turnover. The provider is liable if it designed the system for that purpose or failed to put adequate safeguards in place; a business user is liable if it uses it for that purpose.
 
@@ -40,6 +41,8 @@ Infringing Article 5 exposes the infringer to a fine of up to EUR 35 million or 
 **Safeguards, abuse register and proof of consent**
 
 For a provider of generative tools: document the safeguards, test known workarounds and keep a record of reported abuse and fixes. For an application intended to produce such content with consent, provide a reliable way to obtain and prove that consent (recital 12). For a platform: check that the DSA notice mechanism handles this content as a priority.
+
+Prohibited practices are the first point to rule out for any software with AI. The [checklist on such software](/ai-checklist/) then shows the other texts to examine.
 
 If you develop or integrate a generative AI tool, contact us to check your safeguards.
 

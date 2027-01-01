@@ -4,6 +4,7 @@ date: 2027-01-28T00:00:00+01:00
 author: "Avroy Tech"
 description: "Satire, fiction, creative works: the AI Act eases deep fake disclosure without removing it. What the Commission requires to benefit, with worked examples."
 image: "/assets/img/blog/ai-act-deepfake-satire-artistic-exception-cover.png"
+checklist: true
 ---
 Disclosure of a deep fake remains due even for a satirical or fictional work, in a form adapted to the work. The lighter regime requires that nature to be manifest to the intended audience, which the Commission reads strictly.
 
@@ -38,6 +39,8 @@ Supervision of Article 50 lies, as a rule, with national market surveillance aut
 **Documentation for each deep fake**
 
 A business that produces humorous or creative content with AI can document, for each deep fake, the category relied on and what makes it evident (format, channel, audience). Each version deserves separate review: a clip cut for social media does not automatically benefit from the assessment made for the full work. Contracts with agencies and creators can specify who discloses, and in what form.
+
+The publisher of the tool used to produce the deep fake has obligations of its own: the ["Software with AI" checklist](/ai-checklist/) presents them together with the other texts that apply to its product.
 
 A business that produces or distributes AI-generated content with a humorous or creative purpose can contact us.
 

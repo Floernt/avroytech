@@ -5,6 +5,7 @@ author: "Avroy Tech"
 seoTitle: "AI use policy for companies: what Belgian law requires"
 description: "AI use policy for companies in Belgium: AI literacy (Article 4 AI Act), informing the works council (CLA No 39), monitoring employee use (CLA No 81)."
 image: "/assets/img/blog/ai-use-policy-company-belgium-cover.png"
+checklist: true
 ---
 The AI literacy obligation in Article 4 of the AI Act already applies to every deployer. In a company with at least 50 workers, a roll-out affecting 50% and at least 10 workers of a category requires the works council to be informed three months in advance.
 
@@ -47,6 +48,8 @@ A policy that provides for disciplinary sanctions must also be aligned with the 
 - Draft the policy with workable rules (tools, data, checking) and pair it with training.
 - Work out the CLA No 39 thresholds before any significant roll-out, and allow for the three-month period.
 - If use is monitored, follow the CLA No 81 information procedure as a precaution (works council, then workers), and align sanctions with the work rules.
+
+If the company also develops its own tools or offers them to its customers, the policy covers only part of its obligations. The ["Software with AI" checklist](/ai-checklist/) lists the texts to examine for the product itself.
 
 A company preparing its AI use policy or rolling out an AI tool to its staff can [contact us](/ai-act-compliance/#contact).
 

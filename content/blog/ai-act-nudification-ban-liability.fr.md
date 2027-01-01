@@ -4,6 +4,7 @@ date: 2027-02-11T00:00:00+01:00
 author: "Avroy Tech"
 description: "Depuis le 2 décembre 2026, le règlement IA interdit les systèmes qui dénudent une personne sans son accord. Fournisseur, utilisateur, plateforme : qui répond ?"
 image: "/assets/img/blog/ai-act-nudification-ban-liability-cover.fr.png"
+checklist: true
 ---
 Depuis le 2 décembre 2026, l'article 5 du règlement IA interdit les systèmes d'IA qui génèrent des images intimes sans consentement ou du matériel pédopornographique, sous peine d'une amende pouvant aller jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial. Le fournisseur répond s'il a conçu le système à cette fin ou omis des garde-fous adéquats ; l'utilisateur professionnel, s'il s'en sert dans ce but.
 
@@ -40,6 +41,8 @@ La violation de l'article 5 expose à une amende pouvant aller jusqu'à 35 milli
 **Garde-fous, registre des abus et preuve du consentement**
 
 Pour un fournisseur d'outils génératifs : documenter les garde-fous, tester les contournements connus et tenir un registre des abus signalés et des corrections. Pour une application destinée à produire de tels contenus avec consentement, prévoir un moyen fiable de le recueillir et de le prouver (considérant 12). Pour une plateforme : vérifier que le mécanisme de notification du DSA traite ces contenus en priorité.
+
+Les pratiques interdites sont le premier point à écarter pour tout logiciel avec IA. La [checklist consacrée à ces logiciels](/fr/checklist-ia/) indique ensuite les autres textes à examiner.
 
 Si vous développez ou intégrez un outil d'IA générative, contactez-nous pour vérifier vos garde-fous.
 

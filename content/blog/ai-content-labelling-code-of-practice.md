@@ -4,6 +4,7 @@ date: 2027-01-21T00:00:00+01:00
 author: "Avroy Tech"
 description: "The code of practice on transparency of AI-generated content has been deemed adequate since July 2026. What signing brings, and what it commits you to."
 image: "/assets/img/blog/ai-content-labelling-code-of-practice-cover.png"
+checklist: true
 ---
 The code of practice on labelling AI-generated content is voluntary, but signatories are supervised on compliance with it and accept every measure in the section they sign, some of which are more specific than Article 50 of the AI Act. A non-signatory must demonstrate compliance by other means.
 
@@ -42,6 +43,8 @@ The deployer also puts in place a documented internal procedure and raises aware
 **Signing, withdrawal and written comparison**
 
 Before signing, check your role (provider, deployer or both) and compare your current practice with each commitment in the relevant section. The signature is given by an executive with authority to bind the business and can be withdrawn, but withdrawal means losing the benefit of the code. If you do not sign, document a comparison between your measures and those of the code. In Belgium, the market surveillance authority had not yet been designated in December 2026 (see [the article on this question](/blog/ai-act-belgium-no-supervisory-authority/)), which does not affect the obligations under Article 50.
+
+The code deals only with marking and labelling. The other obligations of a generative tool are set out in the ["Software with AI" checklist](/ai-checklist/), at steps 3 and 4.
 
 To decide whether to sign the code, contact us.
 

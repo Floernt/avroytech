@@ -4,6 +4,7 @@ date: 2027-02-10T00:00:00+01:00
 author: "Avroy Tech"
 description: "An AI agent places an order over budget: is the company bound? Representation, apparent authority, mistake: the readings under Belgian law and the 2027 Book 7."
 image: "/assets/img/blog/ai-agent-acts-binding-company-belgian-law-cover.png"
+checklist: true
 ---
 No Belgian text says whether a company is bound by the acts of its AI agent. Three readings rest on the general rules of the Civil Code (the agent as a tool, representation by analogy, apparent authority), and they do not always lead to the same result.
 
@@ -38,6 +39,8 @@ Under Book XII of the Code of Economic Law, the provider of an information socie
 **Written scope and response to unexpected orders**
 
 Set the agent's scope in writing (amounts, suppliers, types of contract) and translate it into technical limits; require human validation above a threshold; keep logs of its actions. Provide for the handling of orders placed by an agent in framework agreements. React in writing and without delay to an unexpected order, before any payment or performance amounting to ratification. These points belong to the [governance of AI agents in companies](/blog/ai-agents-governance-company/), of which [identity and authorisation management](/blog/ai-agent-identity-authorisation-nist/) is one part.
+
+Contract law is not the whole story for the agent's publisher: the ["Software with AI" checklist](/ai-checklist/) lists the European and Belgian texts that may cover its product.
 
 A company that entrusts purchasing or contractual commitments to an AI agent can [contact us](/ai-act-compliance/#contact).
 

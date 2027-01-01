@@ -4,6 +4,7 @@ date: 2027-02-04T00:00:00+01:00
 author: "Avroy Tech"
 description: "Since 27 July 2026, Article 4 of the AI Act no longer requires a sufficient level of AI literacy, only measures to support it. What changes and what remains."
 image: "/assets/img/blog/ai-act-article-4-ai-literacy-omnibus-cover.png"
+checklist: true
 ---
 Since 27 July 2026, Article 4 of the AI Act requires measures to promote AI literacy, without guaranteeing an individual level. For Annex III high-risk systems, the competence requirements tied to human oversight will apply from 2 December 2027.
 
@@ -40,6 +41,8 @@ As for penalties, Article 99(4), which sets the ceiling of EUR 15 million or 3% 
 **Tool inventory and proportionate training**
 
 List the AI tools in use and the people who use them. For each use, plan proportionate measures: basic information, a usage note, more in-depth training for sensitive uses. Keep a dated record of these measures. For high-risk systems, start preparing now the training of the persons in charge of human oversight, which falls under separate and more demanding obligations.
+
+AI literacy is part of the core common to almost all companies that publish software with AI. The [checklist on such software](/ai-checklist/) presents this core and the texts that come on top of it.
 
 To organise your teams' training in the use of AI, contact us.
 

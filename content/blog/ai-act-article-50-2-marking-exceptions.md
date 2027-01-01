@@ -4,6 +4,7 @@ date: 2026-12-29T00:00:00+01:00
 author: "Avroy Tech"
 description: "Source code, B2B uses, ephemeral content: the Commission's guidelines widen the cases in which AI-generated content does not need to be machine-readably marked."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.png"
+checklist: true
 ---
 Article 50(2) of the AI Act has applied to all generative AI systems since 2 December 2026 at the latest. The exclusions and exemptions in the Commission's guidelines (source code, very short outputs, industrial and B2B uses, ephemeral content) rest on conditions that must be provable, and on an interpretation the Court of Justice has not yet confirmed.
 
@@ -43,6 +44,8 @@ The point 87 exemptions rest on factual conditions (number of users, segregation
 - For each exemption relied on, record in writing the reasoning and the technical measures that support it (access rights, segregation, no export).
 - Review that classification when a feature changes how outputs are used, for example a share or export button.
 - Include in contracts with B2B customers an undertaking not to disseminate unmarked outputs externally.
+
+An output exempt from marking does not exempt the product from the other texts: the ["Software with AI" checklist](/ai-checklist/) goes through those that may cover it, step by step.
 
 A provider of a generative AI system that wonders whether its outputs must be marked can contact us.
 

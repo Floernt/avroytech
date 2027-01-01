@@ -42,6 +42,9 @@
       <div class="post-body">
 {{ $contenu | safeHTML }}
       </div>
+      {{- if .Params.checklist }}
+      {{ partial "checklist-encart.html" (dict "lang" .Lang) }}
+      {{- end }}
       {{- partial "regtracker/depuis-blog.html" . }}
       <p class="back"><a href="{{ "blog/" | relLangURL }}">{{ i18n "backToBlog" }}</a></p>
     </div>
@@ -52,6 +55,9 @@
         {{ template "sommaire-liste" $sections }}
       </nav>
       {{- end }}
+      {{- if .Params.checklist }}{{ with index site.Data.checklist .Lang }}
+      <p class="rail-checklist"><a href="{{ .page }}">{{ .rail }}</a></p>
+      {{- end }}{{ end }}
       <div class="rail-contact">
         <p class="rail-question">{{ i18n "ctaQuestion" }}</p>
         <p>{{ i18n "ctaText" }}</p>

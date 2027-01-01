@@ -4,6 +4,7 @@ date: 2027-02-18T00:00:00+01:00
 author: "Avroy Tech"
 description: "Depuis le 2 août 2026, la Commission peut infliger des amendes aux fournisseurs de modèles d'IA à usage général. Procédure, montants, entreprises en aval."
 image: "/assets/img/blog/ai-act-gpai-commission-fines-article-101-cover.fr.png"
+checklist: true
 ---
 Depuis le 2 août 2026, la Commission peut infliger aux fournisseurs de modèles d'IA à usage général une amende allant jusqu'à 3 % du chiffre d'affaires mondial ou 15 millions d'euros. L'entreprise qui intègre un modèle sans en devenir fournisseur n'est pas visée, mais elle peut saisir le Bureau de l'IA si les informations dues par le fournisseur lui manquent.
 
@@ -45,6 +46,8 @@ L'entreprise qui modifie un modèle peut en devenir le fournisseur. Selon les li
 **Documentation du modèle et clauses d'accès**
 
 Pour un fournisseur de modèle : tenir à jour la documentation des articles 53 et 55, préparer une procédure interne de réponse aux demandes d'informations et documenter les engagements pris dans le code de bonne pratique. Pour une entreprise qui intègre un modèle : prévoir dans le contrat l'accès à la documentation du fournisseur, garder la trace des demandes restées sans réponse et évaluer si une adaptation du modèle peut faire d'elle un fournisseur.
+
+Une entreprise qui appelle un modèle tiers par API n'en est pas, en principe, le fournisseur, mais son logiciel relève d'autres textes. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) distingue les deux situations.
 
 Une entreprise qui intègre un modèle d'IA à usage général dans son produit peut nous contacter pour vérifier si elle en est devenue fournisseur.
 

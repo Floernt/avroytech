@@ -1,0 +1,32 @@
+# Checklist « Logiciel avec IA » : page, textes de l'encart (articles, accueil, page sur le règlement IA) et du formulaire.
+# `case` est un texte de consentement : voir TEXTES.md du relais avant d'y toucher.
+fr:
+  page: /fr/checklist-ia/
+  vignette: /assets/img/checklist-ia-vignette.png
+  titre: "Votre logiciel intègre de l'IA ?"
+  texte: "Dix questions pour repérer les textes européens et belges qui s'y appliquent, avec votre rôle, ce qui est exigé et les échéances."
+  bouton: "Recevoir la checklist"
+  rail: "Checklist : quels textes pour un logiciel avec IA ?"
+  email: "Votre adresse e-mail"
+  piege: "Ne pas remplir ce champ"
+  case: "J'accepte de recevoir aussi la lettre mensuelle d'Avroy Tech par courriel : nouveautés législatives européennes et articles."
+  note: "Votre adresse sert à vous envoyer la checklist. Si vous cochez la case, elle sert aussi à vous envoyer cette lettre, une fois par mois. Vous pourrez vous désinscrire depuis chaque envoi."
+  prive: "Politique de confidentialité"
+  envoye: "C'est envoyé. Regardez votre boîte de réception, et vos indésirables."
+  echec: "L'envoi n'a pas fonctionné. Réessayez dans un moment."
+  altcha: {label: "Je ne suis pas un robot", verify: "Vérifier", verifying: "Vérification en cours…", verified: "Vérifié", error: "La vérification a échoué. Réessayez dans un moment.", expired: "La vérification a expiré. Réessayez.", waitAlert: "Vérification en cours, veuillez patienter."}
+en:
+  page: /ai-checklist/
+  vignette: /assets/img/checklist-ai-vignette-en.png
+  titre: "Does your software include AI?"
+  texte: "Ten questions to identify the European and Belgian texts that apply to it, with your role, what is required and the deadlines."
+  bouton: "Get the checklist"
+  rail: "Checklist: which texts apply to software with AI?"
+  email: "Your email address"
+  piege: "Do not fill in this field"
+  case: "I agree to receive the Avroy Tech monthly newsletter by email."
+  note: "Your address is used to send you the checklist. If you tick the box, it is also used to send you the newsletter once a month: European legislative updates and articles. You can unsubscribe from each message."
+  prive: "Privacy policy"
+  envoye: "Sent. Check your inbox, and your spam folder."
+  echec: "Sending failed. Please try again in a moment."
+  altcha: {label: "I am not a robot", verify: "Verify", verifying: "Verifying…", verified: "Verified", error: "Verification failed. Please try again in a moment.", expired: "Verification has expired. Please try again.", waitAlert: "Verification in progress, please wait."}

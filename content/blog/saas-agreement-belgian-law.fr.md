@@ -6,6 +6,7 @@ seoTitle: "Contrat SaaS en droit belge : les clauses importantes"
 description: "Contrat SaaS en droit belge : obligation de moyens ou de résultat, limitation de responsabilité, données du client et sortie sans frais avec le Data Act."
 image: "/assets/img/blog/saas-agreement-belgian-law-cover.fr.png"
 draft: false
+checklist: true
 ---
 À partir du 12 janvier 2027, aucun frais de changement ne peut être facturé au client d'un service SaaS qui change de fournisseur, et le préavis exigé pour lancer le changement ne peut dépasser deux mois.
 
@@ -52,6 +53,8 @@ Le Data Act prévoit un régime allégé pour les services dont l'essentiel des 
 - Relire les clauses de modification unilatérale : motifs, préavis, droit de résilier.
 - Fixer l'usage que le fournisseur peut faire des données et annexer un contrat de sous-traitance conforme à l'article 28 du RGPD.
 - Mettre les clauses de sortie en conformité avec le Data Act avant le 12 janvier 2027 : préavis, assistance au changement, formats d'export, suppression des frais de changement.
+
+Lorsque le service intègre une fonction d'IA, le contrat doit aussi tenir compte du règlement IA et des textes propres au secteur du client. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) indique lesquels examiner.
 
 Un éditeur qui revoit ses conditions générales SaaS, ou un client qui négocie un contrat avec son fournisseur, peut [nous écrire](/fr/tech-contracts/#contact).
 

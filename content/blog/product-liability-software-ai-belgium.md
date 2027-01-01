@@ -6,6 +6,7 @@ author: "Avroy Tech"
 description: "Software and AI systems placed on the market since 9 December 2026: what Belgium's future strict product liability law provides, now passed but not yet published."
 notice: "**Passed, but not yet in force (position at 17 December 2026).** This article comments on the future Belgian law transposing Directive (EU) 2024/2853, which does not apply yet. The Chamber of Representatives passed the bill on 15 December 2026 (DOC 56 1784/007), in the version discussed here. It still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). The Prime Minister and the government resigned on 12 December 2026, and the government is now acting in a caretaker capacity: the situation may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/product-liability-software-ai-belgium-cover.png"
+checklist: true
 ---
 Software and AI systems placed on the market from 9 December 2026 will fall under strict product liability. The Belgian law providing for this was passed by the Chamber of Representatives on 15 December 2026 but has not yet been published. Once in force, its substantive rules will take effect from 9 December.
 
@@ -40,6 +41,8 @@ The original bill linked the new regime to the law's entry into force. The amend
 **Component contracts and technical documentation**
 
 Identify the products and software placed on the market or put into service since 9 December 2026, which will be covered by the new regime once the law is published. Review your contracts with software component suppliers (warranties, recourse, insurance), since exclusion clauses towards injured persons will be void. A marketplace will have to be able to identify a liable operator within one month. Finally, keep technical documentation that a court could order you to disclose.
+
+Product liability is only one of the texts common to almost all software that includes AI: [a ten-question checklist](/ai-checklist/) helps identify the others.
 
 A business that develops, integrates or distributes digital products can contact us to assess its exposure under the new regime.
 

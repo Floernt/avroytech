@@ -5,6 +5,7 @@ author: "Avroy Tech"
 seoTitle: "AI agent over budget: what recourse against its supplier?"
 description: "AI agent over budget: under Belgian law, recourse against the supplier depends on what it guaranteed and on whether its limitation clauses are valid."
 image: "/assets/img/blog/ai-agent-supplier-liability-belgium-cover.png"
+checklist: true
 ---
 When an AI agent exceeds the budget it was given and the company has to pay, its recourse under Belgian law lies mainly against the agent's supplier, on the basis of their contract. It depends on what that supplier guaranteed and on whether the clauses limiting its liability are valid. The agent itself is not a person and cannot be held to anything.
 
@@ -52,6 +53,8 @@ Three points can be negotiated before deployment. The contract can classify comp
 **Formal notice and notification of the defect**
 
 Article 5.83 of the Civil Code in principle requires formal notice before damages are claimed. If the contract is a service contract (Article 7.4.1) concluded from 1 September 2027, Article 7.4.18 adds notification of the lack of conformity within a reasonable time, running from when the customer discovered it or should have discovered it, and at the earliest from delivery. After that time, the customer can no longer rely on it, unless the provider knew of the defect and kept silent. Exceeding a limit could be such a defect.
+
+Before negotiating these clauses, customer and supplier would do well to know which texts govern the agent being sold: the ["Software with AI" checklist](/ai-checklist/) maps them.
 
 A business that is negotiating the supply of an AI agent, or dealing with the aftermath of an unexpected order, can [write to us](/tech-contracts/#contact).
 

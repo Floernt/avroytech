@@ -5,6 +5,7 @@ date: 2027-01-27T00:00:00+01:00
 author: "Avroy Tech"
 description: "In October 2026 NIST published ten proposed design tenets for AI agent identity. What they say, what they are not, and how they relate to the AI Act."
 image: "/assets/img/blog/ai-agent-identity-authorisation-nist-cover.png"
+checklist: true
 ---
 The ten principles published by NIST for the identity of AI agents are an initial proposal, not a standard. Their central idea, a distinct identity and powers that only decrease along the delegation chain, can already be applied to an agent deployed in Belgium.
 
@@ -33,6 +34,8 @@ These principles do not map article by article onto the AI Act, and several of i
 **Own accounts, limited access, protected logs**
 
 For each agent deployed, check whether it acts under its own account or under a person's; list what it may do and withdraw the rest; limit the duration of its access and know how to revoke it; set the actions that require human validation, with the context needed to judge them; keep logs the agent cannot alter. The general governance framework is set out in the [article on governing AI agents in a company](/blog/ai-agents-governance-company/).
+
+These principles are technical. The European and Belgian texts that may cover the software in which the agent runs are listed in the ["Software with AI" checklist](/ai-checklist/).
 
 A company that deploys AI agents and wants to frame their access can [contact us](/ai-act-compliance/#contact).
 

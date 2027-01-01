@@ -5,6 +5,7 @@ date: 2027-01-13T00:00:00+01:00
 author: "Avroy Tech"
 description: "Registre, périmètre, validation humaine, traces, arrêt : encadrer des agents d'IA selon le règlement IA, le RGPD et les référentiels de l'IMDA, du NIST et de l'OWASP."
 image: "/assets/img/blog/ai-agents-governance-company-cover.fr.png"
+checklist: true
 ---
 Le règlement IA n'impose un contrôle humain et une journalisation qu'aux systèmes à haut risque, à partir du 2 décembre 2027 pour ceux de l'annexe III ; un agent d'IA qui n'est pas classé à haut risque n'est pas concerné. Une entreprise peut déjà encadrer ses agents avec un registre, un périmètre écrit, une validation humaine mesurée et des traces, sur la base de référentiels publics.
 
@@ -71,6 +72,8 @@ Ce que l'on garde : des traces des actions de l'agent, des outils appelés et de
 Les personnes : une formation des utilisateurs à l'étendue des actions de l'agent, à ses modes de défaillance courants et à ses limites, intégrée à la {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}démarche de maîtrise de l'IA{{< /lien >}} ou à [la charte d'usage de l'IA](/fr/blog/ai-use-policy-company-belgium/), et un plan de continuité qui permet de fonctionner sans l'agent. Lorsque l'agent est utilisé dans un contexte de travail, les règles du droit social belge sur l'information du conseil d'entreprise et sur le contrôle s'appliquent aussi.
 
 Les recours de la victime d'un dommage causé par une IA, après le retrait de la directive sur la responsabilité en matière d'IA, font l'objet d'un article distinct : {{< lien "/blog/ai-liability-directive-withdrawn-victim-remedies" >}}la directive retirée et les recours existants{{< /lien >}}.
+
+Pour l'entreprise qui vend un agent ou l'intègre dans son propre logiciel, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) complète ce cadre : elle indique les textes applicables au produit, au-delà de sa gouvernance interne.
 
 Une entreprise qui déploie ou projette de déployer des agents d'IA et souhaite en encadrer l'usage peut [nous contacter](/fr/ai-act-compliance/#contact).
 

@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "Open-source software supplied outside a commercial activity escapes product liability. What the exclusion covers, and who is liable once it is integrated."
 notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/open-source-software-product-liability-exclusion-cover.png"
+checklist: true
 ---
 Where open-source software is integrated into a product that is sold, the manufacturer of that product is liable to the injured person for its defects. The exclusion for open-source software only protects the developer acting outside any commercial activity.
 
@@ -39,6 +40,8 @@ The Belgian bill follows this logic: the manufacturer's liability covers damage 
 For a manufacturer that integrates open-source components, the basic step is an inventory of the components, their versions and their updates (a software bill of materials), supplemented by testing, a patching policy and, where appropriate, suitable insurance.
 
 A publisher that itself releases open-source software should distinguish what it supplies free of charge from what it sells, and check whether its free edition collects personal data beyond what its security, compatibility or interoperability requires: that criterion alone can bring a free release within the regime.
+
+The exclusion applies only to product liability. For open-source software that includes AI, the ["Software with AI" checklist](/ai-checklist/) helps identify the other texts to examine.
 
 A business that integrates open-source software into its product, or publishes open-source software itself, can contact us.
 

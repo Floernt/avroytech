@@ -4,6 +4,7 @@ date: 2027-03-04T00:00:00+01:00
 author: "Avroy Tech"
 description: "The AI omnibus pushes high-risk rules back to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). What is postponed, what is not, and what to prepare."
 image: "/assets/img/blog/ai-act-high-risk-delay-december-2027-cover.png"
+checklist: true
 ---
 The AI Act's requirements for high-risk systems will apply on 2 December 2027 for Annex III and 2 August 2028 for Annex I; the prohibitions, AI literacy and transparency rules already apply. A system already on the market is subject to them only if it undergoes significant changes in its design.
 
@@ -39,6 +40,8 @@ The deployer will in particular have to assign human oversight to people with th
 **Dividing tasks between provider and deployer**
 
 Map the AI systems developed or used and assign each to a category (Annex III, Annex I or not high-risk), with the reasoning. For each high-risk system, allocate tasks between provider and deployer. The provider must also specify, in a written agreement with third parties supplying components, tools or models integrated into the system, the information, technical access and assistance needed (Article 25(4)). Record the date of first placing on the market and any planned design change.
+
+High risk is step 2 of the ["Software with AI" checklist](/ai-checklist/), which also flags the texts whose application has not been postponed.
 
 A provider or deployer whose AI system may fall under Annex III can contact us to classify it before 2 December 2027.
 

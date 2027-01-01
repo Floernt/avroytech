@@ -5,6 +5,7 @@ date: 2027-01-20T00:00:00+01:00
 author: "Avroy Tech"
 description: "Singapore's IMDA framework for agentic AI, in four dimensions: what it recommends, and what a Belgian business can usefully take from it alongside the AI Act."
 image: "/assets/img/blog/singapore-agentic-ai-governance-framework-cover.png"
+checklist: true
 ---
 Singapore's framework for AI agents has no binding force in Belgium, but a business can draw on it. For human oversight and logging, the [AI Act](/ai-act-compliance/) requires comparable measures only for high-risk systems, from 2 December 2027 for Annex III.
 
@@ -37,6 +38,8 @@ Article 4 of the AI Act, as rewritten by Regulation (EU) 2026/1744, requires pro
 **Written thresholds and operating without the agent**
 
 Set out in writing, for each agent, what it may do alone, what requires human approval and what is forbidden. Measure how effective approval is rather than assuming it. Provide a degraded mode for critical processes. Determine whether the agent is a high-risk system, which fixes the AI Act obligations and their date. The rules that already apply in the event of an incident are set out in {{< lien "/blog/ai-agents-incidents-existing-legal-tools" >}}the article on existing legal tools{{< /lien >}}.
+
+Singapore's framework says nothing about European obligations. For an agent offered in Belgium, the ["Software with AI" checklist](/ai-checklist/) helps identify them.
 
 A business that deploys AI agents and wishes to structure their oversight can [contact us](/ai-act-compliance/#contact).
 

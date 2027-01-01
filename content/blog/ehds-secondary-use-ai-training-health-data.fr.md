@@ -4,6 +4,7 @@ date: 2027-06-01T00:00:00+02:00
 author: "Avroy Tech"
 description: "Dès 2029, l'EHDS permettra d'entraîner des algorithmes sur des données de santé, sur autorisation. Finalités admises, interdits et contraintes pratiques."
 image: "/assets/img/blog/ehds-secondary-use-ai-training-health-data-cover.fr.png"
+checklist: true
 ---
 À partir de 2029 (2031 pour certaines catégories de données), un développeur d'IA pourra demander l'accès à des données de santé pour entraîner un algorithme, dans un environnement de traitement sécurisé, avec publication des résultats sous forme anonymisée et sans les usages que l'article 54 du règlement EHDS interdit. Avant ces dates, le cadre applicable reste celui décrit dans [l'article consacré au calendrier du règlement](/fr/blog/european-health-data-space-26-march-2027/).
 
@@ -46,6 +47,8 @@ En Belgique, au 10 décembre 2026, l'Agence des données de (soins de) santé se
 - Rattacher chaque projet à une finalité de l'article 53, § 1er, et vérifier qu'aucun usage commercial envisagé ne tombe sous l'article 54.
 - Documenter dès maintenant pourquoi des données pseudonymisées seraient nécessaires, plutôt que des données anonymisées.
 - Préparer la politique de publication des résultats et identifier ce qui relève du secret d'affaires.
+
+Un logiciel de santé fondé sur l'IA relève souvent aussi du règlement sur les dispositifs médicaux et du règlement IA. L'étape 7 de la [checklist « Logiciel avec IA »](/fr/checklist-ia/) les réunit.
 
 Un développeur d'IA qui envisage d'entraîner un modèle sur des données de santé peut nous écrire pour préparer sa demande d'accès.
 

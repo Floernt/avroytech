@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "Waiving recourse against the publisher of defective software: the law gives effect to the clause if the publisher is a small enterprise. Conditions and limits."
 notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/product-liability-software-component-recourse-waiver-cover.png"
+checklist: true
 ---
 The waiver of recourse has a certain legal effect only if the publisher of the software component was a micro or small enterprise when the component was placed on the market and if the waiver was agreed by contract. Towards the injured person, the manufacturer of the product is liable for everything.
 
@@ -44,6 +45,8 @@ For the manufacturer, the clause means bearing the software risk towards injured
 - check and document the publisher's size, group included, on the date the component is placed on the market (and, as a precaution, its successive versions), for example by means of a declaration annexed to the contract;
 - draft the clause expressly, distinguishing recourse linked to compensating injured persons from the manufacturer's other losses;
 - adjust the price, technical warranties, update obligations and insurance accordingly.
+
+Where the component includes AI, the allocation of risk between the parties also depends on other texts, listed in the ["Software with AI" checklist](/ai-checklist/).
 
 A manufacturer that integrates software into its product, or a publisher that supplies a software component, can contact us.
 

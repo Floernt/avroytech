@@ -4,6 +4,7 @@ date: 2027-02-25T00:00:00+01:00
 author: "Avroy Tech"
 description: "Chaque État membre doit ouvrir un bac à sable réglementaire de l'IA d'ici le 2 août 2027. Les règles communes sont fixées ; la Belgique doit encore s'organiser."
 image: "/assets/img/blog/ai-act-regulatory-sandbox-belgium-cover.fr.png"
+checklist: true
 ---
 Les règles communes des bacs à sable réglementaires de l'IA s'appliquent depuis le 1er décembre 2026, et chaque État membre doit en ouvrir un au plus tard le 2 août 2027. Au 10 décembre 2026, la Belgique n'avait notifié à la Commission aucune autorité de surveillance du marché au titre du règlement IA ; une entreprise belge peut se porter candidate ailleurs dans l'Union.
 
@@ -42,6 +43,8 @@ Le bac à sable doit être mis en place par les « autorités compétentes » de
 **Candidature ailleurs et plan de projet**
 
 Repérer les projets d'IA pas encore sur le marché pour lesquels une question réglementaire reste ouverte (classification, qualité des données, contrôle humain). Suivre les appels à candidatures des autres États membres et du Bureau de l'IA. Préparer le dossier comme un plan de projet (objectifs, calendrier, exigences à tester, données, gestion des incidents) et conserver les échanges avec l'autorité, preuve de bonne foi.
+
+Pour repérer les questions réglementaires ouvertes avant de préparer une candidature, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) passe en revue dix caractéristiques du produit.
 
 Un fournisseur dont le système d'IA n'est pas encore sur le marché et soulève une question de classification, de qualité des données ou de contrôle humain peut nous contacter avant de candidater à un bac à sable.
 

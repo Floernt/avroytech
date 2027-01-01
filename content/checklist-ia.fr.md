@@ -15,7 +15,7 @@ image: "/assets/img/checklist-ia-apercu-1.png"
       <h2 class="as-h4">Ce qu'elle contient</h2>
       <p>Un socle commun de textes applicables à tous, puis dix étapes de qualification sur votre produit. Chaque « oui » ouvre une couche propre à votre activité : AI Act, Cyber Resilience Act, Data Act, DORA, NIS2, entre autres. Pour chaque couche, la checklist précise les textes, votre rôle, ce qui est exigé, les échéances et l'autorité belge compétente.</p>
       <h2 class="as-h4">État du droit</h2>
-      <p>La checklist est arrêtée au 29 décembre 2026, en droit de l'Union européenne et en droit belge. Cette date figure sur la couverture.</p>
+      <p>La checklist est arrêtée au 29 décembre 2026, en droit de l'Union européenne et en droit belge.</p>
     </div>
     <div class="checklist-apercus">
       <img src="/assets/img/checklist-ia-apercu-1.png" width="800" height="1131" loading="lazy" alt="Couverture de la checklist : « Votre logiciel intègre de l'IA. Quels textes s'appliquent ? », édition de décembre 2026, état du droit au 29 décembre 2026.">

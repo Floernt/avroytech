@@ -5,6 +5,7 @@ date: 2027-01-27T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le NIST a publié en octobre 2026 dix principes proposés pour l'identité des agents d'IA. Ce qu'ils disent, ce qu'ils ne sont pas, et le lien avec le règlement IA."
 image: "/assets/img/blog/ai-agent-identity-authorisation-nist-cover.fr.png"
+checklist: true
 ---
 Les dix principes publiés par le NIST pour l'identité des agents d'IA sont une proposition initiale, non une norme. Leur idée centrale, une identité distincte et des pouvoirs qui ne font que décroître le long de la chaîne de délégation, peut s'appliquer dès aujourd'hui à un agent déployé en Belgique.
 
@@ -33,6 +34,8 @@ Ces principes ne correspondent pas article par article au règlement IA, et plus
 **Comptes propres, accès limités, journaux protégés**
 
 Pour chaque agent déployé, vérifier s'il agit sous un compte qui lui est propre ou sous celui d'une personne ; lister ce qu'il peut faire et lui retirer le reste ; limiter la durée de ses accès et savoir les révoquer ; fixer les actions qui exigent une validation humaine, avec le contexte nécessaire pour en juger ; conserver des journaux que l'agent ne peut pas modifier. Le cadre général de gouvernance est exposé dans l'[article consacré à la gouvernance des agents en entreprise](/fr/blog/ai-agents-governance-company/).
+
+Ces principes sont techniques. Les textes européens et belges qui peuvent viser le logiciel dans lequel l'agent fonctionne sont recensés dans la [checklist « Logiciel avec IA »](/fr/checklist-ia/).
 
 Une entreprise qui déploie des agents d'IA et veut en encadrer les accès peut [nous contacter](/fr/ai-act-compliance/#contact).
 

@@ -4,6 +4,7 @@ date: 2027-02-09T00:00:00+01:00
 author: "Avroy Tech"
 description: "AI agent incidents in 2026 and a UN debate: what the AI Act and the GDPR already provide, what is postponed to 2027, and what a business can do right now."
 image: "/assets/img/blog/ai-agents-incidents-existing-legal-tools-cover.png"
+checklist: true
 ---
 For a Belgian business that builds or uses AI agents, the GDPR, Article 50 of the AI Act and the obligations for models with systemic risk already apply, each within its own scope. The postponement concerns high-risk systems: 2 December 2027 for Annex III and 2 August 2028 for Annex I.
 
@@ -34,6 +35,8 @@ The postponement does not affect the transparency obligations in Article 50, whi
 **Stopping, approving and tracing each agent**
 
 For each AI agent or system deployed, check three points: who can stop it, what it can do without human validation, and how to trace what it has done. Classify the system under the AI Act to know which obligations apply, and when. Include attacks carried out by means of AI agents in the risk assessment and in the data breach notification procedure.
+
+This classification can start with the ten questions in the ["Software with AI" checklist](/ai-checklist/), each of which points to the relevant texts, deadlines and authorities.
 
 A business that deploys AI agents and wants to set a framework for their use can contact us.
 

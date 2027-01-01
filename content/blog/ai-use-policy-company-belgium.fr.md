@@ -5,6 +5,7 @@ author: "Avroy Tech"
 seoTitle: "Charte IA en entreprise : ce que le droit belge impose"
 description: "Charte IA en entreprise en Belgique : maîtrise de l'IA (article 4 du règlement IA), information du conseil d'entreprise (CCT n° 39), contrôle (CCT n° 81)."
 image: "/assets/img/blog/ai-use-policy-company-belgium-cover.fr.png"
+checklist: true
 ---
 L'obligation de maîtrise de l'IA de l'article 4 du règlement IA s'applique déjà à tout déployeur. Dans une entreprise d'au moins 50 travailleurs, un déploiement qui touche 50 % et au moins 10 travailleurs d'une catégorie impose d'informer le conseil d'entreprise trois mois à l'avance.
 
@@ -47,6 +48,8 @@ Une charte qui prévoit des sanctions disciplinaires doit aussi être articulée
 - Rédiger la charte avec des règles applicables (outils, données, vérification) et l'accompagner d'une formation.
 - Calculer les seuils de la CCT n° 39 avant tout déploiement d'ampleur, et prévoir le délai de trois mois.
 - Si l'usage est contrôlé, suivre par prudence la procédure d'information de la CCT n° 81 (conseil d'entreprise, puis travailleurs), et articuler les sanctions avec le règlement de travail.
+
+Si l'entreprise développe aussi ses propres outils ou les propose à ses clients, la charte ne couvre qu'une partie de ses obligations. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) recense les textes à examiner pour le produit lui-même.
 
 Une entreprise qui prépare sa charte IA ou le déploiement d'un outil d'IA auprès de son personnel peut [nous contacter](/fr/ai-act-compliance/#contact).
 

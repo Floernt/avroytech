@@ -5,6 +5,7 @@ author: ""
 description: "Les dates d'application du règlement IA (règlement (UE) 2024/1689), de l'entrée en vigueur en 2024 au haut risque en 2027 et 2028, omnibus IA de 2026 compris."
 image: "/assets/img/blog/eu-ai-act-timeline-cover.png"
 legacy: true
+checklist: true
 ---
 *Texte mis à jour le 14 décembre 2026. Le diaporama plus bas date de février 2024 et ne tient pas compte des modifications intervenues depuis.*
 
@@ -37,6 +38,8 @@ Dans sa version de 2024, l'article 113 prévoyait l'application des règles du h
 Une même entreprise peut relever de plusieurs lignes à la fois. Exemple (fictif et simplifié) : une société belge qui propose un assistant conversationnel à ses clients et utilise un outil d'IA pour trier les candidatures à ses offres d'emploi. Depuis le 2 février 2025, elle doit prendre des mesures de maîtrise de l'IA pour son personnel. Depuis le 2 août 2026, l'assistant doit informer les utilisateurs qu'ils échangent avec une IA (article 50, paragraphe 1). L'outil de tri relève de l'annexe III : les obligations du déployeur d'un système à haut risque s'appliqueront le 2 décembre 2027.
 
 Le report du haut risque ne vaut que pour le chapitre III. Un système à haut risque peut donc déjà relever des interdictions ou de la transparence.
+
+Le règlement IA n'est pas le seul calendrier à suivre pour un éditeur : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) réunit les échéances de ce règlement et celles des autres textes européens et belges.
 
 Une entreprise qui souhaite situer ses systèmes d'IA dans ce calendrier peut nous contacter.
 
