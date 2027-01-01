@@ -4,6 +4,7 @@ date: 2027-02-25T00:00:00+01:00
 author: "Avroy Tech"
 description: "Each Member State must open an AI regulatory sandbox by 2 August 2027. The common rules are now set; Belgium still has to organise itself to meet the date."
 image: "/assets/img/blog/ai-act-regulatory-sandbox-belgium-cover.png"
+checklist: true
 ---
 The common rules for AI regulatory sandboxes have applied since 1 December 2026, and each Member State must open one by 2 August 2027. As at 10 December 2026, Belgium had not notified the Commission of any market surveillance authority under the AI Act; a Belgian business may apply elsewhere in the Union.
 
@@ -42,6 +43,8 @@ The sandbox must be set up by the Member State's "competent authorities". As at 
 **Applying elsewhere and the project plan**
 
 Identify AI projects not yet on the market for which a regulatory question remains open (classification, data quality, human oversight). Follow the calls for applications of other Member States and of the AI Office. Prepare the application as a project plan (objectives, timetable, requirements to be tested, data, incident handling) and keep records of exchanges with the authority, as evidence of good faith.
+
+To identify open regulatory questions before preparing an application, the ["Software with AI" checklist](/ai-checklist/) goes through ten characteristics of the product.
 
 A provider whose AI system is not yet on the market and raises a question of classification, data quality or human oversight can contact us before applying to a sandbox.
 

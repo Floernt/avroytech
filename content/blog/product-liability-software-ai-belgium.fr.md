@@ -6,6 +6,7 @@ author: "Avroy Tech"
 description: "Logiciels et systèmes d'IA mis sur le marché depuis le 9 décembre 2026 : ce que prévoit la future loi belge sur la responsabilité sans faute, votée mais pas encore publiée."
 notice: "**Texte voté, pas encore en vigueur (situation au 17 décembre 2026).** Cet article commente la future loi belge transposant la directive (UE) 2024/2853, qui n'est pas encore applicable. La Chambre a adopté le projet de loi le 15 décembre 2026 (DOC 56 1784/007), dans la version commentée ici. Le texte doit encore être sanctionné par le Roi et publié au Moniteur belge. Le Premier ministre et son gouvernement ont démissionné le 12 décembre 2026 et le gouvernement expédie les affaires courantes : la situation peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/product-liability-software-ai-belgium-cover.fr.png"
+checklist: true
 ---
 Les logiciels et systèmes d'IA mis sur le marché à partir du 9 décembre 2026 relèveront de la responsabilité sans faute du fait des produits. La loi belge qui le prévoit a été votée par la Chambre le 15 décembre 2026, mais elle n'est pas encore publiée. Une fois en vigueur, ses règles de fond remonteront au 9 décembre.
 
@@ -40,6 +41,8 @@ Le projet initial rattachait le nouveau régime à l'entrée en vigueur de la lo
 **Contrats de composants et documentation technique**
 
 Repérez les produits et logiciels mis sur le marché ou en service depuis le 9 décembre 2026, qui relèveront du nouveau régime une fois la loi publiée. Revoyez les contrats avec vos fournisseurs de composants logiciels (garanties, recours, assurance), puisque les clauses exonératoires envers les victimes seront nulles. Une place de marché devra pouvoir identifier un opérateur responsable dans le mois. Conservez enfin une documentation technique que le juge pourra vous ordonner de produire.
+
+La responsabilité du fait des produits n'est que l'un des textes communs à presque tous les logiciels qui intègrent de l'IA : [une checklist en dix questions](/fr/checklist-ia/) permet de repérer les autres.
 
 Une entreprise qui développe, intègre ou distribue des produits numériques peut nous contacter pour mesurer son exposition au nouveau régime.
 

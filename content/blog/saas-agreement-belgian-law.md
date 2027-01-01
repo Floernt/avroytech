@@ -6,6 +6,7 @@ seoTitle: "SaaS agreements under Belgian law: the key clauses"
 description: "SaaS agreements under Belgian law: best efforts or result, limitation of liability, customer data and switching without charges under the Data Act."
 image: "/assets/img/blog/saas-agreement-belgian-law-cover.png"
 draft: false
+checklist: true
 ---
 From 12 January 2027, no switching charges may be billed to a SaaS customer that changes provider, and the notice required to initiate switching may not exceed two months.
 
@@ -52,6 +53,8 @@ The Data Act provides a lighter regime for services whose main features have bee
 - Review unilateral change clauses: grounds, notice, right to terminate.
 - Set out what use the provider may make of the data and attach a processing agreement complying with Article 28 GDPR.
 - Bring exit clauses into line with the Data Act before 12 January 2027: notice, switching assistance, export formats, removal of switching charges.
+
+Where the service includes an AI feature, the contract must also take account of the AI Act and the texts specific to the customer's sector. The ["Software with AI" checklist](/ai-checklist/) shows which ones to examine.
 
 A provider reviewing its SaaS terms, or a customer negotiating a contract with its provider, can [write to us](/tech-contracts/#contact).
 

@@ -4,6 +4,7 @@ date: 2027-01-05T00:00:00+01:00
 author: "Avroy Tech"
 description: "The AI Act applies, but at 10 December 2026 Belgium had designated no supervisory authority. What already applies, what is missing, which remedies remain."
 image: "/assets/img/blog/ai-act-belgium-no-supervisory-authority-cover.png"
+checklist: true
 ---
 At 10 December 2026, Belgium had notified no market surveillance authority for the AI Act, whereas the Regulation expected their contact details by 2 August 2025. The obligations nonetheless apply, and the GDPR and court routes remain open.
 
@@ -38,6 +39,8 @@ That leaves the courts. A breach of an AI Act rule can be relied on in civil pro
 **A compliance file for each AI system**
 
 Keep an inventory of the AI systems used or placed on the market, recording for each one the classification adopted (prohibited practice, high-risk, transparency obligation, no specific obligation) and the reasons for it. Check compliance with Articles 5 and 50 now, as they already apply. Document the measures taken: that file will be useful before the designated authority as well as before a court.
+
+To build this file, the ["Software with AI" checklist](/ai-checklist/) sets out, text by text, the company's role, what is required and the competent Belgian authority where it is known.
 
 To review the obligations attached to your AI systems, contact us.
 

@@ -335,13 +335,25 @@ a:hover { color: var(--accent-dark); }
 .checklist-apercus { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
 .checklist-apercus img { border-radius: 6px; box-shadow: 0 2px 10px rgba(0, 0, 0, .15); width: 100%; height: auto; margin: 0; }
 .checklist-form .champ-piege { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
-.checklist-form label.case { display: flex; align-items: baseline; gap: .6rem; }
+.checklist-form label.case { display: flex; flex-direction: row; align-items: baseline; gap: .6rem; }
 .checklist-form .case input { width: auto; flex: none; }
 .checklist-form altcha-widget { display: block; max-width: 320px; }
 .checklist-form button[disabled] { opacity: .6; cursor: wait; }
 .checklist-etat { min-height: 1.5em; margin: 0; font-weight: 400; }
 .checklist-note { font-size: .9rem; color: var(--muted); margin: 0; }
 @media (max-width: 760px) { .checklist-apercus { grid-template-columns: 1fr 1fr; } }
+/* Renvoi vers la checklist : articles sur l'IA, accueil, page sur le règlement IA */
+.checklist-encart { display: grid; grid-template-columns: 150px 1fr; gap: 1.75rem; align-items: center; margin: 2.5rem 0 0; padding: 1.6rem 1.75rem; background: hsl(155, 60%, 94%); border-radius: var(--radius); }
+.section .checklist-encart { max-width: 860px; margin-inline: auto; margin-top: 0; }
+.section h2 ~ .checklist-encart { margin-top: 2.5rem; margin-inline: 0; }
+.checklist-encart img { width: 100%; height: auto; margin: 0; border-radius: 6px; box-shadow: 0 2px 10px rgba(0, 0, 0, .18); }
+.checklist-encart .checklist-encart-titre { font-size: 1.45rem; font-weight: 500; line-height: 1.25; margin: 0 0 .5rem; }
+.checklist-encart p { margin: 0 0 1.1rem; }
+.rail-checklist { flex: none; margin: 0; font-size: .92rem; line-height: 1.45; }
+.rail-checklist a { display: block; padding: 1rem 1.4rem; background: hsl(155, 60%, 94%); border-radius: var(--radius); font-weight: 500; color: var(--text); }
+@media (max-width: 1080px) { .rail-checklist { display: none; } }
+@media (max-width: 560px) { .checklist-encart { grid-template-columns: 84px 1fr; gap: 1.1rem; align-items: start; padding: 1.25rem; } .checklist-encart .checklist-encart-titre { font-size: 1.2rem; } }
+@media print { .checklist-encart { display: none; } }
 
 /* regTracker : bloc de l'accueil, renvoi au bas d'un article du blog */
 .regtracker-bloc .two-cols { align-items: center; }

@@ -4,6 +4,7 @@ date: 2027-02-09T00:00:00+01:00
 author: "Avroy Tech"
 description: "Incidents d'agents d'IA en 2026, débat à l'ONU : ce que le règlement IA et le RGPD prévoient déjà, ce qui est reporté à 2027 et ce qu'une entreprise peut faire."
 image: "/assets/img/blog/ai-agents-incidents-existing-legal-tools-cover.fr.png"
+checklist: true
 ---
 Pour une entreprise belge qui conçoit ou utilise des agents d'IA, le RGPD, l'article 50 du règlement IA et les obligations des modèles à risque systémique sont déjà applicables, chacun dans son champ. Le report vise les systèmes à haut risque : 2 décembre 2027 pour l'annexe III, 2 août 2028 pour l'annexe I.
 
@@ -34,6 +35,8 @@ Ce report ne touche pas les obligations de transparence de l'article 50, applica
 **Arrêt, validation et traçabilité de chaque agent**
 
 Pour chaque agent ou système d'IA déployé, vérifier trois points : qui peut l'arrêter, ce qu'il peut faire sans validation humaine, et comment retracer ce qu'il a fait. Qualifier le système au regard du règlement IA pour savoir quelles obligations s'appliquent, et quand. Intégrer les attaques menées au moyen d'agents d'IA dans l'analyse de risques et dans la procédure de notification des violations de données.
+
+Cette qualification peut commencer par les dix questions de la [checklist « Logiciel avec IA »](/fr/checklist-ia/), qui renvoient chacune aux textes, aux échéances et aux autorités concernés.
 
 Une entreprise qui déploie des agents d'IA et veut en encadrer l'usage peut nous contacter.
 

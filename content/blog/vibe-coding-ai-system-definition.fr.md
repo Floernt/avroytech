@@ -4,6 +4,7 @@ date: 2027-03-09T00:00:00+01:00
 author: "Avroy Tech"
 description: "Pour l'autorité néerlandaise, un logiciel écrit avec un assistant d'IA peut être un système d'IA. Ce qu'en disent le règlement IA et les lignes directrices de l'UE."
 image: "/assets/img/blog/vibe-coding-ai-system-definition-cover.fr.png"
+checklist: true
 ---
 Selon l'autorité néerlandaise de protection des données (AP), un logiciel écrit avec un assistant de programmation peut être un système d'IA ; au 10 décembre 2026, ni une juridiction ni la Commission n'avaient tranché. Le risque est plus net si le logiciel appelle un modèle en fonctionnement ou si le développeur laisse le modèle choisir les règles.
 
@@ -38,6 +39,8 @@ Au 10 décembre 2026, ni une juridiction ni la Commission n'avaient tranché la 
 **Examen du logiciel et traces de relecture**
 
 L'examen porte sur le logiciel lui-même : infère-t-il quelque chose lorsqu'il fonctionne, sa logique a-t-elle été apprise sur des données, ses règles ont-elles été définies et validées par une personne ? Conserver les spécifications, les demandes adressées à l'assistant et la trace de la relecture humaine documente ce dernier point.
+
+Si le logiciel est bien un système d'IA, ou s'il traite des données personnelles, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) indique les textes à examiner ensuite.
 
 Une équipe qui développe ses outils avec un assistant de programmation peut nous contacter pour déterminer si l'un d'eux est un système d'IA.
 

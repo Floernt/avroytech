@@ -4,6 +4,7 @@ date: 2027-02-18T00:00:00+01:00
 author: "Avroy Tech"
 description: "Since 2 August 2026, the Commission can fine providers of general-purpose AI models. The procedure, the amounts and the position of downstream businesses."
 image: "/assets/img/blog/ai-act-gpai-commission-fines-article-101-cover.png"
+checklist: true
 ---
 Since 2 August 2026, the Commission can fine providers of general-purpose AI models up to 3% of worldwide turnover or EUR 15 million. A business that integrates a model without becoming its provider is not targeted, but it can complain to the AI Office if the information its provider owes it is missing.
 
@@ -45,6 +46,8 @@ A business that modifies a model may become its provider. According to the Commi
 **Model documentation and access clauses**
 
 For a model provider: keep the documentation under Articles 53 and 55 up to date, set up an internal procedure for answering requests for information and document the commitments made under the code of practice. For a business integrating a model: provide in the contract for access to the provider's documentation, keep a record of unanswered requests and assess whether adapting the model could make it a provider.
+
+A company that calls a third-party model through an API is not, in principle, its provider, but its software comes under other texts. The ["Software with AI" checklist](/ai-checklist/) distinguishes the two situations.
 
 A business that builds a general-purpose AI model into its product can contact us to check whether it has become a provider.
 

@@ -5,6 +5,7 @@ date: 2027-02-03T00:00:00+01:00
 author: "Avroy Tech"
 description: "The OWASP Top 10 for agentic applications, mapped to the GDPR (art. 32), NIS2, the Cyber Resilience Act and the AI Act: where the obligations apply in practice."
 image: "/assets/img/blog/owasp-top-10-agentic-ai-risks-cover.png"
+checklist: true
 ---
 The OWASP Top 10 for AI agents is not a legal standard. It describes risks that several texts require companies to manage, depending on the data processed and the company's status: the GDPR, NIS2, the Cyber Resilience Act and, for Annex III high-risk systems, the AI Act from 2 December 2027.
 
@@ -55,6 +56,8 @@ An OWASP risk does not automatically trigger an obligation: everything depends o
 **The agent's perimeter and the company's status**
 
 For each agent, set the ten risks against its perimeter: accessible personal data, connected tools, write permissions, third-party components. Reduce its rights to what its mission requires, have a person approve external or irreversible actions, keep records of its actions and plan how to interrupt it. Check whether the company is a NIS2 entity and whether it makes a product within the meaning of the CRA. Make the people who oversee the agent aware of the risk of approving by reflex. The overall framework is set out in {{< lien "/blog/ai-agents-governance-company" >}}the article on governing AI agents{{< /lien >}}.
+
+The status of the company and of its customers determines whether NIS2, DORA or the CRA apply in addition to the AI Act. The ten questions in the ["Software with AI" checklist](/ai-checklist/) help check this.
 
 A company that deploys AI agents with access to data or tools can [contact us](/ai-act-compliance/#contact) to map these risks.
 

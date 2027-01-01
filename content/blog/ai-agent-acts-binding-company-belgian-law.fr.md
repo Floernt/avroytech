@@ -4,6 +4,7 @@ date: 2027-02-10T00:00:00+01:00
 author: "Avroy Tech"
 description: "Un agent d'IA passe une commande hors budget : l'entreprise est-elle liée ? Représentation, apparence, erreur : lectures en droit belge, livre 7 de 2027."
 image: "/assets/img/blog/ai-agent-acts-binding-company-belgian-law-cover.fr.png"
+checklist: true
 ---
 Aucun texte belge ne dit si une entreprise est engagée par les actes de son agent d'IA. Trois lectures s'appuient sur les règles générales du Code civil (l'agent comme outil, la représentation par analogie, l'apparence), et elles ne mènent pas toujours au même résultat.
 
@@ -38,6 +39,8 @@ Dans le livre XII du Code de droit économique, le prestataire d'un service de l
 **Périmètre écrit et réaction aux commandes inattendues**
 
 Fixer par écrit le périmètre de l'agent (montants, fournisseurs, types de contrats) et le traduire en limites techniques ; exiger une validation humaine au-delà d'un seuil ; conserver les journaux de ses actions. Prévoir dans les conventions-cadres le traitement des ordres passés par un agent. Réagir par écrit et sans délai à une commande inattendue, avant tout paiement ou exécution valant ratification. Ces points relèvent de la [gouvernance des agents d'IA en entreprise](/fr/blog/ai-agents-governance-company/), dont la [gestion des identités et des autorisations](/fr/blog/ai-agent-identity-authorisation-nist/) est un volet.
+
+Le droit des contrats n'épuise pas le sujet pour l'éditeur de l'agent : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) recense les textes européens et belges qui peuvent viser son produit.
 
 Une entreprise qui confie des achats ou des engagements contractuels à un agent d'IA peut [nous contacter](/fr/ai-act-compliance/#contact).
 

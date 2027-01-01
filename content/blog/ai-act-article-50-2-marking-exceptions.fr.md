@@ -4,6 +4,7 @@ date: 2026-12-29T00:00:00+01:00
 author: "Avroy Tech"
 description: "Code source, usages B2B, contenus éphémères : les lignes directrices de la Commission élargissent les cas où le marquage des contenus IA n'est pas requis."
 image: "/assets/img/blog/ai-act-article-50-2-marking-exceptions-cover.fr.png"
+checklist: true
 ---
 L'article 50, § 2, du règlement IA s'applique à tous les systèmes d'IA générative depuis le 2 décembre 2026 au plus tard. Les exclusions et dispenses des lignes directrices de la Commission (code source, sorties très courtes, usages industriels et B2B, contenus éphémères) reposent sur des conditions qu'il faut pouvoir prouver, et sur une interprétation que la Cour de justice n'a pas encore confirmée.
 
@@ -43,6 +44,8 @@ Les dispenses du point 87 reposent sur des conditions de fait (nombre d'utilisat
 - Pour chaque dispense invoquée, consigner par écrit le raisonnement et les mesures techniques qui la justifient (droits d'accès, cloisonnement, absence d'export).
 - Revoir ce classement lorsqu'une fonctionnalité change l'usage des sorties, par exemple un bouton de partage ou d'export.
 - Prévoir dans les contrats avec les clients B2B l'engagement de ne pas diffuser à l'extérieur les sorties non marquées.
+
+Une sortie dispensée de marquage ne dispense pas le produit des autres textes : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) passe en revue, étape par étape, ceux qui peuvent le viser.
 
 Un fournisseur de système d'IA générative qui se demande si ses sorties doivent être marquées peut nous contacter.
 

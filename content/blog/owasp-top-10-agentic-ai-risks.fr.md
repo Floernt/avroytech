@@ -5,6 +5,7 @@ date: 2027-02-03T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le Top 10 de l'OWASP pour les applications agentiques, rattaché au RGPD (art. 32), à NIS2, au Cyber Resilience Act et au règlement IA : où sont les obligations."
 image: "/assets/img/blog/owasp-top-10-agentic-ai-risks-cover.fr.png"
+checklist: true
 ---
 Le Top 10 de l'OWASP pour les agents d'IA n'est pas une norme juridique. Il décrit des risques que plusieurs textes obligent à maîtriser, selon les données traitées et le statut de l'entreprise : le RGPD, NIS2, le Cyber Resilience Act et, pour les systèmes à haut risque de l'annexe III, le règlement IA à partir du 2 décembre 2027.
 
@@ -55,6 +56,8 @@ Un risque OWASP ne déclenche pas automatiquement une obligation : tout dépend 
 **Périmètre de l'agent et statut de l'entreprise**
 
 Pour chaque agent, croiser les dix risques avec son périmètre : données personnelles accessibles, outils connectés, droits d'écriture, composants tiers. Réduire ses droits à ce que sa mission exige, faire valider par un humain les actions externes ou irréversibles, conserver les traces de ses actions et prévoir comment l'interrompre. Vérifier si l'entreprise est une entité NIS2 et si elle fabrique un produit au sens du CRA. Sensibiliser les personnes qui contrôlent l'agent au risque de valider par réflexe. Le cadre d'ensemble figure dans {{< lien "/blog/ai-agents-governance-company" >}}l'article consacré à la gouvernance des agents d'IA{{< /lien >}}.
+
+Le statut de l'entreprise et celui de ses clients déterminent si NIS2, DORA ou le CRA s'ajoutent au règlement IA. Les dix questions de la [checklist « Logiciel avec IA »](/fr/checklist-ia/) permettent de le vérifier.
 
 Une entreprise qui déploie des agents d'IA ayant accès à des données ou à des outils peut nous [contacter](/fr/ai-act-compliance/#contact) pour cartographier ces risques.
 

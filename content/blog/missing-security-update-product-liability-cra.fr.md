@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "Le fabricant qui peut mettre à jour son produit répond du défaut dû à l'absence de correctif de sécurité. Ce que prévoient la directive 2024/2853 et le CRA."
 notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/missing-security-update-product-liability-cra-cover.fr.png"
+checklist: true
 ---
 Pour un produit mis sur le marché à partir du 9 décembre 2026, le fabricant qui garde la capacité de le mettre à jour ne peut pas se retrancher derrière la date de la vente lorsqu'un correctif de sécurité fait défaut.
 
@@ -42,6 +43,8 @@ Quelques mesures réduisent l'exposition :
 - organiser la veille des vulnérabilités, y compris dans les composants tiers, et un processus de correctif rapide ;
 - conserver la preuve de la mise à disposition des mises à jour et de l'information des utilisateurs ;
 - prévoir la fourniture de correctifs dans les contrats avec les fournisseurs de composants logiciels, les clauses limitant la responsabilité envers la victime étant nulles (article 6.51 en projet).
+
+Pour un logiciel qui intègre de l'IA, le CRA et la responsabilité du fait des produits se combinent avec le règlement IA : la [checklist « Logiciel avec IA »](/fr/checklist-ia/) en donne une vue d'ensemble.
 
 Un fabricant ou un éditeur de produits numériques peut nous contacter pour mesurer son exposition.
 

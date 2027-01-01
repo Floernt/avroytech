@@ -4,6 +4,7 @@ date: 2027-01-21T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le code de bonnes pratiques sur la transparence des contenus IA est jugé adéquat depuis juillet 2026. Ce que la signature apporte, et ce qu'elle engage."
 image: "/assets/img/blog/ai-content-labelling-code-of-practice-cover.fr.png"
+checklist: true
 ---
 Le code de bonnes pratiques sur l'étiquetage des contenus IA est volontaire, mais le signataire est contrôlé sur son respect et accepte toutes les mesures de la section qu'il signe, dont certaines sont plus précises que l'article 50 du règlement IA. Le non-signataire doit démontrer sa conformité par d'autres moyens.
 
@@ -42,6 +43,8 @@ Le déployeur met aussi en place une procédure interne documentée et sensibili
 **Choix de signer, retrait et comparaison écrite**
 
 Avant de signer, vérifiez votre rôle (fournisseur, déployeur ou les deux) et confrontez votre pratique actuelle à chaque engagement de la section concernée. La signature est faite par un dirigeant habilité à engager l'entreprise et peut être retirée, mais le retrait fait perdre le bénéfice du code. Si vous ne signez pas, documentez une comparaison entre vos mesures et celles du code. En Belgique, l'autorité de surveillance du marché n'était pas encore désignée en décembre 2026 (voir [l'article consacré à cette question](/fr/blog/ai-act-belgium-no-supervisory-authority/)), ce qui n'enlève rien aux obligations de l'article 50.
+
+Le code ne porte que sur le marquage et l'étiquetage. Les autres obligations d'un outil génératif figurent dans la [checklist « Logiciel avec IA »](/fr/checklist-ia/), aux étapes 3 et 4.
 
 Pour décider s'il convient de signer le code, contactez-nous.
 

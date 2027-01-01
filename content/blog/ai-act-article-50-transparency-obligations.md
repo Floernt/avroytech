@@ -4,6 +4,7 @@ date: 2026-12-17T00:00:00+01:00
 author: "Avroy Tech"
 description: "Chatbots, generated content, deep fakes: the transparency obligations in Article 50 of the AI Act now apply, and the last transitional period has ended."
 image: "/assets/img/blog/ai-act-article-50-transparency-obligations-cover.png"
+checklist: true
 ---
 Informing chatbot users has been required since 2 August 2026 (Article 50 of the AI Act). For the marking of AI-generated content, the last transitional period ended on 2 December 2026.
 
@@ -46,6 +47,8 @@ The code of practice on marking and labelling AI-generated content, published on
 **Role, interface and human review**
 
 Determine your role for each AI system. Place the AI notice in the interface itself, at the first exchange. Document the marking solution offered by your model providers. If you publish generated content, formalise human review and keep a record of it. Consider whether to sign up to the code of practice.
+
+Article 50 comes on top of other texts, such as the GDPR or the Data Act, depending on what the product does and who buys it. A [checklist of the texts that apply to software with AI](/ai-checklist/) helps identify them.
 
 A business that integrates conversational or generative AI into its services can contact us to check its compliance with Article 50.
 

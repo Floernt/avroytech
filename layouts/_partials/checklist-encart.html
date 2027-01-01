@@ -1,0 +1,11 @@
+{{- /* Renvoi vers la checklist « Logiciel avec IA ». Textes : data/checklist.yaml. Contexte : dict "lang", et au choix
+       "titre" (balise du titre, "p" par défaut). Dans un article : paramètre `checklist: true` du front matter. */ -}}
+{{- $t := index site.Data.checklist .lang }}{{ $h := .titre | default "p" -}}
+<aside class="checklist-encart">
+  <img src="{{ $t.vignette }}" width="240" height="339" loading="lazy" alt="">
+  <div>
+    {{ printf "<%s class=\"checklist-encart-titre\">%s</%s>" $h (htmlEscape $t.titre) $h | safeHTML }}
+    <p>{{ $t.texte }}</p>
+    <a class="button" href="{{ $t.page }}">{{ $t.bouton }}</a>
+  </div>
+</aside>

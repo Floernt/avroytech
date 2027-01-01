@@ -5,6 +5,7 @@ date: 2027-01-20T00:00:00+01:00
 author: "Avroy Tech"
 description: "Le cadre de l'IMDA de Singapour pour l'IA agentique, en quatre dimensions : ce qu'il recommande, et ce qu'une entreprise belge peut en reprendre face au règlement IA."
 image: "/assets/img/blog/singapore-agentic-ai-governance-framework-cover.fr.png"
+checklist: true
 ---
 Le cadre de Singapour pour les agents d'IA n'a pas de force obligatoire en Belgique, mais une entreprise peut s'en inspirer. Pour le contrôle humain et la journalisation, le [règlement IA](/fr/ai-act-compliance/) n'exige des mesures comparables que des systèmes à haut risque, à partir du 2 décembre 2027 pour l'annexe III.
 
@@ -37,6 +38,8 @@ L'article 4 du règlement IA, tel que réécrit par le règlement (UE) 2026/1744
 **Seuils écrits et fonctionnement sans l'agent**
 
 Fixer par écrit, pour chaque agent, ce qu'il peut faire seul, ce qui requiert une validation humaine et ce qui lui est interdit. Mesurer l'effectivité de la validation plutôt que la présumer. Prévoir un mode dégradé pour les processus critiques. Déterminer si l'agent relève d'un système à haut risque, ce qui fixe les obligations du règlement IA et leur date. Les règles déjà applicables en cas d'incident figurent dans {{< lien "/blog/ai-agents-incidents-existing-legal-tools" >}}l'article sur les outils juridiques existants{{< /lien >}}.
+
+Le cadre de Singapour ne dit rien des obligations européennes. Pour un agent proposé en Belgique, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) aide à les identifier.
 
 Une entreprise qui déploie des agents d'IA et souhaite en encadrer la supervision peut [nous contacter](/fr/ai-act-compliance/#contact).
 

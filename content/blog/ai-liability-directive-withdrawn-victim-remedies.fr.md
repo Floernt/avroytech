@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "La proposition de directive sur la responsabilité en matière d'IA a été retirée en 2025. Les recours d'une victime d'un dommage causé par une IA en droit belge."
 notice: "**Texte voté, pas encore en vigueur (situation au 18 décembre 2026).** Les références à la loi belge visent le projet de loi adopté par la Chambre le 15 décembre 2026 (DOC 56 1784/007), qui doit encore être sanctionné par le Roi et publié au Moniteur belge. Le gouvernement ayant démissionné le 12 décembre 2026, ce calendrier peut encore évoluer, dans un délai que nous ne pouvons pas préciser à ce stade. La loi publiée fera foi."
 image: "/assets/img/blog/ai-liability-directive-withdrawn-victim-remedies-cover.fr.png"
+checklist: true
 ---
 La directive (UE) 2024/2853 sur les produits défectueux s'applique aux produits mis sur le marché à partir du 9 décembre 2026, mais seulement aux personnes physiques et pour certains dommages. Hors de ce régime, la victime agit pour faute (article 6.5 du Code civil), sur le contrat ou sur le RGPD.
 
@@ -41,6 +42,8 @@ Le règlement IA ne crée pas de droit à réparation ; il permet une réclamati
 **Documentation, contrats et conservation des traces**
 
 Documenter les tests, les mises à jour et le contrôle humain sert à la fois la conformité et la défense en justice. Les contrats répartissent les responsabilités entre fournisseur, intégrateur et utilisateur, sachant que la responsabilité du fait des produits ne peut être ni exclue ni limitée à l'égard de la victime (article 15 de la directive). La victime a intérêt à conserver dès l'incident les traces disponibles.
+
+Du côté du fournisseur, la [checklist « Logiciel avec IA »](/fr/checklist-ia/) recense les obligations dont le non-respect peut être invoqué contre lui.
 
 Une personne ou une entreprise qui a subi un dommage causé par un outil d'IA peut nous contacter pour choisir le fondement de son action.
 

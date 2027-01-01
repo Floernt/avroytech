@@ -5,6 +5,7 @@ date: 2027-01-13T00:00:00+01:00
 author: "Avroy Tech"
 description: "Register, scope, human approval, logs, shutdown: how to govern AI agents under the AI Act, the GDPR and the IMDA, NIST and OWASP reference frameworks."
 image: "/assets/img/blog/ai-agents-governance-company-cover.png"
+checklist: true
 ---
 The AI Act requires human oversight and logging only for high-risk systems, from 2 December 2027 for those in Annex III; an AI agent that is not classified as high-risk is not concerned. A company can already govern its agents with a register, a written scope, measured human approval and records, on the basis of public reference frameworks.
 
@@ -71,6 +72,8 @@ What is kept: records of the agent's actions, the tools it called and the approv
 The people: training for users on the range of the agent's actions, its common failure modes and its limits, integrated into the {{< lien "/blog/ai-act-article-4-ai-literacy-omnibus" >}}AI literacy programme{{< /lien >}} or into the [AI use policy](/blog/ai-use-policy-company-belgium/), and a continuity plan that allows the company to operate without the agent. Where the agent is used in a work context, the Belgian employment-law rules on informing the works council and on monitoring also apply.
 
 The remedies open to the victim of harm caused by an AI, following the withdrawal of the AI liability directive, are the subject of a separate article: {{< lien "/blog/ai-liability-directive-withdrawn-victim-remedies" >}}the withdrawn directive and the remedies that remain{{< /lien >}}.
+
+For a company that sells an agent or builds one into its own software, the ["Software with AI" checklist](/ai-checklist/) completes this framework: it shows the texts that apply to the product, beyond internal governance.
 
 A company that deploys or plans to deploy AI agents and wants to govern their use can [contact us](/ai-act-compliance/#contact).
 

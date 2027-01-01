@@ -5,6 +5,7 @@ author: "Avroy Tech"
 description: "A manufacturer that can update its product is liable for a defect caused by a missing security fix. What Directive (EU) 2024/2853 and the CRA provide."
 notice: "**Passed, but not yet in force (position at 18 December 2026).** References to Belgian law are to the bill passed by the Chamber of Representatives on 15 December 2026 (DOC 56 1784/007), which still has to receive royal assent and be published in the Belgian Official Gazette (Moniteur belge). As the government resigned on 12 December 2026, this timetable may still change, within a timeframe we cannot specify at this stage. The law as published will be authoritative."
 image: "/assets/img/blog/missing-security-update-product-liability-cra-cover.png"
+checklist: true
 ---
 For a product placed on the market on or after 9 December 2026, a manufacturer that retains the ability to update it cannot rely on the date of sale when a security fix is missing.
 
@@ -42,6 +43,8 @@ A few measures reduce exposure:
 - organise vulnerability monitoring, including in third-party components, and a fast patching process;
 - keep evidence that updates were made available and users informed;
 - provide for the supply of fixes in contracts with software component suppliers, bearing in mind that clauses limiting liability towards the injured person are void (draft Article 6.51).
+
+For software that includes AI, the CRA and product liability combine with the AI Act: the ["Software with AI" checklist](/ai-checklist/) gives an overview.
 
 A manufacturer or publisher of digital products can contact us to assess its exposure.
 

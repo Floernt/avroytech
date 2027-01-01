@@ -4,6 +4,7 @@ date: 2027-01-12T00:00:00+01:00
 author: "Avroy Tech"
 description: "Since 11 September 2026, manufacturers of digital products must report exploited flaws and severe incidents within 24 hours, ahead of the rest of the CRA."
 image: "/assets/img/blog/cyber-resilience-act-reporting-obligations-cover.png"
+checklist: true
 ---
 Since 11 September 2026, every manufacturer of a product with digital elements, including a product placed on the market before 11 December 2027, must report actively exploited vulnerabilities and severe incidents within 24 hours, then 72 hours, through ENISA's single reporting platform. The design requirements will only follow on 11 December 2027.
 
@@ -42,6 +43,8 @@ Article 64 leaves it to Member States to lay down the rules on penalties, but ca
 **A designated lead and weekend cover**
 
 Appoint a responsible person and an on-call team able to react within 24 hours, weekends included. Determine the Member State of the main establishment and, for a manufacturer outside the Union, the applicable order of attachment. Prepare templates for the early warning, the notification and the final report. Include in [contracts with component suppliers](/tech-contracts/) an obligation to report any exploited vulnerability promptly. Organise communication to the users of products already sold.
+
+Software that includes AI often comes under both the CRA and the AI Act. The ["Software with AI" checklist](/ai-checklist/) shows how these texts overlap.
 
 A business that manufactures or sells connected products or software in the Union can contact us to set up its reporting.
 

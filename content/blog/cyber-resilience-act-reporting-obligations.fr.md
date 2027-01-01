@@ -4,6 +4,7 @@ date: 2027-01-12T00:00:00+01:00
 author: "Avroy Tech"
 description: "Depuis le 11 septembre 2026, les fabricants de produits numériques doivent signaler en 24 heures failles exploitées et incidents graves, avant le reste du CRA."
 image: "/assets/img/blog/cyber-resilience-act-reporting-obligations-cover.fr.png"
+checklist: true
 ---
 Depuis le 11 septembre 2026, tout fabricant d'un produit comportant des éléments numériques, y compris un produit mis sur le marché avant le 11 décembre 2027, doit signaler en 24 heures, puis 72 heures, les vulnérabilités activement exploitées et les incidents graves, par la plateforme unique de l'ENISA. Les exigences de conception ne suivront que le 11 décembre 2027.
 
@@ -42,6 +43,8 @@ L'article 64 laisse aux États membres le soin de fixer le régime des sanctions
 **Responsable désigné et permanence de week-end**
 
 Désigner une personne responsable et une permanence capable de réagir dans les 24 heures, week-ends compris. Déterminer l'État de l'établissement principal et, pour un fabricant hors Union, l'ordre de rattachement applicable. Préparer des modèles d'alerte précoce, de notification et de rapport final. Prévoir dans les [contrats avec les fournisseurs de composants](/fr/tech-contracts/) une obligation d'informer rapidement de toute vulnérabilité exploitée. Organiser la communication vers les utilisateurs des produits déjà vendus.
+
+Un logiciel qui intègre de l'IA relève souvent du CRA et du règlement IA à la fois. La [checklist « Logiciel avec IA »](/fr/checklist-ia/) montre comment ces textes se superposent.
 
 Une entreprise qui fabrique ou commercialise des produits connectés ou des logiciels dans l'Union peut nous contacter pour mettre en place son signalement.
 

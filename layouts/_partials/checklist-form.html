@@ -6,22 +6,22 @@
   `texte` est la version du texte de la case, gardée comme preuve : il change avec lui (TEXTES.md du relais).
   Rien n'est stocké dans le navigateur. Le relais répond 202 quand la demande est acceptée.
 */ -}}
-{{- $relais := site.Params.checklistEndpoint }}
+{{- $relais := site.Params.checklistEndpoint }}{{ $lang := site.Language.Lang }}{{ $t := index site.Data.checklist $lang }}
 <form class="contact-form checklist-form" id="form-checklist" novalidate data-demande="{{ $relais }}/demande">
-  <label for="checklist-email">Votre adresse e-mail <span class="required">(obligatoire)</span></label>
+  <label for="checklist-email">{{ $t.email }} <span class="required">{{ i18n "formRequired" }}</span></label>
   <input type="email" id="checklist-email" name="email" autocomplete="email" required>
   <div class="champ-piege" aria-hidden="true">
-    <label for="checklist-website">Ne pas remplir ce champ</label>
+    <label for="checklist-website">{{ $t.piege }}</label>
     <input type="text" id="checklist-website" name="website" value="" tabindex="-1" autocomplete="off">
   </div>
   <label class="case" for="checklist-veille">
     <input type="checkbox" id="checklist-veille" name="veille" value="1">
-    <span>J'accepte de recevoir aussi la lettre mensuelle d'Avroy Tech par courriel : nouveautés législatives européennes et articles.</span>
+    <span>{{ $t.case }}</span>
   </label>
-  <altcha-widget challengeurl="{{ $relais }}/altcha" auto="onsubmit" hidefooter strings='{"label":"Je ne suis pas un robot","verify":"Vérifier","verifying":"Vérification en cours…","verified":"Vérifié","error":"La vérification a échoué. Réessayez dans un moment.","expired":"La vérification a expiré. Réessayez.","waitAlert":"Vérification en cours, veuillez patienter."}'></altcha-widget>
-  <button class="button" type="submit">Recevoir la checklist</button>
+  <altcha-widget challengeurl="{{ $relais }}/altcha" auto="onsubmit" hidefooter strings="{{ $t.altcha | jsonify }}"></altcha-widget>
+  <button class="button" type="submit">{{ $t.bouton }}</button>
   <p class="checklist-etat" role="status"></p>
-  <p class="checklist-note">Votre adresse sert à vous envoyer la checklist. Si vous cochez la case, elle sert aussi à vous envoyer cette lettre, une fois par mois. Vous pourrez vous désinscrire depuis chaque envoi. <a href="{{ site.Params.checklistPrivacyUrl }}">Politique de confidentialité</a></p>
+  <p class="checklist-note">{{ $t.note }} <a href="{{ cond (eq $lang "fr") site.Params.checklistPrivacyUrl "/privacy/" }}">{{ $t.prive }}</a></p>
 </form>
 <script src="/assets/js/altcha.min.js" defer></script>
 <script>
@@ -30,8 +30,8 @@
     var bouton = form.querySelector("button[type=submit]");
     var etat = form.querySelector("[role=status]");
     var widget = form.querySelector("altcha-widget");
-    var envoye = "C'est envoyé. Regardez votre boîte de réception, et vos indésirables.";
-    var echec = "L'envoi n'a pas fonctionné. Réessayez dans un moment.";
+    var envoye = {{ $t.envoye }};
+    var echec = {{ $t.echec }};
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       if (bouton.disabled) return;
@@ -48,7 +48,7 @@
           email: f.email.value.trim(),
           veille: f.veille.checked,
           texte: "2026-12-30",
-          lang: "fr",
+          lang: {{ $lang }},
           website: f.website.value,
           altcha: preuve
         })
