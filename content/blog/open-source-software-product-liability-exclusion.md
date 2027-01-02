@@ -22,7 +22,7 @@ According to recital 14, developing, contributing to or publishing free and open
 
 The directive does apply, however, where the software is supplied in exchange for a price, or for personal data used other than exclusively for improving its security, compatibility or interoperability. Being free of charge is therefore not enough: making available on the market covers any supply "whether in return for payment or free of charge" in the course of a commercial activity (Article 4(7)).
 
-Some situations remain open. A publisher releases a community edition of its software free of charge and sells, alongside it, an enterprise edition or a support contract. A first reading sticks to the two criteria in recital 14: with no price and no data collection for other purposes, the free edition would remain outside the regime. A second reading considers that this edition serves the publisher's commercial activity and therefore falls within the directive. As at 10 December 2026, neither the Court of Justice nor any Belgian court had settled the point.
+Some situations remain open. A publisher releases a community edition of its software free of charge and sells, alongside it, an enterprise edition or a support contract. A first reading sticks to the two criteria in recital 14: with no price and no data collection for other purposes, the free edition would remain outside the regime. A second reading considers that this edition serves the publisher's commercial activity and therefore falls within the directive.
 
 **Open-source software integrated into a product**
 

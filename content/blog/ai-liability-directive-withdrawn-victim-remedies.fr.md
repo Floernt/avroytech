@@ -24,7 +24,7 @@ En Belgique, la loi de transposition du 18 décembre 2026 a été publiée au Mo
 
 Le livre 6 du Code civil, en vigueur depuis le 1er janvier 2025, pose le principe : « Toute personne est responsable du dommage qu'elle cause à autrui par sa faute » (article 6.5). La faute est un manquement à une règle légale imposant ou interdisant un comportement déterminé, ou à la norme générale de prudence (article 6.6, § 1er). Il s'en déduit que le non-respect d'une obligation précise du règlement IA, comme celle du fournisseur de concevoir un système qui interagit avec des personnes de façon qu'elles sachent avoir affaire à une IA (article 50, paragraphe 1), pourra être invoqué comme une faute. Cette voie est ouverte à tous, entreprises comprises, et pour tous les dommages, mais la faute et son lien avec le dommage doivent être prouvés.
 
-Le gardien d'une « chose corporelle » affectée d'un vice répond aussi sans faute du dommage qu'elle cause (article 6.16). Un robot ou un appareil connecté peut être concerné ; un logiciel seul, a priori, non. Au 10 décembre 2026, l'application de ce régime à un objet dont le vice tient à son logiciel restait à préciser par les juridictions.
+Le gardien d'une « chose corporelle » affectée d'un vice répond aussi sans faute du dommage qu'elle cause (article 6.16). Un robot ou un appareil connecté peut être concerné ; un logiciel seul, a priori, non.
 
 **Recours contractuel et réparation selon le RGPD**
 

@@ -24,7 +24,7 @@ In Belgium, the transposing law of 18 December 2026 was published in the Belgian
 
 Book 6 of the Belgian Civil Code, in force since 1 January 2025, lays down the principle that every person is liable for the damage they cause to another through their fault (Article 6.5). Fault is a breach of a legal rule requiring or prohibiting specific conduct, or of the general duty of care (Article 6.6(1)). It follows that failure to comply with a specific obligation under the AI Act, such as the provider's obligation to design a system that interacts with people so that they know they are dealing with an AI (Article 50(1)), may be relied on as a fault. This remedy is open to everyone, businesses included, and for all types of damage, but the fault and its link to the damage must be proved.
 
-The keeper of a "tangible thing" affected by a defect is also liable without fault for the damage it causes (Article 6.16). A robot or a connected device may be covered; software on its own, in principle, not. As at 10 December 2026, how this regime applies to an object whose defect lies in its software remained for the courts to clarify.
+The keeper of a "tangible thing" affected by a defect is also liable without fault for the damage it causes (Article 6.16). A robot or a connected device may be covered; software on its own, in principle, not.
 
 **Contractual claims and GDPR compensation**
 
