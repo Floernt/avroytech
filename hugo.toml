@@ -18,6 +18,9 @@ disableHugoGeneratorInject = true
   # Relais de la checklist « Logiciel avec IA » (demande, défi ALTCHA) et page de la politique de confidentialité.
   checklistEndpoint = "https://ressources.avroy.tech"
   checklistPrivacyUrl = "/fr/confidentialite/"
+  # Mesure d'audience (Umami sur le VPS) : identifiant public du site et adresse de réception (/api/send).
+  audienceSite = "23d3777e-013a-4045-bf8f-aefc7e880883"
+  audienceHote = "https://ressources.avroy.tech"
 
 [languages]
   [languages.en]

@@ -1,0 +1,13 @@
+{{- /* Choix sur la mesure d'audience, dans la politique de confidentialité (affiché par audience.js). */ -}}
+<div class="audience-reglage" id="audience-reglage" hidden>
+  <p role="status">
+    <span data-etat="aucun" hidden>{{ i18n "audienceEtatAucun" }}</span>
+    <span data-etat="oui" hidden>{{ i18n "audienceEtatOui" }}</span>
+    <span data-etat="non" hidden>{{ i18n "audienceEtatNon" }}</span>
+    <span data-etat="signal" hidden>{{ i18n "audienceEtatSignal" }}</span>
+  </p>
+  <div class="audience-choix">
+    <button type="button" class="audience-bouton" data-audience="non">{{ i18n "audienceRefuser" }}</button>
+    <button type="button" class="audience-bouton" data-audience="oui">{{ i18n "audienceAccepter" }}</button>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+{{- /* Demande d'accord pour la mesure d'audience : masquée par défaut, affichée par audience.js tant qu'aucun choix n'est fait.
+       « Accepter » et « Refuser » ont la même apparence : ne pas mettre l'un des deux en avant. */ -}}
+<section class="audience-bandeau" id="audience-bandeau" aria-label="{{ i18n "audienceLabel" }}" data-nosnippet hidden>
+  <p>{{ i18n "audienceQuestion" }} <a href="{{ if eq site.Language.Lang "fr" }}/fr/confidentialite/{{ else }}/privacy/{{ end }}#{{ i18n "audienceAncre" }}">{{ i18n "audienceLien" }}</a></p>
+  <div class="audience-choix">
+    <button type="button" class="audience-bouton" data-audience="non">{{ i18n "audienceRefuser" }}</button>
+    <button type="button" class="audience-bouton" data-audience="oui">{{ i18n "audienceAccepter" }}</button>
+  </div>
+</section>

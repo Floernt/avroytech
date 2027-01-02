@@ -52,3 +52,23 @@ other = "Submit"
 other = "FOUNDER"
 [regtrackerSchema]
 other = "Diagram: Article 50 in the centre, linked to its documents"
+[audienceLabel]
+other = "Audience measurement"
+[audienceQuestion]
+other = "Do you agree to us measuring the site's audience? No cookies, no advertising, on our own server."
+[audienceLien]
+other = "Learn more"
+[audienceAncre]
+other = "audience-measurement"
+[audienceAccepter]
+other = "Accept"
+[audienceRefuser]
+other = "Refuse"
+[audienceEtatAucun]
+other = "You have not chosen yet: your visits are not measured."
+[audienceEtatOui]
+other = "You have accepted audience measurement."
+[audienceEtatNon]
+other = "You have refused audience measurement: your visits are not measured."
+[audienceEtatSignal]
+other = "Your browser asks not to be tracked: your visits are not measured."

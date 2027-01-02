@@ -34,6 +34,7 @@
 </head>
 <body class="{{ .Params.bodyClass }}">
   <a class="skip-link" href="#page">{{ i18n "skipToContent" }}</a>
+  {{ partial "audience-bandeau.html" . }}
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="logo" href="{{ "/" | relLangURL }}"><img src="/assets/img/pages/logo.jpg" alt="{{ site.Title }}" width="236" height="61"></a>
@@ -63,5 +64,6 @@
       {{ partial "social.html" . }}
     </div>
   </footer>
+  {{ partial "audience-script.html" . }}
 </body>
 </html>
