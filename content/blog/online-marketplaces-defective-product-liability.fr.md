@@ -23,7 +23,7 @@ Lorsqu'aucun fabricant, importateur, mandataire ou prestataire d'exécution des 
 2. la victime lui a demandé d'identifier un opérateur économique responsable établi dans l'Union, ou le distributeur qui a fourni le produit ;
 3. la plateforme n'a pas procédé à cette identification dans le mois de la demande.
 
-La première condition reprend le critère de l'article 6, paragraphe 3, du **règlement (UE) 2022/2065** sur les services numériques (DSA), qui prive déjà ces plateformes de l'exonération des hébergeurs au regard du droit de la protection des consommateurs. Une place de marché qui distingue clairement le vendeur tiers échappe donc à cette responsabilité subsidiaire, quelle que soit sa réactivité. Celle qui entretient la confusion doit identifier un responsable dans le délai. Ce critère s'apprécie au cas par cas, au regard de la manière dont l'offre est présentée au consommateur. Le régime ne visant que les produits mis sur le marché depuis le 9 décembre 2026, aucune décision ne l'avait encore appliqué au 10 décembre 2026.
+La première condition reprend le critère de l'article 6, paragraphe 3, du **règlement (UE) 2022/2065** sur les services numériques (DSA), qui prive déjà ces plateformes de l'exonération des hébergeurs au regard du droit de la protection des consommateurs. Une place de marché qui distingue clairement le vendeur tiers échappe donc à cette responsabilité subsidiaire, quelle que soit sa réactivité. Celle qui entretient la confusion doit identifier un responsable dans le délai. Ce critère s'apprécie au cas par cas, au regard de la manière dont l'offre est présentée au consommateur.
 
 **Traçabilité des vendeurs selon le DSA**
 

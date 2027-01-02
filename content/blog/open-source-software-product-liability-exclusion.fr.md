@@ -22,7 +22,7 @@ Selon le considérant 14, développer un logiciel libre, y contribuer ou le publ
 
 La directive s'applique en revanche lorsque le logiciel est fourni contre un prix, ou contre des données à caractère personnel utilisées à d'autres fins que la seule amélioration de sa sécurité, de sa compatibilité ou de son interopérabilité. La gratuité ne suffit donc pas : la mise à disposition sur le marché vise toute fourniture « à titre onéreux ou gratuit » dans le cadre d'une activité commerciale (article 4, point 7).
 
-Certaines situations restent ouvertes. Un éditeur publie gratuitement une version communautaire de son logiciel et vend, à côté, une version entreprise ou un contrat d'assistance. Une première lecture s'en tient aux deux critères du considérant 14 : sans prix ni collecte de données à d'autres fins, la version gratuite resterait hors du régime. Une seconde lecture considère que cette version sert l'activité commerciale de l'éditeur et relève donc de la directive. Au 10 décembre 2026, ni la Cour de justice ni une juridiction belge n'avaient tranché.
+Certaines situations restent ouvertes. Un éditeur publie gratuitement une version communautaire de son logiciel et vend, à côté, une version entreprise ou un contrat d'assistance. Une première lecture s'en tient aux deux critères du considérant 14 : sans prix ni collecte de données à d'autres fins, la version gratuite resterait hors du régime. Une seconde lecture considère que cette version sert l'activité commerciale de l'éditeur et relève donc de la directive.
 
 **Le logiciel libre intégré dans un produit**
 

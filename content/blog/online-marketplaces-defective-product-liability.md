@@ -23,7 +23,7 @@ Where no manufacturer, importer, authorised representative or fulfilment service
 2. the injured person has asked it to identify a liable economic operator established in the Union, or the distributor that supplied the product;
 3. the platform has not made that identification within one month of the request.
 
-The first condition takes over the test in Article 6(3) of **Regulation (EU) 2022/2065** on digital services (DSA), which already denies these platforms the hosting exemption as regards consumer protection law. A marketplace that clearly identifies the third-party seller therefore escapes this subsidiary liability, however slowly it responds. One that blurs the picture must identify a liable party within the deadline. The test is assessed case by case, in the light of how the offer is presented to the consumer. Since the regime only covers products placed on the market from 9 December 2026, no decision had yet applied it as at 10 December 2026.
+The first condition takes over the test in Article 6(3) of **Regulation (EU) 2022/2065** on digital services (DSA), which already denies these platforms the hosting exemption as regards consumer protection law. A marketplace that clearly identifies the third-party seller therefore escapes this subsidiary liability, however slowly it responds. One that blurs the picture must identify a liable party within the deadline. The test is assessed case by case, in the light of how the offer is presented to the consumer.
 
 **Trader traceability under the DSA**
 
