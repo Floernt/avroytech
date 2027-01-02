@@ -52,3 +52,23 @@ other = "Envoyer"
 other = "FONDATEUR"
 [regtrackerSchema]
 other = "Schéma : l’article 50 au centre, relié à ses documents"
+[audienceLabel]
+other = "Mesure d'audience"
+[audienceQuestion]
+other = "Acceptez-vous que nous mesurions l'audience du site ? Sans cookie ni publicité, sur notre propre serveur."
+[audienceLien]
+other = "En savoir plus"
+[audienceAncre]
+other = "mesure-audience"
+[audienceAccepter]
+other = "Accepter"
+[audienceRefuser]
+other = "Refuser"
+[audienceEtatAucun]
+other = "Vous n'avez pas encore choisi : vos visites ne sont pas mesurées."
+[audienceEtatOui]
+other = "Vous avez accepté la mesure d'audience."
+[audienceEtatNon]
+other = "Vous avez refusé la mesure d'audience : vos visites ne sont pas mesurées."
+[audienceEtatSignal]
+other = "Votre navigateur demande de ne pas être suivi : vos visites ne sont pas mesurées."
