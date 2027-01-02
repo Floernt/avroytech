@@ -21,8 +21,17 @@
   const signal = navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
   const accepte = () => !signal && lire() === 'oui';
 
-  // Relue par umami.js avant chaque envoi : un retrait vaut aussitôt, y compris dans les autres onglets.
-  window.avroyAudience = (type, donnees) => accepte() ? donnees : null;
+  // D'une adresse, seuls partent le chemin et les paramètres de campagne (utm_*) ; de la page d'origine, aucun paramètre.
+  const propre = (adresse, utm) => {
+    if (!adresse) return '';
+    try {
+      const u = new URL(adresse, location.origin);
+      const q = utm ? u.search.slice(1).split('&').filter(x => /^utm_(source|medium|campaign|content|term)=/.test(x)).join('&') : '';
+      return (u.origin === location.origin ? '' : u.origin) + u.pathname + (q ? '?' + q : '');
+    } catch { return ''; }
+  };
+  // Appelée par umami.js avant chaque envoi : un retrait vaut aussitôt, y compris dans les autres onglets.
+  window.avroyAudience = (type, d) => accepte() ? { ...d, url: propre(d.url, true), referrer: propre(d.referrer, false) } : null;
 
   const charger = () => {
     if (!accepte() || document.getElementById('audience-script')) return;
@@ -31,7 +40,7 @@
     s.src = balise.dataset.script;
     Object.assign(s.dataset, {
       websiteId: balise.dataset.site, hostUrl: balise.dataset.hote, domains: balise.dataset.domaine,
-      excludeSearch: 'true', excludeHash: 'true', doNotTrack: 'true', beforeSend: 'avroyAudience',
+      excludeHash: 'true', doNotTrack: 'true', beforeSend: 'avroyAudience',
     });
     document.head.append(s);
   };
